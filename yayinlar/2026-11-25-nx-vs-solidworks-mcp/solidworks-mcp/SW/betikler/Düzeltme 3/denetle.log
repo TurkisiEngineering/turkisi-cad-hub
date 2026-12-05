@@ -1,0 +1,9 @@
+- BİLGİ (düzeltme turu 3): orta tık plunger ortasında iniş 0.875 (önceki ölçüt STROK 0.9; plunger 2.9 genişliğinde, dönme merkezine 18.5…21.4 → kenarlar arası 0.127 fark)
+- BİLGİ (düzeltme turu 3): yan tuş nub ortasında iniş 0.870 (önceki ölçüt STROK 0.9); pim plunger'a 7.0…8.2 uzak olduğundan kenarlar arası basılma farkı 0.137, 0.6…0.75 aralığına ancak sığar
+- Kabuk et (model): 14 kesitte en ince 1.900 (z=42, nokta -31.80, 16.40). SW kabuğu her yerde 2.0 yapar; 2.0'dan sapma MODEL HATASIDIR, geçti sayılmaz. Sapma bölgesi sırt radyusu ucu ile R6'nın kesiştiği yer (A1/A3); yakındaki hareketli parça yan tuş pedi (tam basılı en üst y 24.41, pencere üstü 24.855): pay ≥ 1.0.
+- BİLGİ (DG6, SW'de kuruldu: R7.5 teğet yayılım kapalı, lider S13): S∩C sırt kenarı z -2.0 … 56.0 arasında, x 19.40 … 30.83; iki ucunda yan duvara ulaşır (uçta duvara pay 0.03 / 0.39). Ön uçta radyus yüzü duvar–siluet kenarı boyunca z ≈ −32.6'ya kadar uzanan dar bir şerit verir (R7 ile aynı topoloji; görsel denetim önerilir).
+- RİSK (lider S1, kanıtsız): dur 0.9 ile durda plunger basılması 0.70; OT payı 0.20. D2F OP toleransı ±0.3 en kötü yönde gelirse çalışma için PT + 0.3 = 0.80 gerekir, pay -0.10 (tık kaçabilir). Gerçek D2F'de FP ve gövde yüksekliği ölçülünce STROK kesinleşir; tek sabit (olcu_uret.py STROK).
+- RİSK (lider S1): orta tık dur bileziği Ø2.1 × 0.3, Ø1.6 uçta 0.2 radyal basamak; FDM'de bu ölçek çözünürlük sınırında. Bilezik −X kaymada plunger'a 0.07 yatay boşlukta iner: baskıdan sonra ölç.
+- BİLGİ: tam sırt radyusu eşi (R7.5, morfolojik açma) yalnız menteşe bölgesinde (x 8…23, z 14…25) kullanıldı; diğer radyus bölgelerinde analitik model SW'den ~0.2 sapabilir.
+- BİLGİ: dinlenme konumu = üst dur konumu. Fare düz dururken tuşlar ve tekerlek ağırlıkla plunger'a iner (boşluk 0); ters çevrilince üst dura kalkar.
+ÖZET: 280 denetim, 280 GEÇTİ, 0 KALDI (KALDI'ların 0'i lider kararı satırı)

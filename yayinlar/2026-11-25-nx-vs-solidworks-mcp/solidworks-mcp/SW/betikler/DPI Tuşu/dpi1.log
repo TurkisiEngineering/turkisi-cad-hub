@@ -1,0 +1,38 @@
+SW kilidi dolu, bekleniyor: Sahip: fare-A-dis-govde-deneme | PID: 119184 | BaŸlang‡: 2026-11-26 01:19:29 | Tahmini bitiŸ: 01:39 | 
+yeni belge: Par‡a95
+  FlanŸ Dzlemi: eksen[1] = 13,645 (beklenen 13,645)
+  taslak 'FlanŸ Tasla§' durum 3
+  unsur 'FlanŸ': hata kodu 0, uyar False ; unsur says 20
+  [FlanŸ] kesin kutu X -2,533,87  Y 13,64514,645  Z -5,6130,787 ; en byk fark 0
+  [FlanŸ] hacim 32,17 mmü (beklenen 32,17; fark 0)
+  taslak 'Dur Halkas Tasla§' durum 3
+  unsur 'Dur Halkas': hata kodu 0, uyar False ; unsur says 22
+  [Dur Halkas] kesin kutu X -2,533,87  Y 13,34514,645  Z -5,6130,787 ; en byk fark 0
+  [Dur Halkas] hacim 35,271 mmü (beklenen 35,271; fark 0)
+  taslak 'Sap Tasla§' durum 3
+  unsur 'Sap': hata kodu 0, uyar False ; unsur says 24
+  [Sap] kesin kutu X -2,533,87  Y 13,34531,3  Z -5,6130,787 ; en byk fark 0
+  [Sap] hacim 204,798 mmü (beklenen 204,798; fark 0)
+  unsur 'Sap Ucu Radyusu R1.5': hata kodu 0, uyar False ; unsur says 25
+  [Sap Ucu Radyusu] hacim 200,353 mmü (beklenen 200,353; fark 0)
+  [DPI TuŸu (Ÿartname kutusu)] kesin kutu X -2,533,87  Y 13,34531,3  Z -5,6130,787 ; en byk fark 0
+  malzeme: solidworks materials|PET|247
+  ama‡ testi FlansX 1.67: x -1,534,87 (beklenen -1.534.87), hacim 200,353, hatal unsur 'yok'
+  [geri d”nŸ] kesin kutu X -2,533,87  Y 13,34531,3  Z -5,6130,787 ; en byk fark 0
+  Boyut = 6,4x18x6,4
+--- Kontrol Rapor3($doc,$false,$true) ---
+KONTROL: sorun bulunmad
+Kat g”vde says: 1
+Hacim: 200,353 mmü   Ktle: 0 kg
+DŸ ”l‡ler: 6,4 x 17,955 x 6,4 mm  (min -2,53,13,35,-5,61)
+Kesin dŸ ”l‡ler: 6,4 x 17,955 x 6,4 mm  (min -2,53,13,35,-5,61; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+™zellikler (konfigrasyon Varsaylan): -   eksik: Boyut, Adet, HM Malzeme
+™zellikler (dosya): Boyut = 6,4x18x6,4; Adet = 1; HM Malzeme = PLA
+KaydedilmemiŸ de§iŸiklik: VAR
+šrn tr: plastik-talaŸl: plastik (SW malzemesi 'PET', snf Plastikler), serbest form yz yok (Boyut = ham malzeme; d”km/ŸiŸirme rnse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik ‡a§ran tarafndan EVET verildi)
+Boyut (cam/plastik, dosya): '6,4x18x6,4' = kesin dŸ kutu 6,4 x 17,96 x 6,4 mm (en byk fark 0,05 mm)
+
+  KAYIT TAMAM: SaveAs3  0; dosya saati de§iŸti; kirli False
+  dosya 261125-012 DPI TuŸu.SLDPRT 79 KB, g”vde 1, hacim 200.353461481129, kesin kutu X -2,533,87  Y 13,34531,3  Z -5,6130,787
+  a§a‡: FlanŸ Tasla§ [ProfileFeature] hata kodu 0, uyar False | FlanŸ [Extrusion] hata kodu 0, uyar False | Dur Halkas Tasla§ [ProfileFeature] hata kodu 0, uyar False | Dur Halkas [ICE] hata kodu 0, uyar False | Sap Tasla§ [ProfileFeature] hata kodu 0, uyar False | Sap [ICE] hata kodu 0, uyar False | Sap Ucu Radyusu R1.5 [Fillet] hata kodu 0, uyar False

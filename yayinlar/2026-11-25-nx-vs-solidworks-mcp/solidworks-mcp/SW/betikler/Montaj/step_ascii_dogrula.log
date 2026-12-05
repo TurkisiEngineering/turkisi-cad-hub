@@ -1,0 +1,27 @@
+dosya: 261125-016 Oyuncu Faresi Montajı.step, 2456443 bayt, 32373 satır; ASCII dışı bayt: 0
+FILE_DESCRIPTION: STEP AP214; FILE_SCHEMA: AUTOMOTIVE_DESIGN
+FILE_NAME: 261125-016 Oyuncu Faresi Montaj\X2\0131\X0\.step -> 261125-016 Oyuncu Faresi Montajı.step
+varlık: 27857 (satır başı #n = sayımı 27857)
+çözülemeyen başvuru: 0
+  PRODUCT: 9
+  PRODUCT_DEFINITION: 9
+  NEXT_ASSEMBLY_USAGE_OCCURRENCE: 9
+  MANIFOLD_SOLID_BREP: 26
+  ADVANCED_FACE: 791
+  CLOSED_SHELL: 26
+ürünler: 261125-008 Alt Kabuk | 261125-009 PCB Referans | 261125-010 Tekerlek | 261125-011 Yan Tuş | 261125-012 DPI Tuşu | 261125-013 Üst Kabuk | 261125-014 Sağ Tuş | 261125-015 Sol Tuş | 261125-016 Oyuncu Faresi Montajı
+PRODUCT_DEFINITION adları: ['BİLİNMEY']; PDF_WSS adları: ['HERHANGI']
+gövde adları (26): Alt Kenar Pahı 0.5 | DPI Tuşu | Dupont Fişi | Enkoder Göbek Silindiri | Enkoder Gövde Kutusu | Kart | PMW3360 Sensörü | RP2040 Yongası | SW1 D2F Gövdesi | SW1 Plunger | SW2 D2F Gövdesi | SW2 Plunger | SW3 D2F Gövdesi | SW3 Plunger | SW4 D2F Gövdesi | SW4 Plunger | SW5 D2F Gövdesi | SW5 Plunger | SW6 D2F Gövdesi | SW6 Plunger | Sağ Tuş | Sol Tuş | Tekerlek | USB Başlığı | Yan Tuş | Üst Kabuk
+örnekler (CDSR): 9
+  261125-008 Alt Kabuk                                  katı  1, alt temsil rep_2, öteleme (0.000, 0.000, 0.000); kutu x -31.989…31.989, y 0.400…5.550, z -47.894…74.000
+  261125-009 PCB Referans                               katı 19, alt temsil rep_2, öteleme (0.000, 0.000, 0.000); kutu x -24.892…24.892, y 5.850…23.985, z -30.861…30.861
+  261125-010 Tekerlek                                   katı  1, alt temsil rep_2, öteleme (0.000, 0.000, 0.000); kutu x -9.590…13.500, y 3.456…25.434, z -28.682…-6.704
+  261125-011 Yan Tuş                                    katı  1, alt temsil rep_2, öteleme (-0.000, -0.000, 17.780); kutu x -32.390…-17.130, y 12.001…23.750, z 11.987…25.987
+  261125-011 Yan Tuş                                    katı  1, alt temsil rep_2, öteleme (0.000, 0.000, 0.000); kutu x -32.390…-17.130, y 12.001…23.750, z -5.793…8.207
+  261125-012 DPI Tuşu                                   katı  1, alt temsil rep_2, öteleme (0.000, 0.000, 0.000); kutu x -2.530…3.870, y 13.345…31.300, z -5.613…0.787
+  261125-013 Üst Kabuk                                  katı  1, alt temsil rep_2, öteleme (0.000, 0.000, 0.000); kutu x -32.015…32.015, y 2.400…39.000, z -48.897…74.001
+  261125-014 Sağ Tuş                                    katı  1, alt temsil rep_2, öteleme (0.000, 0.000, 0.000); kutu x 7.950…28.084, y 13.276…38.547, z -44.453…20.000
+  261125-015 Sol Tuş                                    katı  1, alt temsil rep_2, öteleme (0.000, 0.000, 0.000); kutu x -28.084…-7.950, y 13.276…38.547, z -44.453…20.000
+örneklerdeki katı toplamı: 27
+MONTAJ KUTUSU (kenar noktaları): x -32.390…32.015, y 0.400…39.000, z -48.897…74.001
+DOĞRULAMA: TAMAM

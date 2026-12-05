@@ -1,0 +1,65 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126031851
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File m1_kur.ps1
+Process ID: 77180
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+açık belgeler (önce): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT
+parça YanTus : C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT
+parça SolTus : C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-015 Sol Tuş.SLDPRT
+parça UstKabuk : C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-013 Üst Kabuk.SLDPRT
+parça DPI : C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuşu.SLDPRT
+parça PCB : C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-009 PCB Referans.SLDPRT
+parça Tekerlek : C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT
+parça AltKabuk : C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-008 Alt Kabuk.SLDPRT
+parça SagTus : C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-014 Sağ Tuş.SLDPRT
+belge diskten açıldı: 261125-011 Yan Tuş.SLDPRT (11/26/2026 01:42:57)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT
+belge diskten açıldı: 261125-015 Sol Tuş.SLDPRT (11/26/2026 02:59:49)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-015 Sol Tuş.SLDPRT
+belge diskten açıldı: 261125-013 Üst Kabuk.SLDPRT (11/26/2026 02:26:24)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-013 Üst Kabuk.SLDPRT
+belge diskten açıldı: 261125-012 DPI Tuşu.SLDPRT (11/26/2026 01:39:21)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuşu.SLDPRT
+belge diskten açıldı: 261125-009 PCB Referans.SLDPRT (11/26/2026 01:13:21)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-009 PCB Referans.SLDPRT
+belge diskten açıldı: 261125-010 Tekerlek.SLDPRT (11/26/2026 01:38:36)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT
+belge diskten açıldı: 261125-008 Alt Kabuk.SLDPRT (11/26/2026 01:17:21)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-008 Alt Kabuk.SLDPRT
+belge diskten açıldı: 261125-014 Sağ Tuş.SLDPRT (11/26/2026 02:57:05)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-014 Sağ Tuş.SLDPRT
+ilk kayıt: KAYIT TAMAM: SaveAs3 → 0; dosya saati değişti; kirli False
+kod: 261125-016; montaj: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.SLDASM; tür 2
+etkinleştirme: ''
+AddComponents3: 9 bileşen
+  AltKabuk: 261125-008 Alt Kabuk-1 R=[1,0,0 | 0,1,0 | 0,0,1] t=(0, 0, 0) mm
+  PCB: 261125-009 PCB Referans-1 R=[1,0,0 | 0,1,0 | 0,0,1] t=(0, 0, 0) mm
+  UstKabuk: 261125-013 Üst Kabuk-1 R=[1,0,0 | 0,1,0 | 0,0,1] t=(0, 0, 0) mm
+  SagTus: 261125-014 Sağ Tuş-1 R=[1,0,0 | 0,1,0 | 0,0,1] t=(0, 0, 0) mm
+  SolTus: 261125-015 Sol Tuş-1 R=[1,0,0 | 0,1,0 | 0,0,1] t=(0, 0, 0) mm
+  Tekerlek: 261125-010 Tekerlek-1 R=[1,0,0 | 0,1,0 | 0,0,1] t=(0, 0, 0) mm
+  YanTus1: 261125-011 Yan Tuş-1 R=[1,0,0 | 0,1,0 | 0,0,1] t=(0, 0, 0) mm
+  YanTus2: 261125-011 Yan Tuş-2 R=[1,0,0 | 0,1,0 | 0,0,1] t=(0, 0, 17,78) mm
+  DPI: 261125-012 DPI Tuşu-1 R=[1,0,0 | 0,1,0 | 0,0,1] t=(0, 0, 0) mm
+Alt Kabuk sabit: True
+ağaçtaki ilk bileşen: 261125-008 Alt Kabuk-1
+kayıt: KAYIT TAMAM: SaveAs3 → 0; dosya saati değişti; kirli False
+dosya boyutu: 536581 bayt
+açık belgeler (sonra): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT | 261125-011 Yan Tuş.SLDPRT | 261125-015 Sol Tuş.SLDPRT | 261125-013 Üst Kabuk.SLDPRT | 261125-012 DPI Tuşu.SLDPRT | 261125-009 PCB Referans.SLDPRT | 261125-010 Tekerlek.SLDPRT | 261125-008 Alt Kabuk.SLDPRT | 261125-014 Sağ Tuş.SLDPRT | 261125-016 Oyuncu Faresi Montajı.SLDASM
+**********************
+Windows PowerShell transcript end
+End time: 20261126031911
+**********************

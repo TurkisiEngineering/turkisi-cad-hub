@@ -1,0 +1,20 @@
+SW kilidi dolu, bekleniyor: Sahip: fare-govde-adi | PID: 108348 | Başlangıç: 2026-11-26 01:38:22 | Tahmini bitiş: 01:58 | 
+açık belgeler (önce): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT
+deneme belgesi: Parça96  (Et 2, Et, SirtR 7.5, ters False, teğet açık False)
+  [DG] global değişkenler: 18 (Et = 2)
+  [DG] Ayrım Düzlemi [RefPlane] hata 0 uyarı False; unsur 1718; hacim NaNNaN mm³; kutu yok
+  [DG] eşleme denetimi (Ayrım Düzlemi): model (10, 2.4, -20)  taslak (10, 20) mm; şartname (x, -z) = (10, 20)
+  [DG] Gövde Kütüğü Taslağı durum 3
+  [DG] Gövde Kütüğü [Extrusion] hata 0 uyarı False; unsur 1920; hacim NaN333887,3 mm³; x -3232, y 2,450, z -4874
+  [DG] eşleme denetimi (Sağ Düzlem): model (0, 10, -20)  taslak (20, 10) mm; şartname (-z, y) = (20, 10)
+  [DG] Yan Siluet Taslağı durum 3
+  [DG] Yan Siluet Kesimi [ICE] hata 0 uyarı False; unsur 2122; hacim 333887,3195261,5 mm³; x -3232, y 2,439, z -4874
+  [DG] eşleme denetimi (Ön Düzlem): model (10, 20, 0)  taslak (10, 20) mm; şartname (x, y) = (10, 20)
+  [DG] Kesit Taslağı durum 3
+  [DG] Kesit Kesimi [ICE] hata 0 uyarı False; unsur 2324; hacim 195261,5191610,1 mm³; x -3232, y 2,439, z -4874
+  [DG] DG6 seçenek 194 (teğet yayılım kapalı), SirtR 7.5
+  [DG] DG6 seçilen kenar 10, zincir 2: zincir 5 kenar, x -30,9-19,4, z -2,156,4; zincir 5 kenar, x 19,430,9, z -2,156,4
+  [DG] Sırt Radyusu R7.5 [Fillet] hata 0 uyarı False; unsur 2425; hacim 191610,1191211,0 mm³; x -3232, y 2,439, z -4874
+HATA: DG: DG6 radyusu kenar aralığının (z -2.156.4) dışına yayıldı: z -32,68,6; z -32,68,6 @ satır 395
+deneme belgesi kaydedilmeden kapatıldı: Parça96
+açık belgeler (sonra): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT

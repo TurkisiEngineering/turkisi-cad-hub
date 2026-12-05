@@ -1,0 +1,34 @@
+SW kilidi dolu, bekleniyor: Sahip: fare-alt-kabuk | PID: 85040 | BaŸlang‡: 2026-11-26 01:16:55 | Tahmini bitiŸ: 01:36 | 
+  srt kenar: 48 (beklenen 48)
+  unsur 'Tekerlek Kenar Pahlar 0.5': hata kodu 0, uyar False ; unsur says 26
+  pah kaldrd 11,015 mmü (yaklaŸk beklenen 11,108: yalnz yay boyu, k”Ÿe etkisi hari‡)
+  [Kenar pahlar] kesin kutu X -9,5913,5  Y 3,45625,434  Z -28,682-6,704 ; en byk fark 0
+  u‡ kenar: 2 (beklenen 2)
+  unsur 'Saplama U‡ Pah 0.3': hata kodu 0, uyar False ; unsur says 27
+  u‡ pah kaldrd 0,444 mmü (yaklaŸk 0.4)
+  unsur 'U‡ K”k Radyusu R0.4': hata kodu 0, uyar False ; unsur says 28
+  [U‡ K”k Radyusu] hacim 2690,72 mmü (beklenen 2690,72; fark 0)
+  malzeme: solidworks materials|PET|247
+  ama‡ testi UcBoy 5.5: x st 13,8 (beklenen 13.8); hatal unsur: 'yok'
+  [geri d”nŸ] hacim 2690,72 mmü (beklenen 2690,72; fark 0)
+  Boyut = 23,1x22x22
+--- Kontrol Rapor3($doc,$false,$true) ---
+KONTROL: 3 sorun
+Adsz ”l‡ler (D1 gibi): 3
+  - D1@Tekerlek G”vdesi
+  - D3@Oluk Deseni
+  - D1@Oluk Deseni
+Kat g”vde says: 1
+Hacim: 2690,72 mmü   Ktle: 0,004 kg
+DŸ ”l‡ler: 23,09 x 21,977 x 21,977 mm  (min -9,59,3,46,-28,68)
+Kesin dŸ ”l‡ler: 23,09 x 21,977 x 21,977 mm  (min -9,59,3,46,-28,68; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+™zellikler (konfigrasyon Varsaylan): -   eksik: Boyut, Adet, HM Malzeme
+™zellikler (dosya): Boyut = 23,1x22x22; Adet = 1; HM Malzeme = PLA
+KaydedilmemiŸ de§iŸiklik: VAR
+šrn tr: plastik-talaŸl: plastik (SW malzemesi 'PET', snf Plastikler), serbest form yz yok (Boyut = ham malzeme; d”km/ŸiŸirme rnse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik ‡a§ran tarafndan EVET verildi)
+Boyut (cam/plastik, dosya): '23,1x22x22' = kesin dŸ kutu 23,09 x 21,98 x 21,98 mm (en byk fark 0,02 mm)
+
+  KAYIT TAMAM: SaveAs3  0; dosya saati de§iŸti; kirli False
+  dosya 286 KB, g”vde 1, hacim 2690.71973760756, kesin kutu X -9,5913,5  Y 3,45625,434  Z -28,682-6,704
+  a§a‡: Tekerlek Tasla§ [ProfileFeature] hata kodu 0, uyar False | Tekerlek G”vdesi [Revolution] hata kodu 0, uyar False | Saplama D Yz Tasla§ [ProfileFeature] hata kodu 0, uyar False | Saplama D Yz [ICE] hata kodu 0, uyar False | Kavrama Olu§u Tasla§ [ProfileFeature] hata kodu 0, uyar False | Kavrama Olu§u [ICE] hata kodu 0, uyar False | Oluk Deseni [CirPattern] hata kodu 0, uyar False | Tekerlek Kenar Pahlar 0.5 [Chamfer] hata kodu 0, uyar False | Saplama U‡ Pah 0.3 [Chamfer] hata kodu 0, uyar False | U‡ K”k Radyusu R0.4 [Fillet] hata kodu 0, uyar False

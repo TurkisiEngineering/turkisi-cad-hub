@@ -1,0 +1,71 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126032600
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File m7_yeniden_ac.ps1
+Process ID: 99172
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+açık belgeler (önce): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT
+  parça dosyası YanTus: 2026-11-26 01:42:57, 154316 bayt
+  parça dosyası SolTus: 2026-11-26 02:59:49, 413949 bayt
+  parça dosyası UstKabuk: 2026-11-26 02:26:24, 857155 bayt
+  parça dosyası DPI: 2026-11-26 01:39:21, 82214 bayt
+  parça dosyası PCB: 2026-11-26 01:13:21, 211511 bayt
+  parça dosyası Tekerlek: 2026-11-26 01:38:36, 292181 bayt
+  parça dosyası AltKabuk: 2026-11-26 01:17:21, 251629 bayt
+  parça dosyası SagTus: 2026-11-26 02:57:05, 417317 bayt
+belge diskten açıldı: 261125-016 Oyuncu Faresi Montajı.SLDASM (11/26/2026 03:25:33)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.SLDASM
+bileşen sayısı: 9; anahtarlar: AltKabuk, DPI, PCB, SagTus, SolTus, Tekerlek, UstKabuk, YanTus1, YanTus2
+mate'ler:
+  PCB Üst Çakışık [MateCoincident] hata 0 uyarı False
+  PCB Sağ Çakışık [MateCoincident] hata 0 uyarı False
+  PCB Ön Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Üst Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Sağ Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Ön Çakışık [MateCoincident] hata 0 uyarı False
+  Sağ Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False
+  Sağ Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Sol Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False
+  Sol Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Yan Tuş 1 Pim Ekseni [MateConcentric] hata 0 uyarı False
+  Yan Tuş 1 Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Yan Tuş 2 Pim Ekseni [MateConcentric] hata 0 uyarı False
+  Yan Tuş 2 Eksenel Konum 17.78 [MateDistanceDim] hata 0 uyarı False
+  DPI Tuşu Tüp Ekseni [MateConcentric] hata 0 uyarı False
+  DPI Tuşu Dönme Kilidi [MateCoincident] hata 0 uyarı False
+  Tekerlek Göbek Ekseni [MateConcentric] hata 0 uyarı False
+  Tekerlek Eksenel Konum [MateCoincident] hata 0 uyarı False
+GetWhatsWrongCount: 0
+  261125-008 Alt Kabuk-1: orijin (0, 0, 0) mm, durum 3 tam | sabit True | sapma dönme 0, öteleme 0 mm
+  261125-009 PCB Referans-1: orijin (0, 0, 0) mm, durum 3 tam | sabit False | sapma dönme 0, öteleme 0 mm
+  261125-013 Üst Kabuk-1: orijin (0, 0, 0) mm, durum 3 tam | sabit False | sapma dönme 0, öteleme 0 mm
+  261125-014 Sağ Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik | sabit False | sapma dönme 0, öteleme 0 mm
+  261125-015 Sol Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik | sabit False | sapma dönme 0, öteleme 0 mm
+  261125-010 Tekerlek-1: orijin (0, 0, 0) mm, durum 2 eksik | sabit False | sapma dönme 0, öteleme 0 mm
+  261125-011 Yan Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik | sabit False | sapma dönme 0, öteleme 0 mm
+  261125-011 Yan Tuş-2: orijin (0, 0, 17,78) mm, durum 2 eksik | sabit False | sapma dönme 0, öteleme 0 mm
+  261125-012 DPI Tuşu-1: orijin (0, 0, 0) mm, durum 2 eksik | sabit False | sapma dönme 0, öteleme 0 mm
+girişim (bileşenler arası): GİRİŞİM: sayı 0, liste null
+  ayarlar: çakışık=False çok gövde=False
+  özellik HM Malzeme = PLA
+  özellik Adet = 1
+  özellik Boyut = 64,4x38,6x122
+  özellik Revizyon = 0
+kapatmadan önce kirli: True (kaydedilmeden kapatılır; diskteki dosya değişmez)
+açık belgeler (sonra): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT
+**********************
+Windows PowerShell transcript end
+End time: 20261126032610
+**********************

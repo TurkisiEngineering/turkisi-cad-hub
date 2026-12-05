@@ -1,0 +1,81 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126034244
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File d3_basili.ps1
+Process ID: 36448
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+montaj zaten açık (yolla eşlendi)
+D2F gövdeleri: 6
+  SW1 plunger x -20.5…-17.6, z -22.663…-21.463, üst y 13.445; gövde üst y 12.445
+  SW2 plunger x 17.6…20.5, z -22.663…-21.463, üst y 13.445; gövde üst y 12.445
+  SW3 plunger x 9.98…12.88, z -18.218…-17.018, üst y 13.445; gövde üst y 12.445
+  SW4 plunger x 0.07…1.27, z -3.863…-0.963, üst y 13.445; gövde üst y 12.445
+  SW5 plunger x -18.98…-17.78, z 3.757…6.657, üst y 13.445; gövde üst y 12.445
+  SW6 plunger x -18.98…-17.78, z 21.537…24.437, üst y 13.445; gövde üst y 12.445
+  öz sınama SW2 D2F Gövdesi: hacim 12,1888 mm³, not 'hata 0'
+  öz sınama SW3 D2F Gövdesi: hacim 0 mm³, not 'hata 0'
+  öz sınama SW4 D2F Gövdesi: hacim 0 mm³, not 'hata 0'
+  öz sınama SW5 D2F Gövdesi: hacim 0 mm³, not 'hata 0'
+  öz sınama SW1 D2F Gövdesi: hacim 0 mm³, not 'hata 0'
+  öz sınama SW6 D2F Gövdesi: hacim 0 mm³, not 'hata 0'
+--- SagTus: dur açısı θ = -0,022632 rad (-1,2967°) (kesişim hacmi alt/üst 0,00001 / 0,00001 mm³; 2,2 sn)
+  nub alt merkezi (19.05, 13.645, -22.063) → (19.05, 12.743, -21.615); iniş 0.902 mm
+  temas yeri (θ·1.002):
+    kesişim Sağ Tuş ↔ SW2 D2F Gövdesi: 0.0001 mm³, kutu x 18.462…19.638 y 12.442…12.445 z -18.543…-18.423
+  dur konumunda bütün öteki gövdelerle kesişim:
+    kesişim Sağ Tuş ↔ SW2 Plunger: 1.8873 mm³, kutu x 17.8…20.3 y 12.72…13.445 z -22.663…-21.463
+    kesişim Sağ Tuş ↔ SW2 D2F Gövdesi: 0 mm³, kutu x 18.677…19.423 y 12.444…12.445 z -18.544…-18.497
+--- SolTus: dur açısı θ = -0,022632 rad (-1,2967°) (kesişim hacmi alt/üst 0,00001 / 0,00001 mm³; 2,4 sn)
+  nub alt merkezi (-19.05, 13.645, -22.063) → (-19.05, 12.743, -21.615); iniş 0.902 mm
+  temas yeri (θ·1.002):
+    kesişim Sol Tuş ↔ SW1 D2F Gövdesi: 0.0001 mm³, kutu x -19.638…-18.462 y 12.442…12.445 z -18.543…-18.423
+  dur konumunda bütün öteki gövdelerle kesişim:
+    kesişim Sol Tuş ↔ SW1 Plunger: 1.8873 mm³, kutu x -20.3…-17.8 y 12.72…13.445 z -22.663…-21.463
+    kesişim Sol Tuş ↔ SW1 D2F Gövdesi: 0 mm³, kutu x -19.423…-18.677 y 12.444…12.445 z -18.544…-18.497
+--- YanTus1: dur açısı θ = -0,119714 rad (-6,8591°) (kesişim hacmi alt/üst 0,00001 / 0,00001 mm³; 1,8 sn)
+  kol ucu (SW5 plunger üstü) (-19.05, 14.145, 3.207) → (-19.082, 13.314, 3.207); iniş 0.831 mm
+  temas yeri (θ·1.002):
+    kesişim Yan Tuş ↔ SW5 D2F Gövdesi: 0.0001 mm³, kutu x -20.665…-20.648 y 12.443…12.445 z 3.207…7.207
+  dur konumunda bütün öteki gövdelerle kesişim:
+    kesişim Yan Tuş ↔ SW5 Plunger: 2.1972 mm³, kutu x -18.98…-17.78 y 12.654…13.445 z 3.757…6.657
+    kesişim Yan Tuş ↔ SW5 D2F Gövdesi: 0 mm³, kutu x -20.654…-20.647 y 12.444…12.445 z 3.207…7.207
+--- YanTus2: dur açısı θ = -0,119714 rad (-6,8591°) (kesişim hacmi alt/üst 0,00001 / 0,00001 mm³; 1,8 sn)
+  kol ucu (SW6 plunger üstü) (-19.05, 14.145, 20.987) → (-19.082, 13.314, 20.987); iniş 0.831 mm
+  temas yeri (θ·1.002):
+    kesişim Yan Tuş ↔ SW6 D2F Gövdesi: 0.0001 mm³, kutu x -20.665…-20.648 y 12.443…12.445 z 20.987…24.987
+  dur konumunda bütün öteki gövdelerle kesişim:
+    kesişim Yan Tuş ↔ SW6 Plunger: 2.1972 mm³, kutu x -18.98…-17.78 y 12.654…13.445 z 21.537…24.437
+    kesişim Yan Tuş ↔ SW6 D2F Gövdesi: 0 mm³, kutu x -20.654…-20.647 y 12.444…12.445 z 20.987…24.987
+--- Tekerlek: dur açısı θ = -0,045687 rad (-2,6176°) (kesişim hacmi alt/üst 0,00001 / 0,00001 mm³; 1,9 sn)
+  uç altı (plunger hizası x 4.3) (4.3, 13.645, -17.693) → (4.25, 13.062, -17.693); iniş 0.583 mm
+  temas yeri (θ·1.002):
+    kesişim Tekerlek ↔ SW3 D2F Gövdesi: 0 mm³, kutu x 13.316…13.431 y 12.44…12.445 z -17.795…-17.591
+  dur konumunda bütün öteki gövdelerle kesişim:
+    kesişim Tekerlek ↔ SW3 Plunger: 2.1679 mm³, kutu x 9.98…12.88 y 12.667…13.445 z -18.218…-17.018
+    kesişim Tekerlek ↔ SW3 D2F Gövdesi: 0 mm³, kutu x 13.36…13.432 y 12.442…12.445 z -17.774…-17.612
+--- DPI: dur ötelemesi 0.9 mm (hacim alt/üst 0 / 0,000109 mm³; 1,6 sn)
+  temas yeri (s·1.002):
+    kesişim DPI Tuşu ↔ SW4 D2F Gövdesi: 0.0187 mm³, kutu x -2.03…3.37 y 12.443…12.445 z -5.113…0.287
+  dur konumunda bütün öteki gövdelerle kesişim:
+    kesişim DPI Tuşu ↔ SW4 Plunger: 2.436 mm³, kutu x 0.07…1.27 y 12.745…13.445 z -3.863…-0.963
+--- Tekerlek: tasarım konumunda öteki gövdelerle kesişim (bilgi)
+    kesişim yok
+  tekerlek +Y kalkma payı (öteki gövdelere ilk temas): 0.05 mm
+  tekerlek +X kayma payı (ilk temas): 0.25 mm
+  tekerlek −X kayma payı (ilk temas): 0.25 mm
+**********************
+Windows PowerShell transcript end
+End time: 20261126034329
+**********************

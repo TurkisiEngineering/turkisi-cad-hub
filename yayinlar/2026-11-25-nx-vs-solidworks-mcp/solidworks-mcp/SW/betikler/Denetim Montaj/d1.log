@@ -1,0 +1,257 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126033736
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File d1_baglanti.ps1
+Process ID: 119384
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+montaj dosyası: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.SLDASM | 548480 bayt | 2026-11-26 03:25:33
+açık belgeler (önce):
+  261125-002 PCB Referans.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-002 PCB Referans.SLDPRT>
+  261125-003 Alt Kabuk.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-003 Alt Kabuk.SLDPRT>
+  261125-008 Alt Kabuk.SLDPRT <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-008 Alt Kabuk.SLDPRT>
+  261125-009 PCB Referans.SLDPRT <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-009 PCB Referans.SLDPRT>
+  261125-013 Üst Kabuk.SLDPRT <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-013 Üst Kabuk.SLDPRT>
+  261125-014 Sağ Tuş.SLDPRT <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-014 Sağ Tuş.SLDPRT>
+  261125-015 Sol Tuş.SLDPRT <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-015 Sol Tuş.SLDPRT>
+  261125-010 Tekerlek.SLDPRT <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT>
+  261125-011 Yan Tuş.SLDPRT <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT>
+  261125-012 DPI Tuşu.SLDPRT <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuşu.SLDPRT>
+  261125-016 Oyuncu Faresi Montajı.SLDASM <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.SLDASM>
+montaj zaten açık (yolla eşlendi)
+belge yolu: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.SLDASM | başlık: 261125-016 Oyuncu Faresi Montajı.SLDASM | tip 2
+açılışta kirli: True
+ForceRebuild3: True | GetWhatsWrongCount: 0
+üst düzey unsur 25, hatalı/uyarılı 0
+--- bileşenler
+bileşen sayısı 9
+  261125-011 Yan Tuş-2 | yol C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT | dosya var True | model yüklü True | bastırma 2 (IsSuppressed False) | sabit False | durum 2 | konf 'Varsayılan' | gövde 1 | parça WhatsWrong 0 | t=(0,0,17.78) mm R=[1,0,0,0,1,0,0,0,1]
+      gövde: Yan Tuş
+  261125-008 Alt Kabuk-1 | yol C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-008 Alt Kabuk.SLDPRT | dosya var True | model yüklü True | bastırma 2 (IsSuppressed False) | sabit True | durum 3 | konf 'Varsayılan' | gövde 1 | parça WhatsWrong 0 | t=(0,0,0) mm R=[1,0,0,0,1,0,0,0,1]
+      gövde: Alt Kenar Pahı 0.5
+  261125-013 Üst Kabuk-1 | yol C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-013 Üst Kabuk.SLDPRT | dosya var True | model yüklü True | bastırma 2 (IsSuppressed False) | sabit False | durum 3 | konf 'Varsayılan' | gövde 1 | parça WhatsWrong 0 | t=(0,0,0) mm R=[1,0,0,0,1,0,0,0,1]
+      gövde: Üst Kabuk
+  261125-009 PCB Referans-1 | yol C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-009 PCB Referans.SLDPRT | dosya var True | model yüklü True | bastırma 2 (IsSuppressed False) | sabit False | durum 3 | konf 'Varsayılan' | gövde 19 | parça WhatsWrong 0 | t=(0,0,0) mm R=[1,0,0,0,1,0,0,0,1]
+      gövde: Dupont Fişi
+      gövde: SW5 Plunger
+      gövde: SW4 D2F Gövdesi
+      gövde: PMW3360 Sensörü
+      gövde: SW6 Plunger
+      gövde: SW5 D2F Gövdesi
+      gövde: SW1 Plunger
+      gövde: SW1 D2F Gövdesi
+      gövde: USB Başlığı
+      gövde: SW6 D2F Gövdesi
+      gövde: Enkoder Göbek Silindiri
+      gövde: Enkoder Gövde Kutusu
+      gövde: SW2 Plunger
+      gövde: Kart
+      gövde: SW3 Plunger
+      gövde: SW2 D2F Gövdesi
+      gövde: RP2040 Yongası
+      gövde: SW4 Plunger
+      gövde: SW3 D2F Gövdesi
+  261125-014 Sağ Tuş-1 | yol C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-014 Sağ Tuş.SLDPRT | dosya var True | model yüklü True | bastırma 2 (IsSuppressed False) | sabit False | durum 2 | konf 'Varsayılan' | gövde 1 | parça WhatsWrong 0 | t=(0,0,0) mm R=[1,0,0,0,1,0,0,0,1]
+      gövde: Sağ Tuş
+  261125-015 Sol Tuş-1 | yol C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-015 Sol Tuş.SLDPRT | dosya var True | model yüklü True | bastırma 2 (IsSuppressed False) | sabit False | durum 2 | konf 'Varsayılan' | gövde 1 | parça WhatsWrong 0 | t=(0,0,0) mm R=[1,0,0,0,1,0,0,0,1]
+      gövde: Sol Tuş
+  261125-011 Yan Tuş-1 | yol C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT | dosya var True | model yüklü True | bastırma 2 (IsSuppressed False) | sabit False | durum 2 | konf 'Varsayılan' | gövde 1 | parça WhatsWrong 0 | t=(0,0,0) mm R=[1,0,0,0,1,0,0,0,1]
+      gövde: Yan Tuş
+  261125-010 Tekerlek-1 | yol C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT | dosya var True | model yüklü True | bastırma 2 (IsSuppressed False) | sabit False | durum 2 | konf 'Varsayılan' | gövde 1 | parça WhatsWrong 0 | t=(0,0,0) mm R=[1,0,0,0,1,0,0,0,1]
+      gövde: Tekerlek
+  261125-012 DPI Tuşu-1 | yol C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuşu.SLDPRT | dosya var True | model yüklü True | bastırma 2 (IsSuppressed False) | sabit False | durum 2 | konf 'Varsayılan' | gövde 1 | parça WhatsWrong 0 | t=(0,0,0) mm R=[1,0,0,0,1,0,0,0,1]
+      gövde: DPI Tuşu
+--- bağımlılıklar (GetDependencies2)
+  261125-008 Alt Kabuk <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-008 Alt Kabuk.SLDPRT> var: True
+  261125-009 PCB Referans <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-009 PCB Referans.SLDPRT> var: True
+  261125-013 Üst Kabuk <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-013 Üst Kabuk.SLDPRT> var: True
+  261125-014 Sağ Tuş <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-014 Sağ Tuş.SLDPRT> var: True
+  261125-015 Sol Tuş <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-015 Sol Tuş.SLDPRT> var: True
+  261125-010 Tekerlek <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT> var: True
+  261125-011 Yan Tuş <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT> var: True
+  261125-012 DPI Tuşu <C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuşu.SLDPRT> var: True
+--- mate'ler
+mate sayısı 18
+  PCB Üst Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-009 PCB Referans-1 / unsur 'Üst Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Üst Düzlem' (refTip 4)
+  PCB Sağ Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-009 PCB Referans-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+  PCB Ön Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-009 PCB Referans-1 / unsur 'Ön Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Ön Düzlem' (refTip 4)
+  Üst Kabuk Üst Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / unsur 'Üst Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Üst Düzlem' (refTip 4)
+  Üst Kabuk Sağ Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+  Üst Kabuk Ön Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / unsur 'Ön Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Ön Düzlem' (refTip 4)
+  Sağ Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / silindir yüz Ø1.8 eksen (9,33,18) yön (-1,0,0) (refTip 2)
+        varlık 2: 261125-014 Sağ Tuş-1 / silindir yüz Ø2 eksen (11.3,33,18) yön (-1,0,0) (refTip 2)
+  Sağ Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-014 Sağ Tuş-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+  Sol Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / silindir yüz Ø1.8 eksen (-9,33,18) yön (1,0,0) (refTip 2)
+        varlık 2: 261125-015 Sol Tuş-1 / silindir yüz Ø2 eksen (-11.3,33,18) yön (1,0,0) (refTip 2)
+  Sol Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-015 Sol Tuş-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+  Yan Tuş 1 Pim Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / silindir yüz Ø1.8 eksen (-26,14,-4.593) yön (0,0,-1) (refTip 2)
+        varlık 2: 261125-011 Yan Tuş-1 / silindir yüz Ø2 eksen (-26,14,-1.793) yön (0,0,-1) (refTip 2)
+  Yan Tuş 1 Eksenel Konum [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-011 Yan Tuş-1 / unsur 'Ön Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Ön Düzlem' (refTip 4)
+  Yan Tuş 2 Pim Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / silindir yüz Ø1.8 eksen (-26,14,-4.593) yön (0,0,-1) (refTip 2)
+        varlık 2: 261125-011 Yan Tuş-2 / silindir yüz Ø2 eksen (-26,14,-1.793) yön (0,0,-1) (refTip 2)
+  Yan Tuş 2 Eksenel Konum 17.78 [MateDistanceDim] hata 0 uyarı False | tip 5 hizalama 0 flip True bastırılmış False
+        varlık 1: 261125-011 Yan Tuş-2 / unsur 'Ön Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Ön Düzlem' (refTip 4)
+        ölçü 17.78 mm
+  DPI Tuşu Tüp Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / silindir yüz Ø4 eksen (0.67,2.4,-2.413) yön (0,-1,0) (refTip 2)
+        varlık 2: 261125-012 DPI Tuşu-1 / silindir yüz Ø3.6 eksen (0.67,31.3,-2.413) yön (0,-1,0) (refTip 2)
+  DPI Tuşu Dönme Kilidi [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-012 DPI Tuşu-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+  Tekerlek Göbek Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 1 flip False bastırılmış False
+        varlık 1: 261125-009 PCB Referans-1 / silindir yüz Ø3.6 eksen (-7.39,14.445,-17.693) yön (-1,0,0) (refTip 2)
+        varlık 2: 261125-010 Tekerlek-1 / silindir yüz Ø3.4 eksen (13.5,14.445,-17.693) yön (1,0,0) (refTip 2)
+  Tekerlek Eksenel Konum [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-010 Tekerlek-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+--- özellikler (dosya)
+  'HM Malzeme' = 'PLA' (çözülmüş 'PLA')
+  'Adet' = '1' (çözülmüş '1')
+  'Boyut' = '64,4x38,6x122' (çözülmüş '64,4x38,6x122')
+  'Revizyon' = '0' (çözülmüş '0')
+--- özellikler (konfigürasyon 'Varsayılan')
+  'Tanım' = 'DIY oyuncu faresi montajı: kabuklar, ana tuşlar, tekerlek, 2 yan tuş, DPI tuşu, PCB referansı (hareketli; 3B baskı, PLA)'
+anahtarlar: YanTus2, AltKabuk, UstKabuk, PCB, SagTus, SolTus, YanTus1, Tekerlek, DPI
+--- parça koordinatında kesin kutular (STL karşılaştırması için)
+  KUTU YanTus2: x -32.39 … -17.13; y 12 … 23.75; z -5.793 … 8.207
+  KUTU AltKabuk: x -32 … 32; y 0.4 … 5.55; z -48 … 74
+  KUTU UstKabuk: x -32 … 32; y 2.4 … 39; z -48 … 74
+  KUTU PCB: x -24.892 … 24.892; y 5.85 … 23.985; z -30.861 … 30.861
+  KUTU SagTus: x 7.95 … 28.084; y 13.276 … 38.547; z -44.453 … 20
+  KUTU SolTus: x -28.084 … -7.95; y 13.276 … 38.547; z -44.453 … 20
+  KUTU YanTus1: x -32.39 … -17.13; y 12 … 23.75; z -5.793 … 8.207
+  KUTU Tekerlek: x -9.59 … 13.5; y 3.456 … 25.434; z -28.682 … -6.704
+  KUTU DPI: x -2.53 … 3.87; y 13.345 … 31.3; z -5.613 … 0.787
+MONTAJ KESİN KUTU: x -32.39…32, y 0.4…39, z -48…74 → 64.39 x 38.6 x 122
+  AltKabuk  öteleme (1,1,1)                    beklenen kilitli  → kaldı       KALDI | tasarımdan dönme 0 öteleme 1 mm; uygulanandan 0 / 0 mm
+  AltKabuk  Y çevresinde 3°                    beklenen kilitli  → kaldı       KALDI | tasarımdan dönme 0,052336 öteleme 0 mm; uygulanandan 0 / 0 mm
+  PCB       öteleme Y 1                        beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 1 mm
+  PCB       Z çevresinde 2°                    beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0,034899 / 0 mm
+  UstKabuk  öteleme X 1                        beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 1 mm
+  UstKabuk  X çevresinde 2°                    beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0,034899 / 0 mm
+  SagTus    menteşe ekseninde −1.5°            beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0,026177 öteleme 0,87 mm; uygulanandan 0 / 0 mm
+  SagTus    menteşe ekseninde +4°              beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0,069756 öteleme 2,2581 mm; uygulanandan 0 / 0 mm
+  SagTus    öteleme X 0.5                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,5 mm
+  SagTus    öteleme Z 0.5                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,5 mm
+  SagTus    Y çevresinde 2° (menteşe noktası)  beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0,034899 / 0,6741 mm
+  SolTus    menteşe ekseninde −1.5°            beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0,026177 öteleme 0,87 mm; uygulanandan 0 / 0 mm
+  SolTus    menteşe ekseninde +4°              beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0,069756 öteleme 2,2581 mm; uygulanandan 0 / 0 mm
+  SolTus    öteleme X 0.5                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,5 mm
+  SolTus    öteleme Z 0.5                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,5 mm
+  SolTus    Y çevresinde 2° (menteşe noktası)  beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0,034899 / 0,6741 mm
+  YanTus1   pim ekseninde 4°                   beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0,069756 öteleme 1,8478 mm; uygulanandan 0 / 0 mm
+  YanTus1   pim ekseninde −6°                  beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0,104528 öteleme 2,641 mm; uygulanandan 0 / 0 mm
+  YanTus1   öteleme Z 0.5                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,5 mm
+  YanTus1   öteleme X 0.3                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,3 mm
+  YanTus1   X çevresinde 2°                    beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0,034899 / 0,4886 mm
+  YanTus2   pim ekseninde 4°                   beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0,069756 öteleme 1,8478 mm; uygulanandan 0 / 0 mm
+  YanTus2   pim ekseninde −6°                  beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0,104528 öteleme 2,641 mm; uygulanandan 0 / 0 mm
+  YanTus2   öteleme Z 0.5                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,5 mm
+  YanTus2   öteleme X 0.3                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,3 mm
+  YanTus2   X çevresinde 2°                    beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0,034899 / 0,612 mm
+  DPI       öteleme Y −0.9                     beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0 öteleme 0,9 mm; uygulanandan 0 / 0 mm
+  DPI       öteleme Y +0.5                     beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0 öteleme 0,5 mm; uygulanandan 0 / 0 mm
+  DPI       kendi ekseninde 5°                 beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0,087156 / 0,2129 mm
+  DPI       öteleme X 0.3                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,3 mm
+  DPI       öteleme Z 0.3                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,3 mm
+  Tekerlek  aks çevresinde 20°                 beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 0,34202 öteleme 6,0075 mm; uygulanandan 0 / 0 mm
+  Tekerlek  aks çevresinde −90°                beklenen serbest  → kaldı       GEÇTİ | tasarımdan dönme 1 öteleme 32,138 mm; uygulanandan 0 / 0 mm
+  Tekerlek  öteleme X 0.5                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,5 mm
+  Tekerlek  öteleme Y 0.5                      beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0 / 0,5 mm
+  Tekerlek  Z çevresinde −2° (orta tık)        beklenen kilitli  → geri döndü  GEÇTİ | tasarımdan dönme 0 öteleme 0 mm; uygulanandan 0,034899 / 0,5093 mm
+SERBESTLİK ÖZETİ: 36 deneme, 2 KALDI
+son durumda hepsi tasarım konumunda: True | WhatsWrong 0 | kirli True (kaydedilmeyecek)
+mate sayısı 18
+  PCB Üst Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-009 PCB Referans-1 / unsur 'Üst Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Üst Düzlem' (refTip 4)
+  PCB Sağ Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-009 PCB Referans-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+  PCB Ön Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-009 PCB Referans-1 / unsur 'Ön Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Ön Düzlem' (refTip 4)
+  Üst Kabuk Üst Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / unsur 'Üst Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Üst Düzlem' (refTip 4)
+  Üst Kabuk Sağ Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+  Üst Kabuk Ön Çakışık [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / unsur 'Ön Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Ön Düzlem' (refTip 4)
+  Sağ Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / silindir yüz Ø1.8 eksen (9,33,18) yön (-1,0,0) (refTip 2)
+        varlık 2: 261125-014 Sağ Tuş-1 / silindir yüz Ø2 eksen (11.3,33,18) yön (-1,0,0) (refTip 2)
+  Sağ Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-014 Sağ Tuş-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+  Sol Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / silindir yüz Ø1.8 eksen (-9,33,18) yön (1,0,0) (refTip 2)
+        varlık 2: 261125-015 Sol Tuş-1 / silindir yüz Ø2 eksen (-11.3,33,18) yön (1,0,0) (refTip 2)
+  Sol Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-015 Sol Tuş-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+  Yan Tuş 1 Pim Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / silindir yüz Ø1.8 eksen (-26,14,-4.593) yön (0,0,-1) (refTip 2)
+        varlık 2: 261125-011 Yan Tuş-1 / silindir yüz Ø2 eksen (-26,14,-1.793) yön (0,0,-1) (refTip 2)
+  Yan Tuş 1 Eksenel Konum [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-011 Yan Tuş-1 / unsur 'Ön Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Ön Düzlem' (refTip 4)
+  Yan Tuş 2 Pim Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / silindir yüz Ø1.8 eksen (-26,14,-4.593) yön (0,0,-1) (refTip 2)
+        varlık 2: 261125-011 Yan Tuş-2 / silindir yüz Ø2 eksen (-26,14,-1.793) yön (0,0,-1) (refTip 2)
+  Yan Tuş 2 Eksenel Konum 17.78 [MateDistanceDim] hata 0 uyarı False | tip 5 hizalama 0 flip True bastırılmış False
+        varlık 1: 261125-011 Yan Tuş-2 / unsur 'Ön Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Ön Düzlem' (refTip 4)
+        ölçü 17.78 mm
+  DPI Tuşu Tüp Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-013 Üst Kabuk-1 / silindir yüz Ø4 eksen (0.67,2.4,-2.413) yön (0,-1,0) (refTip 2)
+        varlık 2: 261125-012 DPI Tuşu-1 / silindir yüz Ø3.6 eksen (0.67,31.3,-2.413) yön (0,-1,0) (refTip 2)
+  DPI Tuşu Dönme Kilidi [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-012 DPI Tuşu-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+  Tekerlek Göbek Ekseni [MateConcentric] hata 0 uyarı False | tip 1 hizalama 1 flip False bastırılmış False
+        varlık 1: 261125-009 PCB Referans-1 / silindir yüz Ø3.6 eksen (-7.39,14.445,-17.693) yön (-1,0,0) (refTip 2)
+        varlık 2: 261125-010 Tekerlek-1 / silindir yüz Ø3.4 eksen (13.5,14.445,-17.693) yön (1,0,0) (refTip 2)
+  Tekerlek Eksenel Konum [MateCoincident] hata 0 uyarı False | tip 0 hizalama 0 flip False bastırılmış False
+        varlık 1: 261125-010 Tekerlek-1 / unsur 'Sağ Düzlem' (refTip 4)
+        varlık 2: 261125-016 Oyuncu Faresi Montajı / unsur 'Sağ Düzlem' (refTip 4)
+**********************
+Windows PowerShell transcript end
+End time: 20261126033752
+**********************

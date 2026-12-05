@@ -1,0 +1,56 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126032314
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File m4_girisim.ps1
+Process ID: 93724
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+tasarım konumunda: True
+etkinleştirme: ''
+--- A: bileşenler arası (IncludeMultibodyPartInterferences = false)
+GİRİŞİM: sayı 0, liste null
+  ayarlar: çakışık=False çok gövde=False
+  süre 0.7 sn
+--- B: çok gövdeli parça içi dahil (IncludeMultibodyPartInterferences = true)
+GİRİŞİM: sayı 2, liste 2
+  ayarlar: çakışık=False çok gövde=True
+  #1: 261125-009 PCB Referans-1 ↔ 261125-009 PCB Referans-1 | hacim 154.838 mm³ olası=False kutu x -20.31…-10.15, y 9.985…15.985, z 27.813…30.353
+  #2: 261125-009 PCB Referans-1 ↔ 261125-009 PCB Referans-1 | hacim 48.657 mm³ olası=False kutu x -13.59…-9.19, y 11.845…17.045, z -20.293…-15.093
+  süre 0.7 sn
+--- C: temaslar (TreatCoincidenceAsInterference = true, parça içi hariç; bilgi)
+GİRİŞİM: sayı 0, liste 8
+  ayarlar: çakışık=True çok gövde=False
+  #1: 261125-013 Üst Kabuk-1 ↔ 261125-011 Yan Tuş-2 | hacim 0 mm³ olası=False kutu x -31.592…-29.224, y 18.25…18.25, z 11.987…25.987
+  #2: 261125-013 Üst Kabuk-1 ↔ 261125-012 DPI Tuşu-1 | hacim 0 mm³ olası=False kutu x -2.53…3.87, y 14.645…14.645, z -5.613…0.787
+  #3: 261125-013 Üst Kabuk-1 ↔ 261125-011 Yan Tuş-1 | hacim 0 mm³ olası=False kutu x -31.126…-28.759, y 18.25…18.25, z -5.793…8.207
+  #4: 261125-009 PCB Referans-1 ↔ 261125-013 Üst Kabuk-1 | hacim 0 mm³ olası=False kutu x -24.892…-19.86, y 7.445…7.445, z -30.861…-25.829
+  #5: 261125-009 PCB Referans-1 ↔ 261125-013 Üst Kabuk-1 | hacim 0 mm³ olası=False kutu x 19.86…24.892, y 7.445…7.445, z 25.829…30.861
+  #6: 261125-009 PCB Referans-1 ↔ 261125-013 Üst Kabuk-1 | hacim 0 mm³ olası=False kutu x -24.892…-20.096, y 7.445…7.445, z 25.839…30.861
+  #7: 261125-009 PCB Referans-1 ↔ 261125-013 Üst Kabuk-1 | hacim 0 mm³ olası=False kutu x 19.86…24.892, y 7.445…7.445, z -30.861…-25.829
+  #8: 261125-008 Alt Kabuk-1 ↔ 261125-013 Üst Kabuk-1 | hacim 0 mm³ olası=False kutu x -31.6…31.6, y 2.4…2.4, z -47.6…73.489
+  süre 0.6 sn
+  kutu YanTus1: x -32.39…-17.13, y 12…23.75, z -5.793…8.207
+  kutu SolTus: x -28.084…-7.95, y 13.276…38.547, z -44.453…20
+  kutu YanTus2: x -32.39…-17.13, y 12…23.75, z 11.987…25.987
+  kutu UstKabuk: x -32…32, y 2.4…39, z -48…74
+  kutu DPI: x -2.53…3.87, y 13.345…31.3, z -5.613…0.787
+  kutu PCB: x -24.892…24.892, y 5.85…23.985, z -30.861…30.861
+  kutu Tekerlek: x -9.59…13.5, y 3.456…25.434, z -28.682…-6.704
+  kutu AltKabuk: x -32…32, y 0.4…5.55, z -48…74
+  kutu SagTus: x 7.95…28.084, y 13.276…38.547, z -44.453…20
+MONTAJ KESİN KUTU: x -32.39…32, y 0.4…39, z -48…74 → 64.39 x 38.6 x 122
+**********************
+Windows PowerShell transcript end
+End time: 20261126032322
+**********************

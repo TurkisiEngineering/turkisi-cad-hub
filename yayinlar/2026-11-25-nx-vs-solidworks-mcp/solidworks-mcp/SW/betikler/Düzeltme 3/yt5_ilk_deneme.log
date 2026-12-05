@@ -1,0 +1,53 @@
+dosya: C:\Claude SolidWorks ôrnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuü.SLDPRT (154316 bayt, 11/26/2026 01:42:57)
+belge diskten aáçldç: 261125-011 Yan Tuü.SLDPRT (11/26/2026 01:42:57)
+belge: 261125-011 Yan Tuü.SLDPRT (bu betik aátç: True); kirli: False
+  înce: hacim 709,9032, kutu X -32,39  -17,13, Y 12  23,75, Z -5,793  8,207; îzellikler: HM Malzeme = PLA; Adet = 2; Boyut = 15,3x11,8x14; Revizyon = 0
+  mevcut denklemler:
+    [0] "NubZ@Kol Nubu Taslaßç" = "KolBasZ@Kol Kolu DÅzlemi" + "KolEn@Kol" / 2   5,207
+    [1] "DurZ@Kol Durdurucu Taslaßç" = "KolBasZ@Kol Kolu DÅzlemi"   3,207
+    [2] "DurBoy@Kol Durdurucu Taslaßç" = "KolEn@Kol"   4
+    [3] "KolAltDuzlemY@Kol Alt DÅzlemi" = "KolAltY@Kol Taslaßç"   14,145
+    [4] "PedAltY@Ped Taslaßç" = "PimY@Gîbek ve Baßlantç Taslaßç" + "BagUstY@Gîbek ve Baßlantç Taslaßç"   18,25
+    [5] "PedSagX@Ped Taslaßç" = "PimX@Gîbek ve Baßlantç Taslaßç"   26
+    [6] "KolSolX@Kol Taslaßç" = "PimX@Gîbek ve Baßlantç Taslaßç"   26
+    [7] "PimDelikX@ù2 Pim Delißi Konumlarç" = "PimX@Gîbek ve Baßlantç Taslaßç"   26
+    [8] "PimDelikY@ù2 Pim Delißi Konumlarç" = "PimY@Gîbek ve Baßlantç Taslaßç"   14
+    [9] "Strok"= 0.9   0,9
+    [10] "PlungerBosluk"= 0.2   0,2
+    [11] "KolAltY@Kol Taslaßç" = 13.445 + "PlungerBosluk" + "NubBoy@Kol Nubu"   14,145
+    [12] "DurYukseklik@Kol Durdurucu" = "KolAltY@Kol Taslaßç" - 12.445 - "Strok" * ("PimX@Gîbek ve Baßlantç Taslaßç" - "DurX@Kol Durdurucu Taslaßç" + "DurEn@Kol Durdurucu Taslaßç") / ("PimX@Gîbek ve Baßlantç Taslaßç" - "NubX@Kol Nubu Taslaßç")   1,0503937007874
+  îláÅ PimX@Gîbek ve Baßlantç Taslaßç = 26
+  îláÅ PimY@Gîbek ve Baßlantç Taslaßç = 14
+  îláÅ DurX@Kol Durdurucu Taslaßç = 22
+  îláÅ DurEn@Kol Durdurucu Taslaßç = 1.5
+  îláÅ DurYukseklik@Kol Durdurucu = 1.0503937007874
+  îláÅ KolAltY@Kol Taslaßç = 14.145
+  îláÅ PedAltY@Ped Taslaßç = 18.25
+  îláÅ PedBoy@Ped Taslaßç = 5.5
+  îláÅ PedBasZ@Ped DÅzlemi = 5.793
+  Add2  13 : "KenarEk" = 0.044
+  Add2  14 : "DurEgim" = (("Strok" + "KenarEk") - ("PimY@Gîbek ve Baßlantç Taslaßç" - 13.445 - "PlungerBosluk") * (("Strok" + "KenarEk") / ("PimX@Gîbek ve Baßlantç Taslaßç" - 17.78)) ^ 2 / 2) / ("PimX@Gîbek ve Baßlantç Taslaßç" - 17.78)
+  [12] yeniden yazçldç: "DurYukseklik@Kol Durdurucu" = "KolAltY@Kol Taslaßç" - "PimY@Gîbek ve Baßlantç Taslaßç" - "DurEgim" * ("PimX@Gîbek ve Baßlantç Taslaßç" - "DurX@Kol Durdurucu Taslaßç" + "DurEn@Kol Durdurucu Taslaßç") + ("PimY@Gîbek ve Baßlantç Taslaßç" - 12.445) * sqr(1 + "DurEgim" ^ 2)
+  durdurucu: DurYukseklik 1,080106 (beklenen 1,080106); hacim 710,0815 (beklenen 710,0815); kutu X -32,39  -17,13, Y 12  23,75, Z -5,793  8,207; hatalç 'yok'
+  durdurucu alt yÅzÅ y 13,064894'da: True
+  rollback (radyustan înce): hacim 715,2428
+  dÅzlem Pah Kesim DÅzlemi: îteleme [-29,5; 0; 0] mm
+    îláÅ: PahKesimX@Pah Kesim DÅzlemi@261125-011 Yan Tuü.Part
+  kîüe noktasç: -29,5; 23,75; -5,793
+    îláÅ PahKoseZ@Äizim1@261125-011 Yan Tuü.Part = 5,793 (ilk 5,793)
+    îláÅ PahKoseY@Äizim1@261125-011 Yan Tuü.Part = 23,75 (ilk 23,75)
+    îláÅ PahZ@Äizim1@261125-011 Yan Tuü.Part = 1,2 (ilk 1,2)
+    îláÅ PahY@Äizim1@261125-011 Yan Tuü.Part = 0,6 (ilk 0,6)
+  noktalar (îláÅden sonra): -29,5; 23,75; -5,793 / -29,5; 23,75; -4,593 / -29,5; 23,15; -5,793
+  pah taslaßç durumu: 3
+  pah: kaldçrçlan 1,26 mm¸ (beklenen +X yînÅnde 0.36 Ë 3.5 = 1.26); hatalç 'yok'
+  sona alçndç: hacim 708,8215 (beklenen 708,8215); kutu X -32,39  -17,13, Y 12  23,75, Z -5,793  8,207; gîvde 1; hatalç 'yok'
+HATA: Error while invoking [PROPERTYGET, DISPID(0)]. Could not find member. @ satçr 83
+kaydedilmeden kapatçldç: 261125-011 Yan Tuü.SLDPRT
+Error while invoking [PROPERTYGET, DISPID(0)]. Could not find member.
+At C:\Claude SolidWorks ôrnekleri\30 - DIY Oyuncu Faresi\_áalçüma\03 Betikler\DÅzeltme 3\yt5_dur_pah.ps1:83 char:40
++ ... $j -lt 6; $j++) { if ([math]::Abs($K3[$j] - $K0[$j]) -gt 1e-8) { thro ...
++                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (:) [], MissingMemberException
+    + FullyQualifiedErrorId : System.MissingMemberException
+ 

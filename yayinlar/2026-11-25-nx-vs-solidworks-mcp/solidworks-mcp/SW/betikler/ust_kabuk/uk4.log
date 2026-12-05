@@ -1,0 +1,11 @@
+belge diskten açıldı: 261125-013 Üst Kabuk.SLDPRT (11/26/2026 02:19:31)
+belge: 261125-013 Üst Kabuk.SLDPRT
+HATA: Kule Çentikleri zaten var (uk4 yeniden çalıştırılmaz) @ satır 13
+kaydedilmeden kapatıldı (diskteki son kayıt korunur): 261125-013 Üst Kabuk.SLDPRT
+Kule Çentikleri zaten var (uk4 yeniden çalıştırılmaz)
+At C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\_çalışma\03 Betikler\ust_kabuk\uk4_kesimler.ps1:13 char:46
++ ... tikleri') { throw 'Kule Çentikleri zaten var (uk4 yeniden çalıştırılm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Kule Çentikleri... çalıştırılmaz):String) [], RuntimeException
+    + FullyQualifiedErrorId : Kule Çentikleri zaten var (uk4 yeniden çalıştırılmaz)
+ 

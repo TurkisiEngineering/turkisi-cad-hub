@@ -1,0 +1,135 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126044145
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\_çalışma\03 Betikler\Montaj\m8_guncelle.ps1
+Process ID: 114480
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+açık belgeler (önce):
+  261125-002 PCB Referans.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-002 PCB Referans.SLDPRT>
+  261125-003 Alt Kabuk.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-003 Alt Kabuk.SLDPRT>
+  parça 261125-011 Yan Tuş.SLDPRT: 124765 bayt, 2026-11-26 04:10:05
+  parça 261125-015 Sol Tuş.SLDPRT: 414910 bayt, 2026-11-26 04:04:29
+  parça 261125-013 Üst Kabuk.SLDPRT: 860938 bayt, 2026-11-26 03:58:58
+  parça 261125-012 DPI Tuşu.SLDPRT: 82980 bayt, 2026-11-26 04:13:29
+  parça 261125-009 PCB Referans.SLDPRT: 211511 bayt, 2026-11-26 01:13:21
+  parça 261125-010 Tekerlek.SLDPRT: 296297 bayt, 2026-11-26 04:12:40
+  parça 261125-008 Alt Kabuk.SLDPRT: 251629 bayt, 2026-11-26 01:17:21
+  parça 261125-014 Sağ Tuş.SLDPRT: 419374 bayt, 2026-11-26 04:03:56
+  montaj (önce): 548480 bayt, 2026-11-26 03:25:33
+belge diskten açıldı: 261125-011 Yan Tuş.SLDPRT (11/26/2026 04:10:05)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT
+belge diskten açıldı: 261125-015 Sol Tuş.SLDPRT (11/26/2026 04:04:29)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-015 Sol Tuş.SLDPRT
+belge diskten açıldı: 261125-013 Üst Kabuk.SLDPRT (11/26/2026 03:58:58)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-013 Üst Kabuk.SLDPRT
+belge diskten açıldı: 261125-012 DPI Tuşu.SLDPRT (11/26/2026 04:13:29)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuşu.SLDPRT
+belge diskten açıldı: 261125-009 PCB Referans.SLDPRT (11/26/2026 01:13:21)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-009 PCB Referans.SLDPRT
+belge diskten açıldı: 261125-010 Tekerlek.SLDPRT (11/26/2026 04:12:40)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT
+belge diskten açıldı: 261125-008 Alt Kabuk.SLDPRT (11/26/2026 01:17:21)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-008 Alt Kabuk.SLDPRT
+belge diskten açıldı: 261125-014 Sağ Tuş.SLDPRT (11/26/2026 04:03:56)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-014 Sağ Tuş.SLDPRT
+belge diskten açıldı: 261125-016 Oyuncu Faresi Montajı.SLDASM (11/26/2026 03:25:33)
+  açıldı (bu iş): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.SLDASM
+montaj belgesi: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.SLDASM (13,2 sn)
+etkinleştirme: ''
+ForceRebuild3: True
+GetWhatsWrongCount: 0
+mate'ler:
+  PCB Üst Çakışık [MateCoincident] hata 0 uyarı False
+  PCB Sağ Çakışık [MateCoincident] hata 0 uyarı False
+  PCB Ön Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Üst Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Sağ Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Ön Çakışık [MateCoincident] hata 0 uyarı False
+  Sağ Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False
+  Sağ Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Sol Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False
+  Sol Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Yan Tuş 1 Pim Ekseni [MateConcentric] hata 0 uyarı False
+  Yan Tuş 1 Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Yan Tuş 2 Pim Ekseni [MateConcentric] hata 0 uyarı False
+  Yan Tuş 2 Eksenel Konum 17.78 [MateDistanceDim] hata 0 uyarı False
+  DPI Tuşu Tüp Ekseni [MateConcentric] hata 0 uyarı False
+  DPI Tuşu Dönme Kilidi [MateCoincident] hata 0 uyarı False
+  Tekerlek Göbek Ekseni [MateConcentric] hata 0 uyarı False
+  Tekerlek Eksenel Konum [MateCoincident] hata 0 uyarı False
+mate sayısı 18, hatalı 0
+bileşenler: 9
+  AltKabuk: 261125-008 Alt Kabuk-1: orijin (0, 0, 0) mm, durum 3 tam; sabit=True; sapma dönme 0 öteleme 0 mm; 261125-008 Alt Kabuk.SLDPRT
+  PCB: 261125-009 PCB Referans-1: orijin (0, 0, 0) mm, durum 3 tam; sabit=False; sapma dönme 0 öteleme 0 mm; 261125-009 PCB Referans.SLDPRT
+  UstKabuk: 261125-013 Üst Kabuk-1: orijin (0, 0, 0) mm, durum 3 tam; sabit=False; sapma dönme 0 öteleme 0 mm; 261125-013 Üst Kabuk.SLDPRT
+  SagTus: 261125-014 Sağ Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik; sabit=False; sapma dönme 0 öteleme 0 mm; 261125-014 Sağ Tuş.SLDPRT
+  SolTus: 261125-015 Sol Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik; sabit=False; sapma dönme 0 öteleme 0 mm; 261125-015 Sol Tuş.SLDPRT
+  Tekerlek: 261125-010 Tekerlek-1: orijin (0, 0, 0) mm, durum 2 eksik; sabit=False; sapma dönme 0 öteleme 0 mm; 261125-010 Tekerlek.SLDPRT
+  YanTus1: 261125-011 Yan Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik; sabit=False; sapma dönme 0 öteleme 0 mm; 261125-011 Yan Tuş.SLDPRT
+  YanTus2: 261125-011 Yan Tuş-2: orijin (0, 0, 17,78) mm, durum 2 eksik; sabit=False; sapma dönme 0 öteleme 3,47E-15 mm; 261125-011 Yan Tuş.SLDPRT
+  DPI: 261125-012 DPI Tuşu-1: orijin (0, 0, 0) mm, durum 2 eksik; sabit=False; sapma dönme 0 öteleme 0 mm; 261125-012 DPI Tuşu.SLDPRT
+tasarım konumunda: True
+PCB gövdeleri (19): Enkoder Göbek Silindiri | Enkoder Gövde Kutusu | SW2 Plunger | Kart | SW3 Plunger | SW2 D2F Gövdesi | RP2040 Yongası | SW4 Plunger | SW3 D2F Gövdesi | Dupont Fişi | SW5 Plunger | SW4 D2F Gövdesi | PMW3360 Sensörü | SW6 Plunger | SW5 D2F Gövdesi | SW1 Plunger | SW1 D2F Gövdesi | USB Başlığı | SW6 D2F Gövdesi
+  kutu YanTus1: x -32.39…-17.13, y 12…23.75, z -5.793…8.207
+  kutu SolTus: x -28.084…-7.95, y 13.276…38.547, z -44.453…20
+  kutu YanTus2: x -32.39…-17.13, y 12…23.75, z 11.987…25.987
+  kutu UstKabuk: x -32…32, y 2.4…39, z -48…74
+  kutu DPI: x -2.53…3.87, y 13.345…31.3, z -5.613…0.787
+  kutu PCB: x -24.892…24.892, y 5.85…23.985, z -30.861…30.861
+  kutu Tekerlek: x -9.59…13.5, y 3.456…25.434, z -28.682…-6.704
+  kutu AltKabuk: x -32…32, y 0.4…5.55, z -48…74
+  kutu SagTus: x 7.95…28.084, y 13.276…38.547, z -44.453…20
+MONTAJ KESİN KUTU: x -32.39…32, y 0.4…39, z -48…74; Boyut 64,4x38,6x122; bileşen gövdeleri 27
+  özellik HM Malzeme = 'PLA'
+  özellik Adet = '1'
+  özellik Boyut = '64,4x38,6x122'
+  özellik Revizyon = '0'
+  Boyut değişmedi (64,4x38,6x122)
+--- Rapor3 (montaj):
+KONTROL: 1 sorun
+Rapor yalnız parça için (belge tipi 2; 2 montaj, 3 resim): Rapor kısmı atlandı
+Kozmetik diş ölçüleri adsız (D1 derinlik, D2 çap; Sw.RenameDim): yok
+Delik Sihirbazı alt taslağı varsayılan adlı (Delik.Name2): yok
+Sac-Levha oto. boşaltma (yeni taban flanşında oturum içinde 0 okunur, ölçüm tuzağı: kaydet-kapat-aç sonrası yeniden çalıştır; yeniden açılmış belgede de 0 ise Sac.SetRelief): yok
+GetWhatsWrongCount (Rapor3 sonrası): 0
+--- A: bileşenler arası
+GİRİŞİM: sayı 0, liste null
+  ayarlar: çakışık=False çok gövde=False
+  süre 0,5 sn
+--- B: çok gövdeli parça içi dahil
+GİRİŞİM: sayı 2, liste 2
+  ayarlar: çakışık=False çok gövde=True
+  #1: 261125-009 PCB Referans-1 ↔ 261125-009 PCB Referans-1 | hacim 154.838 mm³ olası=False kutu x -20.31…-10.15, y 9.985…15.985, z 27.813…30.353
+  #2: 261125-009 PCB Referans-1 ↔ 261125-009 PCB Referans-1 | hacim 48.657 mm³ olası=False kutu x -13.59…-9.19, y 11.845…17.045, z -20.293…-15.093
+  süre 0,6 sn
+--- C: temaslar (çakışık = girişim; bilgi)
+GİRİŞİM: sayı 0, liste 8
+  ayarlar: çakışık=True çok gövde=False
+  #1: 261125-013 Üst Kabuk-1 ↔ 261125-011 Yan Tuş-2 | hacim 0 mm³ olası=False kutu x -31.592…-29.224, y 18.25…18.25, z 11.987…25.987
+  #2: 261125-008 Alt Kabuk-1 ↔ 261125-013 Üst Kabuk-1 | hacim 0 mm³ olası=False kutu x -31.6…31.6, y 2.4…2.4, z -47.6…73.489
+  #3: 261125-013 Üst Kabuk-1 ↔ 261125-012 DPI Tuşu-1 | hacim 0 mm³ olası=False kutu x -2.53…3.87, y 14.645…14.645, z -5.613…0.787
+  #4: 261125-013 Üst Kabuk-1 ↔ 261125-011 Yan Tuş-1 | hacim 0 mm³ olası=False kutu x -31.126…-28.759, y 18.25…18.25, z -5.793…8.207
+  #5: 261125-009 PCB Referans-1 ↔ 261125-013 Üst Kabuk-1 | hacim 0 mm³ olası=False kutu x -24.892…-19.86, y 7.445…7.445, z -30.861…-25.829
+  #6: 261125-009 PCB Referans-1 ↔ 261125-013 Üst Kabuk-1 | hacim 0 mm³ olası=False kutu x 19.86…24.892, y 7.445…7.445, z 25.829…30.861
+  #7: 261125-009 PCB Referans-1 ↔ 261125-013 Üst Kabuk-1 | hacim 0 mm³ olası=False kutu x -24.892…-20.096, y 7.445…7.445, z 25.839…30.861
+  #8: 261125-009 PCB Referans-1 ↔ 261125-013 Üst Kabuk-1 | hacim 0 mm³ olası=False kutu x 19.86…24.892, y 7.445…7.445, z -30.861…-25.829
+  süre 0,8 sn
+kayıt: KAYIT TAMAM: SaveAs3 → 0; dosya saati değişti; kirli False
+montaj dosyası: 548672 bayt, 2026-11-26 04:42:17
+açık bırakıldı (bu işin açtıkları): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT | C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-015 Sol Tuş.SLDPRT | C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-013 Üst Kabuk.SLDPRT | C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuşu.SLDPRT | C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-009 PCB Referans.SLDPRT | C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT | C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-008 Alt Kabuk.SLDPRT | C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-014 Sağ Tuş.SLDPRT | C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.SLDASM
+**********************
+Windows PowerShell transcript end
+End time: 20261126044217
+**********************

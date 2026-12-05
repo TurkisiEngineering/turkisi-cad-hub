@@ -1,0 +1,597 @@
+=== öst Kabuk === C:\Claude SolidWorks ôrnekleri\30 - DIY Oyuncu Faresi\261125-013 öst Kabuk.SLDPRT
+dosya: 857155 bayt, 11/26/2026 02:26:24
+projede 261125-* dosyalarç: 261125-008 Alt Kabuk.SLDPRT; 261125-009 PCB Referans.SLDPRT; 261125-010 Tekerlek.SLDPRT; 261125-011 Yan Tuü.SLDPRT; 261125-012 DPI Tuüu.SLDPRT; 261125-013 öst Kabuk.SLDPRT
+înceden aáçk: False
+belge diskten aáçldç: 261125-013 öst Kabuk.SLDPRT (11/26/2026 02:26:24)
+baülçk: 261125-013 öst Kabuk.SLDPRT; kirli: False
+dosya îzellikleri:
+  Malzeme = 'PET' (ham '"SW-Malzeme@261125-013 öst Kabuk.SLDPRT"')
+  ÄizimTarihi = '' (ham '')
+  Boyut = '64x36,6x122' (ham '64x36,6x122')
+  Revizyon = '0' (ham '0')
+  HM Malzeme = 'PLA' (ham 'PLA')
+  Adet = '1' (ham '1')
+konfigÅrasyon 'Varsayçlan' îzellikleri:
+  Tançm = 'Fare Åst kabußu (kubbe, tuü pencereleri, insert kuleleri, menteüe ve pim kulaklarç), 3B baskç'
+konfigÅrasyon sayçsç: 1
+SW malzemesi: 'PET' veritabanç 'solidworks materials'
+unsur sayçsç (GetFeatureCount): 82
+--- Agac (tam) ---
+0. Yorumlar [CommentsFolder] hata 0 uyarç False
+1. Sçk Kullançlanlar [FavoriteFolder] hata 0 uyarç False
+2. Geámiü [HistoryFolder] hata 0 uyarç False
+3. Seáim Setleri [SelectionSetFolder] hata 0 uyarç False
+4. Sensîrler [SensorFolder] hata 0 uyarç False
+5. Tasarçm Ciltáisi [DocsFolder] hata 0 uyarç False
+6. Detaylandçrmalar [DetailCabinet] hata 0 uyarç False
+    - Notlar [NotesAreaFtrFolder] hata 0 uyarç False
+    - Notlar1___EndTag___ [NotesAreaFtrFolder] hata 0 uyarç False
+7. YÅzey Gîvdeleri [SurfaceBodyFolder] hata 0 uyarç False
+8. Katç Gîvdeler [SolidBodyFolder] hata 0 uyarç False
+9. Iüçklar ve Kameralar [EnvFolder] hata 0 uyarç False
+    - Ortam [AmbientLight] hata 0 uyarç False
+    - Doßrusal1 [DirectionLight] hata 0 uyarç False
+    - Doßrusal2 [DirectionLight] hata 0 uyarç False
+    - Doßrusal3 [DirectionLight] hata 0 uyarç False
+10. òüaretlemeler [InkMarkupFolder] hata 0 uyarç False
+11. Denklemler [EqnFolder] hata 0 uyarç False
+12. PET [MaterialFolder] hata 0 uyarç False
+13. ôn DÅzlem [RefPlane] hata 0 uyarç False Visible=1
+14. öst DÅzlem [RefPlane] hata 0 uyarç False Visible=1
+15. Saß DÅzlem [RefPlane] hata 0 uyarç False Visible=1
+16. Orijin [OriginProfileFeature] hata 0 uyarç False
+17. Dçü Gîvde [FtrFolder] hata 0 uyarç False
+18. Ayrçm DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | AyrimY@Ayrçm DÅzlemi@261125-013 öst Kabuk.Part=2.4
+19. Gîvde KÅtÅßÅ Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | AyrimY@Ayrçm DÅzlemi@261125-013 öst Kabuk.Part=2.4; OnR@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=80; KoseR@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=13; ArkaR@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=32; YanAci@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=1.5¯; OnUcZ@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=48; Boy@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=122
+20. Gîvde KÅtÅßÅ [Extrusion] hata 0 uyarç False | AyrimY@Ayrçm DÅzlemi@261125-013 öst Kabuk.Part=2.4; KutukBoy@Gîvde KÅtÅßÅ@261125-013 öst Kabuk.Part=47.6; OnR@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=80; KoseR@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=13; ArkaR@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=32; YanAci@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=1.5¯; OnUcZ@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=48; Boy@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=122
+    - Gîvde KÅtÅßÅ Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | AyrimY@Ayrçm DÅzlemi@261125-013 öst Kabuk.Part=2.4; OnR@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=80; KoseR@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=13; ArkaR@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=32; YanAci@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=1.5¯; OnUcZ@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=48; Boy@Gîvde KÅtÅßÅ Taslaßç@261125-013 öst Kabuk.Part=122
+21. Yan Siluet Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | OnYZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=48; OnY@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=19.5; OnEgim@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=69.8132; SilBasZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=63; IcR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=80; OnSirtR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=40; TepeZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=26; TepeY@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=39; ArkaSirtR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=70; SonR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=16; SonZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=76; SilSonZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=80; KapanisY@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=60
+22. Yan Siluet Kesimi [ICE] hata 0 uyarç False | OnYZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=48; OnY@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=19.5; OnEgim@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=69.8132; SilBasZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=63; IcR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=80; OnSirtR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=40; TepeZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=26; TepeY@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=39; ArkaSirtR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=70; SonR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=16; SonZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=76; SilSonZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=80; KapanisY@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=60
+    - Yan Siluet Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | OnYZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=48; OnY@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=19.5; OnEgim@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=69.8132; SilBasZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=63; IcR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=80; OnSirtR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=40; TepeZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=26; TepeY@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=39; ArkaSirtR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=70; SonR@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=16; SonZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=76; SilSonZ@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=80; KapanisY@Yan Siluet Taslaßç@261125-013 öst Kabuk.Part=60
+23. Kesit Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KesitTepe@Kesit Taslaßç@261125-013 öst Kabuk.Part=44; YanR@Kesit Taslaßç@261125-013 öst Kabuk.Part=16; DuseyX@Kesit Taslaßç@261125-013 öst Kabuk.Part=33; DuseyY@Kesit Taslaßç@261125-013 öst Kabuk.Part=21; KesitKapanisY@Kesit Taslaßç@261125-013 öst Kabuk.Part=60
+24. Kesit Kesimi [ICE] hata 0 uyarç False | KesitTepe@Kesit Taslaßç@261125-013 öst Kabuk.Part=44; YanR@Kesit Taslaßç@261125-013 öst Kabuk.Part=16; DuseyX@Kesit Taslaßç@261125-013 öst Kabuk.Part=33; DuseyY@Kesit Taslaßç@261125-013 öst Kabuk.Part=21; KesitKapanisY@Kesit Taslaßç@261125-013 öst Kabuk.Part=60
+    - Kesit Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KesitTepe@Kesit Taslaßç@261125-013 öst Kabuk.Part=44; YanR@Kesit Taslaßç@261125-013 öst Kabuk.Part=16; DuseyX@Kesit Taslaßç@261125-013 öst Kabuk.Part=33; DuseyY@Kesit Taslaßç@261125-013 öst Kabuk.Part=21; KesitKapanisY@Kesit Taslaßç@261125-013 öst Kabuk.Part=60
+25. Sçrt Radyusu R7.5 [Fillet] hata 0 uyarç False | SirtR@Sçrt Radyusu R7.5@261125-013 öst Kabuk.Part=7.5
+26. öst Kenar Radyuslarç R6 [Fillet] hata 0 uyarç False | UstKenarR@öst Kenar Radyuslarç R6@261125-013 öst Kabuk.Part=6
+27. Kabuk [Shell] hata 0 uyarç False | KabukEt@Kabuk@261125-013 öst Kabuk.Part=2
+28. Klasîr1___EndTag___ [FtrFolder] hata 0 uyarç False
+29. Saß Tuü Penceresi Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | PenOnR@Saß Tuü Penceresi Taslaßç@261125-013 öst Kabuk.Part=77; PenIcX@Saß Tuü Penceresi Taslaßç@261125-013 öst Kabuk.Part=7.6; PenArkaZ@Saß Tuü Penceresi Taslaßç@261125-013 öst Kabuk.Part=20.35
+30. Saß Tuü Penceresi [ICE] hata 0 uyarç False | PenOnR@Saß Tuü Penceresi Taslaßç@261125-013 öst Kabuk.Part=77; PenIcX@Saß Tuü Penceresi Taslaßç@261125-013 öst Kabuk.Part=7.6; PenArkaZ@Saß Tuü Penceresi Taslaßç@261125-013 öst Kabuk.Part=20.35
+    - Saß Tuü Penceresi Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | PenOnR@Saß Tuü Penceresi Taslaßç@261125-013 öst Kabuk.Part=77; PenIcX@Saß Tuü Penceresi Taslaßç@261125-013 öst Kabuk.Part=7.6; PenArkaZ@Saß Tuü Penceresi Taslaßç@261125-013 öst Kabuk.Part=20.35
+31. Tuü Penceresi Aynasç [MirrorPattern] hata 0 uyarç False
+32. Tekerlek Yarçßç Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YarikX@Tekerlek Yarçßç Taslaßç@261125-013 öst Kabuk.Part=4.1; YarikOnZ@Tekerlek Yarçßç Taslaßç@261125-013 öst Kabuk.Part=28.9; YarikArkaZ@Tekerlek Yarçßç Taslaßç@261125-013 öst Kabuk.Part=9.7
+33. Tekerlek Yarçßç [ICE] hata 0 uyarç False | YarikX@Tekerlek Yarçßç Taslaßç@261125-013 öst Kabuk.Part=4.1; YarikOnZ@Tekerlek Yarçßç Taslaßç@261125-013 öst Kabuk.Part=28.9; YarikArkaZ@Tekerlek Yarçßç Taslaßç@261125-013 öst Kabuk.Part=9.7
+    - Tekerlek Yarçßç Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YarikX@Tekerlek Yarçßç Taslaßç@261125-013 öst Kabuk.Part=4.1; YarikOnZ@Tekerlek Yarçßç Taslaßç@261125-013 öst Kabuk.Part=28.9; YarikArkaZ@Tekerlek Yarçßç Taslaßç@261125-013 öst Kabuk.Part=9.7
+34. Kule DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | KuleY@Kule DÅzlemi@261125-013 öst Kabuk.Part=7.445
+35. Arka Insert Kuleleri Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KuleY@Kule DÅzlemi@261125-013 öst Kabuk.Part=7.445; KuleR@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=3; KuleAraX@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=45.72; KuleArkaZ@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=28.829; AgEn@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=4; AgBoy@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=7.95
+36. Arka Insert Kuleleri [ICE] hata 0 uyarç False | KuleY@Kule DÅzlemi@261125-013 öst Kabuk.Part=7.445; KuleBoy@Arka Insert Kuleleri@261125-013 öst Kabuk.Part=5.3; KuleR@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=3; KuleAraX@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=45.72; KuleArkaZ@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=28.829; AgEn@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=4; AgBoy@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=7.95
+    - Arka Insert Kuleleri Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KuleY@Kule DÅzlemi@261125-013 öst Kabuk.Part=7.445; KuleR@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=3; KuleAraX@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=45.72; KuleArkaZ@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=28.829; AgEn@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=4; AgBoy@Arka Insert Kuleleri Taslaßç@261125-013 öst Kabuk.Part=7.95
+37. ôn Insert Kuleleri - Alt BîlÅm Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KuleY@Kule DÅzlemi@261125-013 öst Kabuk.Part=7.445; KuleR@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=3; KuleAraX@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=45.72; KuleOnZ@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=28.829; AgEn@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=4; AgBoy@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=6.44
+38. ôn Insert Kuleleri - Alt BîlÅm [ICE] hata 0 uyarç False | KuleY@Kule DÅzlemi@261125-013 öst Kabuk.Part=7.445; KuleAltBoy@ôn Insert Kuleleri - Alt BîlÅm@261125-013 öst Kabuk.Part=5.3; KuleR@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=3; KuleAraX@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=45.72; KuleOnZ@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=28.829; AgEn@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=4; AgBoy@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=6.44
+    - ôn Insert Kuleleri - Alt BîlÅm Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KuleY@Kule DÅzlemi@261125-013 öst Kabuk.Part=7.445; KuleR@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=3; KuleAraX@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=45.72; KuleOnZ@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=28.829; AgEn@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=4; AgBoy@ôn Insert Kuleleri - Alt BîlÅm Taslaßç@261125-013 öst Kabuk.Part=6.44
+39. ôn Insert Kuleleri - öst BîlÅm Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3
+40. ôn Insert Kuleleri - öst BîlÅm [ICE] hata 0 uyarç False | KuleUstBoy@ôn Insert Kuleleri - öst BîlÅm@261125-013 öst Kabuk.Part=4.155
+    - ôn Insert Kuleleri - öst BîlÅm Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3
+41. Askç DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | AskiX@Askç DÅzlemi@261125-013 öst Kabuk.Part=4.6
+42. Askç Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | AskiX@Askç DÅzlemi@261125-013 öst Kabuk.Part=4.6; AskiEn@Askç Taslaßç@261125-013 öst Kabuk.Part=7; AskiAltY@Askç Taslaßç@261125-013 öst Kabuk.Part=10.6; AskiUstY@Askç Taslaßç@261125-013 öst Kabuk.Part=40; AskiArkaZ@Askç Taslaßç@261125-013 öst Kabuk.Part=14.193
+43. Askç [ICE] hata 0 uyarç False | AskiX@Askç DÅzlemi@261125-013 öst Kabuk.Part=4.6; AskiKalinlik@Askç@261125-013 öst Kabuk.Part=2; AskiEn@Askç Taslaßç@261125-013 öst Kabuk.Part=7; AskiAltY@Askç Taslaßç@261125-013 öst Kabuk.Part=10.6; AskiUstY@Askç Taslaßç@261125-013 öst Kabuk.Part=40; AskiArkaZ@Askç Taslaßç@261125-013 öst Kabuk.Part=14.193
+    - Askç Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | AskiX@Askç DÅzlemi@261125-013 öst Kabuk.Part=4.6; AskiEn@Askç Taslaßç@261125-013 öst Kabuk.Part=7; AskiAltY@Askç Taslaßç@261125-013 öst Kabuk.Part=10.6; AskiUstY@Askç Taslaßç@261125-013 öst Kabuk.Part=40; AskiArkaZ@Askç Taslaßç@261125-013 öst Kabuk.Part=14.193
+44. DPI TÅp DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | TupAltY@DPI TÅp DÅzlemi@261125-013 öst Kabuk.Part=14.645
+45. DPI Kçlavuz TÅpÅ Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | TupAltY@DPI TÅp DÅzlemi@261125-013 öst Kabuk.Part=14.645; TupCap@DPI Kçlavuz TÅpÅ Taslaßç@261125-013 öst Kabuk.Part=6.4; DpiX@DPI Kçlavuz TÅpÅ Taslaßç@261125-013 öst Kabuk.Part=0.67; DpiZ@DPI Kçlavuz TÅpÅ Taslaßç@261125-013 öst Kabuk.Part=2.413
+46. DPI Kçlavuz TÅpÅ [ICE] hata 0 uyarç False | TupAltY@DPI TÅp DÅzlemi@261125-013 öst Kabuk.Part=14.645; TupBoy@DPI Kçlavuz TÅpÅ@261125-013 öst Kabuk.Part=25.355; TupCap@DPI Kçlavuz TÅpÅ Taslaßç@261125-013 öst Kabuk.Part=6.4; DpiX@DPI Kçlavuz TÅpÅ Taslaßç@261125-013 öst Kabuk.Part=0.67; DpiZ@DPI Kçlavuz TÅpÅ Taslaßç@261125-013 öst Kabuk.Part=2.413
+    - DPI Kçlavuz TÅpÅ Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | TupAltY@DPI TÅp DÅzlemi@261125-013 öst Kabuk.Part=14.645; TupCap@DPI Kçlavuz TÅpÅ Taslaßç@261125-013 öst Kabuk.Part=6.4; DpiX@DPI Kçlavuz TÅpÅ Taslaßç@261125-013 öst Kabuk.Part=0.67; DpiZ@DPI Kçlavuz TÅpÅ Taslaßç@261125-013 öst Kabuk.Part=2.413
+47. Yan Pim DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | YanPimX@Yan Pim DÅzlemi@261125-013 öst Kabuk.Part=24
+48. Yan Pim Kulaßç ôn Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YanPimX@Yan Pim DÅzlemi@261125-013 öst Kabuk.Part=24; KulakBoy@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=2.4; KulakH@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=5; KulakAltY@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=11.5; KulakOnZ@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=4.593
+49. Yan Pim Kulaßç ôn [ICE] hata 0 uyarç False | YanPimX@Yan Pim DÅzlemi@261125-013 öst Kabuk.Part=24; KulakDerinlik@Yan Pim Kulaßç ôn@261125-013 öst Kabuk.Part=5.99; KulakBoy@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=2.4; KulakH@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=5; KulakAltY@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=11.5; KulakOnZ@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=4.593
+    - Yan Pim Kulaßç ôn Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YanPimX@Yan Pim DÅzlemi@261125-013 öst Kabuk.Part=24; KulakBoy@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=2.4; KulakH@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=5; KulakAltY@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=11.5; KulakOnZ@Yan Pim Kulaßç ôn Taslaßç@261125-013 öst Kabuk.Part=4.593
+50. Yan Pim Kulaßç Orta Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YanPimX@Yan Pim DÅzlemi@261125-013 öst Kabuk.Part=24; KulakBoy@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=7.68; KulakH@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=5; KulakAltY@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=11.5; KulakOnZ@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=7.907
+51. Yan Pim Kulaßç Orta [ICE] hata 0 uyarç False | YanPimX@Yan Pim DÅzlemi@261125-013 öst Kabuk.Part=24; KulakDerinlik@Yan Pim Kulaßç Orta@261125-013 öst Kabuk.Part=6.31; KulakBoy@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=7.68; KulakH@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=5; KulakAltY@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=11.5; KulakOnZ@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=7.907
+    - Yan Pim Kulaßç Orta Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YanPimX@Yan Pim DÅzlemi@261125-013 öst Kabuk.Part=24; KulakBoy@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=7.68; KulakH@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=5; KulakAltY@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=11.5; KulakOnZ@Yan Pim Kulaßç Orta Taslaßç@261125-013 öst Kabuk.Part=7.907
+52. Yan Pim Kulaßç Arka Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YanPimX@Yan Pim DÅzlemi@261125-013 öst Kabuk.Part=24; KulakBoy@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=2.4; KulakH@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=5; KulakAltY@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=11.5; KulakOnZ@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=25.687
+53. Yan Pim Kulaßç Arka [ICE] hata 0 uyarç False | YanPimX@Yan Pim DÅzlemi@261125-013 öst Kabuk.Part=24; KulakDerinlik@Yan Pim Kulaßç Arka@261125-013 öst Kabuk.Part=6.78; KulakBoy@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=2.4; KulakH@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=5; KulakAltY@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=11.5; KulakOnZ@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=25.687
+    - Yan Pim Kulaßç Arka Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YanPimX@Yan Pim DÅzlemi@261125-013 öst Kabuk.Part=24; KulakBoy@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=2.4; KulakH@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=5; KulakAltY@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=11.5; KulakOnZ@Yan Pim Kulaßç Arka Taslaßç@261125-013 öst Kabuk.Part=25.687
+54. Menteüe Kulaßç 1 DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | KulakX@Menteüe Kulaßç 1 DÅzlemi@261125-013 öst Kabuk.Part=9
+55. Menteüe Kulaßç 1 Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KulakX@Menteüe Kulaßç 1 DÅzlemi@261125-013 öst Kabuk.Part=9; KulakOnZ@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=16; KulakArkaZ@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=24; KulakKirikZ@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=20.55; KulakAltY@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=31; KulakOnUstY@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=34.8; KulakUstY@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=37.75
+56. Menteüe Kulaßç 1 [ICE] hata 0 uyarç False | KulakX@Menteüe Kulaßç 1 DÅzlemi@261125-013 öst Kabuk.Part=9; KulakKalinlik@Menteüe Kulaßç 1@261125-013 öst Kabuk.Part=2; KulakOnZ@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=16; KulakArkaZ@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=24; KulakKirikZ@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=20.55; KulakAltY@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=31; KulakOnUstY@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=34.8; KulakUstY@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=37.75
+    - Menteüe Kulaßç 1 Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KulakX@Menteüe Kulaßç 1 DÅzlemi@261125-013 öst Kabuk.Part=9; KulakOnZ@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=16; KulakArkaZ@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=24; KulakKirikZ@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=20.55; KulakAltY@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=31; KulakOnUstY@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=34.8; KulakUstY@Menteüe Kulaßç 1 Taslaßç@261125-013 öst Kabuk.Part=37.75
+57. Menteüe Kulaßç 2 DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | KulakX@Menteüe Kulaßç 2 DÅzlemi@261125-013 öst Kabuk.Part=19.5
+58. Menteüe Kulaßç 2 Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KulakX@Menteüe Kulaßç 2 DÅzlemi@261125-013 öst Kabuk.Part=19.5; KulakOnZ@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=16; KulakArkaZ@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=24; KulakKirikZ@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=20.55; KulakAltY@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=31; KulakOnUstY@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=34.8; KulakUstY@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=37.1
+59. Menteüe Kulaßç 2 [ICE] hata 0 uyarç False | KulakX@Menteüe Kulaßç 2 DÅzlemi@261125-013 öst Kabuk.Part=19.5; KulakKalinlik@Menteüe Kulaßç 2@261125-013 öst Kabuk.Part=2; KulakOnZ@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=16; KulakArkaZ@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=24; KulakKirikZ@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=20.55; KulakAltY@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=31; KulakOnUstY@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=34.8; KulakUstY@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=37.1
+    - Menteüe Kulaßç 2 Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KulakX@Menteüe Kulaßç 2 DÅzlemi@261125-013 öst Kabuk.Part=19.5; KulakOnZ@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=16; KulakArkaZ@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=24; KulakKirikZ@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=20.55; KulakAltY@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=31; KulakOnUstY@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=34.8; KulakUstY@Menteüe Kulaßç 2 Taslaßç@261125-013 öst Kabuk.Part=37.1
+60. Arka Insert Delikleri ù3.2x4 [HoleWzd] hata 0 uyarç False | Hole Dia.@Arka Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=3.2; Hole Depth@Arka Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=4; Drill Angle@Arka Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=2059.4885; DelikAraX@Arka Insert Delikleri ù3.2x4 Konumlarç@261125-013 öst Kabuk.Part=45.72; DelikZ@Arka Insert Delikleri ù3.2x4 Konumlarç@261125-013 öst Kabuk.Part=28.829
+    - Arka Insert Delikleri ù3.2x4 Konumlarç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | DelikAraX@Arka Insert Delikleri ù3.2x4 Konumlarç@261125-013 öst Kabuk.Part=45.72; DelikZ@Arka Insert Delikleri ù3.2x4 Konumlarç@261125-013 öst Kabuk.Part=28.829
+    - Arka Insert Delikleri ù3.2x4 Profili [ProfileFeature] hata 0 uyarç False taslakDurum=3 | Hole Dia.@Arka Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=3.2; Hole Depth@Arka Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=4; Drill Angle@Arka Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=2059.4885
+61. ôn Insert Delikleri ù3.2x4 [HoleWzd] hata 0 uyarç False | Hole Dia.@ôn Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=3.2; Hole Depth@ôn Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=4; Drill Angle@ôn Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=2059.4885; DelikAraX@ôn Insert Delikleri ù3.2x4 Konumlarç@261125-013 öst Kabuk.Part=45.72; DelikZ@ôn Insert Delikleri ù3.2x4 Konumlarç@261125-013 öst Kabuk.Part=28.829
+    - ôn Insert Delikleri ù3.2x4 Konumlarç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | DelikAraX@ôn Insert Delikleri ù3.2x4 Konumlarç@261125-013 öst Kabuk.Part=45.72; DelikZ@ôn Insert Delikleri ù3.2x4 Konumlarç@261125-013 öst Kabuk.Part=28.829
+    - ôn Insert Delikleri ù3.2x4 Profili [ProfileFeature] hata 0 uyarç False taslakDurum=3 | Hole Dia.@ôn Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=3.2; Hole Depth@ôn Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=4; Drill Angle@ôn Insert Delikleri ù3.2x4 Profili@261125-013 öst Kabuk.Part=2059.4885
+62. ôn Vida Geáiü Delikleri ù2.4 [HoleWzd] hata 0 uyarç False | Hole Dia.@ôn Vida Geáiü Delikleri ù2.4 Profili@261125-013 öst Kabuk.Part=2.4; Hole Depth@ôn Vida Geáiü Delikleri ù2.4 Profili@261125-013 öst Kabuk.Part=5.455; Drill Angle@ôn Vida Geáiü Delikleri ù2.4 Profili@261125-013 öst Kabuk.Part=2059.4885; DelikAraX@ôn Vida Geáiü Delikleri ù2.4 Konumlarç@261125-013 öst Kabuk.Part=45.72; DelikZ@ôn Vida Geáiü Delikleri ù2.4 Konumlarç@261125-013 öst Kabuk.Part=28.829
+    - ôn Vida Geáiü Delikleri ù2.4 Konumlarç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | DelikAraX@ôn Vida Geáiü Delikleri ù2.4 Konumlarç@261125-013 öst Kabuk.Part=45.72; DelikZ@ôn Vida Geáiü Delikleri ù2.4 Konumlarç@261125-013 öst Kabuk.Part=28.829
+    - ôn Vida Geáiü Delikleri ù2.4 Profili [ProfileFeature] hata 0 uyarç False taslakDurum=3 | Hole Dia.@ôn Vida Geáiü Delikleri ù2.4 Profili@261125-013 öst Kabuk.Part=2.4; Hole Depth@ôn Vida Geáiü Delikleri ù2.4 Profili@261125-013 öst Kabuk.Part=5.455; Drill Angle@ôn Vida Geáiü Delikleri ù2.4 Profili@261125-013 öst Kabuk.Part=2059.4885
+63. Menteüe Pim Delikleri ù1.8 [HoleWzd] hata 0 uyarç False | Hole Dia.@Menteüe Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=1.8; Hole Depth@Menteüe Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=12; Drill Angle@Menteüe Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=2059.4885; PimY@Menteüe Pim Delikleri ù1.8 Konumlarç@261125-013 öst Kabuk.Part=33; PimZ@Menteüe Pim Delikleri ù1.8 Konumlarç@261125-013 öst Kabuk.Part=18
+    - Menteüe Pim Delikleri ù1.8 Konumlarç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | PimY@Menteüe Pim Delikleri ù1.8 Konumlarç@261125-013 öst Kabuk.Part=33; PimZ@Menteüe Pim Delikleri ù1.8 Konumlarç@261125-013 öst Kabuk.Part=18
+    - Menteüe Pim Delikleri ù1.8 Profili [ProfileFeature] hata 0 uyarç False taslakDurum=3 | Hole Dia.@Menteüe Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=1.8; Hole Depth@Menteüe Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=12; Drill Angle@Menteüe Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=2059.4885
+64. Yan Pim Delikleri ù1.8 [HoleWzd] hata 0 uyarç False | Hole Dia.@Yan Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=1.8; Hole Depth@Yan Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=32.68; Drill Angle@Yan Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=2059.4885; YanPimX@Yan Pim Delikleri ù1.8 Konumlarç@261125-013 öst Kabuk.Part=26; YanPimY@Yan Pim Delikleri ù1.8 Konumlarç@261125-013 öst Kabuk.Part=14
+    - Yan Pim Delikleri ù1.8 Konumlarç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YanPimX@Yan Pim Delikleri ù1.8 Konumlarç@261125-013 öst Kabuk.Part=26; YanPimY@Yan Pim Delikleri ù1.8 Konumlarç@261125-013 öst Kabuk.Part=14
+    - Yan Pim Delikleri ù1.8 Profili [ProfileFeature] hata 0 uyarç False taslakDurum=3 | Hole Dia.@Yan Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=1.8; Hole Depth@Yan Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=32.68; Drill Angle@Yan Pim Delikleri ù1.8 Profili@261125-013 öst Kabuk.Part=2059.4885
+65. Kule Äentikleri Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KuleY@Kule DÅzlemi@261125-013 öst Kabuk.Part=7.445; CentikSolOnX@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=22.15; CentikSolOnZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=26.793; CentikSagOnX@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=22.15; CentikSagOnZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=26.793; CentikUsbX@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=20.46; CentikUsbOnZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=27.663; CentikUsbArkaZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=30.503; CentikSw6X@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=23.11; CentikSw6Z@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=26.087
+66. Kule Äentikleri [ICE] hata 0 uyarç False | KuleY@Kule DÅzlemi@261125-013 öst Kabuk.Part=7.445; CentikBoy@Kule Äentikleri@261125-013 öst Kabuk.Part=5.3; CentikSolOnX@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=22.15; CentikSolOnZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=26.793; CentikSagOnX@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=22.15; CentikSagOnZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=26.793; CentikUsbX@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=20.46; CentikUsbOnZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=27.663; CentikUsbArkaZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=30.503; CentikSw6X@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=23.11; CentikSw6Z@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=26.087
+    - Kule Äentikleri Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KuleY@Kule DÅzlemi@261125-013 öst Kabuk.Part=7.445; CentikSolOnX@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=22.15; CentikSolOnZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=26.793; CentikSagOnX@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=22.15; CentikSagOnZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=26.793; CentikUsbX@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=20.46; CentikUsbOnZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=27.663; CentikUsbArkaZ@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=30.503; CentikSw6X@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=23.11; CentikSw6Z@Kule Äentikleri Taslaßç@261125-013 öst Kabuk.Part=26.087
+67. DPI Kçlavuz Delißi Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KilavuzCap@DPI Kçlavuz Delißi Taslaßç@261125-013 öst Kabuk.Part=4
+68. DPI Kçlavuz Delißi ù4.0 [ICE] hata 0 uyarç False | KilavuzCap@DPI Kçlavuz Delißi Taslaßç@261125-013 öst Kabuk.Part=4
+    - DPI Kçlavuz Delißi Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KilavuzCap@DPI Kçlavuz Delißi Taslaßç@261125-013 öst Kabuk.Part=4
+69. Siluet Tekrar Kesimi Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | OnYZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=48; OnY@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=19.5; OnEgim@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=69.8132; SilBasZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=63; IcR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=80; OnSirtR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=40; TepeZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=26; TepeY@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=39; ArkaSirtR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=70; SonR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=16; SonZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=76; SilSonZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=80; KapanisY@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=60
+70. Siluet Tekrar Kesimi [ICE] hata 0 uyarç False | OnYZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=48; OnY@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=19.5; OnEgim@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=69.8132; SilBasZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=63; IcR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=80; OnSirtR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=40; TepeZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=26; TepeY@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=39; ArkaSirtR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=70; SonR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=16; SonZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=76; SilSonZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=80; KapanisY@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=60
+    - Siluet Tekrar Kesimi Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | OnYZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=48; OnY@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=19.5; OnEgim@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=69.8132; SilBasZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=63; IcR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=80; OnSirtR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=40; TepeZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=26; TepeY@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=39; ArkaSirtR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=70; SonR@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=16; SonZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=76; SilSonZ@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=80; KapanisY@Siluet Tekrar Kesimi Taslaßç@261125-013 öst Kabuk.Part=60
+71. Askç Olußu Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | AskiX@Askç DÅzlemi@261125-013 öst Kabuk.Part=4.6; OlukR@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=1.7; OlukZ@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=17.693; OlukY@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=14.295; OlukAltY@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=10
+72. Askç Olußu [ICE] hata 0 uyarç False | AskiX@Askç DÅzlemi@261125-013 öst Kabuk.Part=4.6; OlukDerinlik@Askç Olußu@261125-013 öst Kabuk.Part=2; OlukR@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=1.7; OlukZ@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=17.693; OlukY@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=14.295; OlukAltY@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=10
+    - Askç Olußu Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | AskiX@Askç DÅzlemi@261125-013 öst Kabuk.Part=4.6; OlukR@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=1.7; OlukZ@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=17.693; OlukY@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=14.295; OlukAltY@Askç Olußu Taslaßç@261125-013 öst Kabuk.Part=10
+73. Yan Tuü Penceresi DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | YanPenX@Yan Tuü Penceresi DÅzlemi@261125-013 öst Kabuk.Part=20
+74. Yan Tuü Pencereleri Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YanPenX@Yan Tuü Penceresi DÅzlemi@261125-013 öst Kabuk.Part=20; YanPenBoy@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=14.7; YanPenOnZ1@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=6.143; YanPenAltY@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=18.25; YanPenUstY@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=24.855; YanPenOnZ2@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=11.637
+75. Yan Tuü Pencereleri [ICE] hata 0 uyarç False | YanPenX@Yan Tuü Penceresi DÅzlemi@261125-013 öst Kabuk.Part=20; YanPenBoy@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=14.7; YanPenOnZ1@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=6.143; YanPenAltY@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=18.25; YanPenUstY@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=24.855; YanPenOnZ2@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=11.637
+    - Yan Tuü Pencereleri Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | YanPenX@Yan Tuü Penceresi DÅzlemi@261125-013 öst Kabuk.Part=20; YanPenBoy@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=14.7; YanPenOnZ1@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=6.143; YanPenAltY@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=18.25; YanPenUstY@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=24.855; YanPenOnZ2@Yan Tuü Pencereleri Taslaßç@261125-013 öst Kabuk.Part=11.637
+76. Kablo DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | KabloZ@Kablo DÅzlemi@261125-013 öst Kabuk.Part=60
+77. Kablo Äçkçüç Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KabloZ@Kablo DÅzlemi@261125-013 öst Kabuk.Part=60; KabloR@Kablo Äçkçüç Taslaßç@261125-013 öst Kabuk.Part=2.25; KabloY@Kablo Äçkçüç Taslaßç@261125-013 öst Kabuk.Part=4.65; KabloAltY@Kablo Äçkçüç Taslaßç@261125-013 öst Kabuk.Part=2.4
+78. Kablo Äçkçüç [ICE] hata 0 uyarç False | KabloZ@Kablo DÅzlemi@261125-013 öst Kabuk.Part=60; KabloR@Kablo Äçkçüç Taslaßç@261125-013 öst Kabuk.Part=2.25; KabloY@Kablo Äçkçüç Taslaßç@261125-013 öst Kabuk.Part=4.65; KabloAltY@Kablo Äçkçüç Taslaßç@261125-013 öst Kabuk.Part=2.4
+    - Kablo Äçkçüç Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KabloZ@Kablo DÅzlemi@261125-013 öst Kabuk.Part=60; KabloR@Kablo Äçkçüç Taslaßç@261125-013 öst Kabuk.Part=2.25; KabloY@Kablo Äçkçüç Taslaßç@261125-013 öst Kabuk.Part=4.65; KabloAltY@Kablo Äçkçüç Taslaßç@261125-013 öst Kabuk.Part=2.4
+79. Menteüe Aynasç [MirrorPattern] hata 0 uyarç False
+80. Alt Kenar Pahlarç 0.4 [Chamfer] hata 0 uyarç False | AltPah@Alt Kenar Pahlarç 0.4@261125-013 öst Kabuk.Part=0.4; AltPahAci@Alt Kenar Pahlarç 0.4@261125-013 öst Kabuk.Part=45¯
+81. Askç Olußu Giriü Pahç 0.5 [Chamfer] hata 0 uyarç False | OlukPah@Askç Olußu Giriü Pahç 0.5@261125-013 öst Kabuk.Part=0.5; OlukPahAci@Askç Olußu Giriü Pahç 0.5@261125-013 öst Kabuk.Part=45¯
+
+--- Delik tançmlarç ---
+  Arka Insert Delikleri ù3.2x4: Type=22; EndCondition=0; FastenerSize=ù3.2; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=3,2; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=4; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0¯; DrillAngle=118¯; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0¯; FarSideCounterSink=False; 
+  ôn Insert Delikleri ù3.2x4: Type=22; EndCondition=0; FastenerSize=ù3.2; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=3,2; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=4; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0¯; DrillAngle=118¯; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0¯; FarSideCounterSink=False; 
+  ôn Vida Geáiü Delikleri ù2.4: Type=22; EndCondition=0; FastenerSize=ù2.4; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=2,4; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=5,455; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0¯; DrillAngle=118¯; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0¯; FarSideCounterSink=False; 
+  Menteüe Pim Delikleri ù1.8: Type=22; EndCondition=0; FastenerSize=ù1.8; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=1,8; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=12; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0¯; DrillAngle=118¯; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0¯; FarSideCounterSink=False; 
+  Yan Pim Delikleri ù1.8: Type=22; EndCondition=0; FastenerSize=ù1.8; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=1,8; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=32,68; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0¯; DrillAngle=118¯; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0¯; FarSideCounterSink=False; 
+--- Denklemler ---
+  0: "Et"= 2  => 2
+  1: "TusEt"= 1.6  => 1.6
+  2: "TusBosluk"= 0.35  => 0.35
+  3: "TekerYarikBosluk"= 0.6  => 0.6
+  4: "Kayar"= 0.2  => 0.2
+  5: "PlungerBosluk"= 0.2  => 0.2
+  6: "Strok"= 0.9  => 0.9
+  7: "AyrimY"= 2.4  => 2.4
+  8: "TabanAltY"= 0.4  => 0.4
+  9: "KartAltY"= 5.85  => 5.85
+  10: "KartUstY"= 7.445  => 7.445
+  11: "EksBosluk"= 0.25  => 0.25
+  12: "PenOfset"= 3  => 3
+  13: "TusOfset"= "PenOfset" + "TusBosluk"  => 3.35
+  14: "PulT"= 0.3  => 0.3
+  15: "CentikPayUSB"= 0.15  => 0.15
+  16: "KabloY"= "AyrimY" + 4.5 / 2  => 4.65
+  17: "DurBilezikCap"= 2  => 2
+  18: "AyrimY@Ayrçm DÅzlemi" = "AyrimY"  => 2.4
+  19: "OnYZ@Yan Siluet Taslaßç" = "OnUcZ@Gîvde KÅtÅßÅ Taslaßç"  => 48
+  20: "KesitKapanisY@Kesit Taslaßç" = "KapanisY@Yan Siluet Taslaßç"  => 60
+  21: "KabukEt@Kabuk" = "Et"  => 2
+  22: "PenOnR@Saß Tuü Penceresi Taslaßç" = "OnR@Gîvde KÅtÅßÅ Taslaßç" - "PenOfset"  => 77
+  23: "YarikX@Tekerlek Yarçßç Taslaßç" = 7 / 2 + "TekerYarikBosluk"  => 4.1
+  24: "KuleY@Kule DÅzlemi" = "KartUstY"  => 7.445
+  25: "DelikAraX@Arka Insert Delikleri ù3.2x4 Konumlarç" = "KuleAraX@Arka Insert Kuleleri Taslaßç"  => 45.72
+  26: "DelikZ@Arka Insert Delikleri ù3.2x4 Konumlarç" = "KuleArkaZ@Arka Insert Kuleleri Taslaßç"  => 28.829
+  27: "DelikAraX@ôn Insert Delikleri ù3.2x4 Konumlarç" = "KuleAraX@ôn Insert Kuleleri - Alt BîlÅm Taslaßç"  => 45.72
+  28: "DelikZ@ôn Insert Delikleri ù3.2x4 Konumlarç" = "KuleOnZ@ôn Insert Kuleleri - Alt BîlÅm Taslaßç"  => 28.829
+  29: "DelikAraX@ôn Vida Geáiü Delikleri ù2.4 Konumlarç" = "KuleAraX@ôn Insert Kuleleri - Alt BîlÅm Taslaßç"  => 45.72
+  30: "DelikZ@ôn Vida Geáiü Delikleri ù2.4 Konumlarç" = "KuleOnZ@ôn Insert Kuleleri - Alt BîlÅm Taslaßç"  => 28.829
+  31: "KabloY@Kablo Äçkçüç Taslaßç" = "KabloY"  => 4.65
+  32: "KabloAltY@Kablo Äçkçüç Taslaßç" = "AyrimY"  => 2.4
+  33: "OnYZ@Siluet Tekrar Kesimi Taslaßç" = "OnYZ@Yan Siluet Taslaßç"  => 48
+  34: "OnY@Siluet Tekrar Kesimi Taslaßç" = "OnY@Yan Siluet Taslaßç"  => 19.5
+  35: "OnEgim@Siluet Tekrar Kesimi Taslaßç" = "OnEgim@Yan Siluet Taslaßç"  => 4
+  36: "SilBasZ@Siluet Tekrar Kesimi Taslaßç" = "SilBasZ@Yan Siluet Taslaßç"  => 63
+  37: "IcR@Siluet Tekrar Kesimi Taslaßç" = "IcR@Yan Siluet Taslaßç"  => 80
+  38: "OnSirtR@Siluet Tekrar Kesimi Taslaßç" = "OnSirtR@Yan Siluet Taslaßç"  => 40
+  39: "TepeZ@Siluet Tekrar Kesimi Taslaßç" = "TepeZ@Yan Siluet Taslaßç"  => 26
+  40: "TepeY@Siluet Tekrar Kesimi Taslaßç" = "TepeY@Yan Siluet Taslaßç"  => 39
+  41: "ArkaSirtR@Siluet Tekrar Kesimi Taslaßç" = "ArkaSirtR@Yan Siluet Taslaßç"  => 70
+  42: "SonR@Siluet Tekrar Kesimi Taslaßç" = "SonR@Yan Siluet Taslaßç"  => 16
+  43: "SonZ@Siluet Tekrar Kesimi Taslaßç" = "SonZ@Yan Siluet Taslaßç"  => 76
+  44: "SilSonZ@Siluet Tekrar Kesimi Taslaßç" = "SilSonZ@Yan Siluet Taslaßç"  => 80
+  45: "KapanisY@Siluet Tekrar Kesimi Taslaßç" = "KapanisY@Yan Siluet Taslaßç"  => 60
+  Status=45
+
+--- Gîvde ---
+katç gîvde (gizli dahil) 1
+yÅzey gîvde 0
+  'öst Kabuk' Check=1 Check3=null (hata yok) GovdeTipi=0
+
+ôNCE  KesinKutu: X -3232 Y 2,439 Z -4874 (64 x 36,6 x 122)
+ôNCE  Hacim (Sw): 23422,6608 mm3; Hacim (Yuzey): 23422,6608
+ForceRebuild3: True
+SONRA KesinKutu: X -3232 Y 2,439 Z -4874 (64 x 36,6 x 122)
+SONRA Hacim (Yuzey): 23422,6608
+rebuild sonrasç hata/uyarçlç unsur: yok
+--- Iüçnlar ---
+  [et tepe x0 z26 asagi] (0,50,26) yîn (0,-1,0): vuruü 6: t=11 (0,39,26) tip=17 n=(0,1,0) | t=11 (0,39,26) tip=52 n=(0,0,0) | t=11 (0,39,26) tip=17 n=(0,1,0) | t=13 (0,37,26) tip=52 n=(0,0,0) | t=13 (0,37,26) tip=33 n=(0,-1,0) | t=13 (0,37,26) tip=33 n=(0,-1,0) | 
+  [et on x0 z-40 asagi] (0,50,-40) yîn (0,-1,0): vuruü 2: t=29.9406 (0,20.0594,-40) tip=17 n=(0,0.998,-0.07) | t=31.9455 (0,18.0545,-40) tip=33 n=(0,-0.998,0.07) | 
+  [et arka x0 z50 asagi] (0,50,50) yîn (0,-1,0): vuruü 2: t=15.2429 (0,34.7571,50) tip=17 n=(0,0.939,0.343) | t=17.3761 (0,32.6239,50) tip=33 n=(0,-0.936,-0.353) | 
+  [et arka x0 z66 asagi] (0,50,66) yîn (0,-1,0): vuruü 2: t=23.5544 (0,26.4456,66) tip=17 n=(0,0.821,0.571) | t=26.0091 (0,23.9909,66) tip=33 n=(0,-0.809,-0.588) | 
+  [et yan y5 z0 +X] (-40,5,0) yîn (1,0,0): vuruü 4: t=9.0888 (-30.9112,5,0) tip=17 n=(-1,0,-0.026) | t=11.0895 (-28.9105,5,0) tip=33 n=(1,0,0.026) | t=68.9105 (28.9105,5,0) tip=17 n=(-1,0,0.026) | t=70.9112 (30.9112,5,0) tip=33 n=(1,0,-0.026) | 
+  [et yan y5 z42 +X] (-40,5,42) yîn (1,0,0): vuruü 4: t=8 (-32,5,42) tip=17 n=(-1,0,0) | t=10 (-30,5,42) tip=33 n=(1,0,0) | t=70 (30,5,42) tip=17 n=(-1,0,0) | t=72 (32,5,42) tip=33 n=(1,0,0) | 
+  [et on y10 x0 +Z] (0,10,-60) yîn (0,0,1): vuruü 4: t=12 (0,10,-48) tip=17 n=(0,0,-1) | t=14 (0,10,-46) tip=33 n=(0,0,1) | t=132 (0,10,72) tip=17 n=(0,0,-1) | t=134 (0,10,74) tip=33 n=(0,0,1) | 
+  [et arka y15 x0 -Z] (0,15,90) yîn (0,0,-1): vuruü 8: t=16 (0,15,74) tip=17 n=(0,0,1) | t=18 (0,15,72) tip=33 n=(0,0,-1) | t=89.2839 (0,15,0.7161) tip=17 n=(-0.209,0,0.978) | t=90.5286 (0,15,-0.5286) tip=33 n=(0.335,0,-0.942) | t=94.2974 (0,15,-4.2974) tip=17 n=(0.335,0,0.942) | t=95.5421 (0,15,-5.5421) tip=33 n=(-0.209,0,-0.978) | t=135.8472 (0,15,-45.8472) tip=17 n=(0,-0.274,0.962) | t=137.8992 (0,15,-47.8992) tip=33 n=(0,0.183,-0.983) | 
+  [et kosegen (0,20,0) yon (1,1,0)] (0,20,0) yîn (1,1,0): vuruü 1: t=3.9199 (2.7718,22.7718,0) tip=33 n=(0.657,0,0.754) | 
+  [et yan y12 z-20 +X (aski)] (-40,12,-20) yîn (1,0,0): vuruü 6: t=9.6126 (-30.3874,12,-20) tip=17 n=(-1,0,-0.026) | t=11.6132 (-28.3868,12,-20) tip=33 n=(1,0,0.026) | t=44.6 (4.6,12,-20) tip=17 n=(-1,0,0) | t=46.6 (6.6,12,-20) tip=33 n=(1,0,0) | t=68.3868 (28.3868,12,-20) tip=17 n=(-1,0,0.026) | t=70.3874 (30.3874,12,-20) tip=33 n=(1,0,-0.026) | 
+  [pencere ic x15 z0] (15,50,0) yîn (0,-1,0): vuruü 0 nokta null
+  [pencere ic kenar x7.55 z0] (7,55,50,0) yîn (0,-1,0): vuruü 2: t=19.9085 (7.55,30.0915,0) tip=17 n=(0,0.879,-0.478) | t=22.1767 (7.55,27.8233,0) tip=33 n=(0,-0.885,0.466) | 
+  [pencere ic kenar x7.65 z0] (7,65,50,0) yîn (0,-1,0): vuruü 0 nokta null
+  [pencere arka z20.30 x15] (15,50,20,3) yîn (0,-1,0): vuruü 0 nokta null
+  [pencere arka z20.40 x15] (15,50,20,4) yîn (0,-1,0): vuruü 2: t=11.3939 (15,38.6061,20.4) tip=17 n=(0,0.99,-0.14) | t=13.4149 (15,36.5851,20.4) tip=33 n=(0,-0.989,0.147) | 
+  [pencere on yay x15 z-43.475] (15,50,-43,475) yîn (0,-1,0): vuruü 0 nokta null
+  [pencere on yay x15 z-43.575] (15,50,-43,575) yîn (0,-1,0): vuruü 2: t=30.8282 (15,19.1718,-43.575) tip=17 n=(0.088,0.861,-0.501) | t=33.407 (15,16.593,-43.575) tip=33 n=(-0.14,-0.647,0.749) | 
+  [pencere yan x27.86 z0] (27,86,50,0) yîn (0,-1,0): vuruü 0 nokta null
+  [pencere yan x27.96 z0] (27,96,50,0) yîn (0,-1,0): vuruü 2: t=20.8127 (27.96,29.1873,0) tip=17 n=(0.497,0.759,-0.421) | t=23.7276 (27.96,26.2724,0) tip=33 n=(-0.754,-0.575,0.317) | 
+  [sol pencere x-15 z0] (-15,50,0) yîn (0,-1,0): vuruü 0 nokta null
+  [sol pencere x-7.55 z0] (-7,55,50,0) yîn (0,-1,0): vuruü 2: t=19.9085 (-7.55,30.0915,0) tip=17 n=(0,0.879,-0.478) | t=22.1767 (-7.55,27.8233,0) tip=33 n=(0,-0.885,0.466) | 
+  [sol pencere x-7.65 z0] (-7,65,50,0) yîn (0,-1,0): vuruü 0 nokta null
+  [sol pencere x-27.86 z0] (-27,86,50,0) yîn (0,-1,0): vuruü 0 nokta null
+  [sol pencere x-27.96 z0] (-27,96,50,0) yîn (0,-1,0): vuruü 2: t=20.8127 (-27.96,29.1873,0) tip=17 n=(-0.497,0.759,-0.421) | t=23.7276 (-27.96,26.2724,0) tip=33 n=(0.754,-0.575,0.317) | 
+  [yarik orta x0 z-20] (0,50,-20) yîn (0,-1,0): vuruü 0 nokta null
+  [yarik x4.05 z-20] (4,05,50,-20) yîn (0,-1,0): vuruü 0 nokta null
+  [yarik x4.15 z-20] (4,15,50,-20) yîn (0,-1,0): vuruü 2: t=27.5211 (4.15,22.4789,-20) tip=17 n=(0,0.974,-0.228) | t=29.5737 (4.15,20.4263,-20) tip=33 n=(0,-0.975,0.222) | 
+  [yarik x-4.05 z-20] (-4,05,50,-20) yîn (0,-1,0): vuruü 0 nokta null
+  [yarik x-4.15 z-20] (-4,15,50,-20) yîn (0,-1,0): vuruü 2: t=27.5211 (-4.15,22.4789,-20) tip=17 n=(0,0.974,-0.228) | t=29.5737 (-4.15,20.4263,-20) tip=33 n=(0,-0.975,0.222) | 
+  [yarik on z-28.85] (0,50,-28,85) yîn (0,-1,0): vuruü 0 nokta null
+  [yarik on z-28.95] (0,50,-28,95) yîn (0,-1,0): vuruü 2: t=29.0827 (0,20.9173,-28.95) tip=17 n=(0,0.993,-0.116) | t=31.0958 (0,18.9042,-28.95) tip=33 n=(0,-0.994,0.113) | 
+  [yarik arka z-9.75] (0,50,-9,75) yîn (0,-1,0): vuruü 0 nokta null
+  [yarik arka z-9.65] (0,50,-9,65) yîn (0,-1,0): vuruü 2: t=24.3506 (0,25.6494,-9.65) tip=17 n=(0,0.934,-0.357) | t=26.4879 (0,23.5121,-9.65) tip=33 n=(0,-0.937,0.348) | 
+  [insert arka sag eksen yukari] (22,86,0,28,829) yîn (0,1,0): vuruü 5: t=12.4064 (22.86,12.4064,28.829) tip=56 n=(0,0,0) | t=12.4064 (22.86,12.4064,28.829) tip=17 n=(0,-0.857,0.515) | t=12.745 (22.86,12.745,28.829) tip=33 n=(0,1,0) | t=34.3907 (22.86,34.3907,28.829) tip=17 n=(-0.599,-0.801,0) | t=36.8552 (22.86,36.8552,28.829) tip=33 n=(0.569,0.822,0) | 
+  [insert arka sol eksen yukari] (-22,86,0,28,829) yîn (0,1,0): vuruü 5: t=12.4064 (-22.86,12.4064,28.829) tip=56 n=(0,0,0) | t=12.4064 (-22.86,12.4064,28.829) tip=17 n=(0,-0.857,0.515) | t=12.745 (-22.86,12.745,28.829) tip=33 n=(0,1,0) | t=34.3907 (-22.86,34.3907,28.829) tip=17 n=(0.599,-0.801,0) | t=36.8552 (-22.86,36.8552,28.829) tip=33 n=(-0.569,0.822,0) | 
+  [insert arka sag r1.55 yukari] (24,41,0,28,829) yîn (0,1,0): vuruü 4: t=11.475 (24.41,11.475,28.829) tip=17 n=(-0.515,-0.857,0) | t=12.745 (24.41,12.745,28.829) tip=33 n=(0,1,0) | t=33.1663 (24.41,33.1663,28.829) tip=17 n=(-0.64,-0.768,0) | t=35.7256 (24.41,35.7256,28.829) tip=33 n=(0.608,0.794,0) | 
+  [insert arka sag r1.65 yukari] (24,51,0,28,829) yîn (0,1,0): vuruü 4: t=7.445 (24.51,7.445,28.829) tip=17 n=(0,-1,0) | t=12.745 (24.51,12.745,28.829) tip=33 n=(0,1,0) | t=33.0828 (24.51,33.0828,28.829) tip=17 n=(-0.643,-0.766,0) | t=35.6488 (24.51,35.6488,28.829) tip=33 n=(0.611,0.792,0) | 
+  [insert on sag eksen asagi] (22,86,50,-28,829) yîn (0,-1,0): vuruü 0 nokta null
+  [insert on sol eksen asagi] (-22,86,50,-28,829) yîn (0,-1,0): vuruü 0 nokta null
+  [insert on sag r1.4 asagi (omuz)] (24,26,50,-28,829) yîn (0,-1,0): vuruü 2: t=37.2202 (24.26,12.7798,-28.829) tip=17 n=(-0.515,0.857,0) | t=42.555 (24.26,7.445,-28.829) tip=33 n=(0,-1,0) | 
+  [insert on sag r1.55 asagi] (24,41,50,-28,829) yîn (0,-1,0): vuruü 2: t=37.13 (24.41,12.87,-28.829) tip=17 n=(-0.515,0.857,0) | t=42.555 (24.41,7.445,-28.829) tip=33 n=(0,-1,0) | 
+  [insert on sag r1.65 asagi] (24,51,50,-28,829) yîn (0,-1,0): vuruü 2: t=33.1 (24.51,16.9,-28.829) tip=17 n=(0,1,0) | t=42.555 (24.51,7.445,-28.829) tip=33 n=(0,-1,0) | 
+  [insert on sag r1.15 yukari (gecis)] (24,01,0,-28,829) yîn (0,1,0): vuruü 0 nokta null
+  [insert on sag r1.25 yukari] (24,11,0,-28,829) yîn (0,1,0): vuruü 2: t=7.445 (24.11,7.445,-28.829) tip=17 n=(0,-1,0) | t=12.6897 (24.11,12.6897,-28.829) tip=33 n=(-0.515,0.857,0) | 
+  [insert arka sol USB eti y10 z28.829 +X] (-40,10,28,829) yîn (1,0,0): vuruü 8: t=8.3339 (-31.6661,10,28.829) tip=17 n=(-1,0,-0.026) | t=15.54 (-24.46,10,28.829) tip=33 n=(1,0,0) | t=18.74 (-21.26,10,28.829) tip=17 n=(-1,0,0) | t=19.54 (-20.46,10,28.829) tip=33 n=(1,0,0) | t=59.86 (19.86,10,28.829) tip=17 n=(-1,0,0) | t=61.26 (21.26,10,28.829) tip=33 n=(1,0,0) | t=64.46 (24.46,10,28.829) tip=17 n=(-1,0,0) | t=71.6661 (31.6661,10,28.829) tip=33 n=(1,0,-0.026) | 
+  [insert arka sol SW6 eti y10 x-22.86 +Z] (-22,86,10,20) yîn (0,0,1): vuruü 6: t=6.087 (-22.86,10,26.087) tip=17 n=(0,0,-1) | t=7.229 (-22.86,10,27.229) tip=33 n=(0,0,1) | t=10.429 (-22.86,10,30.429) tip=17 n=(0,0,-1) | t=11.829 (-22.86,10,31.829) tip=33 n=(0,0,1) | t=41.4273 (-22.86,10,61.4273) tip=17 n=(0.762,0,-0.648) | t=44.3924 (-22.86,10,64.3924) tip=33 n=(-0.714,0,0.7) | 
+  [insert on sag cent SW2 y10 x-? z-28.829 -X] (40,10,-28,829) yîn (-1,0,0): vuruü 8: t=9.8438 (30.1562,10,-28.829) tip=17 n=(1,0,-0.026) | t=15.94 (24.06,10,-28.829) tip=33 n=(-1,0,0) | t=18.34 (21.66,10,-28.829) tip=17 n=(1,0,0) | t=20.14 (19.86,10,-28.829) tip=33 n=(-1,0,0) | t=59.86 (-19.86,10,-28.829) tip=17 n=(1,0,0) | t=61.66 (-21.66,10,-28.829) tip=33 n=(-1,0,0) | t=64.06 (-24.06,10,-28.829) tip=17 n=(1,0,0) | t=70.1562 (-30.1562,10,-28.829) tip=33 n=(-1,0,-0.026) | 
+  [mentese eksen y33 z18 +X] (0,33,18) yîn (1,0,0): vuruü 0 nokta null
+  [mentese eksen y33 z18 -X] (0,33,18) yîn (-1,0,0): vuruü 0 nokta null
+  [mentese r0.85 y33.85 z18 +X] (0,33,85,18) yîn (1,0,0): vuruü 2: t=21.03 (21.03,33.85,18) tip=17 n=(-0.857,-0.515,0) | t=21.5 (21.5,33.85,18) tip=33 n=(1,0,0) | 
+  [mentese r0.95 y33.95 z18 +X] (0,33,95,18) yîn (1,0,0): vuruü 4: t=9 (9,33.95,18) tip=17 n=(-1,0,0) | t=11 (11,33.95,18) tip=33 n=(1,0,0) | t=19.5 (19.5,33.95,18) tip=17 n=(-1,0,0) | t=21.5 (21.5,33.95,18) tip=33 n=(1,0,0) | 
+  [mentese r0.95 y33.95 z18 -X] (0,33,95,18) yîn (-1,0,0): vuruü 4: t=9 (-9,33.95,18) tip=17 n=(1,0,0) | t=11 (-11,33.95,18) tip=33 n=(-1,0,0) | t=19.5 (-19.5,33.95,18) tip=17 n=(1,0,0) | t=21.5 (-21.5,33.95,18) tip=33 n=(-1,0,0) | 
+  [mentese kulak1 dikey x10 z22] (10,50,22) yîn (0,-1,0): vuruü 2: t=11.2005 (10,38.7995,22) tip=17 n=(0,0.995,-0.1) | t=19 (10,31,22) tip=33 n=(0,-1,0) | 
+  [mentese kulak2 dikey x20.5 z22] (20,5,50,22) yîn (0,-1,0): vuruü 2: t=11.7626 (20.5,38.2374,22) tip=17 n=(0.374,0.927,-0.04) | t=19 (20.5,31,22) tip=33 n=(0,-1,0) | 
+  [mentese kulak1 dikey x10 z18] (10,50,18) yîn (0,-1,0): vuruü 4: t=15.2 (10,34.8,18) tip=17 n=(0,1,0) | t=16.1 (10,33.9,18) tip=33 n=(0,-1,0) | t=17.9 (10,32.1,18) tip=17 n=(0,1,0) | t=19 (10,31,18) tip=33 n=(0,-1,0) | 
+  [mentese kulak sol1 dikey x-10 z22] (-10,50,22) yîn (0,-1,0): vuruü 2: t=11.2005 (-10,38.7995,22) tip=17 n=(0,0.995,-0.1) | t=19 (-10,31,22) tip=33 n=(0,-1,0) | 
+  [mentese kulak sol2 dikey x-20.5 z22] (-20,5,50,22) yîn (0,-1,0): vuruü 2: t=11.7626 (-20.5,38.2374,22) tip=17 n=(-0.374,0.927,-0.04) | t=19 (-20.5,31,22) tip=33 n=(0,-1,0) | 
+  [mentese kulak1 z boyu y32 x10 +Z] (10,32,0) yîn (0,0,1): vuruü 4: t=16 (10,32,16) tip=17 n=(0,0,-1) | t=24 (10,32,24) tip=33 n=(0,0,1) | t=51.593 (10,32,51.593) tip=17 n=(0,-0.926,-0.376) | t=56.5123 (10,32,56.5123) tip=33 n=(0,0.9,0.436) | 
+  [mentese kulak1 z boyu y36 x10 +Z] (10,36,0) yîn (0,0,1): vuruü 4: t=20.55 (10,36,20.55) tip=17 n=(0,0,-1) | t=24 (10,36,24) tip=33 n=(0,0,1) | t=37.619 (10,36,37.619) tip=17 n=(0,-0.985,-0.171) | t=46.2731 (10,36,46.2731) tip=33 n=(0,0.957,0.29) | 
+  [yan pim eksen x-26 y14 +Z] (-26,14,-20) yîn (0,0,1): vuruü 2: t=76.9666 (-26,14,56.9666) tip=17 n=(0.867,0,-0.499) | t=80.6548 (-26,14,60.6548) tip=33 n=(-0.813,0,0.583) | 
+  [yan pim r0.85 y14.85 +Z] (-26,14,85,-20) yîn (0,0,1): vuruü 2: t=76.9666 (-26,14.85,56.9666) tip=17 n=(0.867,0,-0.499) | t=80.6548 (-26,14.85,60.6548) tip=33 n=(-0.813,0,0.583) | 
+  [yan pim r0.95 y14.95 +Z] (-26,14,95,-20) yîn (0,0,1): vuruü 8: t=15.407 (-26,14.95,-4.593) tip=17 n=(0,0,-1) | t=17.807 (-26,14.95,-2.193) tip=33 n=(0,0,1) | t=27.907 (-26,14.95,7.907) tip=17 n=(0,0,-1) | t=35.587 (-26,14.95,15.587) tip=33 n=(0,0,1) | t=45.687 (-26,14.95,25.687) tip=17 n=(0,0,-1) | t=48.087 (-26,14.95,28.087) tip=33 n=(0,0,1) | t=76.9666 (-26,14.95,56.9666) tip=17 n=(0.867,0,-0.499) | t=80.6548 (-26,14.95,60.6548) tip=33 n=(-0.813,0,0.583) | 
+  [yan pim kulak on x boyu y14 z-3.4 +X] (-40,16,-3,4) yîn (1,0,0): vuruü 8: t=9.1779 (-30.8221,16,-3.4) tip=17 n=(-1,0,-0.026) | t=16 (-24,16,-3.4) tip=33 n=(1,0,0) | t=37.626 (-2.374,16,-3.4) tip=17 n=(-0.951,0,-0.308) | t=38.9305 (-1.0695,16,-3.4) tip=33 n=(0.87,0,0.494) | t=42.4095 (2.4095,16,-3.4) tip=17 n=(-0.87,0,0.494) | t=43.714 (3.714,16,-3.4) tip=33 n=(0.951,0,-0.308) | t=68.8214 (28.8214,16,-3.4) tip=17 n=(-1,0,0.026) | t=70.8221 (30.8221,16,-3.4) tip=33 n=(1,0,-0.026) | 
+  [yan pim kulak orta x boyu y16 z11.7 +X] (-40,16,11,7) yîn (1,0,0): vuruü 4: t=8.7825 (-31.2175,16,11.7) tip=17 n=(-1,0,-0.026) | t=16 (-24,16,11.7) tip=33 n=(1,0,0) | t=69.2169 (29.2169,16,11.7) tip=17 n=(-1,0,0.026) | t=71.2175 (31.2175,16,11.7) tip=33 n=(1,0,-0.026) | 
+  [yan pim kulak arka x boyu y16 z26.9 +X] (-40,16,26,9) yîn (1,0,0): vuruü 4: t=8.3844 (-31.6156,16,26.9) tip=17 n=(-1,0,-0.026) | t=16 (-24,16,26.9) tip=33 n=(1,0,0) | t=69.6149 (29.6149,16,26.9) tip=17 n=(-1,0,0.026) | t=71.6156 (31.6156,16,26.9) tip=33 n=(1,0,-0.026) | 
+  [yan pim kulak dikey x-25 z11.7] (-25,50,11,7) yîn (0,-1,0): vuruü 2: t=33.5 (-25,16.5,11.7) tip=17 n=(0,1,0) | t=38.5 (-25,11.5,11.7) tip=33 n=(0,-1,0) | 
+  [aski oluk y15.9 z-17.693 +X] (0,15,9,-17,693) yîn (1,0,0): vuruü 2: t=28.4472 (28.4472,15.9,-17.693) tip=17 n=(-1,0,0.026) | t=30.4479 (30.4479,15.9,-17.693) tip=33 n=(1,0,-0.026) | 
+  [aski oluk y16.1 z-17.693 +X] (0,16,1,-17,693) yîn (1,0,0): vuruü 4: t=4.6 (4.6,16.1,-17.693) tip=17 n=(-1,0,0) | t=6.6 (6.6,16.1,-17.693) tip=33 n=(1,0,0) | t=28.4472 (28.4472,16.1,-17.693) tip=17 n=(-1,0,0.026) | t=30.4479 (30.4479,16.1,-17.693) tip=33 n=(1,0,-0.026) | 
+  [aski oluk y12 z-19.3 +X] (0,12,-19,3) yîn (1,0,0): vuruü 2: t=28.4051 (28.4051,12,-19.3) tip=17 n=(-1,0,0.026) | t=30.4058 (30.4058,12,-19.3) tip=33 n=(1,0,-0.026) | 
+  [aski oluk y12 z-19.5 +X] (0,12,-19,5) yîn (1,0,0): vuruü 4: t=4.6 (4.6,12,-19.5) tip=17 n=(-1,0,0) | t=6.6 (6.6,12,-19.5) tip=33 n=(1,0,0) | t=28.3998 (28.3998,12,-19.5) tip=17 n=(-1,0,0.026) | t=30.4005 (30.4005,12,-19.5) tip=33 n=(1,0,-0.026) | 
+  [aski oluk y12 z-16.05 +X] (0,12,-16,05) yîn (1,0,0): vuruü 2: t=28.4902 (28.4902,12,-16.05) tip=17 n=(-1,0,0.026) | t=30.4909 (30.4909,12,-16.05) tip=33 n=(1,0,-0.026) | 
+  [aski oluk y12 z-15.9 +X] (0,12,-15,9) yîn (1,0,0): vuruü 4: t=4.6 (4.6,12,-15.9) tip=17 n=(-1,0,0) | t=6.6 (6.6,12,-15.9) tip=33 n=(1,0,0) | t=28.4941 (28.4941,12,-15.9) tip=17 n=(-1,0,0.026) | t=30.4948 (30.4948,12,-15.9) tip=33 n=(1,0,-0.026) | 
+  [aski pah y10.8 z-19.6 +X] (0,10,8,-19,6) yîn (1,0,0): vuruü 2: t=28.3972 (28.3972,10.8,-19.6) tip=17 n=(-1,0,0.026) | t=30.3979 (30.3979,10.8,-19.6) tip=33 n=(1,0,-0.026) | 
+  [aski pah y11.3 z-19.6 +X] (0,11,3,-19,6) yîn (1,0,0): vuruü 4: t=4.6 (4.6,11.3,-19.6) tip=17 n=(-1,0,0) | t=6.6 (6.6,11.3,-19.6) tip=33 n=(1,0,0) | t=28.3972 (28.3972,11.3,-19.6) tip=17 n=(-1,0,0.026) | t=30.3979 (30.3979,11.3,-19.6) tip=33 n=(1,0,-0.026) | 
+  [aski alt y10.5 z-17.693 +X] (0,10,5,-20,5) yîn (1,0,0): vuruü 2: t=28.3737 (28.3737,10.5,-20.5) tip=17 n=(-1,0,0.026) | t=30.3743 (30.3743,10.5,-20.5) tip=33 n=(1,0,-0.026) | 
+  [aski dikey x5.6 z-20.5] (5,6,50,-20,5) yîn (0,-1,0): vuruü 2: t=27.6363 (5.6,22.3637,-20.5) tip=17 n=(0,0.975,-0.221) | t=39.4 (5.6,10.6,-20.5) tip=33 n=(0,-1,0) | 
+  [aski dikey x5.6 z-17.693] (5,6,50,-17,693) yîn (0,-1,0): vuruü 2: t=26.9458 (5.6,23.0542,-17.693) tip=17 n=(0,0.967,-0.256) | t=34.005 (5.6,15.995,-17.693) tip=33 n=(0,-1,0) | 
+  [aski z boyu x5.6 y20 +Z] (5,6,20,-40) yîn (0,0,1): vuruü 5: t=18.014 (5.6,20,-21.986) tip=33 n=(0,-0.98,0.198) | t=18.807 (5.6,20,-21.193) tip=17 n=(0,0,-1) | t=25.807 (5.6,20,-14.193) tip=33 n=(0,0,1) | t=110.6585 (5.6,20,70.6585) tip=17 n=(-0.035,-0.586,-0.81) | t=112.9592 (5.6,20,72.9592) tip=33 n=(0.089,0.406,0.91) | 
+  [dpi eksen asagi] (0,67,50,-2,413) yîn (0,-1,0): vuruü 0 nokta null
+  [dpi r1.95 asagi] (2,62,50,-2,413) yîn (0,-1,0): vuruü 0 nokta null
+  [dpi r2.05 asagi] (2,72,50,-2,413) yîn (0,-1,0): vuruü 2: t=21.1674 (2.72,28.8326,-2.413) tip=17 n=(0,0.894,-0.447) | t=35.355 (2.72,14.645,-2.413) tip=33 n=(0,-1,0) | 
+  [dpi r3.15 asagi] (3,82,50,-2,413) yîn (0,-1,0): vuruü 2: t=21.1674 (3.82,28.8326,-2.413) tip=17 n=(0,0.894,-0.447) | t=35.355 (3.82,14.645,-2.413) tip=33 n=(0,-1,0) | 
+  [dpi r3.25 asagi] (3,92,50,-2,413) yîn (0,-1,0): vuruü 2: t=21.1674 (3.92,28.8326,-2.413) tip=17 n=(0,0.894,-0.447) | t=23.3968 (3.92,26.6032,-2.413) tip=33 n=(0,-0.9,0.436) | 
+  [dpi yatay y20 +X] (-20,20,-2,413) yîn (1,0,0): vuruü 6: t=17.47 (-2.53,20,-2.413) tip=17 n=(-1,0,0) | t=18.67 (-1.33,20,-2.413) tip=33 n=(1,0,0) | t=22.67 (2.67,20,-2.413) tip=17 n=(-1,0,0) | t=23.87 (3.87,20,-2.413) tip=33 n=(1,0,0) | t=48.8473 (28.8473,20,-2.413) tip=17 n=(-1,0,0.026) | t=50.848 (30.848,20,-2.413) tip=33 n=(1,0,-0.026) | 
+  [kablo eksen +Z] (0,4,65,60) yîn (0,0,1): vuruü 0 nokta null
+  [kablo y6.85 +Z] (0,6,85,60) yîn (0,0,1): vuruü 0 nokta null
+  [kablo y6.95 +Z] (0,6,95,60) yîn (0,0,1): vuruü 2: t=12 (0,6.95,72) tip=17 n=(0,0,-1) | t=14 (0,6.95,74) tip=33 n=(0,0,1) | 
+  [kablo x2.2 y3 +Z] (2,2,3,60) yîn (0,0,1): vuruü 0 nokta null
+  [kablo x2.3 y3 +Z] (2,3,3,60) yîn (0,0,1): vuruü 2: t=11.9117 (2.3,3,71.9117) tip=17 n=(-0.077,0,-0.997) | t=13.9172 (2.3,3,73.9172) tip=33 n=(0.072,0,0.997) | 
+  [kablo x-2.3 y3 +Z] (-2,3,3,60) yîn (0,0,1): vuruü 2: t=11.9117 (-2.3,3,71.9117) tip=17 n=(0.077,0,-0.997) | t=13.9172 (-2.3,3,73.9172) tip=33 n=(-0.072,0,0.997) | 
+  [yan tus pen y21 z0 +X] (-40,21,0) yîn (1,0,0): vuruü 4: t=38.5682 (-1.4318,21,0) tip=17 n=(-0.657,0,0.754) | t=42.7718 (2.7718,21,0) tip=33 n=(0.657,0,0.754) | t=68.9105 (28.9105,21,0) tip=17 n=(-1,0,0.026) | t=70.9112 (30.9112,21,0) tip=33 n=(1,0,-0.026) | 
+  [yan tus pen y21 z19 +X] (-40,21,19) yîn (1,0,0): vuruü 2: t=69.408 (29.408,21,19) tip=17 n=(-1,0,0.026) | t=71.4087 (31.4087,21,19) tip=33 n=(1,0,-0.026) | 
+  [yan tus aralißi y21 z10 +X] (-40,21,10) yîn (1,0,0): vuruü 4: t=8.827 (-31.173,21,10) tip=17 n=(-1,0,-0.026) | t=10.8277 (-29.1723,21,10) tip=33 n=(1,0,0.026) | t=69.1723 (29.1723,21,10) tip=17 n=(-1,0,0.026) | t=71.173 (31.173,21,10) tip=33 n=(1,0,-0.026) | 
+  [yan tus pen y18.2 z0 +X] (-40,18,2,0) yîn (1,0,0): vuruü 6: t=9.0888 (-30.9112,18.2,0) tip=17 n=(-1,0,-0.026) | t=11.0895 (-28.9105,18.2,0) tip=33 n=(1,0,0.026) | t=38.5682 (-1.4318,18.2,0) tip=17 n=(-0.657,0,0.754) | t=42.7718 (2.7718,18.2,0) tip=33 n=(0.657,0,0.754) | t=68.9105 (28.9105,18.2,0) tip=17 n=(-1,0,0.026) | t=70.9112 (30.9112,18.2,0) tip=33 n=(1,0,-0.026) | 
+  [yan tus pen y18.3 z0 +X] (-40,18,3,0) yîn (1,0,0): vuruü 4: t=38.5682 (-1.4318,18.3,0) tip=17 n=(-0.657,0,0.754) | t=42.7718 (2.7718,18.3,0) tip=33 n=(0.657,0,0.754) | t=68.9105 (28.9105,18.3,0) tip=17 n=(-1,0,0.026) | t=70.9112 (30.9112,18.3,0) tip=33 n=(1,0,-0.026) | 
+  [yan tus pen y24.8 z0 +X] (-40,24,8,0) yîn (1,0,0): vuruü 4: t=38.5682 (-1.4318,24.8,0) tip=17 n=(-0.657,0,0.754) | t=42.7718 (2.7718,24.8,0) tip=33 n=(0.657,0,0.754) | t=68.704 (28.704,24.8,0) tip=17 n=(-0.944,-0.283,0.168) | t=70.7808 (30.7808,24.8,0) tip=33 n=(0.975,0.185,-0.119) | 
+  [yan tus pen y24.9 z0 +X] (-40,24,9,0) yîn (1,0,0): vuruü 6: t=9.2389 (-30.7611,24.9,0) tip=17 n=(-0.972,0.198,-0.126) | t=11.3272 (-28.6728,24.9,0) tip=33 n=(0.936,-0.303,0.178) | t=38.5682 (-1.4318,24.9,0) tip=17 n=(-0.657,0,0.754) | t=42.7718 (2.7718,24.9,0) tip=33 n=(0.657,0,0.754) | t=68.6728 (28.6728,24.9,0) tip=17 n=(-0.936,-0.303,0.178) | t=70.7611 (30.7611,24.9,0) tip=33 n=(0.972,0.198,-0.126) | 
+  [yan tus pen z-6.1 +X] (-40,21,-6,1) yîn (1,0,0): vuruü 2: t=68.7367 (28.7367,21,-6.1) tip=17 n=(-0.995,-0.078,0.058) | t=70.7432 (30.7432,21,-6.1) tip=33 n=(0.998,0.049,-0.046) | 
+  [yan tus pen z-6.2 +X] (-40,21,-6,2) yîn (1,0,0): vuruü 4: t=9.2616 (-30.7384,21,-6.2) tip=17 n=(-0.997,0.054,-0.048) | t=11.2692 (-28.7308,21,-6.2) tip=33 n=(0.994,-0.086,0.061) | t=68.7308 (28.7308,21,-6.2) tip=17 n=(-0.994,-0.086,0.061) | t=70.7384 (30.7384,21,-6.2) tip=33 n=(0.997,0.054,-0.048) | 
+  [yan tus pen z26.3 +X] (-40,21,26,3) yîn (1,0,0): vuruü 2: t=69.5992 (29.5992,21,26.3) tip=17 n=(-1,0,0.026) | t=71.5999 (31.5999,21,26.3) tip=33 n=(1,0,-0.026) | 
+  [yan tus pen z26.4 +X] (-40,21,26,4) yîn (1,0,0): vuruü 4: t=8.3975 (-31.6025,21,26.4) tip=17 n=(-1,0,-0.026) | t=10.3982 (-29.6018,21,26.4) tip=33 n=(1,0,0.026) | t=69.6018 (29.6018,21,26.4) tip=17 n=(-1,0,0.026) | t=71.6025 (31.6025,21,26.4) tip=33 n=(1,0,-0.026) | 
+  [sag duvar y21 z0 -X] (40,21,0) yîn (-1,0,0): vuruü 4: t=9.0888 (30.9112,21,0) tip=17 n=(1,0,-0.026) | t=11.0895 (28.9105,21,0) tip=33 n=(-1,0,0.026) | t=37.2282 (2.7718,21,0) tip=17 n=(0.657,0,0.754) | t=41.4318 (-1.4318,21,0) tip=33 n=(-0.657,0,0.754) | 
+  [alt pah dis y2.5 x-40 z0 +X] (-40,2,5,0) yîn (1,0,0): vuruü 4: t=9.3889 (-30.6111,2.5,0) tip=17 n=(-0.707,-0.707,-0.019) | t=10.7894 (-29.2106,2.5,0) tip=33 n=(0.707,-0.707,0.019) | t=69.2106 (29.2106,2.5,0) tip=17 n=(-0.707,-0.707,0.019) | t=70.6111 (30.6111,2.5,0) tip=33 n=(0.707,-0.707,-0.019) | 
+  [alt pah dis y3.0 x-40 z0 +X] (-40,3,0) yîn (1,0,0): vuruü 4: t=9.0888 (-30.9112,3,0) tip=17 n=(-1,0,-0.026) | t=11.0895 (-28.9105,3,0) tip=33 n=(1,0,0.026) | t=68.9105 (28.9105,3,0) tip=17 n=(-1,0,0.026) | t=70.9112 (30.9112,3,0) tip=33 n=(1,0,-0.026) | 
+  [kule arka sag dikey x22.86+2.5] (25,36,0,28,829) yîn (0,1,0): vuruü 4: t=7.445 (25.36,7.445,28.829) tip=17 n=(0,-1,0) | t=12.745 (25.36,12.745,28.829) tip=33 n=(0,1,0) | t=32.3483 (25.36,32.3483,28.829) tip=17 n=(-0.665,-0.747,0) | t=34.975 (25.36,34.975,28.829) tip=33 n=(0.632,0.775,0) | 
+  [kule on sag ust bolum x22.86+2.5 asagi] (25,36,50,-28,829) yîn (0,-1,0): vuruü 2: t=33.1 (25.36,16.9,-28.829) tip=17 n=(0,1,0) | t=42.555 (25.36,7.445,-28.829) tip=33 n=(0,-1,0) | 
+  [kule ag arka sag x29 z28.829 yukari] (29,0,28,829) yîn (0,1,0): vuruü 4: t=7.445 (29,7.445,28.829) tip=17 n=(0,-1,0) | t=12.745 (29,12.745,28.829) tip=33 n=(0,1,0) | t=28.2111 (29,28.2111,28.829) tip=17 n=(-0.857,-0.515,0) | t=31.583 (29,31.583,28.829) tip=33 n=(0.75,0.661,0) | 
+  [kule ag on sag x28 z-28.829 yukari] (28,0,-28,829) yîn (0,1,0): vuruü 4: t=7.445 (28,7.445,-28.829) tip=17 n=(0,-1,0) | t=12.745 (28,12.745,-28.829) tip=33 n=(0,1,0) | t=15.9401 (28,15.9401,-28.829) tip=17 n=(-0.96,-0.275,0.044) | t=19.4507 (28,19.4507,-28.829) tip=33 n=(0.639,0.766,-0.07) | 
+--- YÅzler ---
+GOVDE 0 'öst Kabuk' yuz 250
+Y0 tip=4002 alan=425.069 kutu=[-18.142,31.1038,5.6691,18.6273,37,26] dongu=3 kenar=16 o=(-32,-1,26) eks=(1,0,0) R=38
+Y1 tip=4002 alan=2006.866 kutu=[-32,2.8,41.1623,32,29.6855,74] dongu=1 kenar=14 o=(0,50,42) eks=(0,-1,0) R=32
+Y2 tip=4001 alan=376.677 kutu=[-31.6,2.4,-47.6,31.6,2.4,73.4887] dongu=1 kenar=16 n=(0,1,0) p=(-17.0479,2.4,-32.7948) yuzNormal=(0,-1,0)
+Y3 tip=4002 alan=1880.418 kutu=[-30,2.8,41.2147,30,29.5562,72] dongu=1 kenar=14 o=(0,50,42) eks=(0,-1,0) R=30
+Y4 tip=4007 alan=18.087 kutu=[-28.979,18.6359,-12.3851,-27.3198,23.4709,-6.143] dongu=1 kenar=4 
+Y5 tip=4001 alan=2.6 kutu=[4.6,10.6,-15.493,6.6,10.6,-14.193] dongu=1 kenar=4 n=(0,1,0) p=(6.6,10.6,-21.193) yuzNormal=(0,-1,0)
+Y6 tip=4001 alan=2.6 kutu=[4.6,10.6,-21.193,6.6,10.6,-19.893] dongu=1 kenar=4 n=(0,1,0) p=(6.6,10.6,-21.193) yuzNormal=(0,-1,0)
+Y7 tip=4001 alan=55.547 kutu=[6.6,10.6,-21.193,6.6,21.9743,-14.193] dongu=1 kenar=10 n=(-1,0,0) p=(6.6,0,0) yuzNormal=(1,0,0)
+Y8 tip=4001 alan=55.547 kutu=[4.6,10.6,-21.193,4.6,21.9743,-14.193] dongu=1 kenar=10 n=(-1,0,0) p=(4.6,0,0) yuzNormal=(-1,0,0)
+Y9 tip=4002 alan=11.986 kutu=[-21.6429,7.445,26.087,-20.0959,12.745,27.663] dongu=1 kenar=4 o=(-22.86,12.745,28.829) eks=(0,-1,0) R=3
+Y10 tip=4002 alan=10.361 kutu=[-25.0961,7.445,25.8394,-23.11,12.745,26.829] dongu=1 kenar=6 o=(-22.86,12.745,28.829) eks=(0,-1,0) R=3
+Y11 tip=4002 alan=28.936 kutu=[-25.0961,7.445,30.503,-20.3705,12.745,31.829] dongu=1 kenar=4 o=(-22.86,12.745,28.829) eks=(0,-1,0) R=3
+Y12 tip=4001 alan=35.267 kutu=[-29.7178,12.745,25.8394,-20.0959,12.745,31.829] dongu=1 kenar=12 n=(0,1,0) p=(-22.86,12.745,28.829) yuzNormal=(0,1,0)
+Y13 tip=4001 alan=34.799 kutu=[-29.7178,7.445,25.8394,-20.0959,7.445,31.829] dongu=2 kenar=12 n=(0,1,0) p=(-22.86,7.445,28.829) yuzNormal=(0,-1,0)
+Y14 tip=4002 alan=145.701 kutu=[19.86,7.445,-31.829,25.86,16.9,-25.829] dongu=2 kenar=9 o=(22.86,12.745,-28.829) eks=(0,-1,0) R=3
+Y15 tip=4001 alan=33.089 kutu=[19.86,7.445,-31.829,28.2079,7.445,-25.829] dongu=2 kenar=8 n=(0,-1,0) p=(22.86,7.445,-28.829) yuzNormal=(0,-1,0)
+Y16 tip=4002 alan=145.701 kutu=[-25.86,7.445,-31.829,-19.86,16.9,-25.829] dongu=2 kenar=9 o=(-22.86,12.745,-28.829) eks=(0,-1,0) R=3
+Y17 tip=4001 alan=33.089 kutu=[-28.2079,7.445,-31.829,-19.86,7.445,-25.829] dongu=2 kenar=8 n=(0,1,0) p=(-22.86,7.445,-28.829) yuzNormal=(0,-1,0)
+Y18 tip=4002 alan=169.489 kutu=[17.161,27.8149,20.35,29.984,39.2835,49.1976] dongu=1 kenar=8 o=(0,3.8571,-48) eks=(0,0,1) R=38.1429
+Y19 tip=4007 alan=13.509 kutu=[16.6584,35.3224,20.35,21.1798,37,26] dongu=1 kenar=8 
+Y20 tip=4002 alan=425.016 kutu=[-7.6,20.5753,-32.6223,7.6,32.7935,4.599] dongu=3 kenar=9 o=(-32,100.3804,-38.2029) eks=(1,0,0) R=80
+Y21 tip=4002 alan=404.141 kutu=[-7.6,18.5802,-32.4828,7.6,31.1038,5.6691] dongu=4 kenar=13 o=(-32,100.3804,-38.2029) eks=(1,0,0) R=82
+Y22 tip=4001 alan=10.143 kutu=[-28.2079,12.745,-30.829,-25.0961,12.745,-26.829] dongu=1 kenar=4 n=(0,1,0) p=(-22.86,12.745,-28.829) yuzNormal=(0,1,0)
+Y23 tip=4001 alan=10.143 kutu=[25.0961,12.745,-30.829,28.2079,12.745,-26.829] dongu=1 kenar=4 n=(0,-1,0) p=(22.86,12.745,-28.829) yuzNormal=(0,1,0)
+Y24 tip=4001 alan=1403.715 kutu=[28.0442,2.8,-33.0828,29.9897,27.4389,41.2147] dongu=3 kenar=16 n=(-0.99966,0,0.02618) p=(28.0442,50,-33.0828) yuzNormal=(-0.99966,0,0.02618)
+Y25 tip=4002 alan=0.29 kutu=[-28.2663,32.3609,9.5604,-28.1642,32.4618,13.6004] dongu=1 kenar=3 o=(0,3.8571,-48) eks=(0,0,1) R=40.1429
+Y26 tip=4007 alan=0.02 kutu=[-28.2663,32.3609,9.4346,-28.1572,32.4687,9.7011] dongu=1 kenar=3 
+Y27 tip=4007 alan=5.453 kutu=[27.7363,29.741,4.3724,29.9826,32.26,8.6117] dongu=1 kenar=4 
+Y28 tip=4002 alan=455.853 kutu=[-18.0921,32.7935,4.599,18.5175,39,26] dongu=1 kenar=8 o=(-32,-1,26) eks=(1,0,0) R=40
+Y29 tip=4001 alan=147.28 kutu=[-7.6,19.8903,-42.4185,7.6,20.5753,-32.6223] dongu=1 kenar=4 n=(0,-0.99756,0.06976) p=(-32,18.4511,-63) yuzNormal=(0,0.99756,-0.06976)
+Y30 tip=4002 alan=181.832 kutu=[18.0722,32.3609,20.35,28.2663,39,49.1976] dongu=1 kenar=4 o=(0,3.8571,-48) eks=(0,0,1) R=40.1429
+Y31 tip=4002 alan=0.29 kutu=[28.1642,32.3609,9.5604,28.2663,32.4618,13.6004] dongu=1 kenar=3 o=(0,3.8571,-48) eks=(0,0,1) R=40.1429
+Y32 tip=4002 alan=165.268 kutu=[28.2663,27.3797,7.8302,32,32.3609,50.4283] dongu=1 kenar=9 o=(17,21,-48) eks=(0,0,1) R=16
+Y33 tip=4007 alan=5.147 kutu=[26.9174,18.6694,-22.0542,29.9346,21.9152,-18.0419] dongu=1 kenar=3 
+Y34 tip=4007 alan=1.864 kutu=[27.8939,31.2724,7.3691,29.267,32.6747,9.5604] dongu=1 kenar=4 
+Y35 tip=4007 alan=24.719 kutu=[16.7142,36.638,20.35,22.895,39,26] dongu=1 kenar=4 
+Y36 tip=4007 alan=0.02 kutu=[28.1572,32.3609,9.4346,28.2663,32.4687,9.7011] dongu=1 kenar=3 
+Y37 tip=4007 alan=296.125 kutu=[-20.3558,13.9049,-48,20.3558,20.0606,-42.0272] dongu=1 kenar=8 
+Y38 tip=4007 alan=95.898 kutu=[19.029,14.0752,-45.367,30.0435,20.2864,-33.1351] dongu=1 kenar=5 
+Y39 tip=4002 alan=80.344 kutu=[27.0284,14.5358,-33.4189,30.7544,20.5365,-19.2009] dongu=1 kenar=6 o=(24.1101,14.7082,-30.5119) eks=(0.02611,0.06973,0.99722) R=6
+Y40 tip=4007 alan=49.261 kutu=[26.9174,15.4853,-20.9565,30.821,23.5751,-11.6422] dongu=1 kenar=5 
+Y41 tip=4007 alan=99.621 kutu=[26.6696,18.6359,-13.1769,30.9993,29.7242,3.3645] dongu=1 kenar=4 
+Y42 tip=4007 alan=34.415 kutu=[27.5729,24.6132,0.9236,31.6791,31.9225,7.8302] dongu=1 kenar=5 
+Y43 tip=4007 alan=0.198 kutu=[28.0282,29.1826,7.1612,28.3598,29.5707,8.1415] dongu=1 kenar=3 
+Y44 tip=4001 alan=147.28 kutu=[-7.6,17.8952,-42.279,7.6,18.5802,-32.4828] dongu=1 kenar=4 n=(0,-0.99756,0.06976) p=(-32,16.456,-62.8605) yuzNormal=(0,-0.99756,0.06976)
+Y45 tip=4002 alan=120.033 kutu=[26.858,26.5697,7.8302,30.146,30.9408,50.4283] dongu=1 kenar=7 o=(17,21,-48) eks=(0,0,1) R=14
+Y46 tip=4007 alan=0.458 kutu=[27.3745,17.4504,-20.4536,27.8412,18.5986,-19.3768] dongu=1 kenar=3 
+Y47 tip=4007 alan=162.792 kutu=[-19.8469,13.9049,-46,19.8469,18.0655,-41.8877] dongu=1 kenar=8 
+Y48 tip=4007 alan=39.504 kutu=[19.029,14.0752,-43.4328,28.0442,17.7405,-33.0828] dongu=1 kenar=5 
+Y49 tip=4002 alan=38.235 kutu=[27.038,14.5358,-33.2411,28.6399,18.0693,-19.2638] dongu=1 kenar=6 o=(24.1101,14.7082,-30.5119) eks=(0.02611,0.06973,0.99722) R=4
+Y50 tip=4007 alan=24.353 kutu=[26.6899,15.4853,-20.4171,28.8217,21.1508,-11.5899] dongu=1 kenar=5 
+Y51 tip=4007 alan=46.652 kutu=[27.2012,18.6359,-12.3851,28.9999,27.4939,3.4169] dongu=1 kenar=4 
+Y52 tip=4007 alan=15.522 kutu=[27.1877,24.586,2.1602,29.707,30.1689,7.8302] dongu=1 kenar=5 
+Y53 tip=4007 alan=5.147 kutu=[-29.9687,18.6694,-22.0675,-26.8833,21.9152,-18.0419] dongu=1 kenar=3 
+Y54 tip=4001 alan=1271.591 kutu=[-31.989,2.8,-33.1351,-30.0435,27.4389,41.1623] dongu=2 kenar=17 n=(0.99966,0,0.02618) p=(-30.0435,50,-33.1351) yuzNormal=(-0.99966,0,-0.02618)
+Y55 tip=4001 alan=1446.129 kutu=[30.0435,2.8,-33.1351,31.989,27.4118,41.1623] dongu=1 kenar=8 n=(-0.99966,0,0.02618) p=(30.0435,50,-33.1351) yuzNormal=(0.99966,0,-0.02618)
+Y56 tip=4002 alan=191.877 kutu=[-30.0435,2.8,-45.3669,-20.3558,14.5358,-33.1351] dongu=1 kenar=4 o=(-17.0479,50,-32.7948) eks=(0,-1,0) R=13
+Y57 tip=4002 alan=191.877 kutu=[20.3558,2.8,-45.3669,30.0435,14.5358,-33.1351] dongu=1 kenar=4 o=(17.0479,50,-32.7948) eks=(0,-1,0) R=13
+Y58 tip=4002 alan=459.466 kutu=[-20.3558,2.8,-48,20.3558,14.0752,-45.3669] dongu=1 kenar=4 o=(0,50,32) eks=(0,-1,0) R=80
+Y59 tip=4002 alan=47.676 kutu=[-9.2569,19.7004,70.0741,9.2569,23.3827,73.6566] dongu=1 kenar=2 o=(-32,10.9524,60) eks=(1,0,0) R=16
+Y60 tip=4002 alan=1838.282 kutu=[-25.7304,23.3827,26,25.8673,39,70.0741] dongu=1 kenar=8 o=(-32,-31,26) eks=(1,0,0) R=70
+Y61 tip=4002 alan=165.268 kutu=[-32,26.3709,7.8302,-28.2663,32.3609,50.4283] dongu=1 kenar=9 o=(-17,21,-48) eks=(0,0,1) R=16
+Y62 tip=4002 alan=181.829 kutu=[-28.2663,32.3609,20.35,-19.4522,39,49.1976] dongu=1 kenar=4 o=(0,3.8571,-48) eks=(0,0,1) R=40.1429
+Y63 tip=4007 alan=16.11 kutu=[22.9852,30.959,49.1976,29.1536,34.0678,55.1891] dongu=1 kenar=4 
+Y64 tip=4007 alan=132.093 kutu=[14.4796,29.0824,26,31.5448,41.1297,51.9814] dongu=1 kenar=4 
+Y65 tip=4007 alan=5.453 kutu=[-29.9826,29.9477,4.3724,-27.7363,32.26,8.6117] dongu=1 kenar=4 
+Y66 tip=4007 alan=16.11 kutu=[-29.1536,30.9311,49.1976,-22.9852,34.0678,55.217] dongu=1 kenar=4 
+Y67 tip=4007 alan=1.864 kutu=[-29.267,31.2724,7.3691,-27.8939,32.6747,9.5604] dongu=1 kenar=4 
+Y68 tip=4007 alan=132.093 kutu=[-30.1648,30.4624,26,-14.6165,39.7497,51.9814] dongu=1 kenar=4 
+Y69 tip=4007 alan=24.719 kutu=[-22.5871,36.7194,20.35,-17.1396,39.1221,26] dongu=1 kenar=4 
+Y70 tip=4007 alan=49.259 kutu=[-30.821,15.4853,-20.8577,-26.8833,23.5751,-11.6422] dongu=1 kenar=5 
+Y71 tip=4002 alan=80.344 kutu=[-30.6556,14.5358,-33.4189,-27.0284,20.5365,-19.2998] dongu=1 kenar=6 o=(-24.1101,14.7082,-30.5119) eks=(0.02611,-0.06973,-0.99722) R=6
+Y72 tip=4007 alan=79.029 kutu=[-30.9993,18.6359,-13.1769,-26.6696,29.7242,3.3645] dongu=1 kenar=7 
+Y73 tip=4007 alan=95.898 kutu=[-30.0435,14.0752,-45.367,-19.029,20.2864,-33.1351] dongu=1 kenar=5 
+Y74 tip=4007 alan=34.411 kutu=[-31.7063,24.586,0.9236,-27.5729,31.7904,7.8302] dongu=1 kenar=5 
+Y75 tip=4007 alan=109.398 kutu=[-31.989,25.3772,7.6731,-29.9826,30.3515,41.3194] dongu=1 kenar=4 
+Y76 tip=4007 alan=37.003 kutu=[-33,24.2064,41.1623,-27.5209,33.0389,52.3733] dongu=1 kenar=4 
+Y77 tip=4007 alan=29.316 kutu=[-30.4396,27.1887,49.9531,-23.8822,33.5114,55.4505] dongu=1 kenar=4 
+Y78 tip=4007 alan=181.14 kutu=[-29.3934,16.6679,54.6501,-9.2569,34.6847,71.9343] dongu=1 kenar=4 
+Y79 tip=4007 alan=99.89 kutu=[-11.3931,14.9084,69.2033,11.3931,24.2534,74] dongu=1 kenar=4 
+Y80 tip=4007 alan=181.14 kutu=[9.2569,16.392,52.3208,29.3934,34.9039,74] dongu=1 kenar=4 
+Y81 tip=4007 alan=109.398 kutu=[29.9826,25.3772,7.6731,31.989,30.3515,41.3194] dongu=1 kenar=4 
+Y82 tip=4007 alan=29.316 kutu=[23.8822,27.1248,49.9811,30.5035,33.448,55.4505] dongu=1 kenar=4 
+Y83 tip=4007 alan=37.003 kutu=[28.5297,24.2527,41.1623,32.0096,32.0301,52.3733] dongu=1 kenar=4 
+Y84 tip=4007 alan=0.458 kutu=[-27.8412,17.4504,-20.4536,-27.3745,18.5986,-19.3768] dongu=1 kenar=3 
+Y85 tip=4001 alan=1168.541 kutu=[-29.9897,2.8,-33.0828,-28.0442,27.3347,41.2147] dongu=6 kenar=37 n=(0.99966,0,0.02618) p=(-28.0442,50,-33.0828) yuzNormal=(0.99966,0,0.02618)
+Y86 tip=4002 alan=162.357 kutu=[-28.0442,2.8,-43.4328,-19.8469,14.5358,-33.0828] dongu=1 kenar=4 o=(-17.0479,50,-32.7948) eks=(0,-1,0) R=11
+Y87 tip=4002 alan=162.357 kutu=[19.8469,2.8,-43.4328,28.0442,14.5358,-33.0828] dongu=1 kenar=4 o=(17.0479,50,-32.7948) eks=(0,-1,0) R=11
+Y88 tip=4002 alan=447.98 kutu=[-19.8469,2.8,-46,19.8469,14.0752,-43.4328] dongu=1 kenar=4 o=(0,50,32) eks=(0,-1,0) R=78
+Y89 tip=4002 alan=41.713 kutu=[-9.2569,18.1061,67.5589,9.2569,23.0848,72.4486] dongu=1 kenar=2 o=(-32,10.9524,60) eks=(1,0,0) R=14
+Y90 tip=4002 alan=1785.759 kutu=[-25.7016,19.7956,26,25.8177,37,70.8481] dongu=1 kenar=8 o=(-32,-31,26) eks=(1,0,0) R=68
+Y91 tip=4002 alan=120.035 kutu=[-31,25.6835,7.8302,-26.1897,31.5501,50.4283] dongu=1 kenar=7 o=(-17,21,-48) eks=(0,0,1) R=14
+Y92 tip=4002 alan=169.486 kutu=[-28.8593,28.9396,20.35,-18.2857,38.1588,49.1976] dongu=1 kenar=8 o=(0,3.8571,-48) eks=(0,0,1) R=38.1429
+Y93 tip=4007 alan=11.368 kutu=[22.9852,29.7629,49.1976,27.6344,32.1925,53.9206] dongu=1 kenar=4 
+Y94 tip=4007 alan=95.128 kutu=[14.5292,27.8149,26,29.984,39.2835,51.239] dongu=1 kenar=4 
+Y95 tip=4007 alan=0.198 kutu=[-28.3598,29.1826,7.1612,-28.0282,29.5707,8.1415] dongu=1 kenar=3 
+Y96 tip=4007 alan=11.368 kutu=[-27.6344,29.7496,49.1976,-22.9852,32.1925,53.9206] dongu=1 kenar=4 
+Y97 tip=4007 alan=95.128 kutu=[-28.8593,28.9396,26,-14.6453,38.1588,51.239] dongu=1 kenar=4 
+Y98 tip=4007 alan=13.509 kutu=[-21.1798,35.2245,20.35,-17.1437,37,26] dongu=1 kenar=8 
+Y99 tip=4007 alan=24.353 kutu=[-28.8217,15.4853,-20.4121,-26.6899,21.1508,-11.5899] dongu=1 kenar=5 
+Y100 tip=4002 alan=38.235 kutu=[-28.6349,14.5358,-33.2411,-27.038,18.0693,-19.2688] dongu=1 kenar=6 o=(-24.1101,14.7082,-30.5119) eks=(0.02611,-0.06973,-0.99722) R=4
+Y101 tip=4007 alan=9.563 kutu=[-28.9999,24.855,-3.0129,-27.2012,27.4939,3.4169] dongu=1 kenar=4 
+Y102 tip=4007 alan=39.504 kutu=[-28.0442,14.0752,-43.4328,-19.029,17.7405,-33.0828] dongu=1 kenar=5 
+Y103 tip=4007 alan=15.521 kutu=[-29.6028,24.6902,2.1602,-27.1877,30.2443,7.8302] dongu=1 kenar=5 
+Y104 tip=4007 alan=72.913 kutu=[-29.9897,25.3772,7.7255,-28.3598,29.1826,41.3194] dongu=1 kenar=4 
+Y105 tip=4007 alan=23.637 kutu=[-31,24.2473,41.2147,-26.1897,31.5501,51.725] dongu=1 kenar=4 
+Y106 tip=4007 alan=15.988 kutu=[-28.5474,27.1888,50.4283,-23.8822,31.5569,54.3931] dongu=1 kenar=4 
+Y107 tip=4007 alan=115.723 kutu=[-27.5564,16.7767,53.8595,-9.2569,32.8192,70.055] dongu=1 kenar=4 
+Y108 tip=4007 alan=63.794 kutu=[-10.681,14.9883,67.5589,10.681,23.0848,72.4486] dongu=1 kenar=4 
+Y109 tip=4007 alan=115.723 kutu=[9.2569,16.5214,51.6596,27.5564,33.0368,72] dongu=1 kenar=4 
+Y110 tip=4007 alan=72.913 kutu=[28.3598,25.3772,7.7255,29.9897,29.1826,41.3194] dongu=1 kenar=4 
+Y111 tip=4007 alan=15.988 kutu=[23.8822,27.1251,50.4283,28.6112,31.5351,54.3931] dongu=1 kenar=4 
+Y112 tip=4007 alan=23.637 kutu=[27.0759,24.2729,41.2147,30.146,30.6639,51.725] dongu=1 kenar=4 
+Y113 tip=4001 alan=46.697 kutu=[7.6,29.0658,20.35,28.443,38.959,20.35] dongu=1 kenar=10 n=(0,0,-1) p=(28.443,2.4,20.35) yuzNormal=(0,0,-1)
+Y114 tip=4001 alan=137.496 kutu=[7.6,16.3476,-44.624,7.6,38.599,20.35] dongu=1 kenar=10 n=(1,0,0) p=(7.6,2.4,20.35) yuzNormal=(1,0,0)
+Y115 tip=4002 alan=31.112 kutu=[7.6,16.1584,-44.624,19.5924,20.2223,-42.4657] dongu=1 kenar=6 o=(0,2.4,32) eks=(0,-1,0) R=77
+Y116 tip=4002 alan=32.866 kutu=[19.5924,16.1578,-42.4657,27.0445,20.2864,-33.0566] dongu=1 kenar=6 o=(17.0479,2.4,-32.7948) eks=(0,-1,0) R=10
+Y117 tip=4001 alan=149.063 kutu=[27.0445,17.188,-33.0566,28.443,32.6747,20.35] dongu=1 kenar=19 n=(-0.99966,0,0.02618) p=(27.0445,2.4,-33.0566) yuzNormal=(-0.99966,0,0.02618)
+Y118 tip=4001 alan=137.496 kutu=[-7.6,16.3476,-44.624,-7.6,38.599,20.35] dongu=1 kenar=10 n=(1,0,0) p=(-7.6,2.4,20.35) yuzNormal=(-1,0,0)
+Y119 tip=4001 alan=46.697 kutu=[-28.443,29.0658,20.35,-7.6,39.1221,20.35] dongu=1 kenar=10 n=(0,0,1) p=(-28.443,2.4,20.35) yuzNormal=(0,0,-1)
+Y120 tip=4002 alan=31.112 kutu=[-19.5924,16.1584,-44.624,-7.6,20.2223,-42.4657] dongu=1 kenar=6 o=(0,2.4,32) eks=(0,-1,0) R=77
+Y121 tip=4002 alan=32.866 kutu=[-27.0445,16.1578,-42.4657,-19.5924,20.2864,-33.0566] dongu=1 kenar=6 o=(-17.0479,2.4,-32.7948) eks=(0,-1,0) R=10
+Y122 tip=4001 alan=146.856 kutu=[-28.443,17.188,-33.0566,-27.0445,32.6747,20.35] dongu=1 kenar=22 n=(-0.99966,0,-0.02618) p=(-27.0445,2.4,-33.0566) yuzNormal=(0.99966,0,0.02618)
+Y123 tip=4001 alan=39.606 kutu=[-4.1,18.9098,-28.9,-4.1,25.6303,-9.7] dongu=1 kenar=4 n=(1,0,0) p=(-4.1,2.4,-9.7) yuzNormal=(1,0,0)
+Y124 tip=4001 alan=17.521 kutu=[-4.1,23.4936,-9.7,4.1,25.6303,-9.7] dongu=1 kenar=4 n=(0,0,-1) p=(4.1,2.4,-9.7) yuzNormal=(0,0,-1)
+Y125 tip=4001 alan=39.606 kutu=[4.1,18.9098,-28.9,4.1,25.6303,-9.7] dongu=1 kenar=4 n=(-1,0,0) p=(4.1,2.4,-28.9) yuzNormal=(-1,0,0)
+Y126 tip=4001 alan=16.509 kutu=[-4.1,18.9098,-28.9,4.1,20.9232,-28.9] dongu=1 kenar=4 n=(0,0,1) p=(-4.1,2.4,-28.9) yuzNormal=(0,0,1)
+Y127 tip=4002 alan=76.697 kutu=[19.86,7.445,25.829,25.0961,12.745,31.829] dongu=1 kenar=4 o=(22.86,12.745,28.829) eks=(0,-1,0) R=3
+Y128 tip=4001 alan=24.495 kutu=[25.0961,7.445,30.829,29.7178,12.745,30.829] dongu=1 kenar=4 n=(0,0,-1) p=(30.81,12.745,30.829) yuzNormal=(0,0,1)
+Y129 tip=4001 alan=23.94 kutu=[25.0961,7.445,26.829,29.613,12.745,26.829] dongu=1 kenar=4 n=(0,0,1) p=(25.0961,12.745,26.829) yuzNormal=(0,0,-1)
+Y130 tip=4001 alan=44.456 kutu=[19.86,12.745,25.829,29.7178,12.745,31.829] dongu=1 kenar=4 n=(0,-1,0) p=(22.86,12.745,28.829) yuzNormal=(0,1,0)
+Y131 tip=4001 alan=36.414 kutu=[19.86,7.445,25.829,29.7178,7.445,31.829] dongu=2 kenar=5 n=(0,-1,0) p=(22.86,7.445,28.829) yuzNormal=(0,-1,0)
+Y132 tip=4001 alan=18.316 kutu=[-29.613,7.445,26.829,-25.0961,11.5,26.829] dongu=1 kenar=4 n=(0,0,1) p=(-25.0961,12.745,26.829) yuzNormal=(0,0,-1)
+Y133 tip=4001 alan=24.495 kutu=[-29.7178,7.445,30.829,-25.0961,12.745,30.829] dongu=1 kenar=4 n=(0,0,-1) p=(-30.81,12.745,30.829) yuzNormal=(0,0,1)
+Y134 tip=4001 alan=16.493 kutu=[25.0961,7.445,-26.829,28.2079,12.745,-26.829] dongu=1 kenar=4 n=(0,0,-1) p=(29.3,12.745,-26.829) yuzNormal=(0,0,1)
+Y135 tip=4001 alan=15.938 kutu=[25.0961,7.445,-30.829,28.1032,12.745,-30.829] dongu=1 kenar=4 n=(0,0,1) p=(25.0961,12.745,-30.829) yuzNormal=(0,0,-1)
+Y136 tip=4001 alan=15.938 kutu=[-28.1032,7.445,-30.829,-25.0961,12.745,-30.829] dongu=1 kenar=4 n=(0,0,1) p=(-25.0961,12.745,-30.829) yuzNormal=(0,0,-1)
+Y137 tip=4001 alan=16.493 kutu=[-28.2079,7.445,-26.829,-25.0961,12.745,-26.829] dongu=1 kenar=4 n=(0,0,-1) p=(-29.3,12.745,-26.829) yuzNormal=(0,0,1)
+Y138 tip=4001 alan=20.232 kutu=[19.86,16.9,-31.829,25.86,16.9,-25.829] dongu=2 kenar=2 n=(0,1,0) p=(22.86,16.9,-28.829) yuzNormal=(0,1,0)
+Y139 tip=4001 alan=20.232 kutu=[-25.86,16.9,-31.829,-19.86,16.9,-25.829] dongu=2 kenar=2 n=(0,1,0) p=(-22.86,16.9,-28.829) yuzNormal=(0,1,0)
+Y140 tip=4001 alan=22.749 kutu=[4.6,10.6,-14.193,6.6,21.9743,-14.193] dongu=1 kenar=4 n=(0,0,-1) p=(6.6,10.6,-14.193) yuzNormal=(0,0,1)
+Y141 tip=4001 alan=19.128 kutu=[4.6,10.6,-21.193,6.6,20.1641,-21.193] dongu=1 kenar=4 n=(0,0,1) p=(6.6,40,-21.193) yuzNormal=(0,0,-1)
+Y142 tip=4001 alan=19.604 kutu=[-2.53,14.645,-5.613,3.87,14.645,0.787] dongu=2 kenar=2 n=(0,1,0) p=(0.67,14.645,-2.413) yuzNormal=(0,-1,0)
+Y143 tip=4002 alan=241.296 kutu=[-2.53,14.645,-5.613,3.87,28.4816,0.787] dongu=2 kenar=2 o=(0.67,40,-2.413) eks=(0,-1,0) R=3.2
+Y144 tip=4001 alan=21.406 kutu=[-28.7902,11.5,-4.593,-24,16.5,-4.593] dongu=2 kenar=5 n=(0,0,-1) p=(-29.99,16.5,-4.593) yuzNormal=(0,0,-1)
+Y145 tip=4001 alan=11.572 kutu=[-28.853,11.5,-4.593,-24,11.5,-2.193] dongu=1 kenar=4 n=(0,-1,0) p=(-29.99,11.5,-4.593) yuzNormal=(0,-1,0)
+Y146 tip=4001 alan=21.721 kutu=[-28.853,11.5,-2.193,-24,16.5,-2.193] dongu=2 kenar=5 n=(0,0,1) p=(-29.99,11.5,-2.193) yuzNormal=(0,0,1)
+Y147 tip=4001 alan=11.572 kutu=[-28.853,16.5,-4.593,-24,16.5,-2.193] dongu=1 kenar=4 n=(0,1,0) p=(-29.99,16.5,-2.193) yuzNormal=(0,1,0)
+Y148 tip=4001 alan=12 kutu=[-24,11.5,-4.593,-24,16.5,-2.193] dongu=1 kenar=4 n=(-1,0,0) p=(-24,0,0) yuzNormal=(1,0,0)
+Y149 tip=4001 alan=23.043 kutu=[-29.1175,11.5,7.907,-24,16.5,7.907] dongu=2 kenar=5 n=(0,0,-1) p=(-30.31,16.5,7.907) yuzNormal=(0,0,-1)
+Y150 tip=4001 alan=40.075 kutu=[-29.3186,11.5,7.907,-24,11.5,15.587] dongu=1 kenar=4 n=(0,-1,0) p=(-30.31,11.5,7.907) yuzNormal=(0,-1,0)
+Y151 tip=4001 alan=24.048 kutu=[-29.3186,11.5,15.587,-24,16.5,15.587] dongu=2 kenar=5 n=(0,0,1) p=(-30.31,11.5,15.587) yuzNormal=(0,0,1)
+Y152 tip=4001 alan=40.075 kutu=[-29.3186,16.5,7.907,-24,16.5,15.587] dongu=1 kenar=4 n=(0,1,0) p=(-30.31,16.5,15.587) yuzNormal=(0,1,0)
+Y153 tip=4001 alan=38.4 kutu=[-24,11.5,7.907,-24,16.5,15.587] dongu=1 kenar=4 n=(-1,0,0) p=(-24,0,0) yuzNormal=(1,0,0)
+Y154 tip=4001 alan=9.469 kutu=[-24,11.5,25.687,-24,16.5,28.087] dongu=1 kenar=6 n=(-1,0,0) p=(-24,0,0) yuzNormal=(1,0,0)
+Y155 tip=4001 alan=25.371 kutu=[-29.5831,11.5,25.687,-24,16.5,25.687] dongu=2 kenar=5 n=(0,0,-1) p=(-30.78,16.5,25.687) yuzNormal=(0,0,-1)
+Y156 tip=4001 alan=5.9 kutu=[-29.613,11.5,25.687,-24,11.5,26.829] dongu=1 kenar=5 n=(0,-1,0) p=(-30.78,11.5,25.687) yuzNormal=(0,-1,0)
+Y157 tip=4001 alan=18.656 kutu=[-29.646,12.745,28.087,-24,16.5,28.087] dongu=2 kenar=5 n=(0,0,1) p=(-30.78,11.5,28.087) yuzNormal=(0,0,1)
+Y158 tip=4001 alan=13.475 kutu=[-29.646,16.5,25.687,-24,16.5,28.087] dongu=1 kenar=4 n=(0,1,0) p=(-30.78,16.5,28.087) yuzNormal=(0,1,0)
+Y159 tip=4001 alan=34.768 kutu=[11,31,16,11,36.9473,24] dongu=2 kenar=7 n=(-1,0,0) p=(11,0,0) yuzNormal=(1,0,0)
+Y160 tip=4001 alan=34.768 kutu=[9,31,16,9,36.9473,24] dongu=2 kenar=7 n=(-1,0,0) p=(9,0,0) yuzNormal=(-1,0,0)
+Y161 tip=4001 alan=7.6 kutu=[9,31,16,11,34.8,16] dongu=1 kenar=4 n=(0,0,1) p=(11,34.8,16) yuzNormal=(0,0,-1)
+Y162 tip=4001 alan=9.1 kutu=[9,34.8,16,11,34.8,20.55] dongu=1 kenar=4 n=(0,-1,0) p=(11,34.8,20.55) yuzNormal=(0,1,0)
+Y163 tip=4001 alan=3.614 kutu=[9,34.8,20.55,11,36.6071,20.55] dongu=1 kenar=4 n=(0,0,1) p=(11,37.75,20.55) yuzNormal=(0,0,-1)
+Y164 tip=4001 alan=11.895 kutu=[9,31,24,11,36.9473,24] dongu=1 kenar=4 n=(0,0,-1) p=(11,31,24) yuzNormal=(0,0,1)
+Y165 tip=4001 alan=16 kutu=[9,31,16,11,31,24] dongu=1 kenar=4 n=(0,1,0) p=(11,31,16) yuzNormal=(0,-1,0)
+Y166 tip=4001 alan=33.65 kutu=[19.5,31,16,19.5,36.6728,24] dongu=2 kenar=7 n=(-1,0,0) p=(19.5,0,0) yuzNormal=(-1,0,0)
+Y167 tip=4001 alan=7.6 kutu=[19.5,31,16,21.5,34.8,16] dongu=1 kenar=4 n=(0,0,1) p=(21.5,34.8,16) yuzNormal=(0,0,-1)
+Y168 tip=4001 alan=9.1 kutu=[19.5,34.8,16,21.5,34.8,20.55] dongu=1 kenar=4 n=(0,-1,0) p=(21.5,34.8,20.55) yuzNormal=(0,1,0)
+Y169 tip=4001 alan=2.283 kutu=[19.5,34.8,20.55,21.5,36.3748,20.55] dongu=1 kenar=5 n=(0,0,1) p=(21.5,37.1,20.55) yuzNormal=(0,0,-1)
+Y170 tip=4001 alan=10.003 kutu=[19.5,31,24,21.5,36.5471,24] dongu=1 kenar=5 n=(0,0,-1) p=(21.5,31,24) yuzNormal=(0,0,1)
+Y171 tip=4001 alan=16 kutu=[19.5,31,16,21.5,31,24] dongu=1 kenar=4 n=(0,1,0) p=(21.5,31,16) yuzNormal=(0,-1,0)
+Y172 tip=4001 alan=32.328 kutu=[21.5,31,16,21.5,35.3631,24] dongu=2 kenar=7 n=(-1,0,0) p=(21.5,0,0) yuzNormal=(1,0,0)
+Y173 tip=4003 alan=9.383 kutu=[-24.46,11.445,27.229,-21.26,12.4064,30.429] dongu=2 kenar=1 o=(-22.86,11.445,28.829) eks=(0,1,0) R=1.6 yariAci=59
+Y174 tip=4002 alan=40.212 kutu=[-24.46,7.445,27.229,-21.26,11.445,30.429] dongu=2 kenar=2 o=(-22.86,7.445,28.829) eks=(0,-1,0) R=1.6
+Y175 tip=4003 alan=9.383 kutu=[21.26,11.445,27.229,24.46,12.4064,30.429] dongu=2 kenar=1 o=(22.86,11.445,28.829) eks=(0,1,0) R=1.6 yariAci=59
+Y176 tip=4002 alan=40.212 kutu=[21.26,7.445,27.229,24.46,11.445,30.429] dongu=2 kenar=2 o=(22.86,7.445,28.829) eks=(0,-1,0) R=1.6
+Y177 tip=4003 alan=4.105 kutu=[-24.46,12.6597,-30.429,-21.26,12.9,-27.229] dongu=2 kenar=2 o=(-22.86,12.9,-28.829) eks=(0,-1,0) R=1.6 yariAci=59
+Y178 tip=4002 alan=40.212 kutu=[-24.46,12.9,-30.429,-21.26,16.9,-27.229] dongu=2 kenar=2 o=(-22.86,16.9,-28.829) eks=(0,1,0) R=1.6
+Y179 tip=4003 alan=4.105 kutu=[21.26,12.6597,-30.429,24.46,12.9,-27.229] dongu=2 kenar=2 o=(22.86,12.9,-28.829) eks=(0,-1,0) R=1.6 yariAci=59
+Y180 tip=4002 alan=40.212 kutu=[21.26,12.9,-30.429,24.46,16.9,-27.229] dongu=2 kenar=2 o=(22.86,16.9,-28.829) eks=(0,1,0) R=1.6
+Y181 tip=4002 alan=39.318 kutu=[-24.06,7.445,-30.029,-21.66,12.6597,-27.629] dongu=2 kenar=2 o=(-22.86,7.445,-28.829) eks=(0,-1,0) R=1.2
+Y182 tip=4002 alan=39.318 kutu=[21.66,7.445,-30.029,24.06,12.6597,-27.629] dongu=2 kenar=2 o=(22.86,7.445,-28.829) eks=(0,-1,0) R=1.2
+Y183 tip=4003 alan=2.952 kutu=[21,32.1,17.1,21.5,33.9,18.9] dongu=2 kenar=2 o=(21,33,18) eks=(1,0,0) R=0.9 yariAci=59
+Y184 tip=4002 alan=8.482 kutu=[19.5,32.1,17.1,21,33.9,18.9] dongu=2 kenar=2 o=(9,33,18) eks=(-1,0,0) R=0.9
+Y185 tip=4002 alan=11.31 kutu=[9,32.1,17.1,11,33.9,18.9] dongu=2 kenar=2 o=(9,33,18) eks=(-1,0,0) R=0.9
+Y186 tip=4002 alan=13.572 kutu=[-26.9,13.1,25.687,-25.1,14.9,28.087] dongu=2 kenar=2 o=(-26,14,-4.593) eks=(0,0,-1) R=0.9
+Y187 tip=4002 alan=43.429 kutu=[-26.9,13.1,7.907,-25.1,14.9,15.587] dongu=2 kenar=2 o=(-26,14,-4.593) eks=(0,0,-1) R=0.9
+Y188 tip=4002 alan=13.572 kutu=[-26.9,13.1,-4.593,-25.1,14.9,-2.193] dongu=2 kenar=2 o=(-26,14,-4.593) eks=(0,0,-1) R=0.9
+Y189 tip=4001 alan=7.915 kutu=[-22.15,7.445,-26.793,-20.6567,12.745,-26.793] dongu=1 kenar=4 n=(0,0,1) p=(-20.6567,12.745,-26.793) yuzNormal=(0,0,1)
+Y190 tip=4001 alan=4.657 kutu=[-22.15,7.445,-26.793,-22.15,12.745,-25.9142] dongu=1 kenar=4 n=(1,0,0) p=(-22.15,12.745,-26.793) yuzNormal=(1,0,0)
+Y191 tip=4001 alan=0.804 kutu=[-22.15,12.745,-26.793,-20.6567,12.745,-25.9142] dongu=1 kenar=3 n=(0,1,0) p=(-22.86,12.745,-28.829) yuzNormal=(0,-1,0)
+Y192 tip=4001 alan=7.915 kutu=[20.6567,7.445,-26.793,22.15,12.745,-26.793] dongu=1 kenar=4 n=(0,0,1) p=(20.6567,12.745,-26.793) yuzNormal=(0,0,1)
+Y193 tip=4001 alan=4.657 kutu=[22.15,7.445,-26.793,22.15,12.745,-25.9142] dongu=1 kenar=4 n=(-1,0,0) p=(22.15,12.745,-26.793) yuzNormal=(-1,0,0)
+Y194 tip=4001 alan=0.804 kutu=[20.6567,12.745,-26.793,22.15,12.745,-25.9142] dongu=1 kenar=3 n=(0,-1,0) p=(22.86,12.745,-28.829) yuzNormal=(0,-1,0)
+Y195 tip=4001 alan=1.93 kutu=[-20.46,7.445,27.663,-20.0959,12.745,27.663] dongu=1 kenar=4 n=(0,0,1) p=(-20.0959,12.745,27.663) yuzNormal=(0,0,1)
+Y196 tip=4001 alan=15.052 kutu=[-20.46,7.445,27.663,-20.46,12.745,30.503] dongu=1 kenar=4 n=(1,0,0) p=(-20.46,12.745,27.663) yuzNormal=(1,0,0)
+Y197 tip=4001 alan=0.474 kutu=[-20.46,7.445,30.503,-20.3705,12.745,30.503] dongu=1 kenar=4 n=(0,0,-1) p=(-20.46,12.745,30.503) yuzNormal=(0,0,-1)
+Y198 tip=4001 alan=7.776 kutu=[-23.11,7.445,26.087,-21.6429,12.745,26.087] dongu=1 kenar=4 n=(0,0,-1) p=(-21.6429,12.745,26.087) yuzNormal=(0,0,-1)
+Y199 tip=4001 alan=1.312 kutu=[-23.11,7.445,25.8394,-23.11,12.745,26.087] dongu=1 kenar=4 n=(1,0,0) p=(-23.11,12.745,26.087) yuzNormal=(1,0,0)
+Y200 tip=4002 alan=178.507 kutu=[-1.33,14.645,-4.413,2.67,30.0199,-0.413] dongu=2 kenar=2 o=(0.67,2.4,-2.413) eks=(0,-1,0) R=2
+Y201 tip=4001 alan=6.39 kutu=[4.6,11.1,-15.993,6.6,14.295,-15.993] dongu=1 kenar=4 n=(0,0,-1) p=(6.6,10,-15.993) yuzNormal=(0,0,-1)
+Y202 tip=4001 alan=6.39 kutu=[4.6,11.1,-19.393,6.6,14.295,-19.393] dongu=1 kenar=4 n=(0,0,1) p=(6.6,14.295,-19.393) yuzNormal=(0,0,1)
+Y203 tip=4002 alan=10.681 kutu=[4.6,14.295,-19.393,6.6,15.995,-15.993] dongu=1 kenar=4 o=(6.6,14.295,-17.693) eks=(-1,0,0) R=1.7
+Y204 tip=4001 alan=29.41 kutu=[-31.1352,18.25,-6.143,-28.7496,18.25,8.557] dongu=1 kenar=4 n=(0,-1,0) p=(-33,18.25,-6.143) yuzNormal=(0,1,0)
+Y205 tip=4001 alan=13.215 kutu=[-31.1352,18.25,8.557,-29.1345,24.855,8.557] dongu=1 kenar=4 n=(0,0,1) p=(-33,18.25,8.557) yuzNormal=(0,0,-1)
+Y206 tip=4001 alan=13.575 kutu=[-31.1344,18.25,-6.143,-27.5199,24.855,-6.143] dongu=1 kenar=7 n=(0,0,-1) p=(-33,24.855,-6.143) yuzNormal=(0,0,1)
+Y207 tip=4001 alan=30.165 kutu=[-32.4664,24.855,-6.143,-26.7178,24.855,8.557] dongu=1 kenar=7 n=(0,1,0) p=(-33,24.855,8.557) yuzNormal=(0,-1,0)
+Y208 tip=4001 alan=13.215 kutu=[-31.2159,18.25,11.637,-29.2152,24.855,11.637] dongu=1 kenar=4 n=(0,0,-1) p=(-33,24.855,11.637) yuzNormal=(0,0,1)
+Y209 tip=4001 alan=29.41 kutu=[-31.6008,18.25,11.637,-29.2152,18.25,26.337] dongu=1 kenar=4 n=(0,-1,0) p=(-33,18.25,11.637) yuzNormal=(0,1,0)
+Y210 tip=4001 alan=13.215 kutu=[-31.6008,18.25,26.337,-29.6001,24.855,26.337] dongu=1 kenar=4 n=(0,0,1) p=(-33,18.25,26.337) yuzNormal=(0,0,-1)
+Y211 tip=4001 alan=29.41 kutu=[-31.6008,24.855,11.637,-29.2152,24.855,26.337] dongu=1 kenar=4 n=(0,1,0) p=(-33,24.855,26.337) yuzNormal=(0,-1,0)
+Y212 tip=4002 alan=14.153 kutu=[-2.25,4.65,71.7882,2.25,6.9,74] dongu=1 kenar=4 o=(0,4.65,74) eks=(0,0,-1) R=2.25
+Y213 tip=4001 alan=3.71 kutu=[-2.25,2.8,71.9155,-2.25,4.65,73.9208] dongu=1 kenar=4 n=(1,0,0) p=(-2.25,4.65,74) yuzNormal=(1,0,0)
+Y214 tip=4001 alan=3.71 kutu=[2.25,2.8,71.9155,2.25,4.65,73.9208] dongu=1 kenar=4 n=(-1,0,0) p=(2.25,2.4,74) yuzNormal=(-1,0,0)
+Y215 tip=4001 alan=34.768 kutu=[-11,31,16,-11,36.9473,24] dongu=2 kenar=7 n=(1,0,0) p=(-11,0,0) yuzNormal=(-1,0,0)
+Y216 tip=4001 alan=34.768 kutu=[-9,31,16,-9,36.9473,24] dongu=2 kenar=7 n=(1,0,0) p=(-9,0,0) yuzNormal=(1,0,0)
+Y217 tip=4001 alan=7.6 kutu=[-11,31,16,-9,34.8,16] dongu=1 kenar=4 n=(0,0,-1) p=(-11,34.8,16) yuzNormal=(0,0,-1)
+Y218 tip=4001 alan=16 kutu=[-11,31,16,-9,31,24] dongu=1 kenar=4 n=(0,-1,0) p=(-11,31,16) yuzNormal=(0,-1,0)
+Y219 tip=4001 alan=11.895 kutu=[-11,31,24,-9,36.9473,24] dongu=1 kenar=4 n=(0,0,1) p=(-11,31,24) yuzNormal=(0,0,1)
+Y220 tip=4001 alan=3.614 kutu=[-11,34.8,20.55,-9,36.6071,20.55] dongu=1 kenar=4 n=(0,0,-1) p=(-11,37.75,20.55) yuzNormal=(0,0,-1)
+Y221 tip=4001 alan=9.1 kutu=[-11,34.8,16,-9,34.8,20.55] dongu=1 kenar=4 n=(0,1,0) p=(-11,34.8,20.55) yuzNormal=(0,1,0)
+Y222 tip=4001 alan=33.65 kutu=[-19.5,31,16,-19.5,36.6728,24] dongu=2 kenar=7 n=(1,0,0) p=(-19.5,0,0) yuzNormal=(1,0,0)
+Y223 tip=4001 alan=7.6 kutu=[-21.5,31,16,-19.5,34.8,16] dongu=1 kenar=4 n=(0,0,-1) p=(-21.5,34.8,16) yuzNormal=(0,0,-1)
+Y224 tip=4001 alan=16 kutu=[-21.5,31,16,-19.5,31,24] dongu=1 kenar=4 n=(0,-1,0) p=(-21.5,31,16) yuzNormal=(0,-1,0)
+Y225 tip=4001 alan=10.003 kutu=[-21.5,31,24,-19.5,36.5471,24] dongu=1 kenar=5 n=(0,0,1) p=(-21.5,31,24) yuzNormal=(0,0,1)
+Y226 tip=4001 alan=2.283 kutu=[-21.5,34.8,20.55,-19.5,36.3748,20.55] dongu=1 kenar=5 n=(0,0,-1) p=(-21.5,37.1,20.55) yuzNormal=(0,0,-1)
+Y227 tip=4001 alan=9.1 kutu=[-21.5,34.8,16,-19.5,34.8,20.55] dongu=1 kenar=4 n=(0,1,0) p=(-21.5,34.8,20.55) yuzNormal=(0,1,0)
+Y228 tip=4001 alan=32.328 kutu=[-21.5,31,16,-21.5,35.3631,24] dongu=2 kenar=7 n=(1,0,0) p=(-21.5,0,0) yuzNormal=(-1,0,0)
+Y229 tip=4003 alan=2.952 kutu=[-21.5,32.1,17.1,-21,33.9,18.9] dongu=2 kenar=2 o=(-21,33,18) eks=(-1,0,0) R=0.9 yariAci=59
+Y230 tip=4002 alan=8.482 kutu=[-21,32.1,17.1,-19.5,33.9,18.9] dongu=2 kenar=2 o=(-9,33,18) eks=(1,0,0) R=0.9
+Y231 tip=4002 alan=11.31 kutu=[-11,32.1,17.1,-9,33.9,18.9] dongu=2 kenar=2 o=(-9,33,18) eks=(1,0,0) R=0.9
+Y232 tip=4003 alan=27.34 kutu=[2.25,2.4,41.1623,32,2.8,73.9208] dongu=1 kenar=4 o=(0,2.8,42) eks=(0,-1,0) R=32 yariAci=45
+Y233 tip=4001 alan=0.908 kutu=[2.25,2.4,71.9155,2.65,2.8,73.9208] dongu=1 kenar=4 n=(-0.70711,-0.70711,0) p=(2.65,2.4,-32.7948) yuzNormal=(-0.70711,-0.70711,0)
+Y234 tip=4001 alan=42.043 kutu=[29.6436,2.4,-33.1351,31.989,2.8,41.1728] dongu=1 kenar=4 n=(-0.70686,0.70711,0.01851) p=(30.0435,2.8,-33.1351) yuzNormal=(0.70686,-0.70711,-0.01851)
+Y235 tip=4003 alan=25.895 kutu=[2.25,2.4,41.2042,30.4,2.8,72.2843] dongu=1 kenar=4 o=(0,2.4,42) eks=(0,1,0) R=30.4 yariAci=45
+Y236 tip=4003 alan=9.321 kutu=[20.254,2.4,-45.3669,30.0435,2.8,-33.1246] dongu=1 kenar=4 o=(17.0479,2.8,-32.7948) eks=(0,-1,0) R=13 yariAci=45
+Y237 tip=4001 alan=42.043 kutu=[28.0442,2.4,-33.0932,30.3896,2.8,41.2147] dongu=1 kenar=4 n=(-0.70686,-0.70711,0.01851) p=(28.4207,2.4,-33.9854) yuzNormal=(-0.70686,-0.70711,0.01851)
+Y238 tip=4003 alan=23.228 kutu=[-20.3558,2.4,-48,20.3558,2.8,-44.9801] dongu=1 kenar=4 o=(0,2.8,32) eks=(0,-1,0) R=80 yariAci=45
+Y239 tip=4003 alan=8.156 kutu=[19.8469,2.4,-43.8196,28.444,2.8,-33.0828] dongu=1 kenar=4 o=(17.0479,2.4,-32.7948) eks=(0,1,0) R=11.4 yariAci=45
+Y240 tip=4003 alan=9.321 kutu=[-30.0435,2.4,-45.3669,-20.254,2.8,-33.1246] dongu=1 kenar=4 o=(-17.0479,2.8,-32.7948) eks=(0,-1,0) R=13 yariAci=45
+Y241 tip=4003 alan=22.762 kutu=[-19.9486,2.4,-46.4,19.9486,2.8,-43.4328] dongu=1 kenar=4 o=(0,2.4,32) eks=(0,1,0) R=78.4 yariAci=45
+Y242 tip=4001 alan=42.043 kutu=[-31.989,2.4,-33.1351,-29.6436,2.8,41.1728] dongu=1 kenar=4 n=(0.70686,0.70711,0.01851) p=(-30.0435,2.8,-33.1351) yuzNormal=(-0.70686,-0.70711,-0.01851)
+Y243 tip=4003 alan=8.156 kutu=[-28.444,2.4,-43.8196,-19.8469,2.8,-33.0828] dongu=1 kenar=4 o=(-17.0479,2.4,-32.7948) eks=(0,1,0) R=11.4 yariAci=45
+Y244 tip=4003 alan=27.34 kutu=[-32,2.4,41.1623,-2.25,2.8,73.9208] dongu=1 kenar=4 o=(0,2.8,42) eks=(0,-1,0) R=32 yariAci=45
+Y245 tip=4001 alan=42.043 kutu=[-30.3896,2.4,-33.0932,-28.0442,2.8,41.2147] dongu=1 kenar=4 n=(0.70686,-0.70711,0.01851) p=(-28.444,2.4,-33.0932) yuzNormal=(0.70686,-0.70711,0.01851)
+Y246 tip=4001 alan=0.908 kutu=[-2.65,2.4,71.9155,-2.25,2.8,73.9208] dongu=1 kenar=4 n=(0.70711,-0.70711,0) p=(-2.25,2.8,74) yuzNormal=(0.70711,-0.70711,0)
+Y247 tip=4003 alan=25.895 kutu=[-30.4,2.4,41.2042,-2.25,2.8,72.2843] dongu=1 kenar=4 o=(0,2.4,42) eks=(0,1,0) R=30.4 yariAci=45
+Y248 tip=4001 alan=1.414 kutu=[4.6,10.6,-19.893,6.6,11.1,-19.393] dongu=1 kenar=4 n=(0,-0.70711,0.70711) p=(6.6,11.1,-19.393) yuzNormal=(0,-0.70711,0.70711)
+Y249 tip=4001 alan=1.414 kutu=[4.6,10.6,-15.993,6.6,11.1,-15.493] dongu=1 kenar=4 n=(0,-0.70711,-0.70711) p=(6.6,11.1,-15.993) yuzNormal=(0,-0.70711,-0.70711)
+
+--- Rapor3 ---
+KONTROL: sorun bulunmadç
+Rebuild hatasç olan unsurlar: yok
+Varsayçlan adlç unsur/taslak (anlamlç ad ver): yok
+Tam tançmlç olmayan taslaklar: yok
+Adsçz îláÅler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazç): yok
+Boü kesim listesi îßeleri (Sw.DeleteFeature ile sil): yok
+Katç gîvde sayçsç: 1
+Hacim: 23422,661 mm¸   KÅtle: 0,033 kg
+Dçü îláÅler: 65,01 x 38,73 x 122 mm  (min -33,2,4,-48)
+Kesin dçü îláÅler: 64 x 36,6 x 122 mm  (min -32,2,4,-48; Body2.GetExtremePoint)  <-- GetPartBox gevüek: îláÅ kontrolÅnde kesin îláÅyÅ kullan
+Malzeme: solidworks materials|PET|247
+ôzellikler (konfigÅrasyon Varsayçlan): -   eksik: Boyut, Adet, HM Malzeme
+ôzellikler (dosya): Boyut = 64x36,6x122; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiü deßiüiklik: VAR
+Kozmetik diü îláÅleri adsçz (D1 derinlik, D2 áap; Sw.RenameDim): yok
+Delik Sihirbazç alt taslaßç varsayçlan adlç (Delik.Name2): yok
+Sac-Levha oto. boüaltma (yeni taban flanüçnda oturum iáinde 0 okunur, îláÅm tuzaßç: kaydet-kapat-aá sonrasç yeniden áalçütçr; yeniden aáçlmçü belgede de 0 ise Sac.SetRelief): yok
+örÅn tÅrÅ: plastik-talaülç: plastik (SW malzemesi 'PET', sçnçf Plastikler), serbest form yÅz yok (Boyut = ham malzeme; dîkÅm/üiüirme ÅrÅnse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik áaßçran tarafçndan EVET verildi)
+Boyut (cam/plastik, dosya): '64x36,6x122' = kesin dçü kutu 64 x 36,6 x 122 mm (en bÅyÅk fark 0 mm)
+
+--- BoyutDenetim ---
+BOYUT: sorun bulunmadç
+Boyut (cam/plastik, dosya): '64x36,6x122' = kesin dçü kutu 64 x 36,6 x 122 mm (en bÅyÅk fark 0 mm)
+
+kirli (sonda): True
+kapatçldç (kaydedilmeden): 261125-013 öst Kabuk.SLDPRT
+dosya sonra: 857155 bayt, deßiüti mi: False
+yazçldç: C:\Users\<kullanici>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\denetim_ust_kabuk.txt

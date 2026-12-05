@@ -1,0 +1,80 @@
+dosya: C:\Claude SolidWorks ôrnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT (292181 bayt, 11/26/2026 01:38:36)
+belge diskten aáçldç: 261125-010 Tekerlek.SLDPRT (11/26/2026 01:38:36)
+belge: 261125-010 Tekerlek.SLDPRT (bu betik aátç: True); kirli: False
+  înce: hacim 2690,7197, kutu X -9,59  13,5, Y 3,4564  25,4336, Z -28,6816  -6,7044; îzellikler: HM Malzeme = PLA; Adet = 1; Boyut = 23,1x22x22; Revizyon = 0
+  mevcut denklemler:
+  îláÅ EksenY@Tekerlek Taslaßç = 14.445
+  îláÅ TekerSolX@Tekerlek Taslaßç = 3.5
+  îláÅ TekerEn@Tekerlek Taslaßç = 7
+  îláÅ SaplamaBoy@Tekerlek Taslaßç = 2.45
+  îláÅ OmuzBoy@Tekerlek Taslaßç = 3.64
+  îláÅ SagOmuzBoy@Tekerlek Taslaßç = 0.85
+  îláÅ AksBoy@Tekerlek Taslaßç = 3.65
+  îláÅ UcBoy@Tekerlek Taslaßç = 5.2
+  îláÅ BilezikBoy@Tekerlek Taslaßç = 0.3
+  îláÅ TekerCap@Tekerlek Taslaßç = 22
+  îláÅ UcCap@Tekerlek Taslaßç = 1.6
+  îláÅ DurBilezikCap@Tekerlek Taslaßç = 2
+  îláÅ OlukY@Kavrama Olußu Taslaßç = 24.845
+  Add2  0 : "Strok" = 0.9
+  Add2  1 : "PlungerBosluk" = 0.2
+  Add2  2 : "UcCap@Tekerlek Taslaßç" = 2 * ("EksenY@Tekerlek Taslaßç" - 13.445 - "PlungerBosluk")
+  Add2  3 : "OlukY@Kavrama Olußu Taslaßç" = "TekerCap@Tekerlek Taslaßç" / 2 + "EksenY@Tekerlek Taslaßç" - 0.6
+  Add2  4 : "TekerSolX@Tekerlek Taslaßç" = "TekerEn@Tekerlek Taslaßç" / 2
+  A sonrasç: hacim 2690,7197 (fark 0); kutu X -9,59  13,5, Y 3,4564  25,4336, Z -28,6816  -6,7044; UcCap 1,6, OlukY 24,845, TekerSolX 3,5; hatalç 'yok'
+  Add2  5 : "KenarEk" = 0.04
+  Add2  6 : "EgilmeMerkeziX" = -("TekerSolX@Tekerlek Taslaßç" + "OmuzBoy@Tekerlek Taslaßç" + "SaplamaBoy@Tekerlek Taslaßç") + ("SaplamaBoy@Tekerlek Taslaßç" - 0.25) / 2
+  Add2  7 : "DurEgim" = (("Strok" + "KenarEk") - ("EksenY@Tekerlek Taslaßç" - 13.445 - "PlungerBosluk") * (("Strok" + "KenarEk") / (12.88 - "EgilmeMerkeziX")) ^ 2 / 2) / (12.88 - "EgilmeMerkeziX")
+  Add2  8 : "DurBilezikCap@Tekerlek Taslaßç" = 2 * (("EksenY@Tekerlek Taslaßç" - 12.445) * sqr(1 + "DurEgim" ^ 2) - (("TekerEn@Tekerlek Taslaßç" - "TekerSolX@Tekerlek Taslaßç" + "SagOmuzBoy@Tekerlek Taslaßç" + "AksBoy@Tekerlek Taslaßç" + "UcBoy@Tekerlek Taslaßç" + "BilezikBoy@Tekerlek Taslaßç") - "EgilmeMerkeziX") * "DurEgim")
+  B sonrasç: DurBilezikCap 2,07091 (beklenen 2.070910); hacim 2690,7878 (beklenen 2690,7878); kutu X -9,59  13,5, Y 3,4564  25,4336, Z -28,6816  -6,7044; hatalç 'yok'
+  [0] yeniden yazçldç: "Strok" = 1.0
+  Strok 1.0: DurBilezikCap 1,866329 (beklenen 1.866329), UcCap 1,6; hatalç 'yok'
+  [0] yeniden yazçldç: "Strok" = 0.9
+  [1] yeniden yazçldç: "PlungerBosluk" = 0.3
+  PlungerBosluk 0.3: UcCap 1,4 (beklenen 1.4), DurBilezikCap 2,070712; hatalç 'yok'
+  [1] yeniden yazçldç: "PlungerBosluk" = 0.2
+  Add2  9 : "TekerEn@Tekerlek Taslaßç" = 8
+  TekerEn 8: TekerSolX 4, kutu X -10,09  14, Y 3,4564  25,4336, Z -28,6816  -6,7044, DurBilezikCap 2,028963; hatalç 'Saplama Uá Pahç 0.3<Chamfer>[13]'
+  [9] yeniden yazçldç: "TekerEn@Tekerlek Taslaßç" = 7
+  TekerCap 24: OlukY 25,845 (beklenen 25.845), kutu X -9,59  13,5, Y 2,4554  26,4346, Z -29,6826  -5,7034; hatalç 'yok'
+  geri (TekerCap 22): hacim 2690,7878
+  son denklemler:
+    [0] "Strok" = 0.9   0,9
+    [1] "PlungerBosluk" = 0.2   0,2
+    [2] "UcCap@Tekerlek Taslaßç" = 2 * ("EksenY@Tekerlek Taslaßç" - 13.445 - "PlungerBosluk")   1,6
+    [3] "OlukY@Kavrama Olußu Taslaßç" = "TekerCap@Tekerlek Taslaßç" / 2 + "EksenY@Tekerlek Taslaßç" - 0.6   24,845
+    [4] "TekerSolX@Tekerlek Taslaßç" = "TekerEn@Tekerlek Taslaßç" / 2   3,5
+    [5] "KenarEk" = 0.04   0,04
+    [6] "EgilmeMerkeziX" = -("TekerSolX@Tekerlek Taslaßç" + "OmuzBoy@Tekerlek Taslaßç" + "SaplamaBoy@Tekerlek Taslaßç") + ("SaplamaBoy@Tekerlek Taslaßç" - 0.25) / 2   -8,49
+    [7] "DurEgim" = (("Strok" + "KenarEk") - ("EksenY@Tekerlek Taslaßç" - 13.445 - "PlungerBosluk") * (("Strok" + "KenarEk") / (12.88 - "EgilmeMerkeziX")) ^ 2 / 2) / (12.88 - "EgilmeMerkeziX")   0,0439506813822476
+    [8] "DurBilezikCap@Tekerlek Taslaßç" = 2 * (("EksenY@Tekerlek Taslaßç" - 12.445) * sqr(1 + "DurEgim" ^ 2) - (("TekerEn@Tekerlek Taslaßç" - "TekerSolX@Tekerlek Taslaßç" + "SagOmuzBoy@Tekerlek Taslaßç" + "AksBoy@Tekerlek Taslaßç" + "UcBoy@Tekerlek Taslaßç" + "BilezikBoy@Tekerlek Taslaßç") - "EgilmeMerkeziX") * "DurEgim")   2,0709104937366
+    [9] "TekerEn@Tekerlek Taslaßç" = 7   7
+KONTROL RAPORU:
+KONTROL: sorun bulunmadç
+Rebuild hatasç olan unsurlar: yok
+Varsayçlan adlç unsur/taslak (anlamlç ad ver): yok
+Tam tançmlç olmayan taslaklar: yok
+Adsçz îláÅler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazç): yok
+Boü kesim listesi îßeleri (Sw.DeleteFeature ile sil): yok
+Katç gîvde sayçsç: 1
+Hacim: 2690,788 mm¸   KÅtle: 0,004 kg
+Dçü îláÅler: 23,09 x 21,977 x 21,977 mm  (min -9,59,3,46,-28,68)
+Kesin dçü îláÅler: 23,09 x 21,977 x 21,977 mm  (min -9,59,3,46,-28,68; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+ôzellikler (konfigÅrasyon Varsayçlan): -   eksik: Boyut, Adet, HM Malzeme
+ôzellikler (dosya): Boyut = 23,1x22x22; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiü deßiüiklik: VAR
+Kozmetik diü îláÅleri adsçz (D1 derinlik, D2 áap; Sw.RenameDim): yok
+Delik Sihirbazç alt taslaßç varsayçlan adlç (Delik.Name2): yok
+Sac-Levha oto. boüaltma (yeni taban flanüçnda oturum iáinde 0 okunur, îláÅm tuzaßç: kaydet-kapat-aá sonrasç yeniden áalçütçr; yeniden aáçlmçü belgede de 0 ise Sac.SetRelief): yok
+örÅn tÅrÅ: plastik-talaülç: plastik (SW malzemesi 'PET', sçnçf Plastikler), serbest form yÅz yok (Boyut = ham malzeme; dîkÅm/üiüirme ÅrÅnse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik áaßçran tarafçndan EVET verildi)
+Boyut (cam/plastik, dosya): '23,1x22x22' = kesin dçü kutu 23,09 x 21,98 x 21,98 mm (en bÅyÅk fark 0,02 mm)
+
+  îzellikler: HM Malzeme = PLA; Adet = 1; Boyut = 23,1x22x22; Revizyon = 0
+  kesin kutu: X -9,59  13,5, Y 3,4564  25,4336, Z -28,6816  -6,7044; hacim 2690,7878
+  KAYIT TAMAM: SaveAs3  0; dosya saati deßiüti; kopya testi SaveAs3  0, 295949 bayt; kirli False
+kapatçldç: 261125-010 Tekerlek.SLDPRT
+belge diskten aáçldç: 261125-010 Tekerlek.SLDPRT (11/26/2026 04:11:40)
+  yeniden aáçlçnca: hacim 2690,7878, DurBilezikCap 2,07091, UcCap 1,6, denklem 10, gîvde 'Tekerlek', kirli False, hatalç 'yok'
+kapatçldç: 261125-010 Tekerlek.SLDPRT

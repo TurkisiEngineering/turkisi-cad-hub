@@ -1,0 +1,3015 @@
+{
+ "meta": {
+  "birim": "mm",
+  "cerceve": "SW: X sağ, Y yukarı (Üst Düzlem = masa), Z arka(+)/ön(-); Sağ Düzlem = simetri",
+  "H_PCB": 5.85,
+  "kart_ust_y": 7.445,
+  "et": 2.0,
+  "tus_plaka_et": 1.6,
+  "surum": "3.3 (lider yanıtları S1–S16; S13 SirtR 7.5; düzeltme turu 3: plunger kenar basılması 0.6…0.75, yan tuş sol tuş boşluk pahı)",
+  "bosluklar": {
+   "tus_kenari": 0.35,
+   "tekerlek_yarik_yan": 0.6,
+   "kayar": 0.2,
+   "plunger": 0.2,
+   "strok_dur": 0.9,
+   "eksenel_dayanak": 0.25
+  },
+  "d2f": {
+   "PT_en_cok": 0.5,
+   "OT_en_az": 0.25,
+   "OP_tolerans": 0.3,
+   "kaynak": "arastirma.md §1 [DS]",
+   "strok_dur_not": "lider S1: 0.9 = 0.2 boşluk + 0.5 PT + 0.2 OT; gerçek D2F (FP, gövde yüksekliği) ölçülünce kesinleşir",
+   "ot_payi_tasarim": 0.2
+  },
+  "taslak_eslemesi": {
+   "Ön Düzlem": "(u,v)=(x,y)",
+   "Üst Düzlem": "(u,v)=(x,-z)",
+   "Sağ Düzlem": "(u,v)=(-z,y)"
+  },
+  "uretim": "03 Betikler\\tasarim\\olcu_uret.py"
+ },
+ "kubbe": {
+  "y_ayrim": 2.4,
+  "y_kutuk_ust": 50.0,
+  "et": 2.0,
+  "kontur": {
+   "z_on": -48.0,
+   "z_arka": 74.0,
+   "R_arka": 32.0,
+   "R_on": 80.0,
+   "R_kose": 13.0,
+   "yan_aci_deg": 1.5,
+   "turetilen": {
+    "on_yay_merkez_xz": [
+     0.0,
+     32.0
+    ],
+    "kose_yay_merkez_xz_sag": [
+     17.048,
+     -32.795
+    ],
+    "on_yay_kose_teget_xz_sag": [
+     20.356,
+     -45.367
+    ],
+    "kose_yan_teget_xz_sag": [
+     30.043,
+     -33.135
+    ],
+    "yan_arka_teget_xz_sag": [
+     31.989,
+     41.162
+    ],
+    "arka_yay_merkez_xz": [
+     0.0,
+     42.0
+    ],
+    "en_genis_yari": 31.99,
+    "toplam_boy": 122.0
+   }
+  },
+  "siluet": {
+   "z_on": -48.0,
+   "H_on": 19.5,
+   "on_egim_deg": 4.0,
+   "z_tepe": 26.0,
+   "H_tepe": 39.0,
+   "R_on_sirt": 40.0,
+   "R_arka_sirt": 70.0,
+   "R_ic": 80.0,
+   "R_son": 16.0,
+   "z_son": 76.0,
+   "turetilen": {
+    "P0": [
+     -48.0,
+     19.5
+    ],
+    "T1": [
+     -32.622,
+     20.575
+    ],
+    "Cc": [
+     -38.203,
+     100.38
+    ],
+    "T2": [
+     4.599,
+     32.793
+    ],
+    "Cv1": [
+     26.0,
+     -1.0
+    ],
+    "Ptop": [
+     26.0,
+     39.0
+    ],
+    "Cv2": [
+     26.0,
+     -31.0
+    ],
+    "T3": [
+     70.074,
+     23.383
+    ],
+    "Cr": [
+     60.0,
+     10.952
+    ],
+    "T4": [
+     76.0,
+     10.952
+    ],
+    "Pst": [
+     -63.0,
+     18.451
+    ]
+   },
+   "aciklama": "(z, y) noktaları; Sağ Düzlem taslağında taslak-x = -z, taslak-y = y"
+  },
+  "kesit": {
+   "H_kesit": 44.0,
+   "R_orta": 40.143,
+   "R_yan": 16.0,
+   "x_dusey": 33.0,
+   "y_dusey": 21.0,
+   "turetilen": {
+    "orta_merkez_xy": [
+     0.0,
+     3.857
+    ],
+    "yan_merkez_xy_sag": [
+     17.0,
+     21.0
+    ],
+    "teget_xy_sag": [
+     28.266,
+     32.361
+    ]
+   }
+  },
+  "radyuslar": {
+   "R_sirt": 7.5,
+   "R_ust_kenar": 6.0
+  },
+  "ornek_yukseklik_x0": [
+   [
+    -48,
+    13.905,
+    NaN
+   ],
+   [
+    -44,
+    19.562,
+    17.369
+   ],
+   [
+    -40,
+    20.059,
+    18.055
+   ],
+   [
+    -30,
+    20.802,
+    18.792
+   ],
+   [
+    -22.5,
+    21.937,
+    19.898
+   ],
+   [
+    -17.69,
+    23.055,
+    20.988
+   ],
+   [
+    -10,
+    25.517,
+    23.383
+   ],
+   [
+    0,
+    30.091,
+    27.823
+   ],
+   [
+    10,
+    35.661,
+    33.467
+   ],
+   [
+    18,
+    38.192,
+    36.148
+   ],
+   [
+    26,
+    39.0,
+    37.0
+   ],
+   [
+    34,
+    38.541,
+    36.528
+   ],
+   [
+    42,
+    37.147,
+    35.091
+   ],
+   [
+    50,
+    34.757,
+    32.624
+   ],
+   [
+    58,
+    31.258,
+    29.0
+   ],
+   [
+    66,
+    26.446,
+    23.991
+   ],
+   [
+    72,
+    21.535,
+    NaN
+   ]
+  ],
+  "ornek_yari_genislik_y5": [
+   [
+    -48,
+    0.0
+   ],
+   [
+    -44,
+    23.63
+   ],
+   [
+    -40,
+    27.86
+   ],
+   [
+    -30,
+    30.12
+   ],
+   [
+    -22.5,
+    30.32
+   ],
+   [
+    -17.69,
+    30.44
+   ],
+   [
+    -10,
+    30.64
+   ],
+   [
+    0,
+    30.91
+   ],
+   [
+    10,
+    31.17
+   ],
+   [
+    18,
+    31.38
+   ],
+   [
+    26,
+    31.59
+   ],
+   [
+    34,
+    31.8
+   ],
+   [
+    42,
+    31.99
+   ],
+   [
+    50,
+    30.98
+   ],
+   [
+    58,
+    27.71
+   ],
+   [
+    66,
+    21.16
+   ],
+   [
+    72,
+    11.13
+   ]
+  ],
+  "yan_siluet_ornek": {
+   "x0": [
+    [
+     -48.0,
+     13.905
+    ],
+    [
+     -46.0,
+     18.377
+    ],
+    [
+     -44.0,
+     19.562
+    ],
+    [
+     -42.0,
+     19.92
+    ],
+    [
+     -40.0,
+     20.059
+    ],
+    [
+     -38.0,
+     20.199
+    ],
+    [
+     -36.0,
+     20.339
+    ],
+    [
+     -34.0,
+     20.479
+    ],
+    [
+     -32.0,
+     20.621
+    ],
+    [
+     -30.0,
+     20.802
+    ],
+    [
+     -28.0,
+     21.034
+    ],
+    [
+     -26.0,
+     21.317
+    ],
+    [
+     -24.0,
+     21.651
+    ],
+    [
+     -22.0,
+     22.038
+    ],
+    [
+     -20.0,
+     22.479
+    ],
+    [
+     -18.0,
+     22.973
+    ],
+    [
+     -16.0,
+     23.523
+    ],
+    [
+     -14.0,
+     24.129
+    ],
+    [
+     -12.0,
+     24.793
+    ],
+    [
+     -10.0,
+     25.517
+    ],
+    [
+     -8.0,
+     26.301
+    ],
+    [
+     -6.0,
+     27.148
+    ],
+    [
+     -4.0,
+     28.061
+    ],
+    [
+     -2.0,
+     29.041
+    ],
+    [
+     0.0,
+     30.091
+    ],
+    [
+     2.0,
+     31.216
+    ],
+    [
+     4.0,
+     32.418
+    ],
+    [
+     6.0,
+     33.641
+    ],
+    [
+     8.0,
+     34.721
+    ],
+    [
+     10.0,
+     35.661
+    ],
+    [
+     12.0,
+     36.47
+    ],
+    [
+     14.0,
+     37.158
+    ],
+    [
+     16.0,
+     37.73
+    ],
+    [
+     18.0,
+     38.192
+    ],
+    [
+     20.0,
+     38.547
+    ],
+    [
+     22.0,
+     38.799
+    ],
+    [
+     24.0,
+     38.95
+    ],
+    [
+     26.0,
+     39.0
+    ],
+    [
+     28.0,
+     38.971
+    ],
+    [
+     30.0,
+     38.886
+    ],
+    [
+     32.0,
+     38.742
+    ],
+    [
+     34.0,
+     38.541
+    ],
+    [
+     36.0,
+     38.282
+    ],
+    [
+     38.0,
+     37.964
+    ],
+    [
+     40.0,
+     37.586
+    ],
+    [
+     42.0,
+     37.147
+    ],
+    [
+     44.0,
+     36.646
+    ],
+    [
+     46.0,
+     36.082
+    ],
+    [
+     48.0,
+     35.453
+    ],
+    [
+     50.0,
+     34.757
+    ],
+    [
+     52.0,
+     33.992
+    ],
+    [
+     54.0,
+     33.156
+    ],
+    [
+     56.0,
+     32.246
+    ],
+    [
+     58.0,
+     31.258
+    ],
+    [
+     60.0,
+     30.188
+    ],
+    [
+     62.0,
+     29.033
+    ],
+    [
+     64.0,
+     27.788
+    ],
+    [
+     66.0,
+     26.446
+    ],
+    [
+     68.0,
+     25.0
+    ],
+    [
+     70.0,
+     23.443
+    ],
+    [
+     72.0,
+     21.535
+    ],
+    [
+     74.0,
+     17.464
+    ]
+   ]
+  },
+  "dis_olcu": {
+   "boy": 122.0,
+   "en": 63.98,
+   "yukseklik_masadan": 39.0
+  }
+ },
+ "ust_kabuk": {
+  "et": 2.0,
+  "tekerlek_yarigi": {
+   "x": [
+    -4.1,
+    4.1
+   ],
+   "z": [
+    -28.9,
+    -9.7
+   ]
+  },
+  "tus_pencereleri": {
+   "ic_x": 7.6,
+   "kontur_ofseti": 3.0,
+   "arka_z": 20.35,
+   "on_yay_R": 77.0,
+   "kose_yay_R": 10.0
+  },
+  "dpi": {
+   "eksen_xz": [
+    0.67,
+    -2.413
+   ],
+   "kilavuz_delik_cap": 4.0,
+   "tup_dis_cap": 6.4,
+   "tup_alt_y": 14.645,
+   "tup_ust_y": 40.0,
+   "tup_kirpma": "Siluet Tekrar Kesimi",
+   "sap_cap": 3.6,
+   "sap_ust_y": 31.3,
+   "sap_ust_radyus": 1.5,
+   "flans_cap": 6.4,
+   "flans_kalinlik": 1.0,
+   "flans_alt_y": 13.645,
+   "flans_ust_y": 14.645,
+   "dur_halkasi": {
+    "ic_cap": 4.0,
+    "dis_cap": 5.4,
+    "y": [
+     13.345,
+     13.645
+    ],
+    "yukseklik": 0.3
+   },
+   "strok_dur": "dur halkası alt yüzü 0.9 inişte SW4 gövde üstüne (y 12.445) oturur (lider S1)"
+  },
+  "yan_tus_pencereleri": {
+   "y": [
+    18.25,
+    24.855
+   ],
+   "z": [
+    [
+     -6.143,
+     8.557
+    ],
+    [
+     11.637,
+     26.337
+    ]
+   ],
+   "alt_kenar": "dinlenme dayanağı (ped alt yüzü oturur)",
+   "kesim_baslangic_x": -20.0,
+   "kesim": "tek yön tümünden (-X)"
+  },
+  "yan_pim_kulaklari": [
+   {
+    "z": [
+     -4.593,
+     -2.193
+    ],
+    "x": [
+     -29.99,
+     -24.0
+    ],
+    "y": [
+     11.5,
+     16.5
+    ],
+    "delik_xy": [
+     -26.0,
+     14.0
+    ],
+    "delik_cap": 1.8
+   },
+   {
+    "z": [
+     7.907,
+     15.587
+    ],
+    "x": [
+     -30.31,
+     -24.0
+    ],
+    "y": [
+     11.5,
+     16.5
+    ],
+    "delik_xy": [
+     -26.0,
+     14.0
+    ],
+    "delik_cap": 1.8
+   },
+   {
+    "z": [
+     25.687,
+     28.087
+    ],
+    "x": [
+     -30.78,
+     -24.0
+    ],
+    "y": [
+     11.5,
+     16.5
+    ],
+    "delik_xy": [
+     -26.0,
+     14.0
+    ],
+    "delik_cap": 1.8
+   }
+  ],
+  "yan_pim": {
+   "cap": 1.75,
+   "z": [
+    -4.593,
+    28.087
+   ],
+   "xy": [
+    -26.0,
+    14.0
+   ],
+   "pimler": [
+    {
+     "ad": "Ön",
+     "z": [
+      -4.593,
+      11.747
+     ],
+     "itme": "önden (-Z tarafından)"
+    },
+    {
+     "ad": "Arka",
+     "z": [
+      11.747,
+      28.087
+     ],
+     "itme": "arkadan (+Z tarafından)"
+    }
+   ]
+  },
+  "mentese_kulaklari": [
+   {
+    "x": [
+     9.0,
+     11.0
+    ],
+    "on_parca": {
+     "z": [
+      16.0,
+      20.55
+     ],
+     "y": [
+      31.0,
+      34.8
+     ]
+    },
+    "arka_parca": {
+     "z": [
+      20.55,
+      24.0
+     ],
+     "y": [
+      31.0,
+      37.75
+     ],
+     "kirpma": null
+    },
+    "delik_cap": 1.8
+   },
+   {
+    "x": [
+     19.5,
+     21.5
+    ],
+    "on_parca": {
+     "z": [
+      16.0,
+      20.55
+     ],
+     "y": [
+      31.0,
+      34.8
+     ]
+    },
+    "arka_parca": {
+     "z": [
+      20.55,
+      24.0
+     ],
+     "y": [
+      31.0,
+      37.1
+     ],
+     "kirpma": null
+    },
+    "delik_cap": 1.8
+   }
+  ],
+  "aski": {
+   "x": [
+    4.6,
+    6.6
+   ],
+   "z": [
+    -21.193,
+    -14.193
+   ],
+   "y": [
+    10.6,
+    40.0
+   ],
+   "kirpma": "Siluet Tekrar Kesimi",
+   "oluk": {
+    "tip": "alttan açık U",
+    "genislik": 3.4,
+    "ust_yay_merkez_yz": [
+     14.295,
+     -17.693
+    ],
+    "R": 1.7,
+    "giris_pahi": 0.5,
+    "alt_y": 10.0
+   },
+   "not": "U oluk tepesi = aks üst durağı (dinlenme, encoder ekseni + 0.05). Aşağı yön SW3 ile sınırlı; aks oluğa alttan girer (giriş pahı 0.5)."
+  },
+  "insert_kuleleri": [
+   {
+    "merkez_xz": [
+     -22.86,
+     28.829
+    ],
+    "cap": 6.0,
+    "y": [
+     7.445,
+     12.745
+    ],
+    "centik_y": [
+     7.445,
+     12.745
+    ],
+    "insert_delik": {
+     "cap": 3.2,
+     "derinlik": 3.5,
+     "yon": "alttan (kule alt yüzü), kör, uç 118°",
+     "y": [
+      7.445,
+      10.945
+     ]
+    },
+    "insert_dis_cap": 3.6,
+    "vida_gecis": null,
+    "vida": "M2×10",
+    "ag": {
+     "x": [
+      -30.81,
+      -22.86
+     ],
+     "z": [
+      26.829,
+      30.829
+     ],
+     "y": [
+      7.445,
+      12.745
+     ]
+    },
+    "centikler": [
+     {
+      "bilesen": "SW6",
+      "pay": 0.2,
+      "x": [
+       -23.11,
+       -9.91
+      ],
+      "z": [
+       19.887,
+       26.087
+      ]
+     },
+     {
+      "bilesen": "USB1",
+      "pay": 0.15,
+      "x": [
+       -20.46,
+       -10.0
+      ],
+      "z": [
+       27.663,
+       30.503
+      ]
+     },
+     {
+      "bilesen": "DUPONT_FIS",
+      "pay": 0.05,
+      "x": [
+       -20.46,
+       -10.0
+      ],
+      "z": [
+       27.663,
+       30.503
+      ]
+     }
+    ],
+    "insert_et_esik": 0.55,
+    "sapma": "lider sapması S2: insert çevresi et ≈0.6 (kural 0.8); insert düşük sıcaklıkta yavaş basılır"
+   },
+   {
+    "merkez_xz": [
+     22.86,
+     28.829
+    ],
+    "cap": 6.0,
+    "y": [
+     7.445,
+     12.745
+    ],
+    "centik_y": [
+     7.445,
+     12.745
+    ],
+    "insert_delik": {
+     "cap": 3.2,
+     "derinlik": 3.5,
+     "yon": "alttan (kule alt yüzü), kör, uç 118°",
+     "y": [
+      7.445,
+      10.945
+     ]
+    },
+    "insert_dis_cap": 3.6,
+    "vida_gecis": null,
+    "vida": "M2×10",
+    "ag": {
+     "x": [
+      22.86,
+      30.81
+     ],
+     "z": [
+      26.829,
+      30.829
+     ],
+     "y": [
+      7.445,
+      12.745
+     ]
+    },
+    "centikler": []
+   },
+   {
+    "merkez_xz": [
+     -22.86,
+     -28.829
+    ],
+    "cap": 6.0,
+    "y": [
+     7.445,
+     16.9
+    ],
+    "centik_y": [
+     7.445,
+     12.745
+    ],
+    "insert_delik": {
+     "cap": 3.2,
+     "derinlik": 4.0,
+     "yon": "üstten (y 16.900 -> 12.900), omuza kadar",
+     "y": [
+      12.9,
+      16.9
+     ]
+    },
+    "insert_dis_cap": 3.6,
+    "vida_gecis": {
+     "cap": 2.4,
+     "y": [
+      7.445,
+      12.9
+     ]
+    },
+    "vida": "M2×16",
+    "ag": {
+     "x": [
+      -29.3,
+      -22.86
+     ],
+     "z": [
+      -30.829,
+      -26.829
+     ],
+     "y": [
+      7.445,
+      12.745
+     ]
+    },
+    "centikler": [
+     {
+      "bilesen": "SW1",
+      "pay": 0.2,
+      "x": [
+       -22.15,
+       -15.95
+      ],
+      "z": [
+       -26.793,
+       -13.593
+      ]
+     }
+    ],
+    "tus_alt_tam_strok_min_y": 17.828
+   },
+   {
+    "merkez_xz": [
+     22.86,
+     -28.829
+    ],
+    "cap": 6.0,
+    "y": [
+     7.445,
+     16.9
+    ],
+    "centik_y": [
+     7.445,
+     12.745
+    ],
+    "insert_delik": {
+     "cap": 3.2,
+     "derinlik": 4.0,
+     "yon": "üstten (y 16.900 -> 12.900), omuza kadar",
+     "y": [
+      12.9,
+      16.9
+     ]
+    },
+    "insert_dis_cap": 3.6,
+    "vida_gecis": {
+     "cap": 2.4,
+     "y": [
+      7.445,
+      12.9
+     ]
+    },
+    "vida": "M2×16",
+    "ag": {
+     "x": [
+      22.86,
+      29.3
+     ],
+     "z": [
+      -30.829,
+      -26.829
+     ],
+     "y": [
+      7.445,
+      12.745
+     ]
+    },
+    "centikler": [
+     {
+      "bilesen": "SW2",
+      "pay": 0.2,
+      "x": [
+       15.95,
+       22.15
+      ],
+      "z": [
+       -26.793,
+       -13.593
+      ]
+     }
+    ],
+    "tus_alt_tam_strok_min_y": 17.828
+   }
+  ],
+  "kablo_cikisi": {
+   "cap": 4.5,
+   "merkez": [
+    0.0,
+    4.65
+   ],
+   "eksen": "Z",
+   "kesim_baslangic_z": 60.0,
+   "kesim": "tek yön tümünden (+Z)",
+   "profil": {
+    "daire_cap": 4.5,
+    "dikdortgen_x": [
+     -2.25,
+     2.25
+    ],
+    "dikdortgen_y": [
+     2.4,
+     4.65
+    ],
+    "aciklama": "yarım-açık yuva: daire ∪ dikdörtgen tek kapalı kontur (U), alt kenar birleşim çizgisinde açık"
+   },
+   "yalniz_ust_kabuk": true,
+   "kablo_en_cok_cap": 4.3,
+   "not": "Lider S3: yalnız üst kabukta; alt kabuk düz (kablo alt kabuğun üst yüzüne yaslanır). Alt kabuk dudağında x ±3.0 boşluk kalır"
+  },
+  "orta_serit": {
+   "x": [
+    4.1,
+    7.6
+   ]
+  }
+ },
+ "alt_kabuk": {
+  "y": [
+   0.4,
+   2.4
+  ],
+  "kontur": "kubbe konturu ile aynı",
+  "dudak": {
+   "dis_ofset": 2.2,
+   "ic_ofset": 3.4,
+   "y": [
+    2.4,
+    4.4
+   ],
+   "kablo_boslugu_x": [
+    -3.0,
+    3.0
+   ]
+  },
+  "direkler": [
+   {
+    "merkez_xz": [
+     -22.86,
+     28.829
+    ],
+    "cap": 5.0,
+    "y": [
+     2.4,
+     5.55
+    ],
+    "pul": "DIN 433 M2 (Ø2.2/Ø4.5 × 0.3)"
+   },
+   {
+    "merkez_xz": [
+     22.86,
+     28.829
+    ],
+    "cap": 5.0,
+    "y": [
+     2.4,
+     5.55
+    ],
+    "pul": "DIN 433 M2 (Ø2.2/Ø4.5 × 0.3)"
+   },
+   {
+    "merkez_xz": [
+     -22.86,
+     -28.829
+    ],
+    "cap": 5.0,
+    "y": [
+     2.4,
+     5.55
+    ],
+    "pul": "DIN 433 M2 (Ø2.2/Ø4.5 × 0.3)"
+   },
+   {
+    "merkez_xz": [
+     22.86,
+     -28.829
+    ],
+    "cap": 5.0,
+    "y": [
+     2.4,
+     5.55
+    ],
+    "pul": "DIN 433 M2 (Ø2.2/Ø4.5 × 0.3)"
+   }
+  ],
+  "pul_kalinlik": 0.3,
+  "tekerlek_cebi": {
+   "x": [
+    -4.5,
+    4.5
+   ],
+   "z": [
+    -22.193,
+    -13.193
+   ],
+   "derinlik": 0.6,
+   "kose_R": 1.0,
+   "not": "tam orta tıkta eğik tekerlek – taban >= 0.8 için"
+  },
+  "vida_delikleri": {
+   "tip": "M2 havşa başlı geçiş (ISO 7046-1 / DIN 965 H; lider S5 onayı)",
+   "gecis_cap": 2.4,
+   "havsa_cap": 4.4,
+   "havsa_aci": 90.0,
+   "havsa_derinlik": 1.0,
+   "konumlar_xz": [
+    [
+     -22.86,
+     28.829
+    ],
+    [
+     22.86,
+     28.829
+    ],
+    [
+     -22.86,
+     -28.829
+    ],
+    [
+     22.86,
+     -28.829
+    ]
+   ]
+  },
+  "lens_penceresi": {
+   "merkez_xz": [
+    0.0,
+    10.927
+   ],
+   "boy_x": 19.1,
+   "boy_z": 21.4,
+   "kose_R": 1.0,
+   "tip": "tümünden pencere (lider S4)",
+   "durum": "doğrulanmadı (LM19-LSI çizimi)",
+   "not": "Lider S4: tümünden pencere 21.4 × 19.1; lens tabana OTURMAZ, karttan (kılavuz pimleri) asılı durur. Cep + 12 × 10 geçiş LM19-LSI çizimiyle doğrulanınca revizyon"
+  },
+  "ayak_cepleri": {
+   "derinlik": 0.25,
+   "kose_R": 2.0,
+   "liste": [
+    {
+     "ad": "Ön Ayak",
+     "merkez_xz": [
+      0.0,
+      -40.0
+     ],
+     "boy_x": 28.0,
+     "boy_z": 6.0
+    },
+    {
+     "ad": "Arka Ayak",
+     "merkez_xz": [
+      0.0,
+      62.0
+     ],
+     "boy_x": 30.0,
+     "boy_z": 6.0
+    },
+    {
+     "ad": "Sol Lens Ayağı",
+     "merkez_xz": [
+      -14.55,
+      10.927
+     ],
+     "boy_x": 4.0,
+     "boy_z": 18.0
+    },
+    {
+     "ad": "Sağ Lens Ayağı",
+     "merkez_xz": [
+      14.55,
+      10.927
+     ],
+     "boy_x": 4.0,
+     "boy_z": 18.0
+    }
+   ]
+  },
+  "ptfe_kalinlik": 0.65,
+  "alt_kenar_pahi": 0.5
+ },
+ "tus": {
+  "cizgi": {
+   "ic_x": 7.95,
+   "kontur_ofseti": 3.35,
+   "arka_z": 20.0,
+   "on_yay_R": 76.65,
+   "kose_yay_R": 9.65
+  },
+  "plaka_et": 1.6,
+  "mentese": {
+   "eksen": "X'e paralel",
+   "z": 18.0,
+   "y": 33.0,
+   "pim_cap": 1.75,
+   "pim_x": [
+    9.0,
+    20.5
+   ],
+   "kabuk_delik_derinlik": 11.6,
+   "tus_kulaklari": [
+    {
+     "x": [
+      11.3,
+      13.3
+     ],
+     "z": [
+      16.0,
+      20.0
+     ],
+     "y": [
+      31.0,
+      37.3
+     ],
+     "delik_cap": 2.0,
+     "kirpma": null
+    },
+    {
+     "x": [
+      17.2,
+      19.2
+     ],
+     "z": [
+      16.0,
+      20.0
+     ],
+     "y": [
+      31.0,
+      37.3
+     ],
+     "delik_cap": 2.0,
+     "kirpma": null
+    }
+   ]
+  },
+  "ust_dur": {
+   "x": [
+    13.0,
+    19.0
+   ],
+   "yay_merkezi_xz": [
+    0.0,
+    32.0
+   ],
+   "R": {
+    "bag_ic": 75.85,
+    "bag_dis": 76.45,
+    "dil_uc": 77.55
+   },
+   "dil_y": [
+    14.77,
+    15.77
+   ],
+   "bag_y": [
+    14.77,
+    18.7
+   ],
+   "bosluk_tasarim": 0.05,
+   "not": "Dil ucu kabuk ön bandının (pencere ön kenarı R 77) 0.55 altına girer; tasarım konumunda kabuk iç yüzüne 0.05. Sol tuşta x aynası."
+  },
+  "nub": {
+   "x": 19.05,
+   "z": -22.063,
+   "cap": 2.5,
+   "uc_y": 13.645,
+   "ust_y": 21.15
+  },
+  "strok_durdurucu": {
+   "x": 19.05,
+   "z": -17.5,
+   "cap": 3.0,
+   "alt_y": 13.276,
+   "ust_y": 22.25,
+   "konan_yer": "SW1/SW2 gövde üstü (y 12.445)"
+  },
+  "theta_tam_strok_rad": 0.022,
+  "not": "Sol tuş = sağ tuşun Sağ Düzlem'e göre aynası (x -> -x)."
+ },
+ "tekerlek": {
+  "merkez": [
+   0.0,
+   14.445,
+   -17.693
+  ],
+  "cap": 22.0,
+  "genislik": 7.0,
+  "oluk": {
+   "adet": 24,
+   "genislik": 1.0,
+   "derinlik": 0.6,
+   "yon": "X'e paralel (eksenel)"
+  },
+  "kenar_pahi": 0.5,
+  "aks": [
+   {
+    "ad": "Encoder Saplaması",
+    "cap": 3.4,
+    "d_kesik_duz": 3.0,
+    "d_kesim_y": 15.745,
+    "x": [
+     -9.59,
+     -7.14
+    ],
+    "uc_pahi": 0.3,
+    "sokma": 2.2,
+    "not": "EC10E içi boş mil (Ø3.6 yer kaplama) - DOĞRULANACAK: saplama Ø = delik Ø − 0.2, D = delik D − 0.2"
+   },
+   {
+    "ad": "Göbek Dayama Omzu",
+    "cap": 5.0,
+    "x": [
+     -7.14,
+     -3.5
+    ],
+    "not": "-X dayanağı: EC10E göbek ucuna 0.25"
+   },
+   {
+    "ad": "Sağ Dayama Omzu",
+    "cap": 4.2,
+    "x": [
+     3.5,
+     4.35
+    ],
+    "not": "+X dayanağı: askı sol yüzüne 0.25"
+   },
+   {
+    "ad": "Askı Aksı",
+    "cap": 3.0,
+    "x": [
+     4.35,
+     8.0
+    ]
+   },
+   {
+    "ad": "Orta Tık Ucu",
+    "cap": 1.6,
+    "x": [
+     8.0,
+     13.2
+    ],
+    "kok_radyusu": 0.4
+   },
+   {
+    "ad": "Orta Tık Dur Bileziği",
+    "cap": 2.071,
+    "x": [
+     13.2,
+     13.5
+    ],
+    "tam_cap": 2.071,
+    "not": "lider S1: mekanik dur; dış alt kenarı (x 13.5) SW3 gövde üstüne oturur. −X kaymada da plunger'ın dışında"
+   }
+  ],
+  "alt_y": 3.445,
+  "ust_y": 25.445,
+  "orta_tik": {
+   "uc_alt_y_dinlenme": 13.645,
+   "sw3_plunger_ust_y": 13.445,
+   "egilme_merkezi_x": -8.49,
+   "alfa_dur_rad": 0.044,
+   "alfa_izin_rad": 0.087,
+   "aski_inisi_durda": 0.619,
+   "plunger_inisi_durda": 0.875,
+   "kenar_ek": 0.04,
+   "plunger_kose_basilma": [
+    {
+     "x": 9.98,
+     "z": -18.218,
+     "basilma": 0.613
+    },
+    {
+     "x": 9.98,
+     "z": -17.018,
+     "basilma": 0.613
+    },
+    {
+     "x": 12.88,
+     "z": -18.218,
+     "basilma": 0.74
+    },
+    {
+     "x": 12.88,
+     "z": -17.018,
+     "basilma": 0.74
+    }
+   ],
+   "basilma_siniri": [
+    0.6,
+    0.75
+   ],
+   "kenar_not": "en çok basılan plunger kenarında (x 12.88) iniş = STROK + KENAR_EK = 0.940; köşe basılması temas çizgisi (uç altı) rijit dönmüş, dönme Z çevresinde olduğundan z'den bağımsız",
+   "bilezik_alt_y_dinlenme": 13.41,
+   "mekanik_dur": "dur bileziği Ø2.071 (x 13.2…13.5) dış alt kenarı SW3 gövde üstüne oturur; eğik aks, dönme merkezi göbekte (lider S1)"
+  },
+  "takma": {
+   "kayma_payi": 2.4,
+   "sira": "kart elde; tekerlek +X'e 2.4 kaydırılmış olarak çentiğe indirilir, -X'e itilip saplama göbeğe sokulur"
+  }
+ },
+ "yan_tus": {
+  "pim_ekseni": "Z'ye paralel",
+  "pivot_xy": [
+   -26.0,
+   14.0
+  ],
+  "pim_cap": 1.75,
+  "delik_cap": 2.0,
+  "kesit_xy": {
+   "gobek": {
+    "merkez": [
+     -26.0,
+     14.0
+    ],
+    "R": 2.0
+   },
+   "baglanti": {
+    "x": [
+     -27.9,
+     -25.0
+    ],
+    "y": [
+     14.0,
+     18.25
+    ]
+   },
+   "ped": {
+    "x": [
+     -32.39,
+     -26.0
+    ],
+    "y": [
+     18.25,
+     23.75
+    ]
+   }
+  },
+  "z_yerel": {
+   "ped": [
+    -11.0,
+    3.0
+   ],
+   "gobek_baglanti": [
+    -7.0,
+    2.3
+   ],
+   "kol": [
+    -2.0,
+    2.0
+   ]
+  },
+  "kol": {
+   "x": [
+    -26.0,
+    -17.13
+   ],
+   "y": [
+    14.145,
+    16.145
+   ]
+  },
+  "nub": {
+   "x": -18.38,
+   "cap": 2.5,
+   "uc_y": 13.645,
+   "ust_y": 14.145
+  },
+  "durdurucu": {
+   "x": [
+    -22.0,
+    -20.5
+   ],
+   "y": [
+    13.065,
+    14.145
+   ],
+   "z_yerel": [
+    -2.0,
+    2.0
+   ]
+  },
+  "theta_tam_strok_rad": 0.114,
+  "dur_egim_tan": 0.115,
+  "kenar_ek": 0.044,
+  "plunger_kose_basilma": {
+   "SW5": [
+    {
+     "x": -18.98,
+     "z": 3.757,
+     "basilma": 0.607
+    },
+    {
+     "x": -18.98,
+     "z": 6.657,
+     "basilma": 0.607
+    },
+    {
+     "x": -17.78,
+     "z": 3.757,
+     "basilma": 0.744
+    },
+    {
+     "x": -17.78,
+     "z": 6.657,
+     "basilma": 0.744
+    }
+   ],
+   "SW6": [
+    {
+     "x": -18.98,
+     "z": 21.537,
+     "basilma": 0.607
+    },
+    {
+     "x": -18.98,
+     "z": 24.437,
+     "basilma": 0.607
+    },
+    {
+     "x": -17.78,
+     "z": 21.537,
+     "basilma": 0.744
+    },
+    {
+     "x": -17.78,
+     "z": 24.437,
+     "basilma": 0.744
+    }
+   ]
+  },
+  "basilma_siniri": [
+   0.6,
+   0.75
+  ],
+  "sol_tus_bosluk_pahi": {
+   "x_bas": -29.5,
+   "x_son": -26.0,
+   "z_boy": 1.2,
+   "y_boy": 0.6,
+   "kose_yz": [
+    23.75,
+    -5.793
+   ],
+   "unsur": "Sol Tuş Boşluk Pahı (Kes-Ekstrüzyon, +X tümünden)",
+   "sw_olcum_iki_tus_basili": 0.457,
+   "sw_olcum_yalniz_sol_basili": 0.666,
+   "hedef": 0.3
+  },
+  "ornekler": [
+   {
+    "ad": "Yan Tuş İleri (SW5)",
+    "z_merkez": 5.207,
+    "W_y21": 30.94,
+    "cikinti": 1.45,
+    "cikinti_on_arka_uc": [
+     1.64,
+     1.27
+    ]
+   },
+   {
+    "ad": "Yan Tuş Geri (SW6)",
+    "z_merkez": 22.987,
+    "W_y21": 31.4,
+    "cikinti": 0.99,
+    "cikinti_on_arka_uc": [
+     1.17,
+     0.8
+    ]
+   }
+  ],
+  "not": "Aynı parça iki kez; parça SW5 konumunda (z_merkez 5.207) çizilir, ikinci örnek +17.780 Z ötelenir."
+ },
+ "pcb_sw": {
+  "donusum": "xs = xg - 39.370 ; ys = zg + 5.85 ; zs = -(yg + 45.593)",
+  "kart": {
+   "y_alt": 5.85,
+   "y_ust_step": 7.36,
+   "y_ust_bilesen": 7.445,
+   "x": [
+    -24.892,
+    24.892
+   ],
+   "z": [
+    -30.861,
+    30.861
+   ],
+   "kontur_xz": [
+    [
+     -6.35,
+     -7.493
+    ],
+    [
+     -6.35,
+     -30.353
+    ],
+    [
+     -6.858,
+     -30.861
+    ],
+    [
+     -24.384,
+     -30.861
+    ],
+    [
+     -24.892,
+     -30.353
+    ],
+    [
+     -24.892,
+     30.353
+    ],
+    [
+     -24.384,
+     30.861
+    ],
+    [
+     24.384,
+     30.861
+    ],
+    [
+     24.892,
+     30.353
+    ],
+    [
+     24.892,
+     -30.353
+    ],
+    [
+     24.384,
+     -30.861
+    ],
+    [
+     6.858,
+     -30.861
+    ],
+    [
+     6.35,
+     -30.353
+    ],
+    [
+     6.35,
+     -7.493
+    ],
+    [
+     5.08,
+     -6.223
+    ],
+    [
+     -5.08,
+     -6.223
+    ]
+   ],
+   "centik": {
+    "x": [
+     -6.35,
+     6.35
+    ],
+    "z": [
+     -30.861,
+     -6.223
+    ],
+    "dip_pahi": 1.27,
+    "agiz_pahi": 0.508
+   },
+   "lens_kesigi": {
+    "merkez_xz": [
+     0.0,
+     11.657
+    ],
+    "boy_x": 8.6,
+    "boy_z": 17.26
+   }
+  },
+  "m2_delikler_xz": [
+   [
+    -22.86,
+    28.829
+   ],
+   [
+    22.86,
+    28.829
+   ],
+   [
+    -22.86,
+    -28.829
+   ],
+   [
+    22.86,
+    -28.829
+   ]
+  ],
+  "bilesenler": {
+   "D1": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     -20.95,
+     7.445,
+     -13.119
+    ],
+    "govde_max": [
+     -17.15,
+     8.705,
+     -11.519
+    ]
+   },
+   "C13": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     22.714,
+     7.445,
+     8.344
+    ],
+    "govde_max": [
+     23.514,
+     8.245,
+     9.944
+    ]
+   },
+   "C400": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     0.87,
+     7.445,
+     24.459
+    ],
+    "govde_max": [
+     1.67,
+     8.245,
+     26.059
+    ]
+   },
+   "D7": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     9.614,
+     7.445,
+     -4.567
+    ],
+    "govde_max": [
+     11.214,
+     8.705,
+     -0.767
+    ]
+   },
+   "R4": {
+    "urun": "R_0603_1608Metric",
+    "govde_min": [
+     19.539,
+     7.445,
+     8.471
+    ],
+    "govde_max": [
+     20.339,
+     7.895,
+     10.071
+    ]
+   },
+   "Y1": {
+    "urun": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    "govde_min": [
+     15.546,
+     7.445,
+     24.15
+    ],
+    "govde_max": [
+     18.746,
+     8.085,
+     26.651
+    ]
+   },
+   "U3": {
+    "urun": "QFN-56-1EP_7x7mm_P0.4mm_EP5.6x5.6mm",
+    "govde_min": [
+     14.285,
+     7.445,
+     12.116
+    ],
+    "govde_max": [
+     21.285,
+     8.365,
+     19.116
+    ]
+   },
+   "R3": {
+    "urun": "R_0603_1608Metric",
+    "govde_min": [
+     18.904,
+     7.445,
+     5.423
+    ],
+    "govde_max": [
+     19.704,
+     7.895,
+     7.023
+    ]
+   },
+   "D10": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     -15.87,
+     7.445,
+     12.027
+    ],
+    "govde_max": [
+     -12.07,
+     8.705,
+     13.627
+    ]
+   },
+   "SW2": {
+    "urun": "SW_Tactile_SPDT_Omron_D2F",
+    "govde_min": [
+     16.15,
+     7.445,
+     -26.593
+    ],
+    "govde_max": [
+     21.95,
+     13.445,
+     -13.793
+    ],
+    "tht_uc_y": 3.945,
+    "plunger_ust": [
+     19.05,
+     13.445,
+     -22.063
+    ],
+    "plunger_min": [
+     17.6,
+     12.445,
+     -22.663
+    ],
+    "plunger_max": [
+     20.5,
+     13.445,
+     -21.463
+    ],
+    "govde_ust_y": 12.445
+   },
+   "R1": {
+    "urun": "R_0603_1608Metric",
+    "govde_min": [
+     -7.385,
+     7.445,
+     7.836
+    ],
+    "govde_max": [
+     -6.585,
+     7.895,
+     9.436
+    ]
+   },
+   "C3": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     6.585,
+     7.445,
+     16.091
+    ],
+    "govde_max": [
+     7.385,
+     8.245,
+     17.691
+    ]
+   },
+   "SW3": {
+    "urun": "SW_Tactile_SPDT_Omron_D2F",
+    "govde_min": [
+     8.53,
+     7.445,
+     -22.148
+    ],
+    "govde_max": [
+     14.33,
+     13.445,
+     -9.348
+    ],
+    "tht_uc_y": 3.945,
+    "plunger_ust": [
+     11.43,
+     13.445,
+     -17.618
+    ],
+    "plunger_min": [
+     9.98,
+     12.445,
+     -18.218
+    ],
+    "plunger_max": [
+     12.88,
+     13.445,
+     -17.018
+    ],
+    "govde_ust_y": 12.445
+   },
+   "C300": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     19.6,
+     7.445,
+     24.546
+    ],
+    "govde_max": [
+     20.4,
+     8.245,
+     26.146
+    ]
+   },
+   "C10": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     21.19,
+     7.445,
+     8.344
+    ],
+    "govde_max": [
+     21.99,
+     8.245,
+     9.944
+    ]
+   },
+   "C1": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     3.41,
+     7.445,
+     27.521
+    ],
+    "govde_max": [
+     4.21,
+     8.245,
+     29.121
+    ]
+   },
+   "U2": {
+    "urun": "PixArt_PDIP-16_10.9x16.2mm_P1.78mm",
+    "govde_min": [
+     -4.55,
+     7.445,
+     2.827
+    ],
+    "govde_max": [
+     4.55,
+     10.745,
+     19.027
+    ],
+    "tht_uc_y": 4.445
+   },
+   "R40": {
+    "urun": "R_0603_1608Metric",
+    "govde_min": [
+     -7.512,
+     7.445,
+     14.821
+    ],
+    "govde_max": [
+     -6.712,
+     7.895,
+     16.421
+    ]
+   },
+   "C6": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     17.993,
+     7.445,
+     22.472
+    ],
+    "govde_max": [
+     19.593,
+     8.245,
+     23.272
+    ]
+   },
+   "U10": {
+    "urun": "SOT-223",
+    "govde_min": [
+     -7.462,
+     7.445,
+     23.533
+    ],
+    "govde_max": [
+     -0.462,
+     9.145,
+     30.033
+    ]
+   },
+   "C500": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     17.761,
+     7.445,
+     8.471
+    ],
+    "govde_max": [
+     18.561,
+     8.245,
+     10.071
+    ]
+   },
+   "SW5": {
+    "urun": "SW_Tactile_SPDT_Omron_D2F",
+    "govde_min": [
+     -22.91,
+     7.445,
+     2.307
+    ],
+    "govde_max": [
+     -10.11,
+     13.445,
+     8.107
+    ],
+    "tht_uc_y": 3.945,
+    "plunger_ust": [
+     -18.38,
+     13.445,
+     5.207
+    ],
+    "plunger_min": [
+     -18.98,
+     12.445,
+     3.757
+    ],
+    "plunger_max": [
+     -17.78,
+     13.445,
+     6.657
+    ],
+    "govde_ust_y": 12.445
+   },
+   "SW6": {
+    "urun": "SW_Tactile_SPDT_Omron_D2F",
+    "govde_min": [
+     -22.91,
+     7.445,
+     20.087
+    ],
+    "govde_max": [
+     -10.11,
+     13.445,
+     25.887
+    ],
+    "tht_uc_y": 3.945,
+    "plunger_ust": [
+     -18.38,
+     13.445,
+     22.987
+    ],
+    "plunger_min": [
+     -18.98,
+     12.445,
+     21.537
+    ],
+    "plunger_max": [
+     -17.78,
+     13.445,
+     24.437
+    ],
+    "govde_ust_y": 12.445
+   },
+   "D4": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     17.15,
+     7.445,
+     -10.579
+    ],
+    "govde_max": [
+     20.95,
+     8.705,
+     -8.979
+    ]
+   },
+   "D5": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     17.15,
+     7.445,
+     -8.039
+    ],
+    "govde_max": [
+     20.95,
+     8.705,
+     -6.439
+    ]
+   },
+   "D3": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     17.15,
+     7.445,
+     -13.119
+    ],
+    "govde_max": [
+     20.95,
+     8.705,
+     -11.519
+    ]
+   },
+   "C14": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     11.138,
+     7.445,
+     10.395
+    ],
+    "govde_max": [
+     12.738,
+     8.245,
+     11.195
+    ]
+   },
+   "D9": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     -20.696,
+     7.445,
+     12.027
+    ],
+    "govde_max": [
+     -16.896,
+     8.705,
+     13.627
+    ]
+   },
+   "R100": {
+    "urun": "R_0603_1608Metric",
+    "govde_min": [
+     7.455,
+     7.445,
+     2.902
+    ],
+    "govde_max": [
+     9.055,
+     7.895,
+     3.702
+    ]
+   },
+   "C7": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     17.38,
+     7.445,
+     5.423
+    ],
+    "govde_max": [
+     18.18,
+     8.245,
+     7.023
+    ]
+   },
+   "USB1": {
+    "urun": "PinHeader_1x04_P2.54mm_Vertical",
+    "govde_min": [
+     -20.31,
+     7.445,
+     27.813
+    ],
+    "govde_max": [
+     -10.15,
+     15.985,
+     30.353
+    ],
+    "tht_uc_y": 4.445
+   },
+   "D12": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     -15.87,
+     7.445,
+     14.567
+    ],
+    "govde_max": [
+     -12.07,
+     8.705,
+     16.167
+    ]
+   },
+   "SW4": {
+    "urun": "SW_Tactile_SPDT_Omron_D2F",
+    "govde_min": [
+     -3.86,
+     7.445,
+     -5.313
+    ],
+    "govde_max": [
+     8.94,
+     13.445,
+     0.487
+    ],
+    "tht_uc_y": 3.945,
+    "plunger_ust": [
+     0.67,
+     13.445,
+     -2.413
+    ],
+    "plunger_min": [
+     0.07,
+     12.445,
+     -3.863
+    ],
+    "plunger_max": [
+     1.27,
+     13.445,
+     -0.963
+    ],
+    "govde_ust_y": 12.445
+   },
+   "C100": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     0.87,
+     7.445,
+     27.507
+    ],
+    "govde_max": [
+     1.67,
+     8.245,
+     29.107
+    ]
+   },
+   "C4": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     6.585,
+     7.445,
+     13.043
+    ],
+    "govde_max": [
+     7.385,
+     8.245,
+     14.643
+    ]
+   },
+   "C9": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     22.841,
+     7.445,
+     16.98
+    ],
+    "govde_max": [
+     23.641,
+     8.245,
+     18.58
+    ]
+   },
+   "D6": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     17.15,
+     7.445,
+     -5.499
+    ],
+    "govde_max": [
+     20.95,
+     8.705,
+     -3.899
+    ]
+   },
+   "C12": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     22.714,
+     7.445,
+     11.392
+    ],
+    "govde_max": [
+     23.514,
+     8.245,
+     12.992
+    ]
+   },
+   "C200": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     14.313,
+     7.445,
+     22.206
+    ],
+    "govde_max": [
+     15.913,
+     8.245,
+     23.006
+    ]
+   },
+   "U4": {
+    "urun": "SOIC-8_5.3x5.3mm_P1.27mm",
+    "govde_min": [
+     7.657,
+     7.445,
+     4.335
+    ],
+    "govde_max": [
+     15.457,
+     9.605,
+     9.635
+    ]
+   },
+   "D2": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     -20.95,
+     7.445,
+     -10.579
+    ],
+    "govde_max": [
+     -17.15,
+     8.705,
+     -8.979
+    ]
+   },
+   "R500": {
+    "urun": "R_0603_1608Metric",
+    "govde_min": [
+     21.063,
+     7.445,
+     23.33
+    ],
+    "govde_max": [
+     21.863,
+     7.895,
+     24.93
+    ]
+   },
+   "SW1": {
+    "urun": "SW_Tactile_SPDT_Omron_D2F",
+    "govde_min": [
+     -21.95,
+     7.445,
+     -26.593
+    ],
+    "govde_max": [
+     -16.15,
+     13.445,
+     -13.793
+    ],
+    "tht_uc_y": 3.945,
+    "plunger_ust": [
+     -19.05,
+     13.445,
+     -22.063
+    ],
+    "plunger_min": [
+     -20.5,
+     12.445,
+     -22.663
+    ],
+    "plunger_max": [
+     -17.6,
+     13.445,
+     -21.463
+    ],
+    "govde_ust_y": 12.445
+   },
+   "Encoder1": {
+    "urun": "Alps_EC10E",
+    "govde_min": [
+     -15.39,
+     7.445,
+     -22.493
+    ],
+    "govde_max": [
+     -7.39,
+     18.445,
+     -12.893
+    ],
+    "tht_uc_y": 3.945
+   },
+   "C2": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     3.41,
+     7.445,
+     24.473
+    ],
+    "govde_max": [
+     4.21,
+     8.245,
+     26.073
+    ]
+   },
+   "C11": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     17.869,
+     7.445,
+     21.011
+    ],
+    "govde_max": [
+     19.469,
+     8.245,
+     21.811
+    ]
+   },
+   "U1": {
+    "urun": "SOT-223",
+    "govde_min": [
+     5.644,
+     7.445,
+     23.547
+    ],
+    "govde_max": [
+     12.644,
+     9.145,
+     30.047
+    ]
+   },
+   "D11": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     -20.696,
+     7.445,
+     14.567
+    ],
+    "govde_max": [
+     -16.896,
+     8.705,
+     16.167
+    ]
+   },
+   "C8": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     20.917,
+     7.445,
+     6.458
+    ],
+    "govde_max": [
+     22.517,
+     8.245,
+     7.258
+    ]
+   },
+   "D8": {
+    "urun": "D_SOD-123",
+    "govde_min": [
+     12.154,
+     7.445,
+     -4.567
+    ],
+    "govde_max": [
+     13.754,
+     8.705,
+     -0.767
+    ]
+   },
+   "C15": {
+    "urun": "C_0603_1608Metric",
+    "govde_min": [
+     9.36,
+     7.445,
+     16.11
+    ],
+    "govde_max": [
+     10.96,
+     8.245,
+     16.91
+    ]
+   },
+   "R200": {
+    "urun": "R_0603_1608Metric",
+    "govde_min": [
+     7.455,
+     7.445,
+     1.378
+    ],
+    "govde_max": [
+     9.055,
+     7.895,
+     2.178
+    ]
+   },
+   "DUPONT_FIS": {
+    "urun": "Dupont 1x4 dişi fiş (varsayım: gövde 14 mm, başlık plastiğine oturur)",
+    "govde_min": [
+     -20.41,
+     9.985,
+     27.713
+    ],
+    "govde_max": [
+     -10.05,
+     23.985,
+     30.453
+    ],
+    "kablo_payi_ust": 2.0
+   }
+  },
+  "tht_delikler": [
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -19.04,
+    "z": 29.083,
+    "cap": 1.0
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -21.59,
+    "z": 22.987,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -16.5,
+    "z": 29.083,
+    "cap": 1.0
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -13.96,
+    "z": 29.083,
+    "cap": 1.0
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -16.51,
+    "z": 22.987,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -11.42,
+    "z": 29.083,
+    "cap": 1.0
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -11.43,
+    "z": 22.987,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -5.35,
+    "z": 16.617,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -21.59,
+    "z": 5.207,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -16.51,
+    "z": 5.207,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -5.35,
+    "z": 14.837,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -5.35,
+    "z": 13.057,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -5.35,
+    "z": 11.277,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -5.35,
+    "z": 9.497,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -5.35,
+    "z": 7.717,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -11.43,
+    "z": 5.207,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -5.35,
+    "z": 5.937,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -5.35,
+    "z": 4.157,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 5.35,
+    "z": 17.507,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 5.35,
+    "z": 15.727,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 16.51,
+    "z": 16.891,
+    "cap": 0.35
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 17.785,
+    "z": 16.891,
+    "cap": 0.35
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 16.51,
+    "z": 15.616,
+    "cap": 0.35
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 17.785,
+    "z": 15.616,
+    "cap": 0.35
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 19.06,
+    "z": 16.891,
+    "cap": 0.35
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 19.06,
+    "z": 15.616,
+    "cap": 0.35
+   },
+   {
+    "tip": "kesik",
+    "sinif": "dikdörtgen kesik (sensör lens açıklığı)",
+    "x": 0.0,
+    "z": 11.657,
+    "boy_x": 8.6,
+    "boy_z": 17.26
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 5.35,
+    "z": 13.947,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 5.35,
+    "z": 12.167,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 5.35,
+    "z": 10.387,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 5.35,
+    "z": 8.607,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 5.35,
+    "z": 6.827,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 5.35,
+    "z": 5.047,
+    "cap": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 11.938,
+    "z": 2.794,
+    "cap": 1.0
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 16.51,
+    "z": 14.341,
+    "cap": 0.35
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 17.785,
+    "z": 14.341,
+    "cap": 0.35
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 19.06,
+    "z": 14.341,
+    "cap": 0.35
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -2.54,
+    "z": -2.413,
+    "cap": 1.2
+   },
+   {
+    "tip": "oval_yuva",
+    "sinif": "THT oval yuva (encoder)",
+    "x": -10.89,
+    "z": -13.193,
+    "cap": 1.8,
+    "boy_x": 2.05,
+    "boy_z": 1.8
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -19.05,
+    "z": -15.113,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -19.05,
+    "z": -20.193,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": -19.05,
+    "z": -25.273,
+    "cap": 1.2
+   },
+   {
+    "tip": "oval_yuva",
+    "sinif": "THT oval yuva (encoder)",
+    "x": -8.89,
+    "z": -15.193,
+    "cap": 0.7,
+    "boy_x": 1.0,
+    "boy_z": 0.7
+   },
+   {
+    "tip": "oval_yuva",
+    "sinif": "THT oval yuva (encoder)",
+    "x": -8.89,
+    "z": -17.693,
+    "cap": 0.7,
+    "boy_x": 1.0,
+    "boy_z": 0.7
+   },
+   {
+    "tip": "oval_yuva",
+    "sinif": "THT oval yuva (encoder)",
+    "x": -10.89,
+    "z": -22.193,
+    "cap": 1.8,
+    "boy_x": 2.05,
+    "boy_z": 1.8
+   },
+   {
+    "tip": "oval_yuva",
+    "sinif": "THT oval yuva (encoder)",
+    "x": -8.89,
+    "z": -20.193,
+    "cap": 0.7,
+    "boy_x": 1.0,
+    "boy_z": 0.7
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 2.54,
+    "z": -2.413,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 7.62,
+    "z": -2.413,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 11.43,
+    "z": -10.668,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 11.43,
+    "z": -15.748,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 11.43,
+    "z": -20.828,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 19.05,
+    "z": -15.113,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 19.05,
+    "z": -20.193,
+    "cap": 1.2
+   },
+   {
+    "tip": "yuvarlak",
+    "sinif": "THT pin deliği",
+    "x": 19.05,
+    "z": -25.273,
+    "cap": 1.2
+   }
+  ],
+  "ec10e": {
+   "eksen_y": 14.445,
+   "eksen_z": -17.693,
+   "gobek_x": [
+    -15.39,
+    -7.39
+   ],
+   "gobek_cap": 5.2,
+   "ic_delik_cap": 3.6
+  },
+  "sensor_optik_merkez_xz": [
+   0.0,
+   10.927
+  ]
+ },
+ "satin_alinan": [
+  {
+   "ad": "M2×10 havşa başlı vida (ISO 7046-1 / DIN 965 H)",
+   "adet": 2,
+   "not": "arka kuleler; uç y 10.4 insert içinde (lider S5 onayı)"
+  },
+  {
+   "ad": "M2×16 havşa başlı vida (ISO 7046-1 / DIN 965 H)",
+   "adet": 2,
+   "not": "ön kuleler (insert D2F üstünde, y 12.9…16.9); uç y 16.4 (lider S5 onayı)"
+  },
+  {
+   "ad": "M2×3 ısıl insert (dış Ø3.5–3.6)",
+   "adet": 4,
+   "not": "delik Ø3.2; ön kulelerde üstten × 4.0 (omuza kadar), arka kulelerde alttan kör × 3.5 (sürüm 3.2)"
+  },
+  {
+   "ad": "M2 pul DIN 433 (Ø2.2/Ø4.5 × 0.3)",
+   "adet": 4,
+   "not": "direk ile kart altı arasında; kart yüksekliği ayarı ±0.3"
+  },
+  {
+   "ad": "Ø1.75 PLA filament pim",
+   "adet": 4,
+   "not": "sol tuş 11.5, sağ tuş 11.5 (sürüm 3.2), yan tuş 2 × 16.34 mm"
+  },
+  {
+   "ad": "PTFE ayak 0.65 mm (yapışkanlı levhadan kesilir)",
+   "adet": 4,
+   "not": "ölçüler alt_kabuk.ayak_cepleri"
+  },
+  {
+   "ad": "Omron D2F-01 (PCB'de, 6 adet)",
+   "adet": 0,
+   "not": "PCB ile gelir; listeye bilgi için"
+  },
+  {
+   "ad": "LM19-LSI lens",
+   "adet": 1,
+   "not": "PMW3360 ile; modellenmez"
+  },
+  {
+   "ad": "4 telli kablo + Dupont 1x4 dişi fiş",
+   "adet": 1,
+   "not": "dış çap en çok Ø4.3 (çıkış Ø4.5, 0.2 çap boşluğu)"
+  }
+ ]
+}

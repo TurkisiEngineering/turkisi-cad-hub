@@ -1,0 +1,86 @@
+belge diskten açıldı: 261125-013 Üst Kabuk.SLDPRT (11/26/2026 02:08:55)
+belge: 261125-013 Üst Kabuk.SLDPRT
+  başlangıç hacmi 24816.392
+  AddPoints: 1
+  Name2: Çizim2  Arka Insert Delikleri Ø3.2×4 Konumları; Çizim1  Arka Insert Delikleri Ø3.2×4 Profili; 
+    nokta (22.86; 7.445; 28.829)
+    nokta (-22.86; 7.445; 28.829)
+    ölçü DelikAraX@Arka Insert Delikleri Ø3.2×4 Konumları@261125-013 Üst Kabuk.Part = 45,72 (ilk 45,72)
+    ölçü DelikZ@Arka Insert Delikleri Ø3.2×4 Konumları@261125-013 Üst Kabuk.Part = 28,829 (ilk 28,829)
+  Arka Insert Delikleri Ø3.2×4 konum taslağı durumu: 3
+  Tanim2: Type=22; EndCondition=0; FastenerSize=Ø3.2; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=3,2; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=4; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0°; DrillAngle=118°; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0°; FarSideCounterSink=False; 
+  [Arka Insert Delikleri Ø3.2×4] hata kodu 0, uyarı False; unsur 61; gövde 1; hacim 24746,898 (beklenen 24746,898 ±1,68988771783977); kutu X -3232 Y 2,440 Z -4874
+  AddPoints: 1
+  Name2: Çizim4  Ön Insert Delikleri Ø3.2×4 Konumları; Çizim3  Ön Insert Delikleri Ø3.2×4 Profili; 
+    nokta (22.86; 16.9; -28.829)
+    nokta (-22.86; 16.9; -28.829)
+    ölçü DelikAraX@Ön Insert Delikleri Ø3.2×4 Konumları@261125-013 Üst Kabuk.Part = 45,72 (ilk 45,72)
+    ölçü DelikZ@Ön Insert Delikleri Ø3.2×4 Konumları@261125-013 Üst Kabuk.Part = 28,829 (ilk 28,829)
+  Ön Insert Delikleri Ø3.2×4 konum taslağı durumu: 3
+  Tanim2: Type=22; EndCondition=0; FastenerSize=Ø3.2; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=3,2; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=4; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0°; DrillAngle=118°; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0°; FarSideCounterSink=False; 
+  [Ön Insert Delikleri Ø3.2×4] hata kodu 0, uyarı False; unsur 62; gövde 1; hacim 24677,403 (beklenen 24677,403 ±1,68988771783977); kutu X -3232 Y 2,440 Z -4874
+  AddPoints: 1
+  Name2: Çizim6  Ön Vida Geçiş Delikleri Ø2.4 Konumları; Çizim5  Ön Vida Geçiş Delikleri Ø2.4 Profili; 
+    nokta (22.86; 7.445; -28.829)
+    nokta (-22.86; 7.445; -28.829)
+    ölçü DelikAraX@Ön Vida Geçiş Delikleri Ø2.4 Konumları@261125-013 Üst Kabuk.Part = 45,72 (ilk 45,72)
+    ölçü DelikZ@Ön Vida Geçiş Delikleri Ø2.4 Konumları@261125-013 Üst Kabuk.Part = 28,829 (ilk 28,829)
+  Ön Vida Geçiş Delikleri Ø2.4 konum taslağı durumu: 3
+  Tanim2: Type=22; EndCondition=0; FastenerSize=Ø2.4; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=2,4; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=5,455; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0°; DrillAngle=118°; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0°; FarSideCounterSink=False; 
+  [Ön Vida Geçiş Delikleri Ø2.4] hata kodu 0, uyarı False; unsur 63; gövde 1; hacim 24632,397 (beklenen 24632,397 ±1,20013020365247); kutu X -3232 Y 2,440 Z -4874
+  Name2: Çizim8  Menteşe Pim Delikleri Ø1.8 Konumları; Çizim7  Menteşe Pim Delikleri Ø1.8 Profili; 
+    nokta (9; 33; 18)
+    ölçü PimY@Menteşe Pim Delikleri Ø1.8 Konumları@261125-013 Üst Kabuk.Part = 33 (ilk 33)
+    ölçü PimZ@Menteşe Pim Delikleri Ø1.8 Konumları@261125-013 Üst Kabuk.Part = 18 (ilk 18)
+  Menteşe Pim Delikleri Ø1.8 konum taslağı durumu: 3
+  Tanim2: Type=22; EndCondition=0; FastenerSize=Ø1.8; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=1,8; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=12; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0°; DrillAngle=118°; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0°; FarSideCounterSink=False; 
+  [Menteşe Pim Delikleri Ø1.8] hata kodu 0, uyarı False; unsur 64; gövde 1; hacim 24623,032 (beklenen 24623,032 ±0,487302327688464); kutu X -3232 Y 2,440 Z -4874
+  Name2: Çizim10  Yan Pim Delikleri Ø1.8 Konumları; Çizim9  Yan Pim Delikleri Ø1.8 Profili; 
+    nokta (-26; 14; -4.593)
+    ölçü YanPimX@Yan Pim Delikleri Ø1.8 Konumları@261125-013 Üst Kabuk.Part = 26 (ilk 26)
+    ölçü YanPimY@Yan Pim Delikleri Ø1.8 Konumları@261125-013 Üst Kabuk.Part = 14 (ilk 14)
+  Yan Pim Delikleri Ø1.8 konum taslağı durumu: 3
+  Tanim2: Type=22; EndCondition=0; FastenerSize=Ø1.8; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=1,8; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=32,68; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0°; DrillAngle=118°; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0°; FarSideCounterSink=False; 
+  [Yan Pim Delikleri Ø1.8] hata kodu 0, uyarı False; unsur 65; gövde 1; hacim 24591,274 (beklenen 24591,274 ±0,93515463633217); kutu X -3232 Y 2,440 Z -4874
+  KAYIT TAMAM: SaveAs3  0; dosya saati değişti; kirli False
+  kayıt denetimi: dosya 690571 bayt, katı gövde 1
+ağaç:
+  Gövde Kütüğü Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Gövde Kütüğü [Extrusion] hata kodu 0, uyarı False
+  Yan Siluet Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Yan Siluet Kesimi [ICE] hata kodu 0, uyarı False
+  Kesit Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Kesit Kesimi [ICE] hata kodu 0, uyarı False
+  Sırt Radyusu R7.5 [Fillet] hata kodu 0, uyarı False
+  Üst Kenar Radyusları R6 [Fillet] hata kodu 0, uyarı False
+  Kabuk [Shell] hata kodu 0, uyarı False
+  Sağ Tuş Penceresi Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Sağ Tuş Penceresi [ICE] hata kodu 0, uyarı False
+  Tuş Penceresi Aynası [MirrorPattern] hata kodu 0, uyarı False
+  Tekerlek Yarığı Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Tekerlek Yarığı [ICE] hata kodu 0, uyarı False
+  Arka Insert Kuleleri Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Arka Insert Kuleleri [ICE] hata kodu 0, uyarı False
+  Ön Insert Kuleleri - Alt Bölüm Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Ön Insert Kuleleri - Alt Bölüm [ICE] hata kodu 0, uyarı False
+  Ön Insert Kuleleri - Üst Bölüm Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Ön Insert Kuleleri - Üst Bölüm [ICE] hata kodu 0, uyarı False
+  Askı Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Askı [ICE] hata kodu 0, uyarı False
+  DPI Kılavuz Tüpü Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  DPI Kılavuz Tüpü [ICE] hata kodu 0, uyarı False
+  Yan Pim Kulağı Ön Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Yan Pim Kulağı Ön [ICE] hata kodu 0, uyarı False
+  Yan Pim Kulağı Orta Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Yan Pim Kulağı Orta [ICE] hata kodu 0, uyarı False
+  Yan Pim Kulağı Arka Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Yan Pim Kulağı Arka [ICE] hata kodu 0, uyarı False
+  Menteşe Kulağı 1 Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Menteşe Kulağı 1 [ICE] hata kodu 0, uyarı False
+  Menteşe Kulağı 2 Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Menteşe Kulağı 2 [ICE] hata kodu 0, uyarı False
+  Arka Insert Delikleri Ø3.2×4 [HoleWzd] hata kodu 0, uyarı False
+  Ön Insert Delikleri Ø3.2×4 [HoleWzd] hata kodu 0, uyarı False
+  Ön Vida Geçiş Delikleri Ø2.4 [HoleWzd] hata kodu 0, uyarı False
+  Menteşe Pim Delikleri Ø1.8 [HoleWzd] hata kodu 0, uyarı False
+  Yan Pim Delikleri Ø1.8 [HoleWzd] hata kodu 0, uyarı False

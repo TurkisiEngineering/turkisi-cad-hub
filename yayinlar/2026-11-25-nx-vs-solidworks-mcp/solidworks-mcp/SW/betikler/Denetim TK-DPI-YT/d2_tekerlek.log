@@ -1,0 +1,285 @@
+=== Tekerlek === C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT
+dosya: 292181 bayt, 11/26/2026 01:38:36, dizin C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi
+önceden açık: False
+belge diskten açıldı: 261125-010 Tekerlek.SLDPRT (11/26/2026 01:38:36)
+başlık: 261125-010 Tekerlek.SLDPRT; yol: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT; kirli: False
+dosya özellikleri:
+  Malzeme = 'PET' (ham '"SW-Malzeme@261125-010 Tekerlek.SLDPRT"')
+  ÇizimTarihi = '' (ham '')
+  Boyut = '23,1x22x22' (ham '23,1x22x22')
+  Revizyon = '0' (ham '0')
+  HM Malzeme = 'PLA' (ham 'PLA')
+  Adet = '1' (ham '1')
+konfigürasyon 'Varsayılan' özellikleri:
+  Tanım = 'Fare tekerleği Ø22x7, 24 oluk; tek parça aks (D saplama, orta tık ucu)'
+konfigürasyon sayısı: 1
+SW malzemesi: 'PET' veritabanı 'solidworks materials'
+MaterialIdName: solidworks materials|PET|247
+unsur sayısı (GetFeatureCount): 28
+--- Agac (tam) ---
+0. Yorumlar [CommentsFolder] hata 0 uyarı False
+1. Sık Kullanılanlar [FavoriteFolder] hata 0 uyarı False
+2. Geçmiş [HistoryFolder] hata 0 uyarı False
+3. Seçim Setleri [SelectionSetFolder] hata 0 uyarı False
+4. Sensörler [SensorFolder] hata 0 uyarı False
+5. Tasarım Ciltçisi [DocsFolder] hata 0 uyarı False
+6. Detaylandırmalar [DetailCabinet] hata 0 uyarı False
+    - Notlar [NotesAreaFtrFolder] hata 0 uyarı False
+    - Notlar1___EndTag___ [NotesAreaFtrFolder] hata 0 uyarı False
+7. Yüzey Gövdeleri [SurfaceBodyFolder] hata 0 uyarı False
+8. Katı Gövdeler [SolidBodyFolder] hata 0 uyarı False
+9. Işıklar ve Kameralar [EnvFolder] hata 0 uyarı False
+    - Ortam [AmbientLight] hata 0 uyarı False
+    - Doğrusal1 [DirectionLight] hata 0 uyarı False
+    - Doğrusal2 [DirectionLight] hata 0 uyarı False
+    - Doğrusal3 [DirectionLight] hata 0 uyarı False
+10. İşaretlemeler [InkMarkupFolder] hata 0 uyarı False
+11. Denklemler [EqnFolder] hata 0 uyarı False
+12. PET [MaterialFolder] hata 0 uyarı False
+13. Ön Düzlem [RefPlane] hata 0 uyarı False Visible=1
+14. Üst Düzlem [RefPlane] hata 0 uyarı False Visible=1
+15. Sağ Düzlem [RefPlane] hata 0 uyarı False Visible=1
+16. Orijin [OriginProfileFeature] hata 0 uyarı False
+17. Tekerlek Düzlemi [RefPlane] hata 0 uyarı False Visible=1 | TekerlekZ@Tekerlek Düzlemi@261125-010 Tekerlek.Part=17.693
+18. Tekerlek Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | TekerlekZ@Tekerlek Düzlemi@261125-010 Tekerlek.Part=17.693; EksenY@Tekerlek Taslağı@261125-010 Tekerlek.Part=14.445; TekerSolX@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.5; TekerEn@Tekerlek Taslağı@261125-010 Tekerlek.Part=7; SaplamaBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=2.45; OmuzBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.64; SagOmuzBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=0.85; AksBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.65; UcBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=5.2; BilezikBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=0.3; SaplamaCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.4; GobekOmuzCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=5; TekerCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=22; SagOmuzCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=4.2; AksCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=3; UcCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=1.6; DurBilezikCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=2
+19. Tekerlek Gövdesi [Revolution] hata 0 uyarı False | TekerlekZ@Tekerlek Düzlemi@261125-010 Tekerlek.Part=17.693; DondurmeAci@Tekerlek Gövdesi@261125-010 Tekerlek.Part=360°; EksenY@Tekerlek Taslağı@261125-010 Tekerlek.Part=14.445; TekerSolX@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.5; TekerEn@Tekerlek Taslağı@261125-010 Tekerlek.Part=7; SaplamaBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=2.45; OmuzBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.64; SagOmuzBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=0.85; AksBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.65; UcBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=5.2; BilezikBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=0.3; SaplamaCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.4; GobekOmuzCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=5; TekerCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=22; SagOmuzCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=4.2; AksCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=3; UcCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=1.6; DurBilezikCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=2
+    - Tekerlek Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | TekerlekZ@Tekerlek Düzlemi@261125-010 Tekerlek.Part=17.693; EksenY@Tekerlek Taslağı@261125-010 Tekerlek.Part=14.445; TekerSolX@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.5; TekerEn@Tekerlek Taslağı@261125-010 Tekerlek.Part=7; SaplamaBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=2.45; OmuzBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.64; SagOmuzBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=0.85; AksBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.65; UcBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=5.2; BilezikBoy@Tekerlek Taslağı@261125-010 Tekerlek.Part=0.3; SaplamaCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=3.4; GobekOmuzCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=5; TekerCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=22; SagOmuzCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=4.2; AksCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=3; UcCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=1.6; DurBilezikCap@Tekerlek Taslağı@261125-010 Tekerlek.Part=2
+20. Saplama D Yüzü Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | TekerlekZ@Tekerlek Düzlemi@261125-010 Tekerlek.Part=17.693; DYuzuEn@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=2.66; DYuzuBoy@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=4.255; DYuzuX@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=7.14; DYuzuY@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=15.745
+21. Saplama D Yüzü [ICE] hata 0 uyarı False | TekerlekZ@Tekerlek Düzlemi@261125-010 Tekerlek.Part=17.693; DYuzuEn@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=2.66; DYuzuBoy@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=4.255; DYuzuX@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=7.14; DYuzuY@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=15.745
+    - Saplama D Yüzü Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | TekerlekZ@Tekerlek Düzlemi@261125-010 Tekerlek.Part=17.693; DYuzuEn@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=2.66; DYuzuBoy@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=4.255; DYuzuX@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=7.14; DYuzuY@Saplama D Yüzü Taslağı@261125-010 Tekerlek.Part=15.745
+22. Kavrama Oluğu Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | OlukEn@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=1; OlukBoy@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=1.155; OlukZ@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=17.193; OlukY@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=24.845
+23. Kavrama Oluğu [ICE] hata 0 uyarı False | OlukEn@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=1; OlukBoy@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=1.155; OlukZ@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=17.193; OlukY@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=24.845
+    - Kavrama Oluğu Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | OlukEn@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=1; OlukBoy@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=1.155; OlukZ@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=17.193; OlukY@Kavrama Oluğu Taslağı@261125-010 Tekerlek.Part=24.845
+24. Oluk Deseni [CirPattern] hata 0 uyarı False | OlukDesenAci@Oluk Deseni@261125-010 Tekerlek.Part=360°; OlukAdet@Oluk Deseni@261125-010 Tekerlek.Part=24000
+25. Tekerlek Kenar Pahları 0.5 [Chamfer] hata 0 uyarı False | KenarPah@Tekerlek Kenar Pahları 0.5@261125-010 Tekerlek.Part=0.5; KenarPahAci@Tekerlek Kenar Pahları 0.5@261125-010 Tekerlek.Part=45°
+26. Saplama Uç Pahı 0.3 [Chamfer] hata 0 uyarı False | UcPah@Saplama Uç Pahı 0.3@261125-010 Tekerlek.Part=0.3; UcPahAci@Saplama Uç Pahı 0.3@261125-010 Tekerlek.Part=45°
+27. Uç Kök Radyusu R0.4 [Fillet] hata 0 uyarı False | KokR@Uç Kök Radyusu R0.4@261125-010 Tekerlek.Part=0.4
+
+--- Delik tanımları ---
+--- Denklemler ---
+  Status=0
+
+--- Gövde ---
+katı gövde (gizli dahil) 1
+yüzey gövde 0
+  'Tekerlek' Check=1 Check3=null (hata yok) GovdeTipi=0
+
+ÖNCE  KesinKutu: X -9,5913,5 Y 3,456425,4336 Z -28,6816-6,7044 (23,09 x 21,9773 x 21,9773)
+ÖNCE  Hacim (Sw): 2690,7197 mm3; Hacim (Yuzey): 2690,7197
+ForceRebuild3: True
+SONRA KesinKutu: X -9,5913,5 Y 3,456425,4336 Z -28,6816-6,7044 (23,09 x 21,9773 x 21,9773)
+SONRA Hacim (Yuzey): 2690,7197  (fark 0)
+--- Işınlar ---
+  [Ø22 dikey (oluk dışı z+0.8)] (0,40,-16,893) yön (0,-1,0): vuruş 2: t=14.5841 (0,25.4159,-16.893) tip=17 n=(0,0.997,0.073) | t=36.5259 (0,3.4741,-16.893) tip=33 n=(0,-0.997,0.073) | 
+  [oluk ortası dikey (0°/180°)] (0,40,-17,693) yön (0,-1,0): vuruş 2: t=15.155 (0,24.845,-17.693) tip=17 n=(0,1,0) | t=35.955 (0,4.045,-17.693) tip=33 n=(0,-1,0) | 
+  [saplama D x-8.0] (-8,40,-17,693) yön (0,-1,0): vuruş 2: t=24.255 (-8,15.745,-17.693) tip=17 n=(0,1,0) | t=27.255 (-8,12.745,-17.693) tip=33 n=(0,-1,0) | 
+  [saplama D x-7.3] (-7,3,40,-17,693) yön (0,-1,0): vuruş 2: t=24.255 (-7.3,15.745,-17.693) tip=17 n=(0,1,0) | t=27.255 (-7.3,12.745,-17.693) tip=33 n=(0,-1,0) | 
+  [saplama yatay z (D yok yönü) x-8.0] (-8,14,445,-27,693) yön (0,0,1): vuruş 2: t=8.3 (-8,14.445,-19.393) tip=17 n=(0,0,-1) | t=11.7 (-8,14.445,-15.993) tip=33 n=(0,0,1) | 
+  [saplama ucu pah x-9.5 yatay z] (-9,5,14,445,-27,693) yön (0,0,1): vuruş 2: t=8.51 (-9.5,14.445,-19.183) tip=17 n=(-0.707,0,-0.707) | t=11.49 (-9.5,14.445,-16.203) tip=33 n=(-0.707,0,0.707) | 
+  [göbek omzu x-5] (-5,40,-17,693) yön (0,-1,0): vuruş 2: t=23.055 (-5,16.945,-17.693) tip=17 n=(0,1,0) | t=28.055 (-5,11.945,-17.693) tip=33 n=(0,-1,0) | 
+  [sağ omuz x4.0] (4,40,-17,693) yön (0,-1,0): vuruş 2: t=23.455 (4,16.545,-17.693) tip=17 n=(0,1,0) | t=27.655 (4,12.345,-17.693) tip=33 n=(0,-1,0) | 
+  [askı aksı x6] (6,40,-17,693) yön (0,-1,0): vuruş 2: t=24.055 (6,15.945,-17.693) tip=17 n=(0,1,0) | t=27.055 (6,12.945,-17.693) tip=33 n=(0,-1,0) | 
+  [orta tık ucu x10] (10,40,-17,693) yön (0,-1,0): vuruş 2: t=24.755 (10,15.245,-17.693) tip=17 n=(0,1,0) | t=26.355 (10,13.645,-17.693) tip=33 n=(0,-1,0) | 
+  [dur bileziği x13.35] (13,35,40,-17,693) yön (0,-1,0): vuruş 2: t=24.555 (13.35,15.445,-17.693) tip=17 n=(0,1,0) | t=26.555 (13.35,13.445,-17.693) tip=33 n=(0,-1,0) | 
+  [eksen boyunca +X] (-20,14,445,-17,693) yön (1,0,0): vuruş 2: t=10.41 (-9.59,14.445,-17.693) tip=17 n=(-1,0,0) | t=33.5 (13.5,14.445,-17.693) tip=33 n=(1,0,0) | 
+  [r 0.9 boyunca +X (R0.4, bilezik)] (-20,15,345,-17,693) yön (1,0,0): vuruş 4: t=10.41 (-9.59,15.345,-17.693) tip=17 n=(-1,0,0) | t=28.1354 (8.1354,15.345,-17.693) tip=33 n=(0.661,0.75,0) | t=33.2 (13.2,15.345,-17.693) tip=17 n=(-1,0,0) | t=33.5 (13.5,15.345,-17.693) tip=33 n=(1,0,0) | 
+  [r 1.35 boyunca +X (pah, omuzlar)] (-20,13,095,-17,693) yön (1,0,0): vuruş 2: t=10.41 (-9.59,13.095,-17.693) tip=17 n=(-1,0,0) | t=28 (8,13.095,-17.693) tip=33 n=(1,0,0) | 
+  [r 8 boyunca +X (teker eni)] (-20,6,445,-17,693) yön (1,0,0): vuruş 2: t=16.5 (-3.5,6.445,-17.693) tip=17 n=(-1,0,0) | t=23.5 (3.5,6.445,-17.693) tip=33 n=(1,0,0) | 
+  [r 10.8 @7.5° boyunca +X (kenar pahı)] (-20,25,153,-16,283) yön (1,0,0): vuruş 2: t=16.8 (-3.2,25.1526,-16.2833) tip=17 n=(-0.707,0.701,0.092) | t=23.2 (3.2,25.1526,-16.2833) tip=33 n=(0.707,0.701,0.092) | 
+  [oluk tabanı çevresel z yönü y=AY+10.7] (0,25,145,-32,693) yön (0,0,1): vuruş 4: t=12.6506 (0,25.145,-20.0424) tip=17 n=(0,-0.259,-0.966) | t=14.5 (0,25.145,-18.193) tip=33 n=(0,0,1) | t=15.5 (0,25.145,-17.193) tip=17 n=(0,0,-1) | t=17.3494 (0,25.145,-15.3436) tip=33 n=(0,-0.259,0.966) | 
+  [oluklar arası teker yatay y=AY] (0,14,445,-32,693) yön (0,0,1): vuruş 2: t=4.6 (0,14.445,-28.093) tip=17 n=(0,0,-1) | t=25.4 (0,14.445,-7.293) tip=33 n=(0,0,1) | 
+--- Yüzler ---
+GOVDE 0 'Tekerlek' yuz 162
+Y0 tip=4002 alan=11.277 kutu=[-3,12.0839,-28.6816,3,13.945,-28.4366] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y1 tip=4002 alan=11.277 kutu=[-3,9.3837,-28.1778,3,11.118,-27.4594] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y2 tip=4002 alan=11.277 kutu=[-3,7.0284,-26.9594,3,8.5177,-25.8167] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y3 tip=4002 alan=11.277 kutu=[-3,5.1786,-25.1096,3,6.3213,-23.6203] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y4 tip=4002 alan=11.277 kutu=[-3,3.9602,-22.7543,3,4.6786,-21.02] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y5 tip=4002 alan=11.277 kutu=[-3,3.4564,-20.0541,3,3.7014,-18.193] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y6 tip=4002 alan=11.277 kutu=[-3,3.4564,-17.193,3,3.7014,-15.3319] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y7 tip=4002 alan=11.277 kutu=[-3,3.9602,-14.366,3,4.6786,-12.6317] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y8 tip=4002 alan=11.277 kutu=[-3,5.1786,-11.7657,3,6.3213,-10.2764] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y9 tip=4002 alan=11.277 kutu=[-3,7.0284,-9.5693,3,8.5177,-8.4266] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y10 tip=4002 alan=11.277 kutu=[-3,9.3837,-7.9266,3,11.118,-7.2082] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y11 tip=4002 alan=11.277 kutu=[-3,12.0839,-6.9494,3,13.945,-6.7044] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y12 tip=4002 alan=11.277 kutu=[-3,14.945,-6.9494,3,16.8061,-6.7044] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y13 tip=4002 alan=11.277 kutu=[-3,17.772,-7.9266,3,19.5063,-7.2082] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y14 tip=4002 alan=11.277 kutu=[-3,20.3723,-9.5693,3,21.8616,-8.4266] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y15 tip=4002 alan=11.277 kutu=[-3,22.5687,-11.7657,3,23.7114,-10.2764] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y16 tip=4002 alan=11.277 kutu=[-3,14.945,-28.6816,3,16.8061,-28.4366] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y17 tip=4002 alan=11.277 kutu=[-3,17.772,-28.1778,3,19.5063,-27.4594] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y18 tip=4002 alan=11.277 kutu=[-3,20.3723,-26.9594,3,21.8616,-25.8167] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y19 tip=4002 alan=11.277 kutu=[-3,22.5687,-25.1096,3,23.7114,-23.6203] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y20 tip=4002 alan=11.277 kutu=[-3,24.2114,-22.7543,3,24.9298,-21.02] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y21 tip=4002 alan=11.277 kutu=[-3,25.1886,-20.0541,3,25.4336,-18.193] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y22 tip=4002 alan=11.277 kutu=[-3,24.2114,-14.366,3,24.9298,-12.6317] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y23 tip=4001 alan=5.618 kutu=[-9.59,13.045,-19.093,-9.59,15.445,-16.293] dongu=1 kenar=2 n=(-1,0,0) p=(-9.59,14.445,-17.693) yuzNormal=(-1,0,0)
+Y24 tip=4002 alan=17.846 kutu=[-9.29,12.745,-19.393,-7.14,15.745,-15.993] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=1.7
+Y25 tip=4001 alan=11.155 kutu=[-7.14,11.945,-20.193,-7.14,16.945,-15.193] dongu=2 kenar=3 n=(-1,0,0) p=(-7.14,16.145,-17.693) yuzNormal=(-1,0,0)
+Y26 tip=4002 alan=57.177 kutu=[-7.14,11.945,-20.193,-3.5,16.945,-15.193] dongu=2 kenar=2 o=(13.5,14.445,-17.693) eks=(1,0,0) R=2.5
+Y27 tip=4001 alan=324.421 kutu=[-3.5,3.9569,-28.1811,-3.5,24.9331,-7.2049] dongu=2 kenar=97 n=(-1,0,0) p=(-3.5,16.945,-17.693) yuzNormal=(-1,0,0)
+Y28 tip=4002 alan=11.277 kutu=[-3,25.1886,-17.193,3,25.4336,-15.3319] dongu=1 kenar=4 o=(13.5,14.445,-17.693) eks=(1,0,0) R=11
+Y29 tip=4001 alan=330.201 kutu=[3.5,3.9569,-28.1811,3.5,24.9331,-7.2049] dongu=2 kenar=97 n=(1,0,0) p=(3.5,25.445,-17.693) yuzNormal=(1,0,0)
+Y30 tip=4002 alan=11.215 kutu=[3.5,12.345,-19.793,4.35,16.545,-15.593] dongu=2 kenar=2 o=(13.5,14.445,-17.693) eks=(1,0,0) R=2.1
+Y31 tip=4001 alan=6.786 kutu=[4.35,12.345,-19.793,4.35,16.545,-15.593] dongu=2 kenar=2 n=(1,0,0) p=(4.35,16.545,-17.693) yuzNormal=(1,0,0)
+Y32 tip=4002 alan=34.4 kutu=[4.35,12.945,-19.193,8,15.945,-16.193] dongu=2 kenar=2 o=(13.5,14.445,-17.693) eks=(1,0,0) R=1.5
+Y33 tip=4001 alan=2.545 kutu=[8,12.945,-19.193,8,15.945,-16.193] dongu=2 kenar=2 n=(1,0,0) p=(8,15.945,-17.693) yuzNormal=(1,0,0)
+Y34 tip=4002 alan=24.127 kutu=[8.4,13.645,-18.493,13.2,15.245,-16.893] dongu=2 kenar=2 o=(13.5,14.445,-17.693) eks=(1,0,0) R=0.8
+Y35 tip=4001 alan=1.131 kutu=[13.2,13.445,-18.693,13.2,15.445,-16.693] dongu=2 kenar=2 n=(-1,0,0) p=(13.2,15.245,-17.693) yuzNormal=(-1,0,0)
+Y36 tip=4002 alan=1.885 kutu=[13.2,13.445,-18.693,13.5,15.445,-16.693] dongu=2 kenar=2 o=(13.5,14.445,-17.693) eks=(1,0,0) R=1
+Y37 tip=4001 alan=3.142 kutu=[13.5,13.445,-18.693,13.5,15.445,-16.693] dongu=1 kenar=1 n=(1,0,0) p=(13.5,15.445,-17.693) yuzNormal=(1,0,0)
+Y38 tip=4001 alan=4.71 kutu=[-9.29,15.745,-18.7884,-7.14,15.745,-16.5976] dongu=1 kenar=4 n=(0,-1,0) p=(-7.14,15.745,-28.693) yuzNormal=(0,1,0)
+Y39 tip=4001 alan=3.87 kutu=[-3.5,24.845,-17.193,3.5,25.4336,-17.193] dongu=1 kenar=6 n=(0,0,1) p=(-9.59,26,-17.193) yuzNormal=(0,0,-1)
+Y40 tip=4001 alan=3.87 kutu=[-3.5,24.845,-18.193,3.5,25.4336,-18.193] dongu=1 kenar=6 n=(0,0,-1) p=(-9.59,24.845,-18.193) yuzNormal=(0,0,1)
+Y41 tip=4001 alan=7 kutu=[-3.5,24.845,-18.193,3.5,24.845,-17.193] dongu=1 kenar=4 n=(0,-1,0) p=(-9.59,24.845,-17.193) yuzNormal=(0,1,0)
+Y42 tip=4001 alan=3.87 kutu=[-3.5,24.3612,-14.5183,3.5,24.9298,-14.366] dongu=1 kenar=6 n=(0,-0.25882,0.96593) p=(-9.59,25.4769,-14.2194) yuzNormal=(0,0.25882,-0.96593)
+Y43 tip=4001 alan=3.87 kutu=[-3.5,24.62,-15.4842,3.5,25.1886,-15.3319] dongu=1 kenar=6 n=(0,0.25882,-0.96593) p=(-9.59,24.62,-15.4842) yuzNormal=(0,-0.25882,0.96593)
+Y44 tip=4001 alan=7 kutu=[-3.5,24.3612,-15.4842,3.5,24.62,-14.5183] dongu=1 kenar=4 n=(0,-0.96593,-0.25882) p=(-9.59,24.3612,-14.5183) yuzNormal=(0,0.96593,0.25882)
+Y45 tip=4001 alan=3.87 kutu=[-3.5,24.62,-20.0541,3.5,25.1886,-19.9018] dongu=1 kenar=6 n=(0,0.25882,0.96593) p=(-9.59,25.7357,-20.2007) yuzNormal=(0,-0.25882,-0.96593)
+Y46 tip=4001 alan=3.87 kutu=[-3.5,24.3612,-21.02,3.5,24.9298,-20.8677] dongu=1 kenar=6 n=(0,-0.25882,-0.96593) p=(-9.59,24.3612,-20.8677) yuzNormal=(0,0.25882,0.96593)
+Y47 tip=4001 alan=7 kutu=[-3.5,24.3612,-20.8677,3.5,24.62,-19.9018] dongu=1 kenar=4 n=(0,-0.96593,0.25882) p=(-9.59,24.62,-19.9018) yuzNormal=(0,0.96593,-0.25882)
+Y48 tip=4001 alan=3.87 kutu=[-3.5,23.7017,-22.7543,3.5,24.2114,-22.46] dongu=1 kenar=6 n=(0,0.5,0.86603) p=(-9.59,24.7019,-23.0375) yuzNormal=(0,-0.5,-0.86603)
+Y49 tip=4001 alan=3.87 kutu=[-3.5,23.2017,-23.6203,3.5,23.7114,-23.326] dongu=1 kenar=6 n=(0,-0.5,-0.86603) p=(-9.59,23.2017,-23.326) yuzNormal=(0,0.5,0.86603)
+Y50 tip=4001 alan=7 kutu=[-3.5,23.2017,-23.326,3.5,23.7017,-22.46] dongu=1 kenar=4 n=(0,-0.86603,0.5) p=(-9.59,23.7017,-22.46) yuzNormal=(0,0.86603,-0.5)
+Y51 tip=4001 alan=3.87 kutu=[-3.5,22.1525,-25.1096,3.5,22.5687,-24.6934] dongu=1 kenar=6 n=(0,0.70711,0.70711) p=(-9.59,22.9692,-25.5101) yuzNormal=(0,-0.70711,-0.70711)
+Y52 tip=4001 alan=3.87 kutu=[-3.5,21.4454,-25.8167,3.5,21.8616,-25.4005] dongu=1 kenar=6 n=(0,-0.70711,-0.70711) p=(-9.59,21.4454,-25.4005) yuzNormal=(0,0.70711,0.70711)
+Y53 tip=4001 alan=7 kutu=[-3.5,21.4454,-25.4005,3.5,22.1525,-24.6934] dongu=1 kenar=4 n=(0,-0.70711,0.70711) p=(-9.59,22.1525,-24.6934) yuzNormal=(0,0.70711,-0.70711)
+Y54 tip=4001 alan=3.87 kutu=[-3.5,20.078,-26.9594,3.5,20.3723,-26.4497] dongu=1 kenar=6 n=(0,0.86603,0.5) p=(-9.59,20.6555,-27.4499) yuzNormal=(0,-0.86603,-0.5)
+Y55 tip=4001 alan=3.87 kutu=[-3.5,19.212,-27.4594,3.5,19.5063,-26.9497] dongu=1 kenar=6 n=(0,-0.86603,-0.5) p=(-9.59,19.212,-26.9497) yuzNormal=(0,0.86603,0.5)
+Y56 tip=4001 alan=7 kutu=[-3.5,19.212,-26.9497,3.5,20.078,-26.4497] dongu=1 kenar=4 n=(0,-0.5,0.86603) p=(-9.59,20.078,-26.4497) yuzNormal=(0,0.5,-0.86603)
+Y57 tip=4001 alan=3.87 kutu=[-3.5,17.6197,-28.1778,3.5,17.772,-27.6092] dongu=1 kenar=6 n=(0,0.96593,0.25882) p=(-9.59,17.9186,-28.7249) yuzNormal=(0,-0.96593,-0.25882)
+Y58 tip=4001 alan=3.87 kutu=[-3.5,16.6538,-28.4366,3.5,16.8061,-27.868] dongu=1 kenar=6 n=(0,-0.96593,-0.25882) p=(-9.59,16.6538,-27.868) yuzNormal=(0,0.96593,0.25882)
+Y59 tip=4001 alan=7 kutu=[-3.5,16.6538,-27.868,3.5,17.6197,-27.6092] dongu=1 kenar=4 n=(0,-0.25882,0.96593) p=(-9.59,17.6197,-27.6092) yuzNormal=(0,0.25882,-0.96593)
+Y60 tip=4001 alan=3.87 kutu=[-3.5,14.945,-28.6816,3.5,14.945,-28.093] dongu=1 kenar=6 n=(0,1,0) p=(-9.59,14.945,-29.248) yuzNormal=(0,-1,0)
+Y61 tip=4001 alan=3.87 kutu=[-3.5,13.945,-28.6816,3.5,13.945,-28.093] dongu=1 kenar=6 n=(0,-1,0) p=(-9.59,13.945,-28.093) yuzNormal=(0,1,0)
+Y62 tip=4001 alan=7 kutu=[-3.5,13.945,-28.093,3.5,14.945,-28.093] dongu=1 kenar=4 n=(0,0,1) p=(-9.59,14.945,-28.093) yuzNormal=(0,0,-1)
+Y63 tip=4001 alan=3.87 kutu=[-3.5,23.2017,-12.06,3.5,23.7114,-11.7657] dongu=1 kenar=6 n=(0,-0.5,0.86603) p=(-9.59,24.2019,-11.4825) yuzNormal=(0,0.5,-0.86603)
+Y64 tip=4001 alan=3.87 kutu=[-3.5,23.7017,-12.926,3.5,24.2114,-12.6317] dongu=1 kenar=6 n=(0,0.5,-0.86603) p=(-9.59,23.7017,-12.926) yuzNormal=(0,-0.5,0.86603)
+Y65 tip=4001 alan=7 kutu=[-3.5,23.2017,-12.926,3.5,23.7017,-12.06] dongu=1 kenar=4 n=(0,-0.86603,-0.5) p=(-9.59,23.2017,-12.06) yuzNormal=(0,0.86603,0.5)
+Y66 tip=4001 alan=3.87 kutu=[-3.5,21.4454,-9.9855,3.5,21.8616,-9.5693] dongu=1 kenar=6 n=(0,-0.70711,0.70711) p=(-9.59,22.2621,-9.1688) yuzNormal=(0,0.70711,-0.70711)
+Y67 tip=4001 alan=3.87 kutu=[-3.5,22.1525,-10.6926,3.5,22.5687,-10.2764] dongu=1 kenar=6 n=(0,0.70711,-0.70711) p=(-9.59,22.1525,-10.6926) yuzNormal=(0,-0.70711,0.70711)
+Y68 tip=4001 alan=7 kutu=[-3.5,21.4454,-10.6926,3.5,22.1525,-9.9855] dongu=1 kenar=4 n=(0,-0.70711,-0.70711) p=(-9.59,21.4454,-9.9855) yuzNormal=(0,0.70711,0.70711)
+Y69 tip=4001 alan=3.87 kutu=[-3.5,19.212,-8.4363,3.5,19.5063,-7.9266] dongu=1 kenar=6 n=(0,-0.86603,0.5) p=(-9.59,19.7895,-7.4361) yuzNormal=(0,0.86603,-0.5)
+Y70 tip=4001 alan=3.87 kutu=[-3.5,20.078,-8.9363,3.5,20.3723,-8.4266] dongu=1 kenar=6 n=(0,0.86603,-0.5) p=(-9.59,20.078,-8.9363) yuzNormal=(0,-0.86603,0.5)
+Y71 tip=4001 alan=7 kutu=[-3.5,19.212,-8.9363,3.5,20.078,-8.4363] dongu=1 kenar=4 n=(0,-0.5,-0.86603) p=(-9.59,19.212,-8.4363) yuzNormal=(0,0.5,0.86603)
+Y72 tip=4001 alan=3.87 kutu=[-3.5,16.6538,-7.518,3.5,16.8061,-6.9494] dongu=1 kenar=6 n=(0,-0.96593,0.25882) p=(-9.59,16.9527,-6.4023) yuzNormal=(0,0.96593,-0.25882)
+Y73 tip=4001 alan=3.87 kutu=[-3.5,17.6197,-7.7768,3.5,17.772,-7.2082] dongu=1 kenar=6 n=(0,0.96593,-0.25882) p=(-9.59,17.6197,-7.7768) yuzNormal=(0,-0.96593,0.25882)
+Y74 tip=4001 alan=7 kutu=[-3.5,16.6538,-7.7768,3.5,17.6197,-7.518] dongu=1 kenar=4 n=(0,-0.25882,-0.96593) p=(-9.59,16.6538,-7.518) yuzNormal=(0,0.25882,0.96593)
+Y75 tip=4001 alan=3.87 kutu=[-3.5,13.945,-7.293,3.5,13.945,-6.7044] dongu=1 kenar=6 n=(0,-1,0) p=(-9.59,13.945,-6.138) yuzNormal=(0,1,0)
+Y76 tip=4001 alan=3.87 kutu=[-3.5,14.945,-7.293,3.5,14.945,-6.7044] dongu=1 kenar=6 n=(0,1,0) p=(-9.59,14.945,-7.293) yuzNormal=(0,-1,0)
+Y77 tip=4001 alan=7 kutu=[-3.5,13.945,-7.293,3.5,14.945,-7.293] dongu=1 kenar=4 n=(0,0,-1) p=(-9.59,13.945,-7.293) yuzNormal=(0,0,1)
+Y78 tip=4001 alan=3.87 kutu=[-3.5,11.118,-7.7768,3.5,11.2703,-7.2082] dongu=1 kenar=6 n=(0,-0.96593,-0.25882) p=(-9.59,10.9714,-6.6611) yuzNormal=(0,0.96593,0.25882)
+Y79 tip=4001 alan=3.87 kutu=[-3.5,12.0839,-7.518,3.5,12.2362,-6.9494] dongu=1 kenar=6 n=(0,0.96593,0.25882) p=(-9.59,12.2362,-7.518) yuzNormal=(0,-0.96593,-0.25882)
+Y80 tip=4001 alan=7 kutu=[-3.5,11.2703,-7.7768,3.5,12.2362,-7.518] dongu=1 kenar=4 n=(0,0.25882,-0.96593) p=(-9.59,11.2703,-7.7768) yuzNormal=(0,-0.25882,0.96593)
+Y81 tip=4001 alan=3.87 kutu=[-3.5,8.5177,-8.9363,3.5,8.812,-8.4266] dongu=1 kenar=6 n=(0,-0.86603,-0.5) p=(-9.59,8.2345,-7.9361) yuzNormal=(0,0.86603,0.5)
+Y82 tip=4001 alan=3.87 kutu=[-3.5,9.3837,-8.4363,3.5,9.678,-7.9266] dongu=1 kenar=6 n=(0,0.86603,0.5) p=(-9.59,9.678,-8.4363) yuzNormal=(0,-0.86603,-0.5)
+Y83 tip=4001 alan=7 kutu=[-3.5,8.812,-8.9363,3.5,9.678,-8.4363] dongu=1 kenar=4 n=(0,0.5,-0.86603) p=(-9.59,8.812,-8.9363) yuzNormal=(0,-0.5,0.86603)
+Y84 tip=4001 alan=3.87 kutu=[-3.5,6.3213,-10.6926,3.5,6.7375,-10.2764] dongu=1 kenar=6 n=(0,-0.70711,-0.70711) p=(-9.59,5.9208,-9.8759) yuzNormal=(0,0.70711,0.70711)
+Y85 tip=4001 alan=3.87 kutu=[-3.5,7.0284,-9.9855,3.5,7.4446,-9.5693] dongu=1 kenar=6 n=(0,0.70711,0.70711) p=(-9.59,7.4446,-9.9855) yuzNormal=(0,-0.70711,-0.70711)
+Y86 tip=4001 alan=7 kutu=[-3.5,6.7375,-10.6926,3.5,7.4446,-9.9855] dongu=1 kenar=4 n=(0,0.70711,-0.70711) p=(-9.59,6.7375,-10.6926) yuzNormal=(0,-0.70711,0.70711)
+Y87 tip=4001 alan=3.87 kutu=[-3.5,4.6786,-12.926,3.5,5.1883,-12.6317] dongu=1 kenar=6 n=(0,-0.5,-0.86603) p=(-9.59,4.1881,-12.3485) yuzNormal=(0,0.5,0.86603)
+Y88 tip=4001 alan=3.87 kutu=[-3.5,5.1786,-12.06,3.5,5.6883,-11.7657] dongu=1 kenar=6 n=(0,0.5,0.86603) p=(-9.59,5.6883,-12.06) yuzNormal=(0,-0.5,-0.86603)
+Y89 tip=4001 alan=7 kutu=[-3.5,5.1883,-12.926,3.5,5.6883,-12.06] dongu=1 kenar=4 n=(0,0.86603,-0.5) p=(-9.59,5.1883,-12.926) yuzNormal=(0,-0.86603,0.5)
+Y90 tip=4001 alan=3.87 kutu=[-3.5,3.7014,-15.4842,3.5,4.27,-15.3319] dongu=1 kenar=6 n=(0,-0.25882,-0.96593) p=(-9.59,3.1543,-15.1853) yuzNormal=(0,0.25882,0.96593)
+Y91 tip=4001 alan=3.87 kutu=[-3.5,3.9602,-14.5183,3.5,4.5288,-14.366] dongu=1 kenar=6 n=(0,0.25882,0.96593) p=(-9.59,4.5288,-14.5183) yuzNormal=(0,-0.25882,-0.96593)
+Y92 tip=4001 alan=7 kutu=[-3.5,4.27,-15.4842,3.5,4.5288,-14.5183] dongu=1 kenar=4 n=(0,0.96593,-0.25882) p=(-9.59,4.27,-15.4842) yuzNormal=(0,-0.96593,0.25882)
+Y93 tip=4001 alan=3.87 kutu=[-3.5,3.4564,-18.193,3.5,4.045,-18.193] dongu=1 kenar=6 n=(0,0,-1) p=(-9.59,2.89,-18.193) yuzNormal=(0,0,1)
+Y94 tip=4001 alan=3.87 kutu=[-3.5,3.4564,-17.193,3.5,4.045,-17.193] dongu=1 kenar=6 n=(0,0,1) p=(-9.59,4.045,-17.193) yuzNormal=(0,0,-1)
+Y95 tip=4001 alan=7 kutu=[-3.5,4.045,-18.193,3.5,4.045,-17.193] dongu=1 kenar=4 n=(0,1,0) p=(-9.59,4.045,-18.193) yuzNormal=(0,-1,0)
+Y96 tip=4001 alan=3.87 kutu=[-3.5,3.9602,-21.02,3.5,4.5288,-20.8677] dongu=1 kenar=6 n=(0,0.25882,-0.96593) p=(-9.59,3.4131,-21.1666) yuzNormal=(0,-0.25882,0.96593)
+Y97 tip=4001 alan=3.87 kutu=[-3.5,3.7014,-20.0541,3.5,4.27,-19.9018] dongu=1 kenar=6 n=(0,-0.25882,0.96593) p=(-9.59,4.27,-19.9018) yuzNormal=(0,0.25882,-0.96593)
+Y98 tip=4001 alan=7 kutu=[-3.5,4.27,-20.8677,3.5,4.5288,-19.9018] dongu=1 kenar=4 n=(0,0.96593,0.25882) p=(-9.59,4.5288,-20.8677) yuzNormal=(0,-0.96593,-0.25882)
+Y99 tip=4001 alan=3.87 kutu=[-3.5,5.1786,-23.6203,3.5,5.6883,-23.326] dongu=1 kenar=6 n=(0,0.5,-0.86603) p=(-9.59,4.6881,-23.9035) yuzNormal=(0,-0.5,0.86603)
+Y100 tip=4001 alan=3.87 kutu=[-3.5,4.6786,-22.7543,3.5,5.1883,-22.46] dongu=1 kenar=6 n=(0,-0.5,0.86603) p=(-9.59,5.1883,-22.46) yuzNormal=(0,0.5,-0.86603)
+Y101 tip=4001 alan=7 kutu=[-3.5,5.1883,-23.326,3.5,5.6883,-22.46] dongu=1 kenar=4 n=(0,0.86603,0.5) p=(-9.59,5.6883,-23.326) yuzNormal=(0,-0.86603,-0.5)
+Y102 tip=4001 alan=3.87 kutu=[-3.5,7.0284,-25.8167,3.5,7.4446,-25.4005] dongu=1 kenar=6 n=(0,0.70711,-0.70711) p=(-9.59,6.6279,-26.2172) yuzNormal=(0,-0.70711,0.70711)
+Y103 tip=4001 alan=3.87 kutu=[-3.5,6.3213,-25.1096,3.5,6.7375,-24.6934] dongu=1 kenar=6 n=(0,-0.70711,0.70711) p=(-9.59,6.7375,-24.6934) yuzNormal=(0,0.70711,-0.70711)
+Y104 tip=4001 alan=7 kutu=[-3.5,6.7375,-25.4005,3.5,7.4446,-24.6934] dongu=1 kenar=4 n=(0,0.70711,0.70711) p=(-9.59,7.4446,-25.4005) yuzNormal=(0,-0.70711,-0.70711)
+Y105 tip=4001 alan=3.87 kutu=[-3.5,9.3837,-27.4594,3.5,9.678,-26.9497] dongu=1 kenar=6 n=(0,0.86603,-0.5) p=(-9.59,9.1005,-27.9499) yuzNormal=(0,-0.86603,0.5)
+Y106 tip=4001 alan=3.87 kutu=[-3.5,8.5177,-26.9594,3.5,8.812,-26.4497] dongu=1 kenar=6 n=(0,-0.86603,0.5) p=(-9.59,8.812,-26.4497) yuzNormal=(0,0.86603,-0.5)
+Y107 tip=4001 alan=7 kutu=[-3.5,8.812,-26.9497,3.5,9.678,-26.4497] dongu=1 kenar=4 n=(0,0.5,0.86603) p=(-9.59,9.678,-26.9497) yuzNormal=(0,-0.5,-0.86603)
+Y108 tip=4001 alan=3.87 kutu=[-3.5,12.0839,-28.4366,3.5,12.2362,-27.868] dongu=1 kenar=6 n=(0,0.96593,-0.25882) p=(-9.59,11.9373,-28.9837) yuzNormal=(0,-0.96593,0.25882)
+Y109 tip=4001 alan=3.87 kutu=[-3.5,11.118,-28.1778,3.5,11.2703,-27.6092] dongu=1 kenar=6 n=(0,-0.96593,0.25882) p=(-9.59,11.2703,-27.6092) yuzNormal=(0,0.96593,-0.25882)
+Y110 tip=4001 alan=7 kutu=[-3.5,11.2703,-27.868,3.5,12.2362,-27.6092] dongu=1 kenar=4 n=(0,0.25882,0.96593) p=(-9.59,12.2362,-27.868) yuzNormal=(0,-0.25882,-0.96593)
+Y111 tip=4003 alan=1.283 kutu=[3,24.7051,-20.0541,3.5,25.4336,-18.193] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y112 tip=4003 alan=1.283 kutu=[3,23.778,-22.7543,3.5,24.9298,-20.8905] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y113 tip=4003 alan=1.283 kutu=[3,22.2148,-25.1096,3.5,23.7114,-23.3701] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y114 tip=4003 alan=1.283 kutu=[3,20.1221,-26.9594,3.5,21.8616,-25.4628] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y115 tip=4003 alan=1.283 kutu=[3,17.6425,-28.1778,3.5,19.5063,-27.026] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y116 tip=4003 alan=1.283 kutu=[3,14.945,-28.6816,3.5,16.8061,-27.9531] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y117 tip=4003 alan=1.283 kutu=[3,12.0839,-28.6816,3.5,13.945,-27.9531] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y118 tip=4003 alan=1.283 kutu=[3,9.3837,-28.1778,3.5,11.2475,-27.026] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y119 tip=4003 alan=1.283 kutu=[3,7.0284,-26.9594,3.5,8.7679,-25.4628] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y120 tip=4003 alan=1.283 kutu=[3,5.1786,-25.1096,3.5,6.6752,-23.3701] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y121 tip=4003 alan=1.283 kutu=[3,3.9602,-22.7543,3.5,5.112,-20.8905] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y122 tip=4003 alan=1.283 kutu=[3,3.4564,-20.0541,3.5,4.1849,-18.193] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y123 tip=4003 alan=1.283 kutu=[3,3.4564,-17.193,3.5,4.1849,-15.3319] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y124 tip=4003 alan=1.283 kutu=[3,3.9602,-14.4955,3.5,5.112,-12.6317] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y125 tip=4003 alan=1.283 kutu=[3,5.1786,-12.0159,3.5,6.6752,-10.2764] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y126 tip=4003 alan=1.283 kutu=[3,7.0284,-9.9232,3.5,8.7679,-8.4266] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y127 tip=4003 alan=1.283 kutu=[3,9.3837,-8.36,3.5,11.2475,-7.2082] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y128 tip=4003 alan=1.283 kutu=[3,12.0839,-7.4329,3.5,13.945,-6.7044] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y129 tip=4003 alan=1.283 kutu=[3,14.945,-7.4329,3.5,16.8061,-6.7044] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y130 tip=4003 alan=1.283 kutu=[3,17.6425,-8.36,3.5,19.5063,-7.2082] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y131 tip=4003 alan=1.283 kutu=[3,20.1221,-9.9232,3.5,21.8616,-8.4266] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y132 tip=4003 alan=1.283 kutu=[3,22.2148,-12.0159,3.5,23.7114,-10.2764] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y133 tip=4003 alan=1.283 kutu=[3,23.778,-14.4955,3.5,24.9298,-12.6317] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y134 tip=4003 alan=1.283 kutu=[3,24.7051,-17.193,3.5,25.4336,-15.3319] dongu=1 kenar=4 o=(3.5,14.445,-17.693) eks=(1,0,0) R=10.5 yariAci=45
+Y135 tip=4003 alan=1.283 kutu=[-3.5,24.7051,-20.0541,-3,25.4336,-18.193] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y136 tip=4003 alan=1.283 kutu=[-3.5,23.778,-22.7543,-3,24.9298,-20.8905] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y137 tip=4003 alan=1.283 kutu=[-3.5,22.2148,-25.1096,-3,23.7114,-23.3701] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y138 tip=4003 alan=1.283 kutu=[-3.5,20.1221,-26.9594,-3,21.8616,-25.4628] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y139 tip=4003 alan=1.283 kutu=[-3.5,17.6425,-28.1778,-3,19.5063,-27.026] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y140 tip=4003 alan=1.283 kutu=[-3.5,14.945,-28.6816,-3,16.8061,-27.9531] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y141 tip=4003 alan=1.283 kutu=[-3.5,12.0839,-28.6816,-3,13.945,-27.9531] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y142 tip=4003 alan=1.283 kutu=[-3.5,9.3837,-28.1778,-3,11.2475,-27.026] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y143 tip=4003 alan=1.283 kutu=[-3.5,7.0284,-26.9594,-3,8.7679,-25.4628] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y144 tip=4003 alan=1.283 kutu=[-3.5,5.1786,-25.1096,-3,6.6752,-23.3701] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y145 tip=4003 alan=1.283 kutu=[-3.5,3.9602,-22.7543,-3,5.112,-20.8905] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y146 tip=4003 alan=1.283 kutu=[-3.5,3.4564,-20.0541,-3,4.1849,-18.193] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y147 tip=4003 alan=1.283 kutu=[-3.5,3.4564,-17.193,-3,4.1849,-15.3319] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y148 tip=4003 alan=1.283 kutu=[-3.5,3.9602,-14.4955,-3,5.112,-12.6317] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y149 tip=4003 alan=1.283 kutu=[-3.5,5.1786,-12.0159,-3,6.6752,-10.2764] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y150 tip=4003 alan=1.283 kutu=[-3.5,7.0284,-9.9232,-3,8.7679,-8.4266] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y151 tip=4003 alan=1.283 kutu=[-3.5,9.3837,-8.36,-3,11.2475,-7.2082] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y152 tip=4003 alan=1.283 kutu=[-3.5,12.0839,-7.4329,-3,13.945,-6.7044] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y153 tip=4003 alan=1.283 kutu=[-3.5,14.945,-7.4329,-3,16.8061,-6.7044] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y154 tip=4003 alan=1.283 kutu=[-3.5,17.6425,-8.36,-3,19.5063,-7.2082] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y155 tip=4003 alan=1.283 kutu=[-3.5,20.1221,-9.9232,-3,21.8616,-8.4266] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y156 tip=4003 alan=1.283 kutu=[-3.5,22.2148,-12.0159,-3,23.7114,-10.2764] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y157 tip=4003 alan=1.283 kutu=[-3.5,23.778,-14.4955,-3,24.9298,-12.6317] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y158 tip=4003 alan=1.283 kutu=[-3.5,24.7051,-17.193,-3,25.4336,-15.3319] dongu=1 kenar=4 o=(-3,14.445,-17.693) eks=(-1,0,0) R=11 yariAci=45
+Y159 tip=4003 alan=3.166 kutu=[-9.59,12.745,-19.393,-9.29,15.745,-15.993] dongu=1 kenar=4 o=(-9.29,14.445,-17.693) eks=(-1,0,0) R=1.7 yariAci=45
+Y160 tip=4001 alan=0.881 kutu=[-9.59,15.445,-18.7884,-9.29,15.745,-16.5976] dongu=1 kenar=4 n=(-0.70711,0.70711,0) p=(-9.29,15.745,-28.693) yuzNormal=(-0.70711,0.70711,0)
+Y161 tip=4005 alan=3.732 kutu=[8,13.245,-18.893,8.4,15.645,-16.493] dongu=2 kenar=2 o=(8.4,14.445,-17.693) eks=(1,0,0) Rb=1.2 rk=0.4
+
+--- Rapor3 ---
+KONTROL: sorun bulunmadı
+Rebuild hatası olan unsurlar: yok
+Varsayılan adlı unsur/taslak (anlamlı ad ver): yok
+Tam tanımlı olmayan taslaklar: yok
+Adsız ölçüler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazı): yok
+Boş kesim listesi öğeleri (Sw.DeleteFeature ile sil): yok
+Katı gövde sayısı: 1
+Hacim: 2690,72 mm³   Kütle: 0,004 kg
+Dış ölçüler: 23,09 x 21,977 x 21,977 mm  (min -9,59,3,46,-28,68)
+Kesin dış ölçüler: 23,09 x 21,977 x 21,977 mm  (min -9,59,3,46,-28,68; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+Özellikler (konfigürasyon Varsayılan): -   eksik: Boyut, Adet, HM Malzeme
+Özellikler (dosya): Boyut = 23,1x22x22; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiş değişiklik: VAR
+Kozmetik diş ölçüleri adsız (D1 derinlik, D2 çap; Sw.RenameDim): yok
+Delik Sihirbazı alt taslağı varsayılan adlı (Delik.Name2): yok
+Sac-Levha oto. boşaltma (yeni taban flanşında oturum içinde 0 okunur, ölçüm tuzağı: kaydet-kapat-aç sonrası yeniden çalıştır; yeniden açılmış belgede de 0 ise Sac.SetRelief): yok
+Ürün türü: plastik-talaşlı: plastik (SW malzemesi 'PET', sınıf Plastikler), serbest form yüz yok (Boyut = ham malzeme; döküm/şişirme ürünse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik çağıran tarafından EVET verildi)
+Boyut (cam/plastik, dosya): '23,1x22x22' = kesin dış kutu 23,09 x 21,98 x 21,98 mm (en büyük fark 0,02 mm)
+
+--- BoyutDenetim ---
+BOYUT: sorun bulunmadı
+Boyut (cam/plastik, dosya): '23,1x22x22' = kesin dış kutu 23,09 x 21,98 x 21,98 mm (en büyük fark 0,02 mm)
+
+kirli (sonda): True
+kapatıldı (kaydedilmeden): 261125-010 Tekerlek.SLDPRT
+dosya sonra: 292181 bayt, değişti mi: False
+yazıldı: C:\Users\<kullanıcı>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\denetim3_Tekerlek.txt

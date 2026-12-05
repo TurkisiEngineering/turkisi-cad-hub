@@ -1,0 +1,93 @@
+a‡k belgeler: 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT
+yeni belge: Par‡a104 (Sa§ TuŸ)
+  [DG] global de§iŸkenler: 18 (TusEt = 1.6)
+  [DG] Ayrm Dzlemi [RefPlane] hata 0 uyar False; unsur 1718; hacim NaNNaN mmü; kutu yok
+  [DG] eŸleme denetimi (Ayrm Dzlemi): model (10, 2.4, -20)  taslak (10, 20) mm; Ÿartname (x, -z) = (10, 20)
+  [DG] G”vde Kt§ Tasla§ durum 3
+  [DG] G”vde Kt§ [Extrusion] hata 0 uyar False; unsur 1920; hacim NaN333887,3 mmü; x -3232, y 2,450, z -4874
+  [DG] eŸleme denetimi (Sa§ Dzlem): model (0, 10, -20)  taslak (20, 10) mm; Ÿartname (-z, y) = (20, 10)
+  [DG] Yan Siluet Tasla§ durum 3
+  [DG] Yan Siluet Kesimi [ICE] hata 0 uyar False; unsur 2122; hacim 333887,3195261,5 mmü; x -3232, y 2,439, z -4874
+  [DG] eŸleme denetimi (™n Dzlem): model (10, 20, 0)  taslak (10, 20) mm; Ÿartname (x, y) = (10, 20)
+  [DG] Kesit Tasla§ durum 3
+  [DG] Kesit Kesimi [ICE] hata 0 uyar False; unsur 2324; hacim 195261,5191610,1 mmü; x -3232, y 2,439, z -4874
+  [DG] DG6 se‡enek 194 (te§et yaylm kapal), SirtR 7.5
+  [DG] DG6 se‡ilen kenar 10, zincir 2: zincir 5 kenar, x -30,9-19,4, z -2,156,4; zincir 5 kenar, x 19,430,9, z -2,156,4
+  [DG] Srt Radyusu R7.5 [Fillet] hata 0 uyar False; unsur 2425; hacim 191610,1191211,0 mmü; x -3232, y 2,439, z -4874
+  [DG] DG7 se‡ilen kenar 16, zincir 1: zincir 16 kenar, x -32,032,0, z -45,470,1
+  [DG] šst Kenar Radyuslar R6 [Fillet] hata 0 uyar False; unsur 2526; hacim 191211,0190174,7 mmü; x -3232, y 2,439, z -4874
+  [DG] dolu g”vde: hacim 190174.7 mmü (radyussuz 191610.1), yzler toplam=48 diger(4007)=30 duzlem=4 silindir=14 govde=1
+  [DG] Kabuk [Shell] hata 0; unsur 2627; hacim 190174,722506,8 mmü; x -3232, y 2,439, z -4874
+  [DG] ”l‡ ba§lar: 4 denklem; rebuild sonras x -3232, y 2,439, z -4874, hacim 22506.8 mmü
+  [DG] klas”r: DŸ G”vde (7 unsur)
+  Dis-Govde 44.6 sn; hacim 22506.79 (dolu 190174.75); x -3232, y 2,439, z -4874
+  DG6: se‡ilen kenar 10, zincir 2: zincir 5 kenar, x -30,9-19,4, z -2,156,4; zincir 5 kenar, x 19,430,9, z -2,156,4
+  DG7: se‡ilen kenar 16, zincir 1: zincir 16 kenar, x -32,032,0, z -45,470,1
+  [Kabuk] hata kodu 0, uyar False; unsur 29; g”vde 1; hacim 22506,787 (beklenen 22506,79 ñ2); kutu X -3232 Y 2,439 Z -4874
+  dzlem Nub Dzlemi: ”teleme [0; 13,645; 0] mm
+    ”l‡: NubY@Nub Dzlemi@Par‡a104.Part
+    ”l‡ NubCap@€izim4@Par‡a104.Part = 2,5 (ilk 2,5)
+    ”l‡ NubX@€izim4@Par‡a104.Part = 19,05 (ilk 19,05)
+    ”l‡ NubZ@€izim4@Par‡a104.Part = 22,063 (ilk 22,063)
+  Nub Tasla§ durumu: 3
+  ”l‡: NubBoy@Nub@Par‡a104.Part
+  [Nub] hata kodu 0, uyar False; unsur 32; g”vde 1; hacim 22539,918 (beklenen 22539,883 ñ1,29285696); kutu X -3232 Y 2,439 Z -4874
+  dzlem Durdurucu Dzlemi: ”teleme [0; 13,276; 0] mm
+    ”l‡: DurY@Durdurucu Dzlemi@Par‡a104.Part
+    ”l‡ DurCap@€izim5@Par‡a104.Part = 3 (ilk 3)
+    ”l‡ DurX@€izim5@Par‡a104.Part = 19,05 (ilk 19,05)
+    ”l‡ DurZ@€izim5@Par‡a104.Part = 17,5 (ilk 17,5)
+  Strok Durdurucu Tasla§ durumu: 3
+  ”l‡: DurBoy@Strok Durdurucu@Par‡a104.Part
+  [Strok Durdurucu] hata kodu 0, uyar False; unsur 35; g”vde 1; hacim 22597,718 (beklenen 22597,763 ñ2,03535936); kutu X -3232 Y 2,439 Z -4874
+  dzlem MenteŸe Kula§ ˜‡ Dzlemi: ”teleme [11,3; 0; 0] mm
+    ”l‡: KulakX@MenteŸe Kula§ ˜‡ Dzlemi@Par‡a104.Part
+    ”l‡ KulakOnZ@€izim6@Par‡a104.Part = 16 (ilk 16)
+    ”l‡ KulakArkaZ@€izim6@Par‡a104.Part = 20 (ilk 20)
+    ”l‡ KulakAltY@€izim6@Par‡a104.Part = 31 (ilk 31)
+    ”l‡ KulakUstY@€izim6@Par‡a104.Part = 37,3 (ilk 37,3)
+  MenteŸe Kula§ ˜‡ Tasla§ durumu: 3
+  ”l‡: KulakKalinlik@MenteŸe Kula§ ˜‡@Par‡a104.Part
+    MenteŸe Kula§ ˜‡ yzleri x 11,3  13,3 (beklenen 11,3  13,3)
+  [MenteŸe Kula§ ˜‡] hata kodu 0, uyar False; unsur 38; g”vde 1; hacim 22642,029 (beklenen 22642,028 ñ2,7155); kutu X -3232 Y 2,439 Z -4874
+  dzlem MenteŸe Kula§ DŸ Dzlemi: ”teleme [17,2; 0; 0] mm
+    ”l‡: KulakX@MenteŸe Kula§ DŸ Dzlemi@Par‡a104.Part
+    ”l‡ KulakOnZ@€izim7@Par‡a104.Part = 16 (ilk 16)
+    ”l‡ KulakArkaZ@€izim7@Par‡a104.Part = 20 (ilk 20)
+    ”l‡ KulakAltY@€izim7@Par‡a104.Part = 31 (ilk 31)
+    ”l‡ KulakUstY@€izim7@Par‡a104.Part = 37,3 (ilk 37,3)
+  MenteŸe Kula§ DŸ Tasla§ durumu: 3
+  ”l‡: KulakKalinlik@MenteŸe Kula§ DŸ@Par‡a104.Part
+    MenteŸe Kula§ DŸ yzleri x 17,2  19,2 (beklenen 17,2  19,2)
+  [MenteŸe Kula§ DŸ] hata kodu 0, uyar False; unsur 41; g”vde 1; hacim 22686,274 (beklenen 22686,303 ñ2,71371875); kutu X -3232 Y 2,439 Z -4874
+    Clearance2 uyars: TABLO DII AD: '2' ISO matkap tablosunda yok, SW deli§i yine de a‡t; ad baŸka satrla eŸleŸmiŸ olabilir (unsur ad '0.2 (0.2) €ap Delik1', FastenerSize '2'; 502-04-007: '35'  '0.35 (0.35) €ap Delik1'). Tablo dŸ delik yolu K9 kararna ba§l.
+  Name2: €izim9  MenteŸe Deli§i 2.0 Konumlar; €izim8  MenteŸe Deli§i 2.0 Profili; 
+    nokta (11.3; 33; 18)
+    ”l‡ PimY@MenteŸe Deli§i 2.0 Konumlar@Par‡a104.Part = 33 (ilk 33)
+    ”l‡ PimZ@MenteŸe Deli§i 2.0 Konumlar@Par‡a104.Part = 18 (ilk 18)
+  MenteŸe Deli§i 2.0 konum tasla§ durumu: 3
+  Tanim2: Type=22; EndCondition=0; FastenerSize=2; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=2; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=7,9; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0ø; DrillAngle=118ø; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0ø; FarSideCounterSink=False; 
+  [MenteŸe Deli§i 2.0] hata kodu 0, uyar False; unsur 42; g”vde 1; hacim 22673,707 (beklenen 22673,707 ñ0,451327412287183); kutu X -3232 Y 2,439 Z -4874
+  kod: 261125-014
+  KAYIT TAMAM: SaveAs3  0; dosya saati de§iŸti; kirli False
+  kayt denetimi: dosya 476037 bayt, kat g”vde 1
+  belge: 261125-014 Sa§ TuŸ.SLDPRT
+a§a‡:
+  G”vde Kt§ Tasla§ [ProfileFeature] hata kodu 0, uyar False
+  G”vde Kt§ [Extrusion] hata kodu 0, uyar False
+  Yan Siluet Tasla§ [ProfileFeature] hata kodu 0, uyar False
+  Yan Siluet Kesimi [ICE] hata kodu 0, uyar False
+  Kesit Tasla§ [ProfileFeature] hata kodu 0, uyar False
+  Kesit Kesimi [ICE] hata kodu 0, uyar False
+  Srt Radyusu R7.5 [Fillet] hata kodu 0, uyar False
+  šst Kenar Radyuslar R6 [Fillet] hata kodu 0, uyar False
+  Kabuk [Shell] hata kodu 0, uyar False
+  Nub Tasla§ [ProfileFeature] hata kodu 0, uyar False
+  Nub [ICE] hata kodu 0, uyar False
+  Strok Durdurucu Tasla§ [ProfileFeature] hata kodu 0, uyar False
+  Strok Durdurucu [ICE] hata kodu 0, uyar False
+  MenteŸe Kula§ ˜‡ Tasla§ [ProfileFeature] hata kodu 0, uyar False
+  MenteŸe Kula§ ˜‡ [ICE] hata kodu 0, uyar False
+  MenteŸe Kula§ DŸ Tasla§ [ProfileFeature] hata kodu 0, uyar False
+  MenteŸe Kula§ DŸ [ICE] hata kodu 0, uyar False
+  MenteŸe Deli§i 2.0 [HoleWzd] hata kodu 0, uyar False

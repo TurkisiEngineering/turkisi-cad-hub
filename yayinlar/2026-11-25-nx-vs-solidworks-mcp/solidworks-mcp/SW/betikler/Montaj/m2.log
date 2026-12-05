@@ -1,0 +1,85 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126032003
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File m2_mate.ps1
+Process ID: 86280
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+montaj: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.SLDASM
+  mate 'PCB Üst Çakışık': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-009 PCB Referans-1 sapma dönme 0, öteleme 0 mm
+  mate 'PCB Sağ Çakışık': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-009 PCB Referans-1 sapma dönme 0, öteleme 0 mm
+  mate 'PCB Ön Çakışık': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-009 PCB Referans-1 sapma dönme 0, öteleme 0 mm
+  mate 'Üst Kabuk Üst Çakışık': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-013 Üst Kabuk-1 sapma dönme 0, öteleme 0 mm
+  mate 'Üst Kabuk Sağ Çakışık': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-013 Üst Kabuk-1 sapma dönme 0, öteleme 0 mm
+  mate 'Üst Kabuk Ön Çakışık': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-013 Üst Kabuk-1 sapma dönme 0, öteleme 0 mm
+  silindir Sağ Tuş menteşe deliği: Ø2 eşleşen 2
+  silindir Üst Kabuk menteşe pim deliği (Sağ Tuş tarafı): Ø1.8 eşleşen 2
+  mate 'Sağ Tuş Menteşe Ekseni': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-014 Sağ Tuş-1 sapma dönme 0, öteleme 0 mm
+  mate 'Sağ Tuş Eksenel Konum': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-014 Sağ Tuş-1 sapma dönme 0, öteleme 0 mm
+  silindir Sol Tuş menteşe deliği: Ø2 eşleşen 2
+  silindir Üst Kabuk menteşe pim deliği (Sol Tuş tarafı): Ø1.8 eşleşen 2
+  mate 'Sol Tuş Menteşe Ekseni': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-015 Sol Tuş-1 sapma dönme 0, öteleme 0 mm
+  mate 'Sol Tuş Eksenel Konum': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-015 Sol Tuş-1 sapma dönme 0, öteleme 0 mm
+  silindir Yan Tuş 1 pim deliği: Ø2 eşleşen 1
+  silindir Üst Kabuk yan pim deliği: Ø1.8 eşleşen 3
+  mate 'Yan Tuş 1 Pim Ekseni': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-011 Yan Tuş-1 sapma dönme 0, öteleme 0 mm
+  mate 'Yan Tuş 1 Eksenel Konum': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-011 Yan Tuş-1 sapma dönme 0, öteleme 0 mm
+  silindir Yan Tuş 2 pim deliği: Ø2 eşleşen 1
+  silindir Üst Kabuk yan pim deliği: Ø1.8 eşleşen 3
+  mate 'Yan Tuş 2 Pim Ekseni': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-011 Yan Tuş-2 sapma dönme 0, öteleme 0 mm
+  mate 'Yan Tuş 2 Eksenel Konum 17.78': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-011 Yan Tuş-2 sapma dönme 0, öteleme 35,56 mm
+  mesafe yanlış yanda (tz -17.78): mate silinip flip ile yeniden kuruluyor
+  mate 'Yan Tuş 2 Eksenel Konum 17.78': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-011 Yan Tuş-2 sapma dönme 0, öteleme 0 mm
+  silindir DPI Tuşu sapı: Ø3.6 eşleşen 1
+  silindir Üst Kabuk DPI kılavuz deliği: Ø4 eşleşen 1
+  mate 'DPI Tuşu Tüp Ekseni': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-012 DPI Tuşu-1 sapma dönme 0, öteleme 0 mm
+  mate 'DPI Tuşu Dönme Kilidi': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-012 DPI Tuşu-1 sapma dönme 0, öteleme 0 mm
+  silindir Tekerlek saplaması: Ø3.4 eşleşen 1
+  silindir PCB enkoder göbek deliği: Ø3.6 eşleşen 1
+  mate 'Tekerlek Göbek Ekseni': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-010 Tekerlek-1 sapma dönme 0, öteleme 0 mm
+  mate 'Tekerlek Eksenel Konum': AddMate5 hata 1; hata kodu 0, uyarı False; 261125-010 Tekerlek-1 sapma dönme 0, öteleme 0 mm
+mate'ler:
+  PCB Üst Çakışık [MateCoincident] hata 0 uyarı False
+  PCB Sağ Çakışık [MateCoincident] hata 0 uyarı False
+  PCB Ön Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Üst Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Sağ Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Ön Çakışık [MateCoincident] hata 0 uyarı False
+  Sağ Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False
+  Sağ Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Sol Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False
+  Sol Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Yan Tuş 1 Pim Ekseni [MateConcentric] hata 0 uyarı False
+  Yan Tuş 1 Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Yan Tuş 2 Pim Ekseni [MateConcentric] hata 0 uyarı False
+  Yan Tuş 2 Eksenel Konum 17.78 [MateDistanceDim] hata 0 uyarı False
+  DPI Tuşu Tüp Ekseni [MateConcentric] hata 0 uyarı False
+  DPI Tuşu Dönme Kilidi [MateCoincident] hata 0 uyarı False
+  Tekerlek Göbek Ekseni [MateConcentric] hata 0 uyarı False
+  Tekerlek Eksenel Konum [MateCoincident] hata 0 uyarı False
+GetWhatsWrongCount: 0
+  261125-008 Alt Kabuk-1: orijin (0, 0, 0) mm, durum 3 tam | sapma dönme 0, öteleme 0 mm
+  261125-009 PCB Referans-1: orijin (0, 0, 0) mm, durum 3 tam | sapma dönme 0, öteleme 0 mm
+  261125-013 Üst Kabuk-1: orijin (0, 0, 0) mm, durum 3 tam | sapma dönme 0, öteleme 0 mm
+  261125-014 Sağ Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik | sapma dönme 0, öteleme 0 mm
+  261125-015 Sol Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik | sapma dönme 0, öteleme 0 mm
+  261125-010 Tekerlek-1: orijin (0, 0, 0) mm, durum 2 eksik | sapma dönme 0, öteleme 0 mm
+  261125-011 Yan Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik | sapma dönme 0, öteleme 0 mm
+  261125-011 Yan Tuş-2: orijin (0, 0, 17,78) mm, durum 2 eksik | sapma dönme 0, öteleme 0 mm
+  261125-012 DPI Tuşu-1: orijin (0, 0, 0) mm, durum 2 eksik | sapma dönme 0, öteleme 0 mm
+kayıt: KAYIT TAMAM: SaveAs3 → 0; dosya saati değişti; kirli False
+**********************
+Windows PowerShell transcript end
+End time: 20261126032130
+**********************

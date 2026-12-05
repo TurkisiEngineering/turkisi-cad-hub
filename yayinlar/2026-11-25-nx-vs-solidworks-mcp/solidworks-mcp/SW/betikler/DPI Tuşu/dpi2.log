@@ -1,0 +1,35 @@
+SW kilidi dolu, bekleniyor: Sahip: fare-A-dis-govde-deneme | PID: 42076 | Başlangıç: 2026-11-26 01:38:38 | Tahmini bitiş: 01:58 | 
+dosya: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuşu.SLDPRT
+belge diskten açıldı: 261125-012 DPI Tuşu.SLDPRT (11/26/2026 01:21:27)
+belge: 261125-012 DPI Tuşu.SLDPRT (bu betik açtı: True); kirli: False
+  önce: gövde 'Sap Ucu Radyusu R1.5', hacim 200,353, kutu X -2,53  3,87, Y 13,345  31,3, Z -5,613  0,787
+  gövde adı yazıldı, geri okunan: 'DPI Tuşu'
+  sonra: gövde 'DPI Tuşu', hacim 200,353, kutu X -2,53  3,87, Y 13,345  31,3, Z -5,613  0,787
+KONTROL RAPORU:
+KONTROL: sorun bulunmadı
+Rebuild hatası olan unsurlar: yok
+Varsayılan adlı unsur/taslak (anlamlı ad ver): yok
+Tam tanımlı olmayan taslaklar: yok
+Adsız ölçüler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazı): yok
+Boş kesim listesi öğeleri (Sw.DeleteFeature ile sil): yok
+Katı gövde sayısı: 1
+Hacim: 200,353 mm³   Kütle: 0 kg
+Dış ölçüler: 6,4 x 17,955 x 6,4 mm  (min -2,53,13,35,-5,61)
+Kesin dış ölçüler: 6,4 x 17,955 x 6,4 mm  (min -2,53,13,35,-5,61; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+Özellikler (konfigürasyon Varsayılan): -   eksik: Boyut, Adet, HM Malzeme
+Özellikler (dosya): Boyut = 6,4x18x6,4; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiş değişiklik: VAR
+Kozmetik diş ölçüleri adsız (D1 derinlik, D2 çap; Sw.RenameDim): yok
+Delik Sihirbazı alt taslağı varsayılan adlı (Delik.Name2): yok
+Sac-Levha oto. boşaltma (yeni taban flanşında oturum içinde 0 okunur, ölçüm tuzağı: kaydet-kapat-aç sonrası yeniden çalıştır; yeniden açılmış belgede de 0 ise Sac.SetRelief): yok
+Ürün türü: plastik-talaşlı: plastik (SW malzemesi 'PET', sınıf Plastikler), serbest form yüz yok (Boyut = ham malzeme; döküm/şişirme ürünse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik çağıran tarafından EVET verildi)
+Boyut (cam/plastik, dosya): '6,4x18x6,4' = kesin dış kutu 6,4 x 17,96 x 6,4 mm (en büyük fark 0,05 mm)
+
+  KAYIT TAMAM: SaveAs3  0; dosya saati değişti; kirli False
+  kayıt denetimi: dosya 82214 bayt, katı gövde 1
+kapatıldı: 261125-012 DPI Tuşu.SLDPRT
+belge diskten açıldı: 261125-012 DPI Tuşu.SLDPRT (11/26/2026 01:39:21)
+  yeniden açılınca: gövde sayısı 1, ad 'DPI Tuşu', hacim 200,353, kirli False
+kapatıldı: 261125-012 DPI Tuşu.SLDPRT

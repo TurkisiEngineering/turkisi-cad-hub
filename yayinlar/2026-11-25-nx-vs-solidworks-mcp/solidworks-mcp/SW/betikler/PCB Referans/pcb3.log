@@ -1,0 +1,45 @@
+SW kilidi dolu, bekleniyor: Sahip: fare-alt-kabuk | PID: 100064 | BaŸlang‡: 2026-11-26 01:02:54 | Tahmini bitiŸ: 01:22 | 
+  Clearance2 uyar: ''
+  ek nokta: 3
+  €izim11  M2 Delikleri 2.2 Konumlar; €izim10  M2 Delikleri 2.2 Profili; 
+  k”Ÿeler: 11 -1-1 1-1 -11
+  unsur 'M2 Delikleri 2.2': hata kodu 0, uyar False ; unsur says 41
+  Type=25; EndCondition=1; FastenerSize=2.2; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=2,2; HoleDiameter=0; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=1,595; HoleDepth=0; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0ø; DrillAngle=0ø; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0ø; FarSideCounterSink=False; 
+  [M2 Delikleri] hacim 8411,05 mmü (beklenen 8411,05; fark 0)
+  taslak 'G”bek Deli§i Tasla§' durum 3
+  g”bek deli§i ters y”nde yeniden
+  unsur 'G”bek Deli§i 3.6': hata kodu 0, uyar False ; unsur says 43
+  [G”bek Deli§i] hacim 8284,834 mmü (beklenen 8284,834; fark 0)
+  poligon: 4 ‡izgi, birleŸtirilen 0, zaten birleŸik 4
+  taslak 'Lens Kesi§i Tasla§' durum 3
+  unsur 'Lens Kesi§i': hata kodu 0, uyar False ; unsur says 45
+  [Lens Kesi§i] hacim 8048,078 mmü (beklenen 8048,078; fark 0)
+  sens”r g”vdesi hacmi 486,486 (”nce 486,486)
+  [Kesimler sonras] kesin kutu X -24,89224,892  Y 5,8523,985  Z -30,86130,861 ; en byk fark 0
+  ama‡ testi KartEn 51.784: kart x -25,89225,892 (beklenen ñ25.892)
+  [geri d”nŸ] hacim 8048,078 mmü (beklenen 8048,078; fark 0)
+  Boyut = 49,8x18,1x61,7
+--- Kontrol Rapor3($doc,$false,$true) ---
+KONTROL: 3 sorun
+Varsaylan adl unsur/taslak (anlaml ad ver): 1
+  - RP2040 [ICE]
+Kat g”vde says: 19  <-- tek g”vde beklenir mi?
+Hacim: 8048,078 mmü   Ktle: 0,008 kg
+DŸ ”l‡ler: 49,784 x 18,135 x 61,722 mm  (min -24,89,5,85,-30,86)
+Kesin dŸ ”l‡ler: 49,784 x 18,135 x 61,722 mm  (min -24,89,5,85,-30,86; Body2.GetExtremePoint)
+Malzeme: ATANMAMI (ktle 1000 kg/mü ile hesaplanr; MaterialIdName 'Steel' atanmŸ saylmad)
+™zellikler (konfigrasyon Varsaylan): -   eksik: Boyut, Adet, HM Malzeme
+™zellikler (dosya): Boyut = 49,8x18,1x61,7; Adet = 1; HM Malzeme = Referans (baslmaz)
+KaydedilmemiŸ de§iŸiklik: VAR
+šrn tr: -  (cam/plastik ‡a§ran tarafndan EVET verildi)
+Boyut (cam/plastik, dosya): '49,8x18,1x61,7' = kesin dŸ kutu 49,78 x 18,14 x 61,72 mm (en byk fark 0,03 mm)
+G”vde malzemeleri: Kart = YOK; SW2 Plunger = YOK; SW4 D2F G”vdesi = YOK; SW1 Plunger = YOK; SW3 Plunger = YOK; SW5 D2F G”vdesi = YOK; PMW3360 Sens”r = YOK; SW1 D2F G”vdesi = YOK; G”bek Deli§i 3.6[1] = YOK; Dupont FiŸi = YOK; SW4 Plunger = YOK; SW6 D2F G”vdesi = YOK; SW2 D2F G”vdesi = YOK; SW5 Plunger = YOK; SW3 D2F G”vdesi = YOK; G”bek Deli§i 3.6[2] = YOK; RP2040 = YOK; USB BaŸl§ = YOK; SW6 Plunger = YOK
+
+--- Kontrol Rapor3($doc,$true,$true) (ayr g”vdeler beklenen) ---
+KONTROL: 3 sorun
+Rebuild hatas olan unsurlar: yok
+Varsaylan adl unsur/taslak (anlaml ad ver): 1
+  KAYIT TAMAM: SaveAs3  0; dosya saati de§iŸti; kirli False
+  dosya 206 KB, g”vde 19, hacim 8048.07820210833
+  kesin kutu X -24,89224,892  Y 5,8523,985  Z -30,86130,861
+  a§a‡: Kart Tasla§ [ProfileFeature] hata kodu 0, uyar False | Kart G”vdesi [Extrusion] hata kodu 0, uyar False | D2F G”vdeleri Tasla§ [ProfileFeature] hata kodu 0, uyar False | D2F G”vdeleri [ICE] hata kodu 0, uyar False | D2F Plungerlar Tasla§ [ProfileFeature] hata kodu 0, uyar False | D2F Plungerlar [ICE] hata kodu 0, uyar False | PMW3360 Sens”r Tasla§ [ProfileFeature] hata kodu 0, uyar False | PMW3360 Sens”r [ICE] hata kodu 0, uyar False | RP2040 Tasla§ [ProfileFeature] hata kodu 0, uyar False | RP2040 [ICE] hata kodu 0, uyar False | EC10E G”vdesi Tasla§ [ProfileFeature] hata kodu 0, uyar False | EC10E G”vdesi [ICE] hata kodu 0, uyar False | USB BaŸl§ Tasla§ [ProfileFeature] hata kodu 0, uyar False | USB BaŸl§ [ICE] hata kodu 0, uyar False | Dupont FiŸi Tasla§ [ProfileFeature] hata kodu 0, uyar False | Dupont FiŸi [ICE] hata kodu 0, uyar False | Encoder G”be§i Tasla§ [ProfileFeature] hata kodu 0, uyar False | Encoder G”be§i [ICE] hata kodu 0, uyar False | M2 Delikleri 2.2 [HoleWzd] hata kodu 0, uyar False | G”bek Deli§i Tasla§ [ProfileFeature] hata kodu 0, uyar False | G”bek Deli§i 3.6 [ICE] hata kodu 0, uyar False | Lens Kesi§i Tasla§ [ProfileFeature] hata kodu 0, uyar False | Lens Kesi§i [ICE] hata kodu 0, uyar False

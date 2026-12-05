@@ -1,0 +1,34 @@
+dosya: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-010 Tekerlek.SLDPRT
+belge diskten açıldı: 261125-010 Tekerlek.SLDPRT (11/26/2026 01:18:47)
+belge: 261125-010 Tekerlek.SLDPRT (bu betik açtı: True); kirli: False
+  önce: gövde 'Uç Kök Radyusu R0.4', hacim 2690,72, kutu X -9,59  13,5, Y 3,456  25,434, Z -28,682  -6,704
+  gövde adı yazıldı, geri okunan: 'Tekerlek'
+  sonra: gövde 'Tekerlek', hacim 2690,72, kutu X -9,59  13,5, Y 3,456  25,434, Z -28,682  -6,704
+KONTROL RAPORU:
+KONTROL: sorun bulunmadı
+Rebuild hatası olan unsurlar: yok
+Varsayılan adlı unsur/taslak (anlamlı ad ver): yok
+Tam tanımlı olmayan taslaklar: yok
+Adsız ölçüler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazı): yok
+Boş kesim listesi öğeleri (Sw.DeleteFeature ile sil): yok
+Katı gövde sayısı: 1
+Hacim: 2690,72 mm³   Kütle: 0,004 kg
+Dış ölçüler: 23,09 x 21,977 x 21,977 mm  (min -9,59,3,46,-28,68)
+Kesin dış ölçüler: 23,09 x 21,977 x 21,977 mm  (min -9,59,3,46,-28,68; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+Özellikler (konfigürasyon Varsayılan): -   eksik: Boyut, Adet, HM Malzeme
+Özellikler (dosya): Boyut = 23,1x22x22; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiş değişiklik: VAR
+Kozmetik diş ölçüleri adsız (D1 derinlik, D2 çap; Sw.RenameDim): yok
+Delik Sihirbazı alt taslağı varsayılan adlı (Delik.Name2): yok
+Sac-Levha oto. boşaltma (yeni taban flanşında oturum içinde 0 okunur, ölçüm tuzağı: kaydet-kapat-aç sonrası yeniden çalıştır; yeniden açılmış belgede de 0 ise Sac.SetRelief): yok
+Ürün türü: plastik-talaşlı: plastik (SW malzemesi 'PET', sınıf Plastikler), serbest form yüz yok (Boyut = ham malzeme; döküm/şişirme ürünse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik çağıran tarafından EVET verildi)
+Boyut (cam/plastik, dosya): '23,1x22x22' = kesin dış kutu 23,09 x 21,98 x 21,98 mm (en büyük fark 0,02 mm)
+
+  KAYIT TAMAM: SaveAs3  0; dosya saati değişti; kirli False
+  kayıt denetimi: dosya 292181 bayt, katı gövde 1
+kapatıldı: 261125-010 Tekerlek.SLDPRT
+belge diskten açıldı: 261125-010 Tekerlek.SLDPRT (11/26/2026 01:38:36)
+  yeniden açılınca: gövde sayısı 1, ad 'Tekerlek', hacim 2690,72, kirli False
+kapatıldı: 261125-010 Tekerlek.SLDPRT

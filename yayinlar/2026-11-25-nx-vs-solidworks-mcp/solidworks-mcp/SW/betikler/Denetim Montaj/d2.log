@@ -1,0 +1,110 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126033834
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File d2_girisim.ps1
+Process ID: 62860
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+montaj zaten açık (yolla eşlendi)
+bütün bileşenler tasarım konumunda
+--- A: bileşenler arası (çakışık girişim değil, çok gövde parça içi hariç)
+GİRİŞİM sayısı 0 (GetInterferenceCount 0)
+  ayar: çakışık=False çok gövde=False
+--- B: çok gövdeli parça içi dahil
+GİRİŞİM sayısı 2 (GetInterferenceCount 2)
+  ayar: çakışık=False çok gövde=True
+  #1: 261125-009 PCB Referans-1 ↔ 261125-009 PCB Referans-1 | hacim 154.8384 mm³ kutu x -20.31…-10.15, y 9.985…15.985, z 27.813…30.353
+  #2: 261125-009 PCB Referans-1 ↔ 261125-009 PCB Referans-1 | hacim 48.657 mm³ kutu x -13.59…-9.19, y 11.845…17.045, z -20.293…-15.093
+--- C: çakışık yüzler girişim sayılır (temaslar)
+GİRİŞİM sayısı 0 (GetInterferenceCount 8)
+  ayar: çakışık=True çok gövde=False
+  girişim süresi 1.6 sn
+--- tasarım konumu boşlukları
+  SagTus ↔ SW1 Plunger: > 3 mm
+  SagTus ↔ SW2 Plunger: 0 mm (Sağ Tuş ↔ SW2 Plunger; p1 (17.6, 13.276, -17.884) p2 (17.6, 13.276, -17.884))
+  SagTus ↔ SW3 Plunger: > 3 mm
+  SagTus ↔ SW4 Plunger: > 3 mm
+  SagTus ↔ SW5 Plunger: > 3 mm
+  SagTus ↔ SW6 Plunger: > 3 mm
+  SolTus ↔ SW1 Plunger: 0 mm (Sol Tuş ↔ SW1 Plunger; p1 (-20.5, 13.276, -17.884) p2 (-20.5, 13.276, -17.884))
+  SolTus ↔ SW2 Plunger: > 3 mm
+  SolTus ↔ SW3 Plunger: > 3 mm
+  SolTus ↔ SW4 Plunger: > 3 mm
+  SolTus ↔ SW5 Plunger: > 3 mm
+  SolTus ↔ SW6 Plunger: > 3 mm
+  YanTus1 ↔ SW1 Plunger: > 3 mm
+  YanTus1 ↔ SW2 Plunger: > 3 mm
+  YanTus1 ↔ SW3 Plunger: > 3 mm
+  YanTus1 ↔ SW4 Plunger: > 3 mm
+  YanTus1 ↔ SW5 Plunger: 0 mm (Yan Tuş ↔ SW5 Plunger; p1 (-18.98, 14.145, 3.207) p2 (-18.98, 14.145, 3.207))
+  YanTus1 ↔ SW6 Plunger: > 3 mm
+  YanTus2 ↔ SW1 Plunger: > 3 mm
+  YanTus2 ↔ SW2 Plunger: > 3 mm
+  YanTus2 ↔ SW3 Plunger: > 3 mm
+  YanTus2 ↔ SW4 Plunger: > 3 mm
+  YanTus2 ↔ SW5 Plunger: > 3 mm
+  YanTus2 ↔ SW6 Plunger: 0 mm (Yan Tuş ↔ SW6 Plunger; p1 (-18.98, 14.145, 20.987) p2 (-18.98, 14.145, 20.987))
+  DPI ↔ SW1 Plunger: > 3 mm
+  DPI ↔ SW2 Plunger: > 3 mm
+  DPI ↔ SW3 Plunger: > 3 mm
+  DPI ↔ SW4 Plunger: 0 mm (DPI Tuşu ↔ SW4 Plunger; p1 (1.27, 14.645, 0.73) p2 (1.27, 14.645, 0.73))
+  DPI ↔ SW5 Plunger: > 3 mm
+  DPI ↔ SW6 Plunger: > 3 mm
+  Tekerlek ↔ SW1 Plunger: > 3 mm
+  Tekerlek ↔ SW2 Plunger: > 3 mm
+  Tekerlek ↔ SW3 Plunger: 0 mm (Tekerlek ↔ SW3 Plunger; p1 (4.35, 15.785, -17.018) p2 (4.35, 15.785, -17.018))
+  Tekerlek ↔ SW4 Plunger: 0 mm (Tekerlek ↔ SW4 Plunger; p1 (1.27, 12.084, -6.949) p2 (1.27, 12.084, -6.949))
+  Tekerlek ↔ SW5 Plunger: > 3 mm
+  Tekerlek ↔ SW6 Plunger: > 3 mm
+  SolTus ↔ EC10E (gövde + göbek): 0 mm (Sol Tuş ↔ Enkoder Gövde Kutusu; p1 (-13.59, 18.979, -32.511) p2 (-13.59, 18.979, -32.511))
+  SagTus ↔ EC10E (gövde + göbek): > 5 mm
+  UstKabuk ↔ EC10E (gövde + göbek): 0 mm (Üst Kabuk ↔ Enkoder Gövde Kutusu; p1 (-4.1, 24.49, -12.893) p2 (-4.1, 24.49, -12.893))
+  Tekerlek ↔ EC10E (gövde + göbek): 0 mm (Tekerlek ↔ Enkoder Gövde Kutusu; p1 (-9.19, 15.745, -16.598) p2 (-9.19, 15.745, -16.598))
+  SagTus ↔ Üst Kabuk: 0 mm (Sağ Tuş ↔ Üst Kabuk; p1 (13, 17.142, -43.337) p2 (13, 17.142, -43.337))
+  SolTus ↔ Üst Kabuk: 0 mm (Sol Tuş ↔ Üst Kabuk; p1 (-19.297, 17.942, -41.612) p2 (-19.297, 17.942, -41.612))
+  YanTus1 ↔ Üst Kabuk: 0 mm (Yan Tuş ↔ Üst Kabuk; p1 (-24, 14.145, 3.207) p2 (-24, 14.145, 3.207))
+  YanTus2 ↔ Üst Kabuk: 0 mm (Yan Tuş ↔ Üst Kabuk; p1 (-24, 14.145, 20.987) p2 (-24, 14.145, 20.987))
+  DPI ↔ Üst Kabuk: 0 mm (DPI Tuşu ↔ Üst Kabuk; p1 (0.67, 14.645, -5.613) p2 (0.67, 14.645, -5.613))
+  Tekerlek ↔ Üst Kabuk: 0 mm (Tekerlek ↔ Üst Kabuk; p1 (3, 23.071, -10.867) p2 (3, 23.071, -10.867))
+  Tekerlek ↔ Alt Kabuk: 0 mm (Tekerlek ↔ Alt Kenar Pahı 0.5; p1 (3, 4.4, -22.176) p2 (3, 4.4, -22.176))
+  Sağ Tuş ↔ Sol Tuş: 0 mm (Sağ Tuş ↔ Sol Tuş; p1 (7.95, 17.445, -44.237) p2 (7.95, 17.445, -44.237))
+  Sol Tuş ↔ Tekerlek: 0 mm (Sol Tuş ↔ Tekerlek; p1 (-22.593, 19.326, -27.551) p2 (-22.593, 19.326, -27.551))
+  Sağ Tuş ↔ Tekerlek: 0.369 mm (Sağ Tuş ↔ Tekerlek; p1 (17.562, 13.276, -17.693) p2 (17.562, 13.645, -17.693))
+  Alt Kabuk ↔ PCB: 0 mm (Alt Kenar Pahı 0.5 ↔ Enkoder Gövde Kutusu; p1 (-13.59, 4.4, 68.521) p2 (-13.59, 4.4, 68.521))
+--- sensör optik ekseni x 0, z 10.927
+  y 0: AltKabuk 9.558 mm (Alt Kenar Pahı 0.5; en yakın (-9.55, 0.4, 10.927)) PCB 7.26 mm (Kart; en yakın (-4.3, 5.85, 10.927)) UstKabuk 17.822 mm (Üst Kabuk; en yakın (0.509, 14.645, 0.783))
+  y 0.4: AltKabuk 9.55 mm (Alt Kenar Pahı 0.5; en yakın (-9.55, 0.4, 10.927)) PCB 6.942 mm (Kart; en yakın (-4.3, 5.85, 10.927)) UstKabuk 17.495 mm (Üst Kabuk; en yakın (0.509, 14.645, 0.783))
+  y 0.8: AltKabuk 9.55 mm (Alt Kenar Pahı 0.5; en yakın (-9.55, 0.8, 10.927)) PCB 6.633 mm (Kart; en yakın (-4.3, 5.85, 10.927)) UstKabuk 17.171 mm (Üst Kabuk; en yakın (0.509, 14.645, 0.783))
+  y 1.4: AltKabuk 9.55 mm (Alt Kenar Pahı 0.5; en yakın (-9.55, 1.4, 10.927)) PCB 6.045 mm (PMW3360 Sensörü; en yakın (0, 7.445, 10.927)) UstKabuk 16.691 mm (Üst Kabuk; en yakın (0.509, 14.645, 0.783))
+  y 2: AltKabuk 9.55 mm (Alt Kenar Pahı 0.5; en yakın (-9.55, 2, 10.927)) PCB 5.445 mm (PMW3360 Sensörü; en yakın (0, 7.445, 10.927)) UstKabuk 16.219 mm (Üst Kabuk; en yakın (0.509, 14.645, 0.783))
+  y 2.4: AltKabuk 9.55 mm (Alt Kenar Pahı 0.5; en yakın (-9.55, 2.4, 10.927)) PCB 5.045 mm (PMW3360 Sensörü; en yakın (0, 7.445, 10.927)) UstKabuk 15.909 mm (Üst Kabuk; en yakın (0.509, 14.645, 0.783))
+  y 3: AltKabuk 9.569 mm (Alt Kenar Pahı 0.5; en yakın (-9.55, 2.4, 10.927)) PCB 4.445 mm (PMW3360 Sensörü; en yakın (0, 7.445, 10.927)) UstKabuk 15.452 mm (Üst Kabuk; en yakın (0.509, 14.645, 0.783))
+  y 4: AltKabuk 9.683 mm (Alt Kenar Pahı 0.5; en yakın (-9.55, 2.4, 10.927)) PCB 3.445 mm (PMW3360 Sensörü; en yakın (0, 7.445, 10.927)) UstKabuk 14.713 mm (Üst Kabuk; en yakın (0.509, 14.645, 0.783))
+  y 5: AltKabuk 9.898 mm (Alt Kenar Pahı 0.5; en yakın (-9.55, 2.4, 10.927)) PCB 2.445 mm (PMW3360 Sensörü; en yakın (0, 7.445, 10.927)) UstKabuk 14.007 mm (Üst Kabuk; en yakın (0.509, 14.645, 0.783))
+  y 5.8: AltKabuk 10.137 mm (Alt Kenar Pahı 0.5; en yakın (-9.55, 2.4, 10.927)) PCB 1.645 mm (PMW3360 Sensörü; en yakın (0, 7.445, 10.927)) UstKabuk 13.468 mm (Üst Kabuk; en yakın (0.509, 14.645, 0.783))
+  pencere ortası (y 1.4) → en yakın Alt Kabuk yüzü 9.55 mm, nokta (-9.55, 1.4, 10.927)
+  nokta (9, 1.4, 10.927) → Alt Kabuk 0.55 mm, en yakın (9.55, 1.4, 10.927)
+  nokta (-9, 1.4, 10.927) → Alt Kabuk 0.55 mm, en yakın (-9.55, 1.4, 10.927)
+  nokta (0, 1.4, 20.9) → Alt Kabuk 0.727 mm, en yakın (0, 1.4, 21.627)
+  nokta (0, 1.4, 0.9) → Alt Kabuk 0.673 mm, en yakın (0, 1.4, 0.227)
+  PMW3360 uç (1,0,0): (4.55, 10.745, 19.027)
+  PMW3360 uç (-1,0,0): (-4.55, 10.745, 19.027)
+  PMW3360 uç (0,1,0): (4.55, 10.745, 19.027)
+  PMW3360 uç (0,-1,0): (4.55, 7.445, 19.027)
+  PMW3360 uç (0,0,1): (4.55, 10.745, 19.027)
+  PMW3360 uç (0,0,-1): (4.55, 10.745, 2.827)
+**********************
+Windows PowerShell transcript end
+End time: 20261126033905
+**********************

@@ -1,0 +1,60 @@
+  înce:   TekerlekZ@Tekerlek DÅzlemi@261125-010 Tekerlek.Part = 17,693
+  D1@Tekerlek Gîvdesi@261125-010 Tekerlek.Part = 6283,185
+  EksenY@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 14,445
+  TekerSolX@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 3,5
+  TekerEn@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 7
+  SaplamaBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 2,45
+  OmuzBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 3,64
+  SagOmuzBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 0,85
+  AksBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 3,65
+  UcBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 5,2
+  BilezikBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 0,3
+  SaplamaCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 3,4
+  GobekOmuzCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 5
+  TekerCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 22
+  SagOmuzCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 4,2
+  AksCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 3
+  UcCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 1,6
+  DurBilezikCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 2
+ |   D3@Oluk Deseni@261125-010 Tekerlek.Part = 6283,185
+  D1@Oluk Deseni@261125-010 Tekerlek.Part = 24
+
+  DondurmeAci@Tekerlek Gîvdesi@261125-010 Tekerlek.Part
+  OlukAdet@Oluk Deseni@261125-010 Tekerlek.Part
+  OlukDesenAci@Oluk Deseni@261125-010 Tekerlek.Part
+  sonra:   TekerlekZ@Tekerlek DÅzlemi@261125-010 Tekerlek.Part = 17,693
+  DondurmeAci@Tekerlek Gîvdesi@261125-010 Tekerlek.Part = 6283,185
+  EksenY@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 14,445
+  TekerSolX@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 3,5
+  TekerEn@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 7
+  SaplamaBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 2,45
+  OmuzBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 3,64
+  SagOmuzBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 0,85
+  AksBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 3,65
+  UcBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 5,2
+  BilezikBoy@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 0,3
+  SaplamaCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 3,4
+  GobekOmuzCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 5
+  TekerCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 22
+  SagOmuzCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 4,2
+  AksCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 3
+  UcCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 1,6
+  DurBilezikCap@Tekerlek Taslaßç@261125-010 Tekerlek.Part = 2
+ |   OlukDesenAci@Oluk Deseni@261125-010 Tekerlek.Part = 6283,185
+  OlukAdet@Oluk Deseni@261125-010 Tekerlek.Part = 24
+
+--- Kontrol Rapor3($doc,$false,$true) ---
+KONTROL: sorun bulunmadç
+Katç gîvde sayçsç: 1
+Hacim: 2690,72 mm¸   KÅtle: 0,004 kg
+Dçü îláÅler: 23,09 x 21,977 x 21,977 mm  (min -9,59,3,46,-28,68)
+Kesin dçü îláÅler: 23,09 x 21,977 x 21,977 mm  (min -9,59,3,46,-28,68; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+ôzellikler (konfigÅrasyon Varsayçlan): -   eksik: Boyut, Adet, HM Malzeme
+ôzellikler (dosya): Boyut = 23,1x22x22; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiü deßiüiklik: VAR
+örÅn tÅrÅ: plastik-talaülç: plastik (SW malzemesi 'PET', sçnçf Plastikler), serbest form yÅz yok (Boyut = ham malzeme; dîkÅm/üiüirme ÅrÅnse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik áaßçran tarafçndan EVET verildi)
+Boyut (cam/plastik, dosya): '23,1x22x22' = kesin dçü kutu 23,09 x 21,98 x 21,98 mm (en bÅyÅk fark 0,02 mm)
+
+  KAYIT TAMAM: SaveAs3  0; dosya saati deßiüti; kirli False
+  dosya 285 KB, gîvde 1, hacim 2690.71973760756, kesin kutu X -9,5913,5  Y 3,45625,434  Z -28,682-6,704

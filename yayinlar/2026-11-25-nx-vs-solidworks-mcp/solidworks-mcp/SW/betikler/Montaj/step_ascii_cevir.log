@@ -1,0 +1,58 @@
+girdi: 261125-016 Oyuncu Faresi Montajı.step (2456015 bayt, 32373 satır, 27857 varlık, 27905 dizgi)
+ASCII dışı bayt (önce): 69; değişen dizgi: 52
+  satır     5 [cp1254] b'261125-016 Oyuncu Faresi Montaj\xfd.step' -> '261125-016 Oyuncu Faresi Montajı.step' -> 261125-016 Oyuncu Faresi Montaj\X2\0131\X0\.step
+  satır  2390 [cp1254] b'PMW3360 Sens\xf6r\xfc' -> 'PMW3360 Sensörü' -> PMW3360 Sens\X2\00F6\X0\r\X2\00FC\X0\
+  satır  3413 [cp1254] b'SW4 D2F G\xf6vdesi' -> 'SW4 D2F Gövdesi' -> SW4 D2F G\X2\00F6\X0\vdesi
+  satır  3510 [cp1254] b'Alt Kenar Pah\xfd 0.5' -> 'Alt Kenar Pahı 0.5' -> Alt Kenar Pah\X2\0131\X0\ 0.5
+  satır  3568 [cp1254] b'SW5 D2F G\xf6vdesi' -> 'SW5 D2F Gövdesi' -> SW5 D2F G\X2\00F6\X0\vdesi
+  satır  3673 [cp1254] b'Dupont Fi\xfei' -> 'Dupont Fişi' -> Dupont Fi\X2\015F\X0\i
+  satır  3989 [kesik-utf8 onarıldı] b'HERHANG\xc4' -> 'HERHANGI' -> HERHANGI
+  satır  4908 [utf-8] b'B\xc4\xb0L\xc4\xb0NMEY' -> 'BİLİNMEY' -> B\X2\0130\X0\L\X2\0130\X0\NMEY
+  satır  6518 [utf-8] b'B\xc4\xb0L\xc4\xb0NMEY' -> 'BİLİNMEY' -> B\X2\0130\X0\L\X2\0130\X0\NMEY
+  satır  6729 [küçük harf kaçış büyütüldü] b'261125-014 Sa\\X2\\011f\\X0\\ Tu\\X2\\015f\\X0\\' -> '261125-014 Sağ Tuş' -> 261125-014 Sa\X2\011F\X0\ Tu\X2\015F\X0\
+  satır  6729 [küçük harf kaçış büyütüldü] b'261125-014 Sa\\X2\\011f\\X0\\ Tu\\X2\\015f\\X0\\' -> '261125-014 Sağ Tuş' -> 261125-014 Sa\X2\011F\X0\ Tu\X2\015F\X0\
+  satır  8447 [küçük harf kaçış büyütüldü] b'261125-012 DPI Tu\\X2\\015f\\X0\\u' -> '261125-012 DPI Tuşu' -> 261125-012 DPI Tu\X2\015F\X0\u
+  satır  9547 [utf-8] b'B\xc4\xb0L\xc4\xb0NMEY' -> 'BİLİNMEY' -> B\X2\0130\X0\L\X2\0130\X0\NMEY
+  satır 12003 [küçük harf kaçış büyütüldü] b'261125-012 DPI Tu\\X2\\015f\\X0\\u' -> '261125-012 DPI Tuşu' -> 261125-012 DPI Tu\X2\015F\X0\u
+  satır 12003 [küçük harf kaçış büyütüldü] b'261125-012 DPI Tu\\X2\\015f\\X0\\u' -> '261125-012 DPI Tuşu' -> 261125-012 DPI Tu\X2\015F\X0\u
+  satır 12896 [utf-8] b'B\xc4\xb0L\xc4\xb0NMEY' -> 'BİLİNMEY' -> B\X2\0130\X0\L\X2\0130\X0\NMEY
+  satır 13106 [cp1254] b'SW3 D2F G\xf6vdesi' -> 'SW3 D2F Gövdesi' -> SW3 D2F G\X2\00F6\X0\vdesi
+  satır 13158 [cp1254] b'SW6 D2F G\xf6vdesi' -> 'SW6 D2F Gövdesi' -> SW6 D2F G\X2\00F6\X0\vdesi
+  satır 13448 [cp1254] b'Enkoder G\xf6vde Kutusu' -> 'Enkoder Gövde Kutusu' -> Enkoder G\X2\00F6\X0\vde Kutusu
+  satır 13933 [cp1254] b'RP2040 Yongas\xfd' -> 'RP2040 Yongası' -> RP2040 Yongas\X2\0131\X0\
+  satır 14008 [cp1254] b'Yan Tu\xfe' -> 'Yan Tuş' -> Yan Tu\X2\015F\X0\
+  satır 14238 [cp1254] b'SW2 D2F G\xf6vdesi' -> 'SW2 D2F Gövdesi' -> SW2 D2F G\X2\00F6\X0\vdesi
+  satır 14288 [küçük harf kaçış büyütüldü] b'261125-013 \\X2\\00dc\\X0\\st Kabuk' -> '261125-013 Üst Kabuk' -> 261125-013 \X2\00DC\X0\st Kabuk
+  satır 14290 [cp1254] b'Sa\xf0 Tu\xfe' -> 'Sağ Tuş' -> Sa\X2\011F\X0\ Tu\X2\015F\X0\
+  satır 14338 [cp1254] b'\xdcst Kabuk' -> 'Üst Kabuk' -> \X2\00DC\X0\st Kabuk
+  satır 14596 [cp1254] b'Enkoder G\xf6bek Silindiri' -> 'Enkoder Göbek Silindiri' -> Enkoder G\X2\00F6\X0\bek Silindiri
+  satır 14654 [cp1254] b'SW1 D2F G\xf6vdesi' -> 'SW1 D2F Gövdesi' -> SW1 D2F G\X2\00F6\X0\vdesi
+  satır 16398 [utf-8] b'B\xc4\xb0L\xc4\xb0NMEY' -> 'BİLİNMEY' -> B\X2\0130\X0\L\X2\0130\X0\NMEY
+  satır 16562 [kesik-utf8 onarıldı] b'HERHANG\xc4' -> 'HERHANGI' -> HERHANGI
+  satır 16715 [küçük harf kaçış büyütüldü] b'261125-015 Sol Tu\\X2\\015f\\X0\\' -> '261125-015 Sol Tuş' -> 261125-015 Sol Tu\X2\015F\X0\
+  satır 16715 [küçük harf kaçış büyütüldü] b'261125-015 Sol Tu\\X2\\015f\\X0\\' -> '261125-015 Sol Tuş' -> 261125-015 Sol Tu\X2\015F\X0\
+  satır 17057 [kesik-utf8 onarıldı] b'HERHANG\xc4' -> 'HERHANGI' -> HERHANGI
+  satır 18109 [kesik-utf8 onarıldı] b'HERHANG\xc4' -> 'HERHANGI' -> HERHANGI
+  satır 18141 [utf-8] b'B\xc4\xb0L\xc4\xb0NMEY' -> 'BİLİNMEY' -> B\X2\0130\X0\L\X2\0130\X0\NMEY
+  satır 18788 [utf-8] b'B\xc4\xb0L\xc4\xb0NMEY' -> 'BİLİNMEY' -> B\X2\0130\X0\L\X2\0130\X0\NMEY
+  satır 20283 [kesik-utf8 onarıldı] b'HERHANG\xc4' -> 'HERHANGI' -> HERHANGI
+  satır 21076 [küçük harf kaçış büyütüldü] b'261125-011 Yan Tu\\X2\\015f\\X0\\' -> '261125-011 Yan Tuş' -> 261125-011 Yan Tu\X2\015F\X0\
+  satır 24342 [cp1254] b'Sol Tu\xfe' -> 'Sol Tuş' -> Sol Tu\X2\015F\X0\
+  satır 24622 [utf-8] b'B\xc4\xb0L\xc4\xb0NMEY' -> 'BİLİNMEY' -> B\X2\0130\X0\L\X2\0130\X0\NMEY
+  satır 24955 [cp1254] b'USB Ba\xfel\xfd\xf0\xfd' -> 'USB Başlığı' -> USB Ba\X2\015F\X0\l\X2\0131011F0131\X0\
+  satır 25351 [cp1254] b'DPI Tu\xfeu' -> 'DPI Tuşu' -> DPI Tu\X2\015F\X0\u
+  satır 25495 [kesik-utf8 onarıldı] b'HERHANG\xc4' -> 'HERHANGI' -> HERHANGI
+  satır 26660 [küçük harf kaçış büyütüldü] b'261125-011 Yan Tu\\X2\\015f\\X0\\' -> '261125-011 Yan Tuş' -> 261125-011 Yan Tu\X2\015F\X0\
+  satır 26660 [küçük harf kaçış büyütüldü] b'261125-011 Yan Tu\\X2\\015f\\X0\\' -> '261125-011 Yan Tuş' -> 261125-011 Yan Tu\X2\015F\X0\
+  satır 26993 [kesik-utf8 onarıldı] b'HERHANG\xc4' -> 'HERHANGI' -> HERHANGI
+  satır 28020 [kesik-utf8 onarıldı] b'HERHANG\xc4' -> 'HERHANGI' -> HERHANGI
+  satır 28719 [küçük harf kaçış büyütüldü] b'261125-015 Sol Tu\\X2\\015f\\X0\\' -> '261125-015 Sol Tuş' -> 261125-015 Sol Tu\X2\015F\X0\
+  satır 28890 [utf-8] b'B\xc4\xb0L\xc4\xb0NMEY' -> 'BİLİNMEY' -> B\X2\0130\X0\L\X2\0130\X0\NMEY
+  satır 29238 [küçük harf kaçış büyütüldü] b'261125-013 \\X2\\00dc\\X0\\st Kabuk' -> '261125-013 Üst Kabuk' -> 261125-013 \X2\00DC\X0\st Kabuk
+  satır 29238 [küçük harf kaçış büyütüldü] b'261125-013 \\X2\\00dc\\X0\\st Kabuk' -> '261125-013 Üst Kabuk' -> 261125-013 \X2\00DC\X0\st Kabuk
+  satır 29836 [küçük harf kaçış büyütüldü] b'261125-014 Sa\\X2\\011f\\X0\\ Tu\\X2\\015f\\X0\\' -> '261125-014 Sağ Tuş' -> 261125-014 Sa\X2\011F\X0\ Tu\X2\015F\X0\
+  satır 32270 [kesik-utf8 onarıldı] b'HERHANG\xc4' -> 'HERHANGI' -> HERHANGI
+yöntem sayıları: {'cp1254': 19, 'kesik-utf8 onarıldı': 9, 'utf-8': 9, 'küçük harf kaçış büyütüldü': 15}
+çıktı: 2456443 bayt, 32373 satır, 27857 varlık; ASCII dışı bayt (sonra): 0; satır yapısı, varlık numaraları ve dizgi dışı içerik aynı
+ham kopya: C:/Users/<kullanıcı>/AppData/Local/Temp/claude/c5c9f59a6380552f/909a1c12-d428-407f-ad78-5cdad5b29eeb/scratchpad/montaj_ham_sw.step
+YAZILDI: ../../../261125-016 Oyuncu Faresi Montajı.step

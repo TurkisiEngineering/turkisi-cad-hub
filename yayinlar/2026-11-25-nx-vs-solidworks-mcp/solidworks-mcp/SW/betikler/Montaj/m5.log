@@ -1,0 +1,93 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126032419
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File m5_disa.ps1
+Process ID: 128684
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+montaj kesin kutu: x -32.39…32, y 0.4…39, z -48…74; Boyut 64,4x38,6x122; bileşen gövdeleri toplam 27
+  özellik HM Malzeme = PLA: 0
+  özellik Adet = 1: 0
+  özellik Boyut = 64,4x38,6x122: 0
+  özellik Revizyon = 0: 0
+  konf. (Varsayılan) Tanım: 0
+  dosya özellikleri: HM Malzeme, Adet, Boyut, Revizyon
+--- Rapor3 (montaj):
+KONTROL: 1 sorun
+Rapor yalnız parça için (belge tipi 2; 2 montaj, 3 resim): Rapor kısmı atlandı
+Kozmetik diş ölçüleri adsız (D1 derinlik, D2 çap; Sw.RenameDim): yok
+Delik Sihirbazı alt taslağı varsayılan adlı (Delik.Name2): yok
+Sac-Levha oto. boşaltma (yeni taban flanşında oturum içinde 0 okunur, ölçüm tuzağı: kaydet-kapat-aç sonrası yeniden çalıştır; yeniden açılmış belgede de 0 ise Sac.SetRelief): yok
+mate'ler:
+  PCB Üst Çakışık [MateCoincident] hata 0 uyarı False
+  PCB Sağ Çakışık [MateCoincident] hata 0 uyarı False
+  PCB Ön Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Üst Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Sağ Çakışık [MateCoincident] hata 0 uyarı False
+  Üst Kabuk Ön Çakışık [MateCoincident] hata 0 uyarı False
+  Sağ Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False
+  Sağ Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Sol Tuş Menteşe Ekseni [MateConcentric] hata 0 uyarı False
+  Sol Tuş Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Yan Tuş 1 Pim Ekseni [MateConcentric] hata 0 uyarı False
+  Yan Tuş 1 Eksenel Konum [MateCoincident] hata 0 uyarı False
+  Yan Tuş 2 Pim Ekseni [MateConcentric] hata 0 uyarı False
+  Yan Tuş 2 Eksenel Konum 17.78 [MateDistanceDim] hata 0 uyarı False
+  DPI Tuşu Tüp Ekseni [MateConcentric] hata 0 uyarı False
+  DPI Tuşu Dönme Kilidi [MateCoincident] hata 0 uyarı False
+  Tekerlek Göbek Ekseni [MateConcentric] hata 0 uyarı False
+  Tekerlek Eksenel Konum [MateCoincident] hata 0 uyarı False
+  261125-008 Alt Kabuk-1: orijin (0, 0, 0) mm, durum 3 tam sabit=True
+  261125-009 PCB Referans-1: orijin (0, 0, 0) mm, durum 3 tam sabit=False
+  261125-013 Üst Kabuk-1: orijin (0, 0, 0) mm, durum 3 tam sabit=False
+  261125-014 Sağ Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik sabit=False
+  261125-015 Sol Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik sabit=False
+  261125-010 Tekerlek-1: orijin (0, 0, 0) mm, durum 2 eksik sabit=False
+  261125-011 Yan Tuş-1: orijin (0, 0, 0) mm, durum 2 eksik sabit=False
+  261125-011 Yan Tuş-2: orijin (0, 0, 17,78) mm, durum 2 eksik sabit=False
+  261125-012 DPI Tuşu-1: orijin (0, 0, 0) mm, durum 2 eksik sabit=False
+kayıt: KAYIT TAMAM: SaveAs3 → 0; dosya saati değişti; kirli False
+montaj dosyası: 572601 bayt; bileşen 9, gövde 27
+tercih 75: 203 → 214
+STEP: STEP TAMAM: kati=26 yuz=789 B_SPLINE_SURFACE satırı=291 şema=AUTOMOTIVE_DESIGN boyut=2453028 (ok=True err=0 warn=0); KS=''
+tercih 75 geri: 203
+STEP boyut 2453028 bayt; ilk satırlar:
+    ISO-10303-21;
+    HEADER;
+    FILE_DESCRIPTION (( 'STEP AP214' ),
+        '1' );
+    FILE_NAME ('261125-016 Oyuncu Faresi Montaj�.step',
+        '2026-11-26T00:24:30',
+        ( '' ),
+        ( '' ),
+    MANIFOLD_SOLID_BREP\s*\( : 26
+    ADVANCED_FACE\s*\( : 789
+    NEXT_ASSEMBLY_USAGE_OCCURRENCE\s*\( : 9
+    PRODUCT\s*\( : 9
+    AUTOMOTIVE_DESIGN : 1
+    CONFIG_CONTROL_DESIGN : 0
+    son satır: END-ISO-10303-21;
+    ürünler: 261125-008 Alt Kabuk | 261125-009 PCB Referans | 261125-010 Tekerlek | 261125-011 Yan Tu\X2\015f\X0\ | 261125-012 DPI Tu\X2\015f\X0\u | 261125-013 \X2\00dc\X0\st Kabuk | 261125-014 Sa\X2\011f\X0\ Tu\X2\015f\X0\ | 261125-015 Sol Tu\X2\015f\X0\ | 261125-016 Oyuncu Faresi Montaj\X2\0131\X0\
+STL UstKabuk: STL TAMAM: ucgen=24420 boyut=1221084 (ok=True err=0 warn=0); sapma okunan=2.005E-05 m, açı=0.1 rad; KS='' | gövde 1; SW kesin kutu x -32…32, y 2.4…39, z -48…74
+STL AltKabuk: STL TAMAM: ucgen=5506 boyut=275384 (ok=True err=0 warn=0); sapma okunan=2.004E-05 m, açı=0.1 rad; KS='' | gövde 1; SW kesin kutu x -32…32, y 0.4…5.55, z -48…74
+STL SagTus: STL TAMAM: ucgen=3974 boyut=198784 (ok=True err=0 warn=0); sapma okunan=2E-05 m, açı=0.1 rad; KS='' | gövde 1; SW kesin kutu x 7.95…28.084, y 13.276…38.547, z -44.453…20
+STL SolTus: STL TAMAM: ucgen=4050 boyut=202584 (ok=True err=0 warn=0); sapma okunan=2.01E-05 m, açı=0.1 rad; KS='' | gövde 1; SW kesin kutu x -28.084…-7.95, y 13.276…38.547, z -44.453…20
+STL Tekerlek: STL TAMAM: ucgen=4342 boyut=217184 (ok=True err=0 warn=0); sapma okunan=2.017E-05 m, açı=0.1 rad; KS='' | gövde 1; SW kesin kutu x -9.59…13.5, y 3.456…25.434, z -28.682…-6.704
+STL YanTus: STL TAMAM: ucgen=982 boyut=49184 (ok=True err=0 warn=0); sapma okunan=2.018E-05 m, açı=0.1 rad; KS='' | gövde 1; SW kesin kutu x -32.39…-17.13, y 12…23.75, z -5.793…8.207
+STL DPI: STL TAMAM: ucgen=3156 boyut=157884 (ok=True err=0 warn=0); sapma okunan=2.011E-05 m, açı=0.1 rad; KS='' | gövde 1; SW kesin kutu x -2.53…3.87, y 13.345…31.3, z -5.613…0.787
+montaj yeniden etkin: ''
+**********************
+Windows PowerShell transcript end
+End time: 20261126032435
+**********************

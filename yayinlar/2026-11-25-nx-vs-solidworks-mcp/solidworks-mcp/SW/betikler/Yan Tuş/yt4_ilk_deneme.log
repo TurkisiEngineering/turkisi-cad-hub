@@ -1,0 +1,40 @@
+dosya: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT
+belge diskten açıldı: 261125-011 Yan Tuş.SLDPRT (11/26/2026 01:23:41)
+belge: 261125-011 Yan Tuş.SLDPRT (bu betik açtı: True); kirli: False
+  önce: hacim 709,9008, kutu X -32,39  -17,13, Y 12  23,75, Z -5,793  8,207, gövde 'Ped Kenar Radyusları R0.8'
+  mevcut denklemler:
+    [0] "NubZ@Kol Nubu Taslağı" = "KolBasZ@Kol Kolu Düzlemi" + "KolEn@Kol" / 2   5,207
+    [1] "DurZ@Kol Durdurucu Taslağı" = "KolBasZ@Kol Kolu Düzlemi"   3,207
+    [2] "DurBoy@Kol Durdurucu Taslağı" = "KolEn@Kol"   4
+    [3] "KolAltDuzlemY@Kol Alt Düzlemi" = "KolAltY@Kol Taslağı"   14,145
+    [4] "PedAltY@Ped Taslağı" = "PimY@Göbek ve Bağlantı Taslağı" + "BagUstY@Göbek ve Bağlantı Taslağı"   18,25
+    [5] "PedSagX@Ped Taslağı" = "PimX@Göbek ve Bağlantı Taslağı"   26
+    [6] "KolSolX@Kol Taslağı" = "PimX@Göbek ve Bağlantı Taslağı"   26
+    [7] "PimDelikX@Ø2 Pim Deliği Konumları" = "PimX@Göbek ve Bağlantı Taslağı"   26
+    [8] "PimDelikY@Ø2 Pim Deliği Konumları" = "PimY@Göbek ve Bağlantı Taslağı"   14
+  ölçü PimX@Göbek ve Bağlantı Taslağı = 26 (beklenen 26)
+  ölçü NubX@Kol Nubu Taslağı = 18.38 (beklenen 18.38)
+  ölçü NubBoy@Kol Nubu = 0.5 (beklenen 0.5)
+  ölçü KolAltY@Kol Taslağı = 14.145 (beklenen 14.145)
+  ölçü DurX@Kol Durdurucu Taslağı = 22 (beklenen 22)
+  ölçü DurEn@Kol Durdurucu Taslağı = 1.5 (beklenen 1.5)
+  ölçü DurYukseklik@Kol Durdurucu = 1.05 (beklenen 1.05)
+  ölçü KolAltDuzlemY@Kol Alt Düzlemi = 14.145 (beklenen 14.145)
+  gövde adı: 'Yan Tuş'
+  Add2  9 : "Strok" = 0.9
+  Add2  10 : "PlungerBosluk" = 0.2
+  Add2  11 : "KolAltY@Kol Taslağı" = 13.445 + "PlungerBosluk" + "NubBoy@Kol Nubu"
+  Add2  -1 : "DurYukseklik@Kol Durdurucu" = "KolAltY@Kol Taslağı" - 12.445 - "Strok" * ("PimX@System.__ComObject" - "DurX@Kol Durdurucu Taslağı" + "DurEn@Kol Durdurucu Taslağı") / ("PimX@System.__ComObject" - "NubX@Kol Nubu Taslağı")
+HATA: denklem reddedildi: "DurYukseklik@Kol Durdurucu" = "KolAltY@Kol Taslağı" - 12.445 - "Strok" * ("PimX@System.__ComObject" - "DurX@Kol Durdurucu Taslağı" + "DurEn@Kol Durdurucu Taslağı") / ("PimX@System.__ComObject" - "NubX@Kol Nubu Taslağı") @ satır 80
+kaydedilmeden kapatıldı: 261125-011 Yan Tuş.SLDPRT
+denklem reddedildi: "DurYukseklik@Kol Durdurucu" = "KolAltY@Kol Taslağı" - 12.445 - "Strok" * ("PimX@System.__ComObject
+" - "DurX@Kol Durdurucu Taslağı" + "DurEn@Kol Durdurucu Taslağı") / ("PimX@System.__ComObject" - "NubX@Kol Nubu Taslağı
+")
+At C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\_çalışma\03 Betikler\Yan Tuş\yt4_strok_denklem.ps1:80 char:25
++         if ($i -lt 0) { throw "denklem reddedildi: $e" }
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (denklem reddedi... Nubu Taslağı"):String) [], RuntimeException
+    + FullyQualifiedErrorId : denklem reddedildi: "DurYukseklik@Kol Durdurucu" = "KolAltY@Kol Taslağı" - 12.445 - "Str 
+   ok" * ("PimX@System.__ComObject" - "DurX@Kol Durdurucu Taslağı" + "DurEn@Kol Durdurucu Taslağı") / ("PimX@System._  
+  _ComObject" - "NubX@Kol Nubu Taslağı")
+ 

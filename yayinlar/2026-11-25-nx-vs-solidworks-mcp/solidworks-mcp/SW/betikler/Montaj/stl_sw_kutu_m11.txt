@@ -1,0 +1,6 @@
+C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\STL\261125-011 Yan Tuş.stl	-32.39	-17.13	12	23.75	-5.793	8.207
+C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\STL\261125-010 Tekerlek.stl	-9.59	13.5	3.4564	25.4336	-28.6816	-6.7044
+C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\STL\261125-013 Üst Kabuk.stl	-32	32	2.4	39	-48	74
+C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\STL\261125-014 Sağ Tuş.stl	7.95	28.0837	13.2762	38.5474	-44.4526	20
+C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\STL\261125-015 Sol Tuş.stl	-28.0837	-7.95	13.2762	38.5474	-44.4526	20
+C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\STL\261125-012 DPI Tuşu.stl	-2.53	3.87	13.345	31.3	-5.613	0.787

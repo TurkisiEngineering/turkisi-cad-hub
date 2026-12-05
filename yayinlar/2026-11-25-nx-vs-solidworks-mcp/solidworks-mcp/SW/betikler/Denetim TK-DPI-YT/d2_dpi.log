@@ -1,0 +1,120 @@
+=== DPI Tuşu === C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuşu.SLDPRT
+dosya: 82214 bayt, 11/26/2026 01:39:21, dizin C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi
+önceden açık: False
+belge diskten açıldı: 261125-012 DPI Tuşu.SLDPRT (11/26/2026 01:39:21)
+başlık: 261125-012 DPI Tuşu.SLDPRT; yol: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuşu.SLDPRT; kirli: False
+dosya özellikleri:
+  Malzeme = 'PET' (ham '"SW-Malzeme@261125-012 DPI Tuşu.SLDPRT"')
+  ÇizimTarihi = '' (ham '')
+  Boyut = '6,4x18x6,4' (ham '6,4x18x6,4')
+  Revizyon = '0' (ham '0')
+  HM Malzeme = 'PLA' (ham 'PLA')
+  Adet = '1' (ham '1')
+konfigürasyon 'Varsayılan' özellikleri:
+  Tanım = 'DPI tuşu: kapak ucu R1.5 + Ø3.6 sap + tutucu flanş Ø6.4, dur halkası'
+konfigürasyon sayısı: 1
+SW malzemesi: 'PET' veritabanı 'solidworks materials'
+MaterialIdName: solidworks materials|PET|247
+unsur sayısı (GetFeatureCount): 25
+--- Agac (tam) ---
+0. Yorumlar [CommentsFolder] hata 0 uyarı False
+1. Sık Kullanılanlar [FavoriteFolder] hata 0 uyarı False
+2. Geçmiş [HistoryFolder] hata 0 uyarı False
+3. Seçim Setleri [SelectionSetFolder] hata 0 uyarı False
+4. Sensörler [SensorFolder] hata 0 uyarı False
+5. Tasarım Ciltçisi [DocsFolder] hata 0 uyarı False
+6. Detaylandırmalar [DetailCabinet] hata 0 uyarı False
+    - Notlar [NotesAreaFtrFolder] hata 0 uyarı False
+    - Notlar1___EndTag___ [NotesAreaFtrFolder] hata 0 uyarı False
+7. Yüzey Gövdeleri [SurfaceBodyFolder] hata 0 uyarı False
+8. Katı Gövdeler [SolidBodyFolder] hata 0 uyarı False
+9. Işıklar ve Kameralar [EnvFolder] hata 0 uyarı False
+    - Ortam [AmbientLight] hata 0 uyarı False
+    - Doğrusal1 [DirectionLight] hata 0 uyarı False
+    - Doğrusal2 [DirectionLight] hata 0 uyarı False
+    - Doğrusal3 [DirectionLight] hata 0 uyarı False
+10. İşaretlemeler [InkMarkupFolder] hata 0 uyarı False
+11. Denklemler [EqnFolder] hata 0 uyarı False
+12. PET [MaterialFolder] hata 0 uyarı False
+13. Ön Düzlem [RefPlane] hata 0 uyarı False Visible=1
+14. Üst Düzlem [RefPlane] hata 0 uyarı False Visible=1
+15. Sağ Düzlem [RefPlane] hata 0 uyarı False Visible=1
+16. Orijin [OriginProfileFeature] hata 0 uyarı False
+17. Flanş Düzlemi [RefPlane] hata 0 uyarı False Visible=1 | FlansAltY@Flanş Düzlemi@261125-012 DPI Tuşu.Part=13.645
+18. Flanş Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | FlansAltY@Flanş Düzlemi@261125-012 DPI Tuşu.Part=13.645; FlansCap@Flanş Taslağı@261125-012 DPI Tuşu.Part=6.4; FlansX@Flanş Taslağı@261125-012 DPI Tuşu.Part=0.67; FlansZ@Flanş Taslağı@261125-012 DPI Tuşu.Part=2.413
+19. Flanş [Extrusion] hata 0 uyarı False | FlansAltY@Flanş Düzlemi@261125-012 DPI Tuşu.Part=13.645; FlansKalinlik@Flanş@261125-012 DPI Tuşu.Part=1; FlansCap@Flanş Taslağı@261125-012 DPI Tuşu.Part=6.4; FlansX@Flanş Taslağı@261125-012 DPI Tuşu.Part=0.67; FlansZ@Flanş Taslağı@261125-012 DPI Tuşu.Part=2.413
+    - Flanş Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | FlansAltY@Flanş Düzlemi@261125-012 DPI Tuşu.Part=13.645; FlansCap@Flanş Taslağı@261125-012 DPI Tuşu.Part=6.4; FlansX@Flanş Taslağı@261125-012 DPI Tuşu.Part=0.67; FlansZ@Flanş Taslağı@261125-012 DPI Tuşu.Part=2.413
+20. Dur Halkası Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | FlansAltY@Flanş Düzlemi@261125-012 DPI Tuşu.Part=13.645; HalkaDisCap@Dur Halkası Taslağı@261125-012 DPI Tuşu.Part=5.4; HalkaIcCap@Dur Halkası Taslağı@261125-012 DPI Tuşu.Part=4
+21. Dur Halkası [ICE] hata 0 uyarı False | FlansAltY@Flanş Düzlemi@261125-012 DPI Tuşu.Part=13.645; HalkaYukseklik@Dur Halkası@261125-012 DPI Tuşu.Part=0.3; HalkaDisCap@Dur Halkası Taslağı@261125-012 DPI Tuşu.Part=5.4; HalkaIcCap@Dur Halkası Taslağı@261125-012 DPI Tuşu.Part=4
+    - Dur Halkası Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | FlansAltY@Flanş Düzlemi@261125-012 DPI Tuşu.Part=13.645; HalkaDisCap@Dur Halkası Taslağı@261125-012 DPI Tuşu.Part=5.4; HalkaIcCap@Dur Halkası Taslağı@261125-012 DPI Tuşu.Part=4
+22. Sap Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | SapCap@Sap Taslağı@261125-012 DPI Tuşu.Part=3.6
+23. Sap [ICE] hata 0 uyarı False | SapBoy@Sap@261125-012 DPI Tuşu.Part=16.655; SapCap@Sap Taslağı@261125-012 DPI Tuşu.Part=3.6
+    - Sap Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | SapCap@Sap Taslağı@261125-012 DPI Tuşu.Part=3.6
+24. Sap Ucu Radyusu R1.5 [Fillet] hata 0 uyarı False | SapUcR@Sap Ucu Radyusu R1.5@261125-012 DPI Tuşu.Part=1.5
+
+--- Delik tanımları ---
+--- Denklemler ---
+  Status=0
+
+--- Gövde ---
+katı gövde (gizli dahil) 1
+yüzey gövde 0
+  'DPI Tuşu' Check=1 Check3=null (hata yok) GovdeTipi=0
+
+ÖNCE  KesinKutu: X -2,533,87 Y 13,34531,3 Z -5,6130,787 (6,4 x 17,955 x 6,4)
+ÖNCE  Hacim (Sw): 200,3535 mm3; Hacim (Yuzey): 200,3535
+ForceRebuild3: True
+SONRA KesinKutu: X -2,533,87 Y 13,34531,3 Z -5,6130,787 (6,4 x 17,955 x 6,4)
+SONRA Hacim (Yuzey): 200,3535  (fark 0)
+--- Işınlar ---
+  [eksen aşağı] (0,67,40,-2,413) yön (0,-1,0): vuruş 2: t=8.7 (0.67,31.3,-2.413) tip=17 n=(0,1,0) | t=26.355 (0.67,13.645,-2.413) tip=33 n=(0,-1,0) | 
+  [r 1.7 aşağı (R1.5)] (2,37,40,-2,413) yön (0,-1,0): vuruş 2: t=9.6615 (2.37,30.3385,-2.413) tip=17 n=(0.933,0.359,0) | t=26.355 (2.37,13.645,-2.413) tip=33 n=(0,-1,0) | 
+  [r 2.35 aşağı (halka)] (3,02,40,-2,413) yön (0,-1,0): vuruş 2: t=25.355 (3.02,14.645,-2.413) tip=17 n=(0,1,0) | t=26.655 (3.02,13.345,-2.413) tip=33 n=(0,-1,0) | 
+  [r 3.0 aşağı (flanş)] (3,67,40,-2,413) yön (0,-1,0): vuruş 2: t=25.355 (3.67,14.645,-2.413) tip=17 n=(0,1,0) | t=26.355 (3.67,13.645,-2.413) tip=33 n=(0,-1,0) | 
+  [sap yatay y20 +X] (-10,20,-2,413) yön (1,0,0): vuruş 2: t=8.87 (-1.13,20,-2.413) tip=17 n=(-1,0,0) | t=12.47 (2.47,20,-2.413) tip=33 n=(1,0,0) | 
+  [sap yatay y20 +Z] (0,67,20,-12,413) yön (0,0,1): vuruş 2: t=8.2 (0.67,20,-4.213) tip=17 n=(0,0,-1) | t=11.8 (0.67,20,-0.613) tip=33 n=(0,0,1) | 
+  [halka yatay y13.5 +X] (-10,13,5,-2,413) yön (1,0,0): vuruş 4: t=7.97 (-2.03,13.5,-2.413) tip=17 n=(-1,0,0) | t=8.67 (-1.33,13.5,-2.413) tip=33 n=(1,0,0) | t=12.67 (2.67,13.5,-2.413) tip=17 n=(-1,0,0) | t=13.37 (3.37,13.5,-2.413) tip=33 n=(1,0,0) | 
+  [flanş yatay y14.1 +Z] (0,67,14,1,-12,413) yön (0,0,1): vuruş 2: t=6.8 (0.67,14.1,-5.613) tip=17 n=(0,0,-1) | t=13.2 (0.67,14.1,0.787) tip=33 n=(0,0,1) | 
+--- Yüzler ---
+GOVDE 0 'DPI Tuşu' yuz 10
+Y0 tip=4002 alan=20.106 kutu=[-2.53,13.645,-5.613,3.87,14.645,0.787] dongu=2 kenar=2 o=(0.67,14.645,-2.413) eks=(0,-1,0) R=3.2
+Y1 tip=4001 alan=21.991 kutu=[-2.53,14.645,-5.613,3.87,14.645,0.787] dongu=2 kenar=2 n=(0,1,0) p=(0.67,14.645,-2.413) yuzNormal=(0,1,0)
+Y2 tip=4001 alan=9.268 kutu=[-2.53,13.645,-5.613,3.87,13.645,0.787] dongu=2 kenar=2 n=(0,1,0) p=(0.67,13.645,-2.413) yuzNormal=(0,-1,0)
+Y3 tip=4002 alan=5.089 kutu=[-2.03,13.345,-5.113,3.37,13.645,0.287] dongu=2 kenar=2 o=(0.67,13.345,-2.413) eks=(0,1,0) R=2.7
+Y4 tip=4001 alan=10.336 kutu=[-2.03,13.345,-5.113,3.37,13.345,0.287] dongu=2 kenar=2 n=(0,1,0) p=(0.67,13.345,-2.413) yuzNormal=(0,-1,0)
+Y5 tip=4002 alan=3.77 kutu=[-1.33,13.345,-4.413,2.67,13.645,-0.413] dongu=2 kenar=2 o=(0.67,13.345,-2.413) eks=(0,1,0) R=2
+Y6 tip=4001 alan=12.566 kutu=[-1.33,13.645,-4.413,2.67,13.645,-0.413] dongu=1 kenar=1 n=(0,1,0) p=(0.67,13.645,-2.413) yuzNormal=(0,-1,0)
+Y7 tip=4002 alan=171.399 kutu=[-1.13,14.645,-4.213,2.47,29.8,-0.613] dongu=2 kenar=2 o=(0.67,31.3,-2.413) eks=(0,-1,0) R=1.8
+Y8 tip=4001 alan=0.283 kutu=[0.37,31.3,-2.713,0.97,31.3,-2.113] dongu=1 kenar=1 n=(0,1,0) p=(0.67,31.3,-2.413) yuzNormal=(0,1,0)
+Y9 tip=4005 alan=18.578 kutu=[-1.13,29.8,-4.213,2.47,31.3,-0.613] dongu=2 kenar=2 o=(0.67,29.8,-2.413) eks=(0,1,0) Rb=0.3 rk=1.5
+
+--- Rapor3 ---
+KONTROL: sorun bulunmadı
+Rebuild hatası olan unsurlar: yok
+Varsayılan adlı unsur/taslak (anlamlı ad ver): yok
+Tam tanımlı olmayan taslaklar: yok
+Adsız ölçüler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazı): yok
+Boş kesim listesi öğeleri (Sw.DeleteFeature ile sil): yok
+Katı gövde sayısı: 1
+Hacim: 200,353 mm³   Kütle: 0 kg
+Dış ölçüler: 6,4 x 17,955 x 6,4 mm  (min -2,53,13,35,-5,61)
+Kesin dış ölçüler: 6,4 x 17,955 x 6,4 mm  (min -2,53,13,35,-5,61; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+Özellikler (konfigürasyon Varsayılan): -   eksik: Boyut, Adet, HM Malzeme
+Özellikler (dosya): Boyut = 6,4x18x6,4; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiş değişiklik: VAR
+Kozmetik diş ölçüleri adsız (D1 derinlik, D2 çap; Sw.RenameDim): yok
+Delik Sihirbazı alt taslağı varsayılan adlı (Delik.Name2): yok
+Sac-Levha oto. boşaltma (yeni taban flanşında oturum içinde 0 okunur, ölçüm tuzağı: kaydet-kapat-aç sonrası yeniden çalıştır; yeniden açılmış belgede de 0 ise Sac.SetRelief): yok
+Ürün türü: plastik-talaşlı: plastik (SW malzemesi 'PET', sınıf Plastikler), serbest form yüz yok (Boyut = ham malzeme; döküm/şişirme ürünse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik çağıran tarafından EVET verildi)
+Boyut (cam/plastik, dosya): '6,4x18x6,4' = kesin dış kutu 6,4 x 17,96 x 6,4 mm (en büyük fark 0,05 mm)
+
+--- BoyutDenetim ---
+BOYUT: sorun bulunmadı
+Boyut (cam/plastik, dosya): '6,4x18x6,4' = kesin dış kutu 6,4 x 17,96 x 6,4 mm (en büyük fark 0,05 mm)
+
+kirli (sonda): True
+kapatıldı (kaydedilmeden): 261125-012 DPI Tuşu.SLDPRT
+dosya sonra: 82214 bayt, değişti mi: False
+yazıldı: C:\Users\<kullanıcı>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\denetim3_DPTuu.txt

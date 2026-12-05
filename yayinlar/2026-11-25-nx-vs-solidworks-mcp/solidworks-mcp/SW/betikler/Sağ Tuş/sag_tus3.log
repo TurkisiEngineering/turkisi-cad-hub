@@ -1,0 +1,115 @@
+kapatçldç (kayçtlç)
+belge diskten aáçldç: 261125-014 Saß Tuü.SLDPRT (11/26/2026 02:56:26)
+belge: 261125-014 Saß Tuü.SLDPRT
+  hacim 2250.294
+  mevcut denklem: 22
+  eklenen denklem: 17; toplam 39
+  hacim înce 2250.294, sonra 2250.294; hatalç 'yok'
+  DurY 13.276191 (beklenen 13.276191), NubY 13.645
+  gîvde adç: 'Saß Tuü'
+  Strok=1.0: DurY 13.368545 (beklenen 13.368545), DurBoy 8.8815, NubY 13.645; hacim farkç -0.6527 (beklenen -0.6528); hacim 2249.6417; gîvde 1; hatalç 'yok'
+  PlungerBosluk=0.3: NubY 13.745, NubBoy 7.405; hacim farkç -0.4909 (beklenen -0.4909); hacim 2249.8036; gîvde 1; hatalç 'yok'
+  OnR=82: TusOnR 78.65, BagIcR 77.85, DilKokR 78.45, DilUcR 79.55; kutu 20,134 x 25,271 x 64,481; hacim 2251.6470; gîvde 1; hatalç 'yok'
+  geri: hacim 2250.294; hatalç 'yok'
+  malzeme: solidworks materials|PET|247
+  Boyut: 20,1x25,3x64,5 (kesin kutu 20,134 x 25,271 x 64,453)
+  îzellik HM Malzeme = PLA: 0
+  îzellik Adet = 1: 0
+  îzellik Boyut = 20,1x25,3x64,5: 0
+  îzellik Revizyon = 0: 0
+  konf. Tançm: 0
+  ofset dÅzlemleri gizlendi (6)
+KONTROL RAPORU:
+KONTROL: sorun bulunmadç
+Rebuild hatasç olan unsurlar: yok
+Varsayçlan adlç unsur/taslak (anlamlç ad ver): yok
+Tam tançmlç olmayan taslaklar: yok
+Adsçz îláÅler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazç): yok
+Boü kesim listesi îßeleri (Sw.DeleteFeature ile sil): yok
+Katç gîvde sayçsç: 1
+Hacim: 2250,294 mm¸   KÅtle: 0,003 kg
+Dçü îláÅler: 21,851 x 25,863 x 64,453 mm  (min 7,95,13,28,-44,45)
+Kesin dçü îláÅler: 20,134 x 25,271 x 64,453 mm  (min 7,95,13,28,-44,45; Body2.GetExtremePoint)  <-- GetPartBox gevüek: îláÅ kontrolÅnde kesin îláÅyÅ kullan
+Malzeme: solidworks materials|PET|247
+ôzellikler (konfigÅrasyon Varsayçlan): -   eksik: Boyut, Adet, HM Malzeme
+ôzellikler (dosya): Boyut = 20,1x25,3x64,5; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiü deßiüiklik: VAR
+Kozmetik diü îláÅleri adsçz (D1 derinlik, D2 áap; Sw.RenameDim): yok
+Delik Sihirbazç alt taslaßç varsayçlan adlç (Delik.Name2): yok
+Sac-Levha oto. boüaltma (yeni taban flanüçnda oturum iáinde 0 okunur, îláÅm tuzaßç: kaydet-kapat-aá sonrasç yeniden áalçütçr; yeniden aáçlmçü belgede de 0 ise Sac.SetRelief): yok
+örÅn tÅrÅ: plastik-talaülç: plastik (SW malzemesi 'PET', sçnçf Plastikler), serbest form yÅz yok (Boyut = ham malzeme; dîkÅm/üiüirme ÅrÅnse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik áaßçran tarafçndan EVET verildi)
+Boyut (cam/plastik, dosya): '20,1x25,3x64,5' = kesin dçü kutu 20,13 x 25,27 x 64,45 mm (en bÅyÅk fark 0,05 mm)
+
+  kesin kutu: 20,134 x 25,271 x 64,453; hacim 2250.294; kÅtle 3.195 g (PET)
+  yÅzler: toplam=55 silindir=18 diger(4007)=18 duzlem=19 govde=1
+  denklemler:
+    "Et"= 2
+    "TusEt"= 1.6
+    "TusBosluk"= 0.35
+    "TekerYarikBosluk"= 0.6
+    "Kayar"= 0.2
+    "PlungerBosluk" = 0.2
+    "Strok" = 0.9
+    "AyrimY"= 2.4
+    "TabanAltY"= 0.4
+    "KartAltY"= 5.85
+    "KartUstY"= 7.445
+    "EksBosluk"= 0.25
+    "PenOfset"= 3
+    "TusOfset"= "PenOfset" + "TusBosluk"
+    "PulT"= 0.3
+    "CentikPayUSB"= 0.15
+    "KabloY"= "AyrimY" + 4.5 / 2
+    "DurBilezikCap"= 2
+    "AyrimY@Ayrçm DÅzlemi" = "AyrimY"
+    "OnYZ@Yan Siluet Taslaßç" = "OnUcZ@Gîvde KÅtÅßÅ Taslaßç"
+    "KesitKapanisY@Kesit Taslaßç" = "KapanisY@Yan Siluet Taslaßç"
+    "KabukEt@Kabuk" = "TusEt"
+    "TusOnR@Tuü Äizgisi Kesimi Taslaßç" = "OnR@Gîvde KÅtÅßÅ Taslaßç" - "TusOfset"
+    "BagIcR@öst Dur Baßç Taslaßç" = "OnR@Gîvde KÅtÅßÅ Taslaßç" - 4.15
+    "BagDisR@öst Dur Baßç Taslaßç" = "OnR@Gîvde KÅtÅßÅ Taslaßç" - 3.55
+    "DilKokR@öst Dur Dili Taslaßç" = "BagDisR@öst Dur Baßç Taslaßç"
+    "DilUcR@öst Dur Dili Taslaßç" = "OnR@Gîvde KÅtÅßÅ Taslaßç" - 2.45
+    "DilIcX@öst Dur Dili Taslaßç" = "BagIcX@öst Dur Baßç Taslaßç"
+    "DilDisX@öst Dur Dili Taslaßç" = "BagDisX@öst Dur Baßç Taslaßç"
+    "NubY@Nub DÅzlemi" = 13.445 + "PlungerBosluk"
+    "NubBoy@Nub" = 21.15 - "NubY@Nub DÅzlemi"
+    "DurX@Strok Durdurucu Taslaßç" = "NubX@Nub Taslaßç"
+    "DurY@Durdurucu DÅzlemi" = 12.445 + "Strok" * ("PimZ@Menteüe Delißi ù2.0 Konumlarç" + "DurZ@Strok Durdurucu Taslaßç" + "DurCap@Strok Durdurucu Taslaßç" / 2) / ("PimZ@Menteüe Delißi ù2.0 Konumlarç" + "NubZ@Nub Taslaßç")
+    "DurBoy@Strok Durdurucu" = 22.25 - "DurY@Durdurucu DÅzlemi"
+    "KulakOnZ@Menteüe Kulaßç Dçü Taslaßç" = "KulakOnZ@Menteüe Kulaßç òá Taslaßç"
+    "KulakArkaZ@Menteüe Kulaßç Dçü Taslaßç" = "KulakArkaZ@Menteüe Kulaßç òá Taslaßç"
+    "KulakAltY@Menteüe Kulaßç Dçü Taslaßç" = "KulakAltY@Menteüe Kulaßç òá Taslaßç"
+    "KulakUstY@Menteüe Kulaßç Dçü Taslaßç" = "KulakUstY@Menteüe Kulaßç òá Taslaßç"
+    "KulakKalinlik@Menteüe Kulaßç Dçü" = "KulakKalinlik@Menteüe Kulaßç òá"
+  KAYIT TAMAM: SaveAs3  0; dosya saati deßiüti; kirli False
+  kayçt denetimi: dosya 417317 bayt, katç gîvde 1
+aßaá:
+  Gîvde KÅtÅßÅ Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Gîvde KÅtÅßÅ [Extrusion] hata kodu 0, uyarç False
+  Yan Siluet Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Yan Siluet Kesimi [ICE] hata kodu 0, uyarç False
+  Kesit Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Kesit Kesimi [ICE] hata kodu 0, uyarç False
+  Sçrt Radyusu R7.5 [Fillet] hata kodu 0, uyarç False
+  öst Kenar Radyuslarç R6 [Fillet] hata kodu 0, uyarç False
+  Kabuk [Shell] hata kodu 0, uyarç False
+  Nub Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Nub [ICE] hata kodu 0, uyarç False
+  Strok Durdurucu Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Strok Durdurucu [ICE] hata kodu 0, uyarç False
+  Menteüe Kulaßç òá Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Menteüe Kulaßç òá [ICE] hata kodu 0, uyarç False
+  Menteüe Kulaßç Dçü Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Menteüe Kulaßç Dçü [ICE] hata kodu 0, uyarç False
+  Menteüe Delißi ù2.0 [HoleWzd] hata kodu 0, uyarç False
+  Tuü Äizgisi Kesimi Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Tuü Äizgisi Kesimi [ICE] hata kodu 0, uyarç False
+  öst Dur Baßç Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  öst Dur Baßç [ICE] hata kodu 0, uyarç False
+  öst Dur Dili Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  öst Dur Dili [ICE] hata kodu 0, uyarç False
+Kaydedildi: C:\Users\<kullanici>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\sag_tus_izometrik.png
+Kaydedildi: C:\Users\<kullanici>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\sag_tus_alt.png
+kapatçldç: 261125-014 Saß Tuü.SLDPRT

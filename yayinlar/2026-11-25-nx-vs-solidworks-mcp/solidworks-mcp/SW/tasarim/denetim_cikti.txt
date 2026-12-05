@@ -1,0 +1,297 @@
+DIY oyuncu faresi – boşluk, hareket ve montaj yolu denetimi (denetle.py, sürüm 3: lider yanıtları S1–S12)
+Kaynak: olculer.json + pcb_geometri.json; kubbe analitik SDF modeli (kubbe_geo.py) + menteşe bölgesinde tam sırt radyusu eşi (R7.5)
+
+Denetim                                                                                                                    | Ölçülen    | Hedef                  | Sonuç
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PCB dönüşümü: olculer.json kutuları ↔ bağımsız dönüşüm (en büyük fark)                                                     | 0.000      | = 0.000 ± 0.002        | GEÇTİ
+Kubbe iç yüzü – EC10E (Encoder1)                                                                                           | 1.428      | >= 1.000               | GEÇTİ
+Tuş alt yüzü (tam strok, menteşe çevresinde döndürülmüş, 3B) – EC10E (Encoder1)                                            | 0.895      | >= 0.500               | GEÇTİ
+Kubbe iç yüzü – USB1 başlığı                                                                                               | 9.326      | >= 1.000               | GEÇTİ
+Kubbe iç yüzü – Dupont fiş (+2.0 kablo payı hedefi)                                                                        | 9.223      | >= 2.000               | GEÇTİ
+Tuş alt yüzü (tam strok, menteşe çevresinde döndürülmüş, 3B) – SW1 (sol tık)                                               | 6.064      | >= 0.500               | GEÇTİ
+Tuş alt yüzü (tam strok, menteşe çevresinde döndürülmüş, 3B) – SW2 (sağ tık)                                               | 6.064      | >= 0.500               | GEÇTİ
+Tuş alt yüzü (tam strok, menteşe çevresinde döndürülmüş, 3B) – SW3 (orta tık)                                              | 6.836      | >= 0.500               | GEÇTİ
+Kubbe iç yüzü – SW4 (DPI)                                                                                                  | 11.885     | >= 1.000               | GEÇTİ
+Kubbe iç yüzü – SW6 (geri)                                                                                                 | 6.543      | >= 1.000               | GEÇTİ
+Kubbe iç yüzü – PMW3360 (U2)                                                                                               | 16.580     | >= 1.000               | GEÇTİ
+Kubbe iç yüzü – diğer bileşenler (en kötü: R500)                                                                           | 7.656      | >= 1.000               | GEÇTİ
+Tuş alt yüzü – EC10E, menteşe oynaması (±0.125) dahil (3B − etki)                                                          | 0.894      | >= 0.500               | GEÇTİ
+Tekerlek alt – taban (dinlenme; tekerlek cebi dahil)                                                                       | 1.645      | >= 0.800               | GEÇTİ
+Tekerlek alt – taban (tam orta tıkta, eğik aks)                                                                            | 1.129      | >= 0.800               | GEÇTİ
+Tekerlek – yarık yan boşluğu (dinlenme)                                                                                    | 0.600      | >= 0.600               | GEÇTİ
+Tekerlek – yarık yan boşluğu (tam orta tıkta, eğik aks)                                                                    | 0.234      | >= 0.100               | GEÇTİ
+Tekerlek – yarık ön ucu (kabuk kalınlığı boyunca)                                                                          | 1.064      | >= 1.000               | GEÇTİ
+Tekerlek – yarık arka ucu (kabuk kalınlığı boyunca)                                                                        | 1.073      | >= 1.000               | GEÇTİ
+Tekerlek kabuk üstü taşma (hedef ~2.5)                                                                                     | 2.391      | 2.000 … 3.500          | GEÇTİ
+Tekerlek – kart çentiği dip kenarı                                                                                         | 2.985      | >= 0.500               | GEÇTİ
+Tekerlek – kart çentiği yan kenarı                                                                                         | 2.850      | >= 0.500               | GEÇTİ
+Tekerlek – EC10E gövdesi                                                                                                   | 3.890      | >= 0.500               | GEÇTİ
+Tekerlek – SW3 gövdesi                                                                                                     | 5.030      | >= 0.500               | GEÇTİ
+Tekerlek – SW4 gövdesi                                                                                                     | 1.541      | >= 0.500               | GEÇTİ
+Tekerlek – diğer bileşenler (en kötü: SW4_plunger)                                                                         | 2.866      | >= 0.500               | GEÇTİ
+Takma yolu: çentikte kalan pay (çentik yanı − tekerlek sağ yüzü − kayma (sokma + 0.2))                                     | 0.450      | >= 0.200               | GEÇTİ
+Takma yolu: kaymış konumda uç ucu (dur bileziği dahil) – SW2 gövdesi (X)                                                   | 0.250      | >= 0.200               | GEÇTİ
+Takma yolu: kaymış konumda dur bileziği – SW2 gövdesi üstü (Y)                                                             | 0.964      | >= 0.300               | GEÇTİ
+Takma yolu: itilirken dur bileziği SW3 gövdesi üstünden geçer (Y)                                                          | 0.964      | >= 0.300               | GEÇTİ
+Takma yolu: kaymış konumda Ø3 bölümü SW3 gövdesi üstünden geçer (Y)                                                        | 0.500      | >= 0.300               | GEÇTİ
+Takma yolu: göbek dayama omzu kart üstünde (Y)                                                                             | 4.500      | >= 1.000               | GEÇTİ
+Saplama – göbek deliği çap boşluğu (eğilme payı için)                                                                      | 0.200      | = 0.200 ± 0.010        | GEÇTİ
+Saplama D yüzü: düz yüzden karşı yüze (W3 kesimi)                                                                          | 3.000      | = 3.000 ± 0.010        | GEÇTİ
+Eksenel dayanak −X: göbek dayama omzu – EC10E göbek ucu                                                                    | 0.250      | = 0.250 ± 0.010        | GEÇTİ
+Eksenel dayanak +X: sağ dayama omzu – askı sol yüzü                                                                        | 0.250      | = 0.250 ± 0.010        | GEÇTİ
+Saplama en az sokma (+X kayma dahil)                                                                                       | 1.950      | >= 1.800               | GEÇTİ
+Sağ dayama omzu askıya dayanır (omuz yarıçapı – oluk yarı genişliği)                                                       | 0.400      | >= 0.300               | GEÇTİ
+Göbek dayama omzu göbek ucuna dayanır (omuz yarıçapı – delik yarıçapı)                                                     | 0.700      | >= 0.500               | GEÇTİ
+Göbek dayama omzu yalnız göbek ucu yüzüne oturur (omuz Ø – göbek Ø)                                                        | -0.200     | <= 0.000               | GEÇTİ
+Aks ucu Ø1.6 bölümü plunger'ı X'te örter (−X yanı, +X kayma dahil)                                                         | 1.330      | >= 0.300               | GEÇTİ
+Dur bileziği – SW3 plunger X boşluğu (−X kayma dahil; Ø1.6 bölümü plunger'ı örter) [lider S1]                              | 0.070      | >= 0.050               | GEÇTİ
+Aks ucu ekseni – plunger merkezi Z farkı (0.2 – |dz|)                                                                      | 0.125      | >= 0.000               | GEÇTİ
+Aks Ø3 omzu – SW3 gövdesi (X, +X kayma dahil)                                                                              | 0.280      | >= 0.250               | GEÇTİ
+Aks ucu ucu SW3 gövdesi üstünde (oturma; +X kayma dahil pay)                                                               | 0.580      | >= 0.300               | GEÇTİ
+Aks ucu – SW3 plunger (tasarım konumu)                                                                                     | 0.200      | = 0.200 ± 0.010        | GEÇTİ
+Askı U oluk tepesi – aks üstü (üst dur payı)                                                                               | 0.050      | 0.000 … 0.100          | GEÇTİ
+Aks ucu – SW3 plunger (üst durda, eğik)                                                                                    | 0.271      | 0.100 … 0.300          | GEÇTİ
+Orta tık eğilme payı: göbekte izin verilen / durda gereken açı                                                             | 1.981      | >= 1.200               | GEÇTİ
+Orta tık: durda askıdaki iniş (lider: ≈0.8)                                                                                | 0.619      | 0.600 … 1.000          | GEÇTİ
+Orta tık: dur bileziği oturduğunda en çok basılan plunger kenarında iniş (Strok + KenarEk = 0.940; düzeltme turu 3)        | 0.940      | = 0.940 ± 0.005        | GEÇTİ
+Plunger köşelerinde basılma – orta tık (SW3) en çok basılan köşe (x 12.88; z -18.218) (lider: 0.6 … 0.75)                  | 0.740      | 0.600 … 0.750          | GEÇTİ
+Plunger köşelerinde basılma – orta tık (SW3) en az basılan köşe (x 9.98; z -18.218) (lider: 0.6 … 0.75)                    | 0.613      | 0.600 … 0.750          | GEÇTİ
+Aks Ø3 bölümü (tam tıkta) – SW3 gövdesi (X yönünde, gövde köşesi)                                                          | 0.362      | >= 0.250               | GEÇTİ
+Tekerlek sağ yüzü – askı (tam tıkta, eğik)                                                                                 | 0.813      | >= 0.300               | GEÇTİ
+Sağ dayama omzu – askı (tam tıkta, nominal eksenel konum)                                                                  | 0.158      | >= 0.100               | GEÇTİ
+Askı – SW3 gövdesi                                                                                                         | 1.930      | >= 0.500               | GEÇTİ
+Askı – bileşenler (en kötü: SW3)                                                                                           | 1.930      | >= 0.500               | GEÇTİ
+Askı alt – kart üstü                                                                                                       | 3.155      | >= 1.000               | GEÇTİ
+Askı oluk genişliği – aks Ø3 (kayar, yan başına 0.2)                                                                       | 0.400      | >= 0.400               | GEÇTİ
+Askı oluğu alttan açık (oluk alt ucu askı altından taşar)                                                                  | 0.600      | >= 0.300               | GEÇTİ
+Askı (Tekrar Kesimi ile kırpılır) – radyus bölgesinde dışa taşma yok (0.02 – taşma)                                        | 0.020      | >= 0.000               | GEÇTİ
+Sol tuş nub – plunger (tasarım konumu)                                                                                     | 0.200      | = 0.200 ± 0.010        | GEÇTİ
+Sol tuş nub merkezi – plunger merkezi (X,Z) uyumu (0.1 – fark)                                                             | 0.100      | >= 0.000               | GEÇTİ
+Sol tuş nub üst yüzü – dış yüzey (taşmaz)                                                                                  | 0.628      | >= 0.400               | GEÇTİ
+Sol tuş nub üst yüzü – iç yüzey (kaynaşır)                                                                                 | 0.495      | >= 0.300               | GEÇTİ
+Sol tuş strok durdurucu: oturduğunda nub inişi (lider S1: 0.9)                                                             | 0.900      | = 0.900 ± 0.050        | GEÇTİ
+Sol tuş durdurucu – plunger kutusu (XZ)                                                                                    | 2.463      | >= 0.300               | GEÇTİ
+Sol tuş durdurucu oturma yüzü SW gövdesi üstünde (kenardan pay)                                                            | 1.400      | >= 0.200               | GEÇTİ
+Sol tuş durdurucu üst yüzü – dış yüzey (taşmaz)                                                                            | 0.469      | >= 0.400               | GEÇTİ
+Sol tuş durdurucu üst yüzü – iç yüzey (kaynaşır)                                                                           | 0.391      | >= 0.300               | GEÇTİ
+Sol tuş nub Z kayması tam strokta                                                                                          | 0.426      | <= 0.80                | GEÇTİ
+Sağ tuş nub – plunger (tasarım konumu)                                                                                     | 0.200      | = 0.200 ± 0.010        | GEÇTİ
+Sağ tuş nub merkezi – plunger merkezi (X,Z) uyumu (0.1 – fark)                                                             | 0.100      | >= 0.000               | GEÇTİ
+Sağ tuş nub üst yüzü – dış yüzey (taşmaz)                                                                                  | 0.628      | >= 0.400               | GEÇTİ
+Sağ tuş nub üst yüzü – iç yüzey (kaynaşır)                                                                                 | 0.495      | >= 0.300               | GEÇTİ
+Sağ tuş strok durdurucu: oturduğunda nub inişi (lider S1: 0.9)                                                             | 0.900      | = 0.900 ± 0.050        | GEÇTİ
+Sağ tuş durdurucu – plunger kutusu (XZ)                                                                                    | 2.463      | >= 0.300               | GEÇTİ
+Sağ tuş durdurucu oturma yüzü SW gövdesi üstünde (kenardan pay)                                                            | 1.400      | >= 0.200               | GEÇTİ
+Sağ tuş durdurucu üst yüzü – dış yüzey (taşmaz)                                                                            | 0.469      | >= 0.400               | GEÇTİ
+Sağ tuş durdurucu üst yüzü – iç yüzey (kaynaşır)                                                                           | 0.391      | >= 0.300               | GEÇTİ
+Sağ tuş nub Z kayması tam strokta                                                                                          | 0.426      | <= 0.80                | GEÇTİ
+Ana tuş: durda plunger basılması ≥ PT 0.5 + 0.1 (kesin çalışır)                                                            | 0.700      | >= 0.600               | GEÇTİ
+Ana tuş: durda plunger basılması ≤ PT 0.5 + OT_en_az 0.25 (lider S1)                                                       | 0.700      | <= 0.750               | GEÇTİ
+Ana tuş: durda OT payı (basılma − PT_en_çok; lider S1: 0.2)                                                                | 0.200      | 0.150 … 0.250          | GEÇTİ
+Plunger köşelerinde basılma – Sol tuş (SW1) en çok basılan köşe (x -20.50; z -22.663) (lider: 0.6 … 0.75)                  | 0.724      | 0.600 … 0.750          | GEÇTİ
+Plunger köşelerinde basılma – Sol tuş (SW1) en az basılan köşe (x -20.50; z -21.463) (lider: 0.6 … 0.75)                   | 0.697      | 0.600 … 0.750          | GEÇTİ
+Plunger köşelerinde basılma – Sağ tuş (SW2) en çok basılan köşe (x 17.60; z -22.663) (lider: 0.6 … 0.75)                   | 0.724      | 0.600 … 0.750          | GEÇTİ
+Plunger köşelerinde basılma – Sağ tuş (SW2) en az basılan köşe (x 17.60; z -21.463) (lider: 0.6 … 0.75)                    | 0.697      | 0.600 … 0.750          | GEÇTİ
+Üst dur dili üstü – kabuk iç yüzü (bant altı, tasarım konumu)                                                              | 0.051      | 0.030 … 0.080          | GEÇTİ
+Üst dur dili bant altına girer (dil ucu R – pencere ön kenarı R)                                                           | 0.550      | >= 0.400               | GEÇTİ
+Üst dur dili ucu – kabuk iç duvarı (yatay)                                                                                 | 0.450      | >= 0.300               | GEÇTİ
+Üst dur bağı tuş çizgisi içinde (tuş çizgisi R – bağ dış R)                                                                | 0.200      | >= 0.150               | GEÇTİ
+Üst durda nub – plunger boşluğu (dinlenme konumu)                                                                          | 0.224      | 0.150 … 0.300          | GEÇTİ
+Üst durda tuş ön ucu kalkması                                                                                              | 0.038      | <= 0.200               | GEÇTİ
+Üst dur dili (tam strok) – alt kabuk dudağı                                                                                | 9.001      | >= 1.000               | GEÇTİ
+Üst dur bağı üst yüzü – dış yüzey (taşmaz)                                                                                 | 0.758      | >= 0.400               | GEÇTİ
+Üst dur bağı üst yüzü – iç yüzey (kaynaşır)                                                                                | 0.637      | >= 0.300               | GEÇTİ
+Takma: dil ucu çevresinde döndürülürken tuş arka kenarı – pencere arka kenarı (Z)                                          | 0.350      | >= 0.300               | GEÇTİ
+Tuş pencere kenarı boşluğu (en az)                                                                                         | 0.350      | = 0.350 ± 0.030        | GEÇTİ
+Tuş pencere kenarı boşluğu (düz kenarlarda, %95)                                                                           | 0.377      | = 0.350 ± 0.040        | GEÇTİ
+Orta şerit genişliği (yarık – tuş penceresi)                                                                               | 3.500      | >= 1.600               | GEÇTİ
+Tuş penceresi dış bandı (kontur → pencere, yatay)                                                                          | 3.000      | >= 1.600               | GEÇTİ
+Menteşe: tuş kulağı – kabuk kulağı X boşluğu                                                                               | 0.300      | = 0.300 ± 0.010        | GEÇTİ
+Menteşe kabuk kulağı 1 ön parça üstü – tuş alt yüzü (tam strok, menteşe oynaması 0.125 düşülmüş) [tam R7.5]                | 1.106      | >= 0.500               | GEÇTİ
+Menteşe kabuk kulağı 1 arka parça üst yüzü – dış yüzey (taşmaz) [tam R7.5]                                                 | 0.877      | >= 0.400               | GEÇTİ
+Menteşe kabuk kulağı 1 arka parça üst yüzü – iç yüzey (kaynaşır) [tam R7.5]                                                | 0.803      | >= 0.300               | GEÇTİ
+Menteşe kabuk kulağı 1 arka parça pencerenin arkasında                                                                     | 0.200      | >= 0.000               | GEÇTİ
+Menteşe kabuk kulağı 1 ön parça: pim deliği üstü et                                                                        | 0.900      | >= 0.800               | GEÇTİ
+Menteşe kabuk kulağı 2 ön parça üstü – tuş alt yüzü (tam strok, menteşe oynaması 0.125 düşülmüş) [tam R7.5]                | 0.622      | >= 0.500               | GEÇTİ
+Menteşe kabuk kulağı 2 arka parça üst yüzü – dış yüzey (taşmaz) [tam R7.5]                                                 | 0.614      | >= 0.400               | GEÇTİ
+Menteşe kabuk kulağı 2 arka parça üst yüzü – iç yüzey (kaynaşır) [tam R7.5]                                                | 0.544      | >= 0.300               | GEÇTİ
+Menteşe kabuk kulağı 2 arka parça pencerenin arkasında                                                                     | 0.200      | >= 0.000               | GEÇTİ
+Menteşe kabuk kulağı 2 ön parça: pim deliği üstü et                                                                        | 0.900      | >= 0.800               | GEÇTİ
+Menteşe tuş kulağı 1 üst yüzü – dış yüzey (taşmaz) [tam R7.5]                                                              | 0.430      | >= 0.400               | GEÇTİ
+Menteşe tuş kulağı 1 üst yüzü – iç yüzey (kaynaşır) [tam R7.5]                                                             | 0.372      | >= 0.200               | GEÇTİ
+Menteşe tuş kulağı 1 tuş çizgisi içinde (X)                                                                                | 3.350      | >= 0.000               | GEÇTİ
+Menteşe tuş kulağı 2 üst yüzü – dış yüzey (taşmaz) [tam R7.5]                                                              | 0.424      | >= 0.400               | GEÇTİ
+Menteşe tuş kulağı 2 üst yüzü – iç yüzey (kaynaşır) [tam R7.5]                                                             | 0.372      | >= 0.200               | GEÇTİ
+Menteşe tuş kulağı 2 tuş çizgisi içinde (X)                                                                                | 8.776      | >= 0.000               | GEÇTİ
+Menteşe ekseni – tuş kulağı üst malzeme (eksen → tuş iç yüzü) [tam R7.5]                                                   | 2.198      | >= 1.500               | GEÇTİ
+Menteşe pim deliği uç konisi kulak 2 içinde (kulak dış yüzü – koni ucu)                                                    | 0.359      | >= 0.300               | GEÇTİ
+Menteşe pimi ucu delik omzunda değil (omuz – pim ucu)                                                                      | 0.100      | >= 0.050               | GEÇTİ
+Menteşe pimi kulak 2'de tutunma boyu (sürüm 3.2: eşik 1.2 → 1.0, uç konisi eti için; lider onayına)                        | 1.000      | >= 1.000               | GEÇTİ
+Menteşe pimi takma yolu: kabuk kulakları arası boş X – pim boyu                                                            | 6.500      | >= 3.000               | GEÇTİ
+DPI flanş alt – SW4 plunger                                                                                                | 0.200      | = 0.200 ± 0.010        | GEÇTİ
+DPI dur halkası alt – SW4 gövde üstü (strok durdurucu, lider S1: 0.9)                                                      | 0.900      | = 0.900 ± 0.010        | GEÇTİ
+Plunger köşelerinde basılma – DPI (SW4, öteleme) en çok basılan köşe (x 0.07; z -3.863) (lider: 0.6 … 0.75)                | 0.700      | 0.600 … 0.750          | GEÇTİ
+Plunger köşelerinde basılma – DPI (SW4, öteleme) en az basılan köşe (x 0.07; z -3.863) (lider: 0.6 … 0.75)                 | 0.700      | 0.600 … 0.750          | GEÇTİ
+DPI: durda plunger basılması ≥ PT 0.5 + 0.1 (kesin çalışır)                                                                | 0.700      | >= 0.600               | GEÇTİ
+DPI: durda plunger basılması ≤ PT 0.5 + OT_en_az 0.25 (lider S1)                                                           | 0.700      | <= 0.750               | GEÇTİ
+DPI dur halkası iç yüzü – SW4 plunger köşesi (radyal)                                                                      | 0.431      | >= 0.300               | GEÇTİ
+DPI dur halkası SW4 gövde üstüne tam oturur (gövde kenarı – halka dış yüzü, XZ)                                            | 0.200      | >= 0.200               | GEÇTİ
+DPI dur halkası üstü = flanş altı (flanşa bitişik)                                                                         | 0.000      | = 0.000 ± 0.001        | GEÇTİ
+DPI dur halkası et (dış − iç) / 2                                                                                          | 0.700      | >= 0.600               | GEÇTİ
+DPI dur halkası – tekerlek                                                                                                 | 1.628      | >= 0.500               | GEÇTİ
+DPI flanş üstü = tüp altı (üst dur, içeriden dayanır)                                                                      | 0.000      | = 0.000 ± 0.001        | GEÇTİ
+DPI deliği – tekerlek yarığı arası et                                                                                      | 5.287      | >= 2.500               | GEÇTİ
+DPI tüpü – tekerlek                                                                                                        | 1.082      | >= 0.500               | GEÇTİ
+DPI flanşı – tekerlek                                                                                                      | 1.106      | >= 0.500               | GEÇTİ
+DPI sapı tam basışta dış yüzeyden çıkıntı                                                                                  | 0.638      | >= 0.200               | GEÇTİ
+DPI kılavuz tüpü (Tekrar Kesimi ile kırpılır) – radyus bölgesinde dışa taşma yok (0.02 – taşma)                            | 0.020      | >= 0.000               | GEÇTİ
+DPI sap–kılavuz deliği çap boşluğu (kayar)                                                                                 | 0.400      | >= 0.399               | GEÇTİ
+DPI flanşı kılavuz deliğinden büyük (tutucu)                                                                               | 2.400      | >= 1.000               | GEÇTİ
+DPI tüpü – bileşenler (en kötü: SW4_plunger)                                                                               | 1.200      | >= 0.500               | GEÇTİ
+Yan tuş ağırlık merkezi pivotun dışında (dx < 0: ped dayanağa oturur)                                                      | -1.656     | <= -0.500              | GEÇTİ
+Yan Tuş İleri (SW5) nub – plunger (dinlenme = dayanak konumu)                                                              | 0.200      | = 0.200 ± 0.010        | GEÇTİ
+Yan Tuş İleri (SW5) nub merkezi – plunger merkezi uyumu (0.1 – fark)                                                       | 0.100      | >= 0.000               | GEÇTİ
+Yan Tuş İleri (SW5) durdurucu oturduğunda en çok basılan plunger kenarında iniş (Strok + KenarEk = 0.944; düzeltme turu 3) | 0.944      | = 0.944 ± 0.005        | GEÇTİ
+Plunger köşelerinde basılma – Yan Tuş İleri (SW5) en çok basılan köşe (x -17.78; z 3.757) (lider: 0.6 … 0.75)              | 0.744      | 0.600 … 0.750          | GEÇTİ
+Plunger köşelerinde basılma – Yan Tuş İleri (SW5) en az basılan köşe (x -18.98; z 3.757) (lider: 0.6 … 0.75)               | 0.607      | 0.600 … 0.750          | GEÇTİ
+Yan Tuş İleri (SW5) dur açısı (olculer.json theta_tam_strok_rad ile bağımsız rijit çözüm)                                  | 0.114      | = 0.114 ± 0.001        | GEÇTİ
+Yan Tuş İleri (SW5) durdurucu – SW gövdesi kenarından pay (D2F tol. ±0.4)                                                  | 0.910      | >= 0.500               | GEÇTİ
+Yan Tuş İleri (SW5) ped çıkıntısı (ped merkezinde; araştırma 0.8–1.5)                                                      | 1.450      | 0.800 … 1.500          | GEÇTİ
+Yan Tuş İleri (SW5) ped çıkıntısı (ön/arka uçlarda)                                                                        | 1.270      | 0.600 … 1.800          | GEÇTİ
+Yan Tuş İleri (SW5) ped çıkıntısı (ön/arka uçlarda, en büyük)                                                              | 1.640      | 0.600 … 1.800          | GEÇTİ
+Yan Tuş İleri (SW5) çalışma anında ped çıkıntısı (nub inişi 0.7)                                                           | 0.807      | >= 0.200               | GEÇTİ
+Yan Tuş İleri (SW5) (dinlenme) – bileşenler (en kötü: durdurucu/SW5)                                                       | 0.620      | >= 0.300               | GEÇTİ
+Yan Tuş İleri (SW5) (dinlenme) – kart                                                                                      | 4.648      | >= 0.500               | GEÇTİ
+Yan Tuş İleri (SW5) (dinlenme) göbek/bağlantı – kabuk iç duvarı                                                            | 0.863      | >= 0.300               | GEÇTİ
+Yan Tuş İleri (SW5) (tam basılı) – bileşenler (en kötü: kol/SW5)                                                           | 0.690      | >= 0.300               | GEÇTİ
+Yan Tuş İleri (SW5) (tam basılı) – kart                                                                                    | 4.650      | >= 0.500               | GEÇTİ
+Yan Tuş İleri (SW5) (tam basılı) göbek/bağlantı – kabuk iç duvarı                                                          | 0.865      | >= 0.300               | GEÇTİ
+Yan Tuş İleri (SW5) ped tam basılı – pencere üst kenarı                                                                    | 0.441      | >= 0.300               | GEÇTİ
+Yan Tuş İleri (SW5) ped alt yüzü – pencere alt kenarı (dinlenme dayanağı, temas)                                           | 0.000      | = 0.000 ± 0.001        | GEÇTİ
+Yan Tuş İleri (SW5) basınca (0.02 rad) ped dayanak kenarından kalkar (duvar bölgesindeki ped alt yüzü)                     | 0.069      | >= 0.010               | GEÇTİ
+Yan Tuş İleri (SW5) ped – pencere ön/arka kenarı                                                                           | 0.350      | = 0.350 ± 0.010        | GEÇTİ
+Yan Tuş Geri (SW6) nub – plunger (dinlenme = dayanak konumu)                                                               | 0.200      | = 0.200 ± 0.010        | GEÇTİ
+Yan Tuş Geri (SW6) nub merkezi – plunger merkezi uyumu (0.1 – fark)                                                        | 0.100      | >= 0.000               | GEÇTİ
+Yan Tuş Geri (SW6) durdurucu oturduğunda en çok basılan plunger kenarında iniş (Strok + KenarEk = 0.944; düzeltme turu 3)  | 0.944      | = 0.944 ± 0.005        | GEÇTİ
+Plunger köşelerinde basılma – Yan Tuş Geri (SW6) en çok basılan köşe (x -17.78; z 21.537) (lider: 0.6 … 0.75)              | 0.744      | 0.600 … 0.750          | GEÇTİ
+Plunger köşelerinde basılma – Yan Tuş Geri (SW6) en az basılan köşe (x -18.98; z 21.537) (lider: 0.6 … 0.75)               | 0.607      | 0.600 … 0.750          | GEÇTİ
+Yan Tuş Geri (SW6) dur açısı (olculer.json theta_tam_strok_rad ile bağımsız rijit çözüm)                                   | 0.114      | = 0.114 ± 0.001        | GEÇTİ
+Yan Tuş Geri (SW6) durdurucu – SW gövdesi kenarından pay (D2F tol. ±0.4)                                                   | 0.910      | >= 0.500               | GEÇTİ
+Yan Tuş Geri (SW6) ped çıkıntısı (ped merkezinde; araştırma 0.8–1.5)                                                       | 0.990      | 0.800 … 1.500          | GEÇTİ
+Yan Tuş Geri (SW6) ped çıkıntısı (ön/arka uçlarda)                                                                         | 0.800      | 0.600 … 1.800          | GEÇTİ
+Yan Tuş Geri (SW6) ped çıkıntısı (ön/arka uçlarda, en büyük)                                                               | 1.170      | 0.600 … 1.800          | GEÇTİ
+Yan Tuş Geri (SW6) çalışma anında ped çıkıntısı (nub inişi 0.7)                                                            | 0.347      | >= 0.200               | GEÇTİ
+Yan Tuş Geri (SW6) (dinlenme) – bileşenler (en kötü: durdurucu/SW6)                                                        | 0.620      | >= 0.300               | GEÇTİ
+Yan Tuş Geri (SW6) (dinlenme) – kart                                                                                       | 4.648      | >= 0.500               | GEÇTİ
+Yan Tuş Geri (SW6) (dinlenme) göbek/bağlantı – kabuk iç duvarı                                                             | 1.329      | >= 0.300               | GEÇTİ
+Yan Tuş Geri (SW6) (tam basılı) – bileşenler (en kötü: kol/SW6)                                                            | 0.690      | >= 0.300               | GEÇTİ
+Yan Tuş Geri (SW6) (tam basılı) – kart                                                                                     | 4.650      | >= 0.500               | GEÇTİ
+Yan Tuş Geri (SW6) (tam basılı) göbek/bağlantı – kabuk iç duvarı                                                           | 1.331      | >= 0.300               | GEÇTİ
+Yan Tuş Geri (SW6) ped tam basılı – pencere üst kenarı                                                                     | 0.441      | >= 0.300               | GEÇTİ
+Yan Tuş Geri (SW6) ped alt yüzü – pencere alt kenarı (dinlenme dayanağı, temas)                                            | 0.000      | = 0.000 ± 0.001        | GEÇTİ
+Yan Tuş Geri (SW6) basınca (0.02 rad) ped dayanak kenarından kalkar (duvar bölgesindeki ped alt yüzü)                      | 0.069      | >= 0.010               | GEÇTİ
+Yan Tuş Geri (SW6) ped – pencere ön/arka kenarı                                                                            | 0.350      | = 0.350 ± 0.010        | GEÇTİ
+Sol tuş ↔ yan tuş 1, ikisi tam basılı (SW Measure, düzeltme turu 3) [hedef 0.3]                                            | 0.457      | >= 0.300               | GEÇTİ
+Sol tuş ↔ yan tuş 1, yalnız sol tuş basılı (SW Measure)                                                                    | 0.666      | >= 0.300               | GEÇTİ
+Sol tuş boşluk pahı kabuk dış yüzünün içinde başlar (pah x başı – kabuk dış yüzü x, ped üst-ön köşesinde)                  | 1.255      | >= 1.000               | GEÇTİ
+Sol tuş boşluk pahı ped dış yüzüne ulaşmaz (pah x başı – ped dış x; negatif değil)                                         | -2.890     | <= -2.000              | GEÇTİ
+Yan tuş pencereleri arası et                                                                                               | 3.080      | >= 1.600               | GEÇTİ
+Yan kol göbeği – pim kulakları Z boşluğu (en az)                                                                           | 0.400      | 0.300 … 0.600          | GEÇTİ
+Yan Tuş İleri (SW5) ped altı – yan pim kulağı üstü (Z örtüşen kulak)                                                       | 1.750      | >= 1.000               | GEÇTİ
+Yan Tuş İleri (SW5) ped altı – yan pim kulağı üstü (Z örtüşen kulak)                                                       | 1.750      | >= 1.000               | GEÇTİ
+Yan Tuş Geri (SW6) ped altı – yan pim kulağı üstü (Z örtüşen kulak)                                                        | 1.750      | >= 1.000               | GEÇTİ
+Yan Tuş Geri (SW6) ped altı – yan pim kulağı üstü (Z örtüşen kulak)                                                        | 1.750      | >= 1.000               | GEÇTİ
+Yan pim kulağı 1 dış ucu – dış yüzey (taşmaz)                                                                              | 0.801      | >= 0.400               | GEÇTİ
+Yan pim kulağı 1 dış ucu – iç yüzey (kaynaşır)                                                                             | 1.137      | >= 0.300               | GEÇTİ
+Yan pim kulağı 1 – bileşenler (en kötü: SW5)                                                                               | 4.630      | >= 0.500               | GEÇTİ
+Yan pim kulağı 2 dış ucu – dış yüzey (taşmaz)                                                                              | 0.808      | >= 0.400               | GEÇTİ
+Yan pim kulağı 2 dış ucu – iç yüzey (kaynaşır)                                                                             | 0.991      | >= 0.300               | GEÇTİ
+Yan pim kulağı 2 – bileşenler (en kötü: SW5)                                                                               | 1.090      | >= 0.500               | GEÇTİ
+Yan pim kulağı 3 dış ucu – dış yüzey (taşmaz)                                                                              | 0.804      | >= 0.400               | GEÇTİ
+Yan pim kulağı 3 dış ucu – iç yüzey (kaynaşır)                                                                             | 1.134      | >= 0.300               | GEÇTİ
+Yan pim kulağı 3 – bileşenler (en kötü: SW6)                                                                               | 1.090      | >= 0.500               | GEÇTİ
+Kule (-22.86, 28.83) alt bölüm (çentikli) – bileşenler (en kötü: DUPONT_FIS)                                               | 0.214      | >= 0.200               | GEÇTİ
+Kule (-22.86, 28.83) (lider sapması S2, kural 0.8) insert çevresi et (insert dış Ø3.6, çentik dahil)                       | 0.600      | >= 0.550               | GEÇTİ
+Kule (-22.86, 28.83) M2×10 vida ucu (insert boyu içinde)                                                                   | 10.400     | 9.945 … 10.645         | GEÇTİ
+Kule (-22.86, 28.83) insert deliği uç konisi – kule tepesi eti                                                             | 0.839      | >= 0.800               | GEÇTİ
+Kule (-22.86, 28.83) insert deliği boyu – insert boyu (M2×3)                                                               | 0.500      | >= 0.500               | GEÇTİ
+Kule (-22.86, 28.83) bağlantı ağı – bileşenler (en kötü: SW6)                                                              | 0.942      | >= 0.300               | GEÇTİ
+Kule (-22.86, 28.83) bağlantı ağı z eni (nervür)                                                                           | 4.000      | >= 4.000               | GEÇTİ
+Kule (-22.86, 28.83) ağ ucu – dış yüzey (taşmaz)                                                                           | 0.803      | >= 0.400               | GEÇTİ
+Kule (-22.86, 28.83) ağ ucu – iç yüzey (kaynaşır)                                                                          | 1.092      | >= 0.300               | GEÇTİ
+Kule (22.86, 28.83) alt bölüm (çentikli) – bileşenler (en kötü: C300)                                                      | 0.656      | >= 0.200               | GEÇTİ
+Kule (22.86, 28.83) insert çevresi et (insert dış Ø3.6, çentik dahil)                                                      | 1.200      | >= 0.800               | GEÇTİ
+Kule (22.86, 28.83) M2×10 vida ucu (insert boyu içinde)                                                                    | 10.400     | 9.945 … 10.645         | GEÇTİ
+Kule (22.86, 28.83) insert deliği uç konisi – kule tepesi eti                                                              | 0.839      | >= 0.800               | GEÇTİ
+Kule (22.86, 28.83) insert deliği boyu – insert boyu (M2×3)                                                                | 0.500      | >= 0.500               | GEÇTİ
+Kule (22.86, 28.83) bağlantı ağı – bileşenler (en kötü: R500)                                                              | 2.145      | >= 0.300               | GEÇTİ
+Kule (22.86, 28.83) bağlantı ağı z eni (nervür)                                                                            | 4.000      | >= 4.000               | GEÇTİ
+Kule (22.86, 28.83) ağ ucu – dış yüzey (taşmaz)                                                                            | 0.803      | >= 0.400               | GEÇTİ
+Kule (22.86, 28.83) ağ ucu – iç yüzey (kaynaşır)                                                                           | 1.092      | >= 0.300               | GEÇTİ
+Kule (-22.86, -28.83) alt bölüm (çentikli) – bileşenler (en kötü: SW1)                                                     | 0.410      | >= 0.200               | GEÇTİ
+Kule (-22.86, -28.83) üst bölüm (tam Ø6) – bileşenler (en kötü: SW1)                                                       | 0.300      | >= 0.200               | GEÇTİ
+Kule (-22.86, -28.83) insert çevresi et (insert dış Ø3.6, çentik dahil)                                                    | 1.200      | >= 0.800               | GEÇTİ
+Kule (-22.86, -28.83) vida geçişi Ø2.4 çevresi et (çentik dahil)                                                           | 0.956      | >= 0.800               | GEÇTİ
+Kule (-22.86, -28.83) insert omzu çentik üstünde (insert çentiksiz bölümde)                                                | 0.155      | >= 0.100               | GEÇTİ
+Kule (-22.86, -28.83) üstü – tuş alt yüzü (tam strok, 3B)                                                                  | 0.939      | >= 0.500               | GEÇTİ
+Kule (-22.86, -28.83) M2×16 vida ucu (insert y 12.90…15.90, delik üstü 16.90)                                              | 16.400     | 15.400 … 16.600        | GEÇTİ
+Kule (-22.86, -28.83) bağlantı ağı – bileşenler (en kötü: SW1)                                                             | 0.940      | >= 0.300               | GEÇTİ
+Kule (-22.86, -28.83) bağlantı ağı z eni (nervür)                                                                          | 4.000      | >= 4.000               | GEÇTİ
+Kule (-22.86, -28.83) ağ ucu – dış yüzey (taşmaz)                                                                          | 0.804      | >= 0.400               | GEÇTİ
+Kule (-22.86, -28.83) ağ ucu – iç yüzey (kaynaşır)                                                                         | 1.092      | >= 0.300               | GEÇTİ
+Kule (22.86, -28.83) alt bölüm (çentikli) – bileşenler (en kötü: SW2)                                                      | 0.410      | >= 0.200               | GEÇTİ
+Kule (22.86, -28.83) üst bölüm (tam Ø6) – bileşenler (en kötü: SW2)                                                        | 0.300      | >= 0.200               | GEÇTİ
+Kule (22.86, -28.83) insert çevresi et (insert dış Ø3.6, çentik dahil)                                                     | 1.200      | >= 0.800               | GEÇTİ
+Kule (22.86, -28.83) vida geçişi Ø2.4 çevresi et (çentik dahil)                                                            | 0.956      | >= 0.800               | GEÇTİ
+Kule (22.86, -28.83) insert omzu çentik üstünde (insert çentiksiz bölümde)                                                 | 0.155      | >= 0.100               | GEÇTİ
+Kule (22.86, -28.83) üstü – tuş alt yüzü (tam strok, 3B)                                                                   | 0.939      | >= 0.500               | GEÇTİ
+Kule (22.86, -28.83) M2×16 vida ucu (insert y 12.90…15.90, delik üstü 16.90)                                               | 16.400     | 15.400 … 16.600        | GEÇTİ
+Kule (22.86, -28.83) bağlantı ağı – bileşenler (en kötü: SW2)                                                              | 0.940      | >= 0.300               | GEÇTİ
+Kule (22.86, -28.83) bağlantı ağı z eni (nervür)                                                                           | 4.000      | >= 4.000               | GEÇTİ
+Kule (22.86, -28.83) ağ ucu – dış yüzey (taşmaz)                                                                           | 0.804      | >= 0.400               | GEÇTİ
+Kule (22.86, -28.83) ağ ucu – iç yüzey (kaynaşır)                                                                          | 1.092      | >= 0.300               | GEÇTİ
+Sol-arka kule/ağ – yan tuş geri kolu (dinlenme+basılı)                                                                     | 0.542      | >= 0.500               | GEÇTİ
+Yan pim (Ön, 16.34 mm) takma yolu: boş yol – pim boyu (itme payı)                                                          | 5.860      | >= 3.000               | GEÇTİ
+Yan pim (Arka, 16.34 mm) takma yolu: boş yol – pim boyu (itme payı)                                                        | 10.360     | >= 3.000               | GEÇTİ
+Yan pimler orta kulakta uç uca (ön pim sonu = arka pim başı = orta kulak ortası)                                           | 0.000      | = 0.000 ± 0.010        | GEÇTİ
+Yan pim ön: orta kulakta tutunma boyu                                                                                      | 3.840      | >= 3.000               | GEÇTİ
+Taban üstü – kart altı                                                                                                     | 3.450      | >= 2.500               | GEÇTİ
+Taban üstü – kart altı THT uçları (y 3.945)                                                                                | 1.545      | >= 1.000               | GEÇTİ
+Direk – kart altı THT pin uçları (yatay, pin Ø1.2 varsayımı)                                                               | 0.728      | >= 0.500               | GEÇTİ
+Direk – tekerlek (kutu yaklaşığı)                                                                                          | 16.860     | >= 0.500               | GEÇTİ
+Direk boyu + ayar pulu = kart altı – taban üstü                                                                            | 3.450      | = 3.450 ± 0.001        | GEÇTİ
+Alt kabuk dudağı – üst kabuk iç duvarı (kayar geçme)                                                                       | 0.200      | = 0.200 ± 0.001        | GEÇTİ
+Dudak üstü – kule ağı altı                                                                                                 | 3.045      | >= 1.000               | GEÇTİ
+Taban et (ayak cebi altında)                                                                                               | 1.750      | >= 1.600               | GEÇTİ
+Taban et (tekerlek cebi altında)                                                                                           | 1.400      | >= 1.200               | GEÇTİ
+Havşa derinliği < taban kalınlığı (havşa altında silindirik pay)                                                           | 1.000      | >= 0.500               | GEÇTİ
+Kablo çıkışı alt teğeti = birleşim çizgisi (lider S3)                                                                      | 2.400      | = 2.400 ± 0.001        | GEÇTİ
+Kablo çıkışı merkezi y (lider S3: ≥ 4.65)                                                                                  | 4.650      | >= 4.650               | GEÇTİ
+Kablo çıkışı yalnız üst kabukta (alt kabukta kablo kesimi yok; lider S3)                                                   | üst        | yalnız üst             | GEÇTİ
+Kablo (en çok Ø4.3) – yuva çap boşluğu                                                                                     | 0.200      | >= 0.200               | GEÇTİ
+Kablo – alt kabuk dudak boşluğu (yan pay)                                                                                  | 0.750      | >= 0.500               | GEÇTİ
+Kablo yuvası üstü – üst kabuk dış yüzü (arka duvar bandı, yuva eni boyunca)                                                | 10.564     | >= 2.000               | GEÇTİ
+Kablo kesim prizması – üst kabuk iç unsurları (kule, ağ, yan kulak)                                                        | 33.227     | >= 1.000               | GEÇTİ
+Lens penceresi kart lens kesiğini kapsar (her yan pay)                                                                     | 1.340      | >= 0.500               | GEÇTİ
+Lens penceresi merkezi – sensör optik merkezi                                                                              | 0.000      | = 0.000 ± 0.010        | GEÇTİ
+Lens penceresi – ayak cepleri                                                                                              | 3.000      | >= 2.000               | GEÇTİ
+Lens penceresi – direk/havşa                                                                                               | 12.184     | >= 2.000               | GEÇTİ
+Ayak cepleri – havşa delikleri                                                                                             | 7.862      | >= 1.000               | GEÇTİ
+Tekerlek cebi – lens penceresi / ayak cepleri / havşalar                                                                   | 13.420     | >= 2.000               | GEÇTİ
+Ayak cepleri – taban kenarı                                                                                                | 3.705      | >= 1.500               | GEÇTİ
+Lens penceresi – taban kenarı                                                                                              | 21.360     | >= 3.000               | GEÇTİ
+Havşa delikleri – taban kenarı                                                                                             | 5.094      | >= 1.500               | GEÇTİ
+Tuş penceresi arka kenarı – yarık/DPI bölgesi arası (şerit)                                                                | 4.930      | >= 1.600               | GEÇTİ
+En küçük dışbükey eğrilik yarıçapı – et                                                                                    | 6.000      | >= 2.500               | GEÇTİ
+
+BİLGİ / RİSK (sayılmaz):
+- BİLGİ (düzeltme turu 3): orta tık plunger ortasında iniş 0.875 (önceki ölçüt STROK 0.9; plunger 2.9 genişliğinde, dönme merkezine 18.5…21.4 → kenarlar arası 0.127 fark)
+- BİLGİ (düzeltme turu 3): yan tuş nub ortasında iniş 0.870 (önceki ölçüt STROK 0.9); pim plunger'a 7.0…8.2 uzak olduğundan kenarlar arası basılma farkı 0.137, 0.6…0.75 aralığına ancak sığar
+- Kabuk et (model): 14 kesitte en ince 1.900 (z=42, nokta -31.80, 16.40). SW kabuğu her yerde 2.0 yapar; 2.0'dan sapma MODEL HATASIDIR, geçti sayılmaz. Sapma bölgesi sırt radyusu ucu ile R6'nın kesiştiği yer (A1/A3); yakındaki hareketli parça yan tuş pedi (tam basılı en üst y 24.41, pencere üstü 24.855): pay ≥ 1.0.
+- BİLGİ (DG6, SW'de kuruldu: R7.5 teğet yayılım kapalı, lider S13): S∩C sırt kenarı z -2.0 … 56.0 arasında, x 19.40 … 30.83; iki ucunda yan duvara ulaşır (uçta duvara pay 0.03 / 0.39). Ön uçta radyus yüzü duvar–siluet kenarı boyunca z ≈ −32.6'ya kadar uzanan dar bir şerit verir (R7 ile aynı topoloji; görsel denetim önerilir).
+- RİSK (lider S1, kanıtsız): dur 0.9 ile durda plunger basılması 0.70; OT payı 0.20. D2F OP toleransı ±0.3 en kötü yönde gelirse çalışma için PT + 0.3 = 0.80 gerekir, pay -0.10 (tık kaçabilir). Gerçek D2F'de FP ve gövde yüksekliği ölçülünce STROK kesinleşir; tek sabit (olcu_uret.py STROK).
+- RİSK (lider S1): orta tık dur bileziği Ø2.1 × 0.3, Ø1.6 uçta 0.2 radyal basamak; FDM'de bu ölçek çözünürlük sınırında. Bilezik −X kaymada plunger'a 0.07 yatay boşlukta iner: baskıdan sonra ölç.
+- BİLGİ: tam sırt radyusu eşi (R7.5, morfolojik açma) yalnız menteşe bölgesinde (x 8…23, z 14…25) kullanıldı; diğer radyus bölgelerinde analitik model SW'den ~0.2 sapabilir.
+- BİLGİ: dinlenme konumu = üst dur konumu. Fare düz dururken tuşlar ve tekerlek ağırlıkla plunger'a iner (boşluk 0); ters çevrilince üst dura kalkar.
+
+ÖZET: 280 denetim, 280 GEÇTİ, 0 KALDI (KALDI'ların 0'i lider kararı satırı)

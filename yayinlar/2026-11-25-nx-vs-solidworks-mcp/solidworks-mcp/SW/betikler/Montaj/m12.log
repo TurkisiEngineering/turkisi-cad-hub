@@ -1,0 +1,68 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126045458
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\_çalışma\03 Betikler\Montaj\m12_step_sw_dogrula.ps1
+Process ID: 69908
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+  kapatıldı: 261125-016 Oyuncu Faresi Montajı.SLDASM (kirli bayrağı False; diskteki dosya değişmedi; hâlâ açık: False)
+  kapatıldı: 261125-011 Yan Tuş.SLDPRT (kirli bayrağı True; diskteki dosya değişmedi; hâlâ açık: False)
+  kapatıldı: 261125-015 Sol Tuş.SLDPRT (kirli bayrağı True; diskteki dosya değişmedi; hâlâ açık: False)
+  kapatıldı: 261125-013 Üst Kabuk.SLDPRT (kirli bayrağı True; diskteki dosya değişmedi; hâlâ açık: False)
+  kapatıldı: 261125-012 DPI Tuşu.SLDPRT (kirli bayrağı True; diskteki dosya değişmedi; hâlâ açık: False)
+  kapatıldı: 261125-009 PCB Referans.SLDPRT (kirli bayrağı True; diskteki dosya değişmedi; hâlâ açık: False)
+  kapatıldı: 261125-010 Tekerlek.SLDPRT (kirli bayrağı True; diskteki dosya değişmedi; hâlâ açık: False)
+  kapatıldı: 261125-008 Alt Kabuk.SLDPRT (kirli bayrağı True; diskteki dosya değişmedi; hâlâ açık: False)
+  kapatıldı: 261125-014 Sağ Tuş.SLDPRT (kirli bayrağı True; diskteki dosya değişmedi; hâlâ açık: False)
+  parça dosyası 261125-011 Yan Tuş.SLDPRT: 124765 bayt, 2026-11-26 04:10:05
+  parça dosyası 261125-015 Sol Tuş.SLDPRT: 414910 bayt, 2026-11-26 04:04:29
+  parça dosyası 261125-013 Üst Kabuk.SLDPRT: 860938 bayt, 2026-11-26 03:58:58
+  parça dosyası 261125-012 DPI Tuşu.SLDPRT: 82980 bayt, 2026-11-26 04:13:29
+  parça dosyası 261125-009 PCB Referans.SLDPRT: 211511 bayt, 2026-11-26 01:13:21
+  parça dosyası 261125-010 Tekerlek.SLDPRT: 296297 bayt, 2026-11-26 04:12:40
+  parça dosyası 261125-008 Alt Kabuk.SLDPRT: 251629 bayt, 2026-11-26 01:17:21
+  parça dosyası 261125-014 Sağ Tuş.SLDPRT: 419374 bayt, 2026-11-26 04:03:56
+açık belgeler (içe aktarmadan önce): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT
+kopya: C:\Users\<kullanıcı>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\step_ice\fare_montaj_dogrula.step (2456443 bayt; kaynak C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.step)
+LoadFile4: belge fare_montaj_dogrula.step.SLDASM, hata 0 (446,2 sn)
+yeni açılan belgeler (9): 261125-008 Alt Kabuk.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-008 Alt Kabuk.step.SLDPRT> | 261125-009 PCB Referans.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-009 PCB Referans.step.SLDPRT> | 261125-013 Üst Kabuk.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-013 Üst Kabuk.step.SLDPRT> | 261125-014 Sağ Tuş.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-014 Sağ Tuş.step.SLDPRT> | 261125-015 Sol Tuş.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-015 Sol Tuş.step.SLDPRT> | 261125-010 Tekerlek.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-010 Tekerlek.step.SLDPRT> | 261125-011 Yan Tuş.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-011 Yan Tuş.step.SLDPRT> | 261125-012 DPI Tuşu.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-012 DPI Tuşu.step.SLDPRT> | fare_montaj_dogrula.step.SLDASM <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\fare_montaj_dogrula.step.SLDASM>
+belge tipi: 2 (2 montaj)
+bileşen: tüm 9, üst düzey 9
+  261125-008 Alt Kabuk.step-1: gövde 1; öteleme (0, 0, 0); kesin kutu x -32…32, y 0.4…5.55, z -48…74
+  261125-013 Üst Kabuk.step-1: gövde 1; öteleme (0, 0, 0); kesin kutu x -32…32, y 2.4…39, z -48…74
+  261125-009 PCB Referans.step-1: gövde 19; öteleme (0, 0, 0); kesin kutu x -24.892…24.892, y 5.85…23.985, z -30.861…30.861
+  261125-014 Sağ Tuş.step-1: gövde 1; öteleme (0, 0, 0); kesin kutu x 7.95…28.084, y 13.276…38.547, z -44.453…20
+  261125-015 Sol Tuş.step-1: gövde 1; öteleme (0, 0, 0); kesin kutu x -28.084…-7.95, y 13.276…38.547, z -44.453…20
+  261125-012 DPI Tuşu.step-1: gövde 1; öteleme (0, 0, 0); kesin kutu x -2.53…3.87, y 13.345…31.3, z -5.613…0.787
+  261125-010 Tekerlek.step-1: gövde 1; öteleme (0, 0, 0); kesin kutu x -9.59…13.5, y 3.456…25.434, z -28.682…-6.704
+  261125-011 Yan Tuş.step-2: gövde 1; öteleme (0, 0, 17,78); kesin kutu x -32.39…-17.13, y 12…23.75, z 11.987…25.987
+  261125-011 Yan Tuş.step-1: gövde 1; öteleme (0, 0, 0); kesin kutu x -32.39…-17.13, y 12…23.75, z -5.793…8.207
+İÇE AKTARILAN MONTAJ: üst düzey bileşen 9, gövde 27; kesin kutu x -32.39…32, y 0.4…39, z -48…74 → 64.39 x 38.6 x 122
+GetWhatsWrongCount: 0
+  zaten kapandı: fare_montaj_dogrula.step.SLDASM
+  zaten kapandı: 261125-008 Alt Kabuk.step.SLDPRT
+  zaten kapandı: 261125-009 PCB Referans.step.SLDPRT
+  zaten kapandı: 261125-013 Üst Kabuk.step.SLDPRT
+  zaten kapandı: 261125-014 Sağ Tuş.step.SLDPRT
+  zaten kapandı: 261125-015 Sol Tuş.step.SLDPRT
+  zaten kapandı: 261125-010 Tekerlek.step.SLDPRT
+  zaten kapandı: 261125-011 Yan Tuş.step.SLDPRT
+  zaten kapandı: 261125-012 DPI Tuşu.step.SLDPRT
+açık belgeler (sonra): 261125-002 PCB Referans.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-002 PCB Referans.SLDPRT> | 261125-003 Alt Kabuk.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-003 Alt Kabuk.SLDPRT> | 261125-008 Alt Kabuk.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-008 Alt Kabuk.step.SLDPRT> | 261125-009 PCB Referans.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-009 PCB Referans.step.SLDPRT> | 261125-013 Üst Kabuk.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-013 Üst Kabuk.step.SLDPRT> | 261125-014 Sağ Tuş.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-014 Sağ Tuş.step.SLDPRT> | 261125-015 Sol Tuş.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-015 Sol Tuş.step.SLDPRT> | 261125-010 Tekerlek.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-010 Tekerlek.step.SLDPRT> | 261125-011 Yan Tuş.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-011 Yan Tuş.step.SLDPRT> | 261125-012 DPI Tuşu.step.SLDPRT <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\261125-012 DPI Tuşu.step.SLDPRT> | fare_montaj_dogrula.step.SLDASM <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\fare_montaj_dogrula.step.SLDASM>
+scratchpad içe aktarma klasörü: fare_montaj_dogrula.step
+STEP 2456443 bayt 2026-11-26 04:54:10; SLDASM 547972 bayt 2026-11-26 04:50:27; SLDASM ≤ STEP: True
+**********************
+Windows PowerShell transcript end
+End time: 20261126050236
+**********************

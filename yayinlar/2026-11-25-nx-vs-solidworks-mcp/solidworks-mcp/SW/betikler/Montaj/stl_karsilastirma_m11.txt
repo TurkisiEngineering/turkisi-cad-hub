@@ -1,0 +1,7 @@
+261125-008 Alt Kabuk.stl       SW kutusu yok (yeniden yazılmadı)
+261125-010 Tekerlek.stl        fark en çok 0.0004 TAMAM
+261125-011 Yan Tuş.stl         fark en çok 0.0010 TAMAM
+261125-012 DPI Tuşu.stl        fark en çok 0.0010 TAMAM
+261125-013 Üst Kabuk.stl       fark en çok 0.0010 TAMAM
+261125-014 Sağ Tuş.stl         fark en çok 0.0004 TAMAM
+261125-015 Sol Tuş.stl         fark en çok 0.0004 TAMAM

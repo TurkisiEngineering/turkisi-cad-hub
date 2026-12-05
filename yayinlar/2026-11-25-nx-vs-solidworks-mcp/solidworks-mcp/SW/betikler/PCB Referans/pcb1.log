@@ -1,0 +1,15 @@
+SW kilidi dolu, bekleniyor: Sahip: fare-alt-kabuk | PID: 87248 | Baülangçá: 2026-11-26 00:56:26 | Tahmini bitiü: 01:16 | 
+yeni belge: Paráa79
+  Kart DÅzlemi: eksen[1] = 5,85 (beklenen 5,85)
+  eüleme: taslak (10, 20)  model (10, 5,85, -20); beklenen (10, 5.85, -20)
+  poligon: 16 áizgi, birleütirilen 0, zaten birleüik 16
+  iliükilerden sonra durum 2
+  îláÅlerden sonra durum 3
+  kontur noktalarç json'dan en áok 0 mm sapçyor
+  taslak 'Kart Taslaßç' durum 3
+  unsur 'Kart Gîvdesi': hata kodu 0, uyarç False ; unsur sayçsç 20
+  [Kart Gîvdesi] kesin kutu X -24,89224,892  Y 5,857,445  Z -30,86130,861 ; en bÅyÅk fark 0
+  [Kart Gîvdesi] hacim 4403,323 mm¸ (beklenen 4403,323; fark 0)
+  KAYIT TAMAM: SaveAs3  0; dosya saati deßiüti; kirli False
+  dosya 261125-009 PCB Referans.SLDPRT 67 KB, gîvde 1
+  aßaá: Kart Taslaßç [ProfileFeature] hata kodu 0, uyarç False | Kart Gîvdesi [Extrusion] hata kodu 0, uyarç False

@@ -1,0 +1,12 @@
+belge diskten aáçldç: 261125-001 PCB Referans.SLDPRT (11/25/2026 21:33:58)
+Katç gîvde: 1 ; yÅzey gîvde: 1
+Kesin kutu null
+
+HATA: Exception calling "FaceStats" with "1" argument(s): "Nesne baüvurusu bir nesnenin îrneßine ayarlanmadç." @ satçr 14
+Exception calling "FaceStats" with "1" argument(s): "Nesne baüvurusu bir nesnenin îrneßine ayarlanmadç."
+At C:\Claude SolidWorks ôrnekleri\30 - DIY Oyuncu Faresi\_áalçüma\03 Betikler\pcb\pcb_incele.ps1:14 char:5
++     Write-Host ([SwStl]::FaceStats($d))
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : NullReferenceException
+ 

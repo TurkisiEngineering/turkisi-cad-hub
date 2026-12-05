@@ -1,0 +1,32 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126050324
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File m13_ice_aktarilan_kapat.ps1
+Process ID: 13808
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+  kapatıldı (kaydedilmeden): fare_montaj_dogrula.step.SLDASM <C:\Claude SolidWorks Örnekleri\24 - Mil Ø12x500\fare_montaj_dogrula.step.SLDASM>
+  zaten kapandı: 261125-008 Alt Kabuk.step.SLDPRT
+  zaten kapandı: 261125-009 PCB Referans.step.SLDPRT
+  zaten kapandı: 261125-013 Üst Kabuk.step.SLDPRT
+  zaten kapandı: 261125-014 Sağ Tuş.step.SLDPRT
+  zaten kapandı: 261125-015 Sol Tuş.step.SLDPRT
+  zaten kapandı: 261125-010 Tekerlek.step.SLDPRT
+  zaten kapandı: 261125-011 Yan Tuş.step.SLDPRT
+  zaten kapandı: 261125-012 DPI Tuşu.step.SLDPRT
+açık belgeler (sonra): 261125-002 PCB Referans.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-002 PCB Referans.SLDPRT> | 261125-003 Alt Kabuk.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-003 Alt Kabuk.SLDPRT>
+**********************
+Windows PowerShell transcript end
+End time: 20261126050329
+**********************

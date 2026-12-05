@@ -1,0 +1,39 @@
+açık belgeler: 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT
+yeni belge: Parça102
+  Dis-Govde 44.8 sn; hacim 27882.14 (dolu 190174.75); x -3232, y 2,439, z -4874
+  [Kabuk] hata kodu 0, uyarı False; unsur 29; gövde 1; hacim 27882,139 (beklenen 27882,14 ±2); kutu X -3232 Y 2,439 Z -4874
+  kontur segmentleri: ön yay Yay1, sağ köşe Yay2, sağ yan Çizgi1
+  ilişkiler sonrası durum: 2
+    ölçü PenOnR@Çizim4@Parça102.Part = 77 (ilk 77,013)
+    ölçü PenIcX@Çizim4@Parça102.Part = 7,6 (ilk 7,601)
+    ölçü PenArkaZ@Çizim4@Parça102.Part = 20,35 (ilk 20,35)
+  Sağ Tuş Penceresi Taslağı durumu: 3
+    köşe uçları: (19.592; -42.466) (27.045; -33.057)
+    yan uçları: (27.045; -33.057) (28.443; 20.35)
+    köşe yayı R: 10
+  [Sağ Tuş Penceresi] hata kodu 0, uyarı False; unsur 31; gövde 1; hacim 25161,725 (beklenen 25161,268 ±168,252254044535); kutu X -3232 Y 2,439 Z -4874
+  [Tuş Penceresi Aynası] hata kodu 0, uyarı False; unsur 32; gövde 1; hacim 22441,421 (beklenen 22440,854 ±168,252254044535); kutu X -3232 Y 2,439 Z -4874
+    ölçü YarikX@Çizim5@Parça102.Part = 4,1 (ilk 4,1)
+    ölçü YarikOnZ@Çizim5@Parça102.Part = 28,9 (ilk 28,9)
+    ölçü YarikArkaZ@Çizim5@Parça102.Part = 9,7 (ilk 9,7)
+  Tekerlek Yarığı Taslağı durumu: 3
+  [Tekerlek Yarığı] hata kodu 0, uyarı False; unsur 34; gövde 1; hacim 22116,649 (beklenen 22121,25 ±22,2102601613089); kutu X -3232 Y 2,439 Z -4874
+  kod: 261125-013
+  KAYIT TAMAM: SaveAs3  0; dosya saati değişti; kirli False
+  kayıt denetimi: dosya 458809 bayt, katı gövde 1
+  belge: 261125-013 Üst Kabuk.SLDPRT
+ağaç:
+  Gövde Kütüğü Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Gövde Kütüğü [Extrusion] hata kodu 0, uyarı False
+  Yan Siluet Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Yan Siluet Kesimi [ICE] hata kodu 0, uyarı False
+  Kesit Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Kesit Kesimi [ICE] hata kodu 0, uyarı False
+  Sırt Radyusu R7.5 [Fillet] hata kodu 0, uyarı False
+  Üst Kenar Radyusları R6 [Fillet] hata kodu 0, uyarı False
+  Kabuk [Shell] hata kodu 0, uyarı False
+  Sağ Tuş Penceresi Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Sağ Tuş Penceresi [ICE] hata kodu 0, uyarı False
+  Tuş Penceresi Aynası [MirrorPattern] hata kodu 0, uyarı False
+  Tekerlek Yarığı Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Tekerlek Yarığı [ICE] hata kodu 0, uyarı False

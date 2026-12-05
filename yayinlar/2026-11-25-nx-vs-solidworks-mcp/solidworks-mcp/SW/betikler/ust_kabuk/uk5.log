@@ -1,0 +1,17 @@
+belge diskten açıldı: 261125-013 Üst Kabuk.SLDPRT (11/26/2026 02:19:31)
+belge: 261125-013 Üst Kabuk.SLDPRT
+  başlangıç hacmi 23339.542
+  [Menteşe Aynası] hata kodu 0, uyarı False; unsur 80; gövde 1; hacim 23473,748 (beklenen 23473,748 ±0,05); kutu X -3232 Y 2,439 Z -4874
+  ağız yüzü kenarları: 16
+  ölçü: AltPah@Alt Kenar Pahları 0.4@261125-013 Üst Kabuk.Part; AltPahAci@Alt Kenar Pahları 0.4@261125-013 Üst Kabuk.Part
+  [Alt Kenar Pahları 0.4] hata kodu 0, uyarı False; unsur 81; gövde 1; hacim 23423,161 (beklenen 23418,748 ±22); kutu X -3232 Y 2,439 Z -4874
+  oluk giriş kenarları: 2 (seçili 2)
+  ölçü: OlukPah@Askı Oluğu Giriş Pahı 0.5@261125-013 Üst Kabuk.Part; OlukPahAci@Askı Oluğu Giriş Pahı 0.5@261125-013 Üst Kabuk.Part
+  [Askı Oluğu Giriş Pahı 0.5] hata kodu 0, uyarı False; unsur 82; gövde 1; hacim 23422,661 (beklenen 23422,661 ±0,045); kutu X -3232 Y 2,439 Z -4874
+  KAYIT TAMAM: SaveAs3  0; dosya saati değişti; kirli False
+  kayıt denetimi: dosya 901337 bayt, katı gövde 1
+ağaç (son 4):
+  Kablo Çıkışı [ICE] hata kodu 0, uyarı False
+  Menteşe Aynası [MirrorPattern] hata kodu 0, uyarı False
+  Alt Kenar Pahları 0.4 [Chamfer] hata kodu 0, uyarı False
+  Askı Oluğu Giriş Pahı 0.5 [Chamfer] hata kodu 0, uyarı False

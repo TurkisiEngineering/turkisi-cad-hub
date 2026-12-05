@@ -23,7 +23,7 @@ footprint'ten, yükseklikleri tahmin. Gerçek parçayla basacaksanız bu üç ö
 | [`solidcraft-contabo/`](solidcraft-contabo/) | Açık kaynak CAD ajanı | SolidCraft 0.49.1 (headless), Contabo Linux VPS | ✅ hazır |
 | [`build123d/`](build123d/) | Claude Code çoklu ajan, NX'siz | Claude Code (Opus 5.5, ultracode) + build123d 0.11.1 (OpenCascade) | ⚠️ teslim, 6 açık bulgu |
 | [`nx-claude-code/`](nx-claude-code/) | Claude Code, temiz NX oturumu | Claude Code (Opus 5.5) + bizim NX harness'ımız (NX 2206, NXOpen journal, WAVE kontrol parçası) | ✅ teslim, ~2 sa |
-| `solidworks-mcp/` | Konuğumuz Ahmet Talha Olmuştur | SolidWorks MCP | ⏳ yayında |
+| [`solidworks-mcp/`](solidworks-mcp/) | Konuğumuz Ahmet Talha Olmuştur | Claude Code (Opus 5.5, çoklu ajan) + SolidWorks 2024 COM API (PowerShell + C# betikleri; SolidWorks MCP kullanılmadı) | ✅ teslim, ~8 sa 15 dk |
 
 Kıyas kriterleri: basılabilirlik · tuş/tekerlek uyumu · sensör açıklığı · montaj/vida · ergonomi · süre.
 
@@ -100,3 +100,25 @@ Ayrıntılar ve açık noktalar: [`nx-claude-code/README.md`](nx-claude-code/REA
 | [`NX/journals/`](nx-claude-code/NX/journals/), [`NX/results/`](nx-claude-code/NX/results/) | Modeli baştan üreten journal'lar (`j1_ctrl` … `j7_regen`) ve ölçüm sonuçları |
 
 ![NX](nx-claude-code/renders/blender/01_hero_neon.png)
+
+## SolidWorks (Claude Code) içeriği
+
+122.0 × 64.0 × 39.0 mm, 7 baskı parçası: alt kabuk, üst kabuk, sol/sağ tuş (Ø1.75 filament pim menteşe), tekerlek
+(tek parça aks, orta tık dur bileziği), DPI tuşu, yan tuş (aynı parça 2 adet, pimli) + basılmayan PCB referansı.
+SolidWorks 2024'e yalnız COM API ile (PowerShell + C# betikleri) erişildi; SolidWorks MCP kullanılmadı. Claude Code bir lider
+ajanla işi paralel alt ajanlara böldü: girdi analizi, Python ölçü üreteci ve 280 denetimlik analitik denetimle tasarım şartnamesi, parça
+başına modelleme, hareketli montaj, bağımsız denetçiler ve 3 düzeltme turu. Parçaların hepsi geçmişli ve parametrik (global
+değişkenler + denklemler). Süre yaklaşık 8 sa 15 dk; kullanıcı başta 4 soruyu yanıtladı, sonrası kullanıcı müdahalesi olmadan özerk. Denetim
+280 / 280 geçti, montajda gerçek girişim yok, durda plunger basılmaları 0.61–0.74 mm. Fiziksel baskı denenmedi.
+Ayrıntılar ve açık noktalar: [`solidworks-mcp/README.md`](solidworks-mcp/README.md), [`CHECKS.md`](solidworks-mcp/CHECKS.md).
+
+| Dosya / klasör | İçerik |
+|---|---|
+| `mouse_assembly_step.zip` | STEP montajı (AP214, PCB referansı dahil), zip içinde |
+| [`STL/`](solidworks-mcp/STL/) | Parça başına STL, montaj koordinatında (dilimleyicide baskı yönüne çevrilir) |
+| [`renders/`](solidworks-mcp/renders/) | SolidWorks görüntüleri: izometrik, üst, yan, alt, patlatılmış, orta kesit, röntgen |
+| [`SW/betikler/`](solidworks-mcp/SW/betikler/), [`SW/tasarim/`](solidworks-mcp/SW/tasarim/) | Modeli kuran ve ölçen betikler (PowerShell + C#, Python) ve parça notları; tasarım şartnamesi, `olculer.json`, denetim çıktısı |
+
+![SolidWorks](solidworks-mcp/renders/01_hero_iso.png)
+
+Yerel SolidWorks dosyaları (`.SLDPRT` / `.SLDASM`) pakette yok; model betiklerle yeniden kurulabilir. Betiklerdeki mutlak Windows yolları katılımcının makinesine ait; kendi makinenizde çalıştırırken değiştirin.

@@ -1,0 +1,53 @@
+belge diskten açıldı: 261125-013 Üst Kabuk.SLDPRT (11/26/2026 02:21:33)
+belge: 261125-013 Üst Kabuk.SLDPRT
+  hacim 23422.661
+  mevcut denklem: 22
+  eklenen denklem: 24; toplam 46
+  hacim önce 23422.661, sonra 23422.661; hatalı 'yok'
+  gövde adı: 'Üst Kabuk'
+  TepeY=40: siluet tekrar izliyor True; kutu y üst 40; hacim 23763.252; hatalı 'Sırt Radyusu R7.5<Fillet>[12], Üst Kenar Radyusları R6<Fillet>[13]'
+  TepeY=39.5: siluet tekrar izliyor True; kutu y üst 39.5; hacim 23620.503; hatalı 'Sırt Radyusu R7.5<Fillet>[12], Üst Kenar Radyusları R6<Fillet>[13]'
+  TepeY=38: siluet tekrar izliyor True; kutu y üst 38; hacim 23116.119; hatalı 'Sırt Radyusu R7.5<Fillet>[13]'
+  geri: hacim 23422.661; hatalı 'yok'
+  AÇIK SORUN: TepeY değişince DG6/DG7 radyusları kurulamıyor (U14 izliyor; nominalde hatasız). Test bloklamadan sürdü.
+  OnR=82: PenOnR 79; hacim 23425.960; gövde 1; hatalı 'yok'
+  geri: hacim 23422.661
+  malzeme: solidworks materials|PET|247
+  Boyut: 64x36,6x122 (kesin kutu 64 x 36,6 x 122)
+  özellik HM Malzeme = PLA: 0
+  özellik Adet = 1: 0
+  özellik Boyut = 64x36,6x122: 0
+  özellik Revizyon = 0: 0
+  konf. Tanım: 0
+  ofset düzlemleri gizlendi (9)
+KONTROL RAPORU:
+KONTROL: 2 sorun
+Rebuild hatası olan unsurlar: yok
+Varsayılan adlı unsur/taslak (anlamlı ad ver): 2
+  - Arka Insert Delikleri Ø3.2×4 [HoleWzd]
+  - Ön Insert Delikleri Ø3.2×4 [HoleWzd]
+Tam tanımlı olmayan taslaklar: yok
+Adsız ölçüler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazı): yok
+Boş kesim listesi öğeleri (Sw.DeleteFeature ile sil): yok
+Katı gövde sayısı: 1
+Hacim: 23422,661 mm³   Kütle: 0,033 kg
+Dış ölçüler: 65,01 x 38,73 x 122 mm  (min -33,2,4,-48)
+Kesin dış ölçüler: 64 x 36,6 x 122 mm  (min -32,2,4,-48; Body2.GetExtremePoint)  <-- GetPartBox gevşek: ölçü kontrolünde kesin ölçüyü kullan
+Malzeme: solidworks materials|PET|247
+Özellikler (konfigürasyon Varsayılan): -   eksik: Boyut, Adet, HM Malzeme
+Özellikler (dosya): Boyut = 64x36,6x122; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiş değişiklik: VAR
+Kozmetik diş ölçüleri adsız (D1 derinlik, D2 çap; Sw.RenameDim): yok
+Delik Sihirbazı alt taslağı varsayılan adlı (Delik.Name2): yok
+Sac-Levha oto. boşaltma (yeni taban flanşında oturum içinde 0 okunur, ölçüm tuzağı: kaydet-kapat-aç sonrası yeniden çalıştır; yeniden açılmış belgede de 0 ise Sac.SetRelief): yok
+Ürün türü: plastik-talaşlı: plastik (SW malzemesi 'PET', sınıf Plastikler), serbest form yüz yok (Boyut = ham malzeme; döküm/şişirme ürünse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik çağıran tarafından EVET verildi)
+Boyut (cam/plastik, dosya): '64x36,6x122' = kesin dış kutu 64 x 36,6 x 122 mm (en büyük fark 0 mm)
+
+  kesin kutu: 64 x 36,6 x 122; hacim 23422.661; kütle 33.26 g (PET)
+  yüzler: toplam=250 silindir=57 duzlem=116 diger(4007)=61 koni=16 govde=1
+  KAYIT TAMAM: SaveAs3  0; dosya saati değişti; kirli False
+  kayıt denetimi: dosya 853724 bayt, katı gövde 1
+Kaydedildi: C:\Users\<kullanıcı>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\ust_kabuk_izometrik.png
+Kaydedildi: C:\Users\<kullanıcı>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\ust_kabuk_alt.png
+kapatıldı: 261125-013 Üst Kabuk.SLDPRT

@@ -1,0 +1,128 @@
+belge diskten açıldı: 261125-013 Üst Kabuk.SLDPRT (11/26/2026 02:05:43)
+belge: 261125-013 Üst Kabuk.SLDPRT
+  başlangıç hacmi 22116.649
+  düzlem Kule Düzlemi: öteleme [0; 7,445; 0] mm
+    ölçü: KuleY@Kule Düzlemi@261125-013 Üst Kabuk.Part
+    ölçü KuleR@Çizim1@261125-013 Üst Kabuk.Part = 3 (ilk 3)
+    ölçü KuleAraX@Çizim1@261125-013 Üst Kabuk.Part = 45,72 (ilk 45,72)
+    ölçü KuleArkaZ@Çizim1@261125-013 Üst Kabuk.Part = 28,829 (ilk 28,829)
+    ölçü AgEn@Çizim1@261125-013 Üst Kabuk.Part = 4 (ilk 4)
+    ölçü AgBoy@Çizim1@261125-013 Üst Kabuk.Part = 7,95 (ilk 7,95)
+  Arka Insert Kuleleri Taslağı durumu: 3
+  ölçü: KuleBoy@Arka Insert Kuleleri@261125-013 Üst Kabuk.Part
+  [Arka Insert Kuleleri] hata kodu 0, uyarı False; unsur 37; gövde 1; hacim 22587,885 (beklenen 22587,66 ±30,26066); kutu X -3232 Y 2,439 Z -4874
+    ölçü KuleR@Çizim2@261125-013 Üst Kabuk.Part = 3 (ilk 3)
+    ölçü KuleAraX@Çizim2@261125-013 Üst Kabuk.Part = 45,72 (ilk 45,72)
+    ölçü KuleOnZ@Çizim2@261125-013 Üst Kabuk.Part = 28,829 (ilk 28,829)
+    ölçü AgEn@Çizim2@261125-013 Üst Kabuk.Part = 4 (ilk 4)
+    ölçü AgBoy@Çizim2@261125-013 Üst Kabuk.Part = 6,44 (ilk 6,44)
+  Ön Insert Kuleleri - Alt Bölüm Taslağı durumu: 3
+  ölçü: KuleAltBoy@Ön Insert Kuleleri - Alt Bölüm@261125-013 Üst Kabuk.Part
+  [Ön Insert Kuleleri - Alt Bölüm] hata kodu 0, uyarı False; unsur 39; gövde 1; hacim 22995,104 (beklenen 22994,978 ±26,42558); kutu X -3232 Y 2,439 Z -4874
+  Ön Insert Kuleleri - Üst Bölüm Taslağı durumu: 3
+  ölçü: KuleUstBoy@Ön Insert Kuleleri - Üst Bölüm@261125-013 Üst Kabuk.Part
+  [Ön Insert Kuleleri - Üst Bölüm] hata kodu 0, uyarı False; unsur 41; gövde 1; hacim 23230,063 (beklenen 23230,063 ±2,84959714561981); kutu X -3232 Y 2,439 Z -4874
+  düzlem Askı Düzlemi: öteleme [4,6; 0; 0] mm
+    ölçü: AskiX@Askı Düzlemi@261125-013 Üst Kabuk.Part
+    ölçü AskiEn@Çizim4@261125-013 Üst Kabuk.Part = 7 (ilk 7)
+    ölçü AskiAltY@Çizim4@261125-013 Üst Kabuk.Part = 10,6 (ilk 10,6)
+    ölçü AskiUstY@Çizim4@261125-013 Üst Kabuk.Part = 40 (ilk 40)
+    ölçü AskiArkaZ@Çizim4@261125-013 Üst Kabuk.Part = 14,193 (ilk 14,193)
+  Askı Taslağı durumu: 3
+  ölçü: AskiKalinlik@Askı@261125-013 Üst Kabuk.Part
+  [Askı] hata kodu 0, uyarı False; unsur 44; gövde 1; hacim 23612,708 (beklenen 23612,683 ±18,3048); kutu X -3232 Y 2,440 Z -4874
+  düzlem DPI Tüp Düzlemi: öteleme [0; 14,645; 0] mm
+    ölçü: TupAltY@DPI Tüp Düzlemi@261125-013 Üst Kabuk.Part
+    ölçü TupCap@Çizim5@261125-013 Üst Kabuk.Part = 6,4 (ilk 6,4)
+    ölçü DpiX@Çizim5@261125-013 Üst Kabuk.Part = 0,67 (ilk 0,67)
+    ölçü DpiZ@Çizim5@261125-013 Üst Kabuk.Part = 2,413 (ilk 2,413)
+  DPI Kılavuz Tüpü Taslağı durumu: 3
+  ölçü: TupBoy@DPI Kılavuz Tüpü@261125-013 Üst Kabuk.Part
+  [DPI Kılavuz Tüpü] hata kodu 0, uyarı False; unsur 47; gövde 1; hacim 24356,643 (beklenen 24360,448 ±32,9096); kutu X -3232 Y 2,440 Z -4874
+  düzlem Yan Pim Düzlemi: öteleme [-24; 0; 0] mm
+    ölçü: YanPimX@Yan Pim Düzlemi@261125-013 Üst Kabuk.Part
+    ölçü KulakBoy@Çizim6@261125-013 Üst Kabuk.Part = 2,4 (ilk 2,4)
+    ölçü KulakH@Çizim6@261125-013 Üst Kabuk.Part = 5 (ilk 5)
+    ölçü KulakAltY@Çizim6@261125-013 Üst Kabuk.Part = 11,5 (ilk 11,5)
+    ölçü KulakOnZ@Çizim6@261125-013 Üst Kabuk.Part = 4,593 (ilk 4,593)
+  Yan Pim Kulağı Ön Taslağı durumu: 3
+  ölçü: KulakDerinlik@Yan Pim Kulağı Ön@261125-013 Üst Kabuk.Part
+    unsur yüzleri en küçük x: -28.853
+  [Yan Pim Kulağı Ön] hata kodu 0, uyarı False; unsur 50; gövde 1; hacim 24414,503 (beklenen 24414,493 ±5,628); kutu X -3232 Y 2,440 Z -4874
+    ölçü KulakBoy@Çizim7@261125-013 Üst Kabuk.Part = 7,68 (ilk 7,68)
+    ölçü KulakH@Çizim7@261125-013 Üst Kabuk.Part = 5 (ilk 5)
+    ölçü KulakAltY@Çizim7@261125-013 Üst Kabuk.Part = 11,5 (ilk 11,5)
+    ölçü KulakOnZ@Çizim7@261125-013 Üst Kabuk.Part = 7,907 (ilk 7,907)
+  Yan Pim Kulağı Orta Taslağı durumu: 3
+  ölçü: KulakDerinlik@Yan Pim Kulağı Orta@261125-013 Üst Kabuk.Part
+    unsur yüzleri en küçük x: -29.319
+  [Yan Pim Kulağı Orta] hata kodu 0, uyarı False; unsur 52; gövde 1; hacim 24614,877 (beklenen 24615,053 ±17,044); kutu X -3232 Y 2,440 Z -4874
+    ölçü KulakBoy@Çizim8@261125-013 Üst Kabuk.Part = 2,4 (ilk 2,4)
+    ölçü KulakH@Çizim8@261125-013 Üst Kabuk.Part = 5 (ilk 5)
+    ölçü KulakAltY@Çizim8@261125-013 Üst Kabuk.Part = 11,5 (ilk 11,5)
+    ölçü KulakOnZ@Çizim8@261125-013 Üst Kabuk.Part = 25,687 (ilk 25,687)
+  Yan Pim Kulağı Arka Taslağı durumu: 3
+  ölçü: KulakDerinlik@Yan Pim Kulağı Arka@261125-013 Üst Kabuk.Part
+    unsur yüzleri en küçük x: -29.646
+  [Yan Pim Kulağı Arka] hata kodu 0, uyarı False; unsur 54; gövde 1; hacim 24672,821 (beklenen 24672,902 ±5,642); kutu X -3232 Y 2,440 Z -4874
+  düzlem Menteşe Kulağı 1 Düzlemi: öteleme [9; 0; 0] mm
+    ölçü: KulakX@Menteşe Kulağı 1 Düzlemi@261125-013 Üst Kabuk.Part
+    ölçü KulakOnZ@Çizim9@261125-013 Üst Kabuk.Part = 16 (ilk 16)
+    ölçü KulakArkaZ@Çizim9@261125-013 Üst Kabuk.Part = 24 (ilk 24)
+    ölçü KulakKirikZ@Çizim9@261125-013 Üst Kabuk.Part = 20,55 (ilk 20,55)
+    ölçü KulakAltY@Çizim9@261125-013 Üst Kabuk.Part = 31 (ilk 31)
+    ölçü KulakOnUstY@Çizim9@261125-013 Üst Kabuk.Part = 34,8 (ilk 34,8)
+    ölçü KulakUstY@Çizim9@261125-013 Üst Kabuk.Part = 37,75 (ilk 37,75)
+  Menteşe Kulağı 1 Taslağı durumu: 3
+  ölçü: KulakKalinlik@Menteşe Kulağı 1@261125-013 Üst Kabuk.Part
+    unsur yüzleri en büyük x: 11
+  [Menteşe Kulağı 1] hata kodu 0, uyarı False; unsur 57; gövde 1; hacim 24747,447 (beklenen 24746,441 ±6,8896); kutu X -3232 Y 2,440 Z -4874
+  düzlem Menteşe Kulağı 2 Düzlemi: öteleme [19,5; 0; 0] mm
+    ölçü: KulakX@Menteşe Kulağı 2 Düzlemi@261125-013 Üst Kabuk.Part
+    ölçü KulakOnZ@Çizim10@261125-013 Üst Kabuk.Part = 16 (ilk 16)
+    ölçü KulakArkaZ@Çizim10@261125-013 Üst Kabuk.Part = 24 (ilk 24)
+    ölçü KulakKirikZ@Çizim10@261125-013 Üst Kabuk.Part = 20,55 (ilk 20,55)
+    ölçü KulakAltY@Çizim10@261125-013 Üst Kabuk.Part = 31 (ilk 31)
+    ölçü KulakOnUstY@Çizim10@261125-013 Üst Kabuk.Part = 34,8 (ilk 34,8)
+    ölçü KulakUstY@Çizim10@261125-013 Üst Kabuk.Part = 37,1 (ilk 37,1)
+  Menteşe Kulağı 2 Taslağı durumu: 3
+  ölçü: KulakKalinlik@Menteşe Kulağı 2@261125-013 Üst Kabuk.Part
+    unsur yüzleri en büyük x: 21.5
+  [Menteşe Kulağı 2] hata kodu 0, uyarı False; unsur 60; gövde 1; hacim 24816,392 (beklenen 24815,55 ±6,44824); kutu X -3232 Y 2,440 Z -4874
+  KAYIT TAMAM: SaveAs3  0; dosya saati değişti; kirli False
+  kayıt denetimi: dosya 645081 bayt, katı gövde 1
+ağaç:
+  Gövde Kütüğü Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Gövde Kütüğü [Extrusion] hata kodu 0, uyarı False
+  Yan Siluet Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Yan Siluet Kesimi [ICE] hata kodu 0, uyarı False
+  Kesit Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Kesit Kesimi [ICE] hata kodu 0, uyarı False
+  Sırt Radyusu R7.5 [Fillet] hata kodu 0, uyarı False
+  Üst Kenar Radyusları R6 [Fillet] hata kodu 0, uyarı False
+  Kabuk [Shell] hata kodu 0, uyarı False
+  Sağ Tuş Penceresi Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Sağ Tuş Penceresi [ICE] hata kodu 0, uyarı False
+  Tuş Penceresi Aynası [MirrorPattern] hata kodu 0, uyarı False
+  Tekerlek Yarığı Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Tekerlek Yarığı [ICE] hata kodu 0, uyarı False
+  Arka Insert Kuleleri Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Arka Insert Kuleleri [ICE] hata kodu 0, uyarı False
+  Ön Insert Kuleleri - Alt Bölüm Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Ön Insert Kuleleri - Alt Bölüm [ICE] hata kodu 0, uyarı False
+  Ön Insert Kuleleri - Üst Bölüm Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Ön Insert Kuleleri - Üst Bölüm [ICE] hata kodu 0, uyarı False
+  Askı Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Askı [ICE] hata kodu 0, uyarı False
+  DPI Kılavuz Tüpü Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  DPI Kılavuz Tüpü [ICE] hata kodu 0, uyarı False
+  Yan Pim Kulağı Ön Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Yan Pim Kulağı Ön [ICE] hata kodu 0, uyarı False
+  Yan Pim Kulağı Orta Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Yan Pim Kulağı Orta [ICE] hata kodu 0, uyarı False
+  Yan Pim Kulağı Arka Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Yan Pim Kulağı Arka [ICE] hata kodu 0, uyarı False
+  Menteşe Kulağı 1 Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Menteşe Kulağı 1 [ICE] hata kodu 0, uyarı False
+  Menteşe Kulağı 2 Taslağı [ProfileFeature] hata kodu 0, uyarı False
+  Menteşe Kulağı 2 [ICE] hata kodu 0, uyarı False

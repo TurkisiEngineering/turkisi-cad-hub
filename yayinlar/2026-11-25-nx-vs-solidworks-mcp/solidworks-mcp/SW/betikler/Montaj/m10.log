@@ -1,0 +1,161 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126044704
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\_çalışma\03 Betikler\Montaj\m10_uc_konum.ps1
+Process ID: 82184
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+etkinleştirme: ''
+==================== (a) Sol + Sağ Tuş tam strok
+  SolTus konumda (ölçüm öncesi): True
+  SagTus konumda (ölçüm öncesi): True
+--- girişim (bileşenler arası, çakışık hariç):
+GİRİŞİM: sayı 4, liste 4
+  ayarlar: çakışık=False çok gövde=False
+  #1: 261125-009 PCB Referans-1 ↔ 261125-014 Sağ Tuş-1 | hacim 1.885 mm³ olası=False kutu x 17.8…20.3, y 12.721…13.445, z -22.663…-21.463
+  #2: 261125-009 PCB Referans-1 ↔ 261125-015 Sol Tuş-1 | hacim 1.885 mm³ olası=False kutu x -20.3…-17.8, y 12.721…13.445, z -22.663…-21.463
+  #3: 261125-009 PCB Referans-1 ↔ 261125-014 Sağ Tuş-1 | hacim 0 mm³ olası=False kutu x 18.899…19.201, y 12.444…12.446, z -18.546…-18.536
+  #4: 261125-009 PCB Referans-1 ↔ 261125-015 Sol Tuş-1 | hacim 0 mm³ olası=False kutu x -19.201…-18.899, y 12.444…12.446, z -18.546…-18.536
+--- geçici gövde kesişimi (hareketli gövdeler ↔ öteki bütün gövdeler, > 1e-6 mm³):
+  [SolTus]
+    kesişim Sol Tuş ↔ SW1 Plunger: 1.885 mm³, kutu x -20.3…-17.8 y 12.721…13.445 z -22.663…-21.463
+  [SagTus]
+    kesişim Sağ Tuş ↔ SW2 Plunger: 1.885 mm³, kutu x 17.8…20.3 y 12.721…13.445 z -22.663…-21.463
+  [SolTus ↔ SagTus]
+    kesişim yok
+--- en kısa mesafe (Measure, mm):
+  SolTus ↔ AltKabuk: > 3
+  SolTus ↔ UstKabuk: 0,287 Sol Tuş ↔ Üst Kabuk; yüz kutuları x -28.08…-7.95 y 30.239…39.048 z 19.86…20.06 / x -28.44…-7.6 y 29.066…39.122 z 20.35…20.35
+  SolTus ↔ SagTus: > 3
+  SolTus ↔ Tekerlek: 3,461 Sol Tuş ↔ Tekerlek; yüz kutuları x -26.17…-7.95 y 17.642…31.159 z -32.46…5.78 / x -7.14…-7.14 y 11.945…16.945 z -20.19…-15.19
+  SolTus ↔ YanTus1: 0,666 Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.08…-24.61 y 21.28…28.661 z -12.76…2 / x -31.59…-26 y 23.75…23.75 z -5.79…8.21
+  SolTus ↔ YanTus2: 6,489 Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.08…-26.69 y 16.907…32.987 z -33.03…20.34 / x -31.59…-26 y 23.75…23.75 z 11.99…25.99
+  SolTus ↔ DPI: > 3
+  SolTus ↔ PCB/Enkoder Göbek Silindiri: 2,16 Sol Tuş ↔ Enkoder Göbek Silindiri; yüz kutuları x -20.55…-17.55 y 12.445…12.513 z -18.54…-15.55 / x -15.39…-15.39 y 11.845…17.045 z -20.29…-15.09
+  SolTus ↔ PCB/Enkoder Gövde Kutusu: 0,865 Sol Tuş ↔ Enkoder Gövde Kutusu; yüz kutuları x -26.17…-7.95 y 17.642…31.159 z -32.46…5.78 / x -13.59…-13.59 y 7.445…18.445 z -22.49…-12.89
+  SolTus ↔ PCB/SW1 D2F Gövdesi: 0,271 Sol Tuş ↔ SW1 D2F Gövdesi; yüz kutuları x -20.3…-17.8 y 12.716…12.773 z -22.86…-20.37 / x -21.95…-16.15 y 12.445…12.445 z -26.59…-13.79
+  SagTus ↔ AltKabuk: > 3
+  SagTus ↔ UstKabuk: 0,287 Sağ Tuş ↔ Üst Kabuk; yüz kutuları x 7.95…28.08 y 30.239…38.977 z 19.87…20.06 / x 7.6…28.44 y 29.066…38.959 z 20.35…20.35
+  SagTus ↔ Tekerlek: 4,365 Sağ Tuş ↔ Tekerlek; yüz kutuları x 7.95…26.82 y 17.642…31.159 z -32.46…5.78 / x 4.35…8 y 12.945…15.945 z -19.19…-16.19
+  SagTus ↔ YanTus1: > 3
+  SagTus ↔ YanTus2: > 3
+  SagTus ↔ DPI: > 3
+  SagTus ↔ PCB/SW2 D2F Gövdesi: 0,271 Sağ Tuş ↔ SW2 D2F Gövdesi; yüz kutuları x 17.8…20.3 y 12.716…12.773 z -22.86…-20.37 / x 16.15…21.95 y 12.445…12.445 z -26.59…-13.79
+  SolTus konumda (ölçüm sonrası): True
+  SagTus konumda (ölçüm sonrası): True
+  süre 47,3 sn
+==================== (b) Sol Tuş + Yan Tuş 1 + Yan Tuş 2 tam strok
+  SolTus konumda (ölçüm öncesi): True
+  YanTus1 konumda (ölçüm öncesi): True
+  YanTus2 konumda (ölçüm öncesi): True
+--- girişim (bileşenler arası, çakışık hariç):
+GİRİŞİM: sayı 6, liste 6
+  ayarlar: çakışık=False çok gövde=False
+  #1: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-2 | hacim 2.045 mm³ olası=False kutu x -18.98…-17.78, y 12.701…13.445, z 21.537…24.437
+  #2: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-1 | hacim 2.045 mm³ olası=False kutu x -18.98…-17.78, y 12.701…13.445, z 3.757…6.657
+  #3: 261125-009 PCB Referans-1 ↔ 261125-015 Sol Tuş-1 | hacim 1.885 mm³ olası=False kutu x -20.3…-17.8, y 12.721…13.445, z -22.663…-21.463
+  #4: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-2 | hacim 0 mm³ olası=False kutu x -20.643…-20.642, y 12.445…12.445, z 20.987…24.987
+  #5: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-1 | hacim 0 mm³ olası=False kutu x -20.643…-20.642, y 12.445…12.445, z 3.207…7.207
+  #6: 261125-009 PCB Referans-1 ↔ 261125-015 Sol Tuş-1 | hacim 0 mm³ olası=False kutu x -19.201…-18.899, y 12.444…12.446, z -18.546…-18.536
+--- geçici gövde kesişimi (hareketli gövdeler ↔ öteki bütün gövdeler, > 1e-6 mm³):
+  [SolTus]
+    kesişim Sol Tuş ↔ SW1 Plunger: 1.885 mm³, kutu x -20.3…-17.8 y 12.721…13.445 z -22.663…-21.463
+  [YanTus1]
+    kesişim Yan Tuş ↔ SW5 Plunger: 2.0455 mm³, kutu x -18.98…-17.78 y 12.701…13.445 z 3.757…6.657
+  [YanTus2]
+    kesişim Yan Tuş ↔ SW6 Plunger: 2.0455 mm³, kutu x -18.98…-17.78 y 12.701…13.445 z 21.537…24.437
+  [SolTus ↔ YanTus1]
+    kesişim yok
+  [SolTus ↔ YanTus2]
+    kesişim yok
+  [YanTus1 ↔ YanTus2]
+    kesişim yok
+--- en kısa mesafe (Measure, mm):
+  SolTus ↔ AltKabuk: > 3
+  SolTus ↔ UstKabuk: 0,287 Sol Tuş ↔ Üst Kabuk; yüz kutuları x -28.08…-7.95 y 30.239…39.048 z 19.86…20.06 / x -28.44…-7.6 y 29.066…39.122 z 20.35…20.35
+  SolTus ↔ SagTus: > 3
+  SolTus ↔ Tekerlek: 3,461 Sol Tuş ↔ Tekerlek; yüz kutuları x -26.17…-7.95 y 17.642…31.159 z -32.46…5.78 / x -7.14…-7.14 y 11.945…16.945 z -20.19…-15.19
+  SolTus ↔ YanTus1: 0,457 Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.08…-24.61 y 21.28…28.661 z -12.76…2 / x -30.44…-24.89 y 23.687…24.323 z -5.79…8.21
+  SolTus ↔ YanTus2: 6,146 Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.08…-26.69 y 16.907…32.987 z -33.03…20.34 / x -30.44…-24.89 y 23.687…24.323 z 11.99…25.99
+  SolTus ↔ DPI: > 3
+  SolTus ↔ PCB/Enkoder Göbek Silindiri: 2,16 Sol Tuş ↔ Enkoder Göbek Silindiri; yüz kutuları x -20.55…-17.55 y 12.445…12.513 z -18.54…-15.55 / x -15.39…-15.39 y 11.845…17.045 z -20.29…-15.09
+  SolTus ↔ PCB/Enkoder Gövde Kutusu: 0,865 Sol Tuş ↔ Enkoder Gövde Kutusu; yüz kutuları x -26.17…-7.95 y 17.642…31.159 z -32.46…5.78 / x -13.59…-13.59 y 7.445…18.445 z -22.49…-12.89
+  SolTus ↔ PCB/SW1 D2F Gövdesi: 0,271 Sol Tuş ↔ SW1 D2F Gövdesi; yüz kutuları x -20.3…-17.8 y 12.716…12.773 z -22.86…-20.37 / x -21.95…-16.15 y 12.445…12.445 z -26.59…-13.79
+  YanTus1 ↔ AltKabuk: > 3
+  YanTus1 ↔ UstKabuk: 0,342 Yan Tuş ↔ Üst Kabuk; yüz kutuları x -31.07…-24.89 y 18.222…24.323 z -5.79…-5.79 / x -29.99…-28.04 y 2.8…27.335 z -33.08…41.21
+  YanTus1 ↔ SagTus: > 3
+  YanTus1 ↔ Tekerlek: > 3
+  YanTus1 ↔ YanTus2: > 3
+  YanTus1 ↔ DPI: > 3
+  YanTus1 ↔ PCB/SW5 D2F Gövdesi: 0,171 Yan Tuş ↔ SW5 D2F Gövdesi; yüz kutuları x -22.13…-22.01 y 12.616…13.689 z 3.21…7.21 / x -22.91…-10.11 y 12.445…12.445 z 2.31…8.11
+  YanTus2 ↔ AltKabuk: > 3
+  YanTus2 ↔ UstKabuk: 0,35 Yan Tuş ↔ Üst Kabuk; yüz kutuları x -30.44…-24.89 y 23.687…24.323 z 11.99…25.99 / x -29.99…-28.04 y 2.8…27.335 z -33.08…41.21
+  YanTus2 ↔ SagTus: > 3
+  YanTus2 ↔ Tekerlek: > 3
+  YanTus2 ↔ DPI: > 3
+  YanTus2 ↔ PCB/Dupont Fişi: 2,726 Yan Tuş ↔ Dupont Fişi; yüz kutuları x -20.52…-17.17 y 13.134…13.518 z 20.99…24.99 / x -20.41…-20.41 y 9.985…23.985 z 27.71…30.45
+  YanTus2 ↔ PCB/USB Başlığı: 2,826 Yan Tuş ↔ USB Başlığı; yüz kutuları x -20.52…-17.17 y 13.134…13.518 z 20.99…24.99 / x -20.31…-20.31 y 7.445…15.985 z 27.81…30.35
+  YanTus2 ↔ PCB/SW6 D2F Gövdesi: 0,171 Yan Tuş ↔ SW6 D2F Gövdesi; yüz kutuları x -22.13…-22.01 y 12.616…13.689 z 20.99…24.99 / x -22.91…-10.11 y 12.445…12.445 z 20.09…25.89
+  SolTus konumda (ölçüm sonrası): True
+  YanTus1 konumda (ölçüm sonrası): True
+  YanTus2 konumda (ölçüm sonrası): True
+  süre 37,2 sn
+==================== (c) Tekerlek tam orta tık (eğik aks) + DPI tam basılı
+  Tekerlek konumda (ölçüm öncesi): True
+  DPI konumda (ölçüm öncesi): True
+--- girişim (bileşenler arası, çakışık hariç):
+GİRİŞİM: sayı 4, liste 4
+  ayarlar: çakışık=False çok gövde=False
+  #1: 261125-009 PCB Referans-1 ↔ 261125-012 DPI Tuşu-1 | hacim 2.436 mm³ olası=False kutu x 0.07…1.27, y 12.745…13.445, z -3.863…-0.963
+  #2: 261125-009 PCB Referans-1 ↔ 261125-010 Tekerlek-1 | hacim 2.047 mm³ olası=False kutu x 9.98…12.88, y 12.705…13.445, z -18.218…-17.018
+  #3: 261125-009 PCB Referans-1 ↔ 261125-012 DPI Tuşu-1 | hacim 0 mm³ olası=False kutu x -2.03…3.37, y 12.445…12.445, z -5.113…0.287
+  #4: 261125-009 PCB Referans-1 ↔ 261125-010 Tekerlek-1 | hacim 0 mm³ olası=False kutu x 13.422…13.436, y 12.442…12.448, z -17.728…-17.658
+--- geçici gövde kesişimi (hareketli gövdeler ↔ öteki bütün gövdeler, > 1e-6 mm³):
+  [Tekerlek]
+    kesişim Tekerlek ↔ SW3 Plunger: 2.0468 mm³, kutu x 9.98…12.88 y 12.705…13.445 z -18.218…-17.018
+  [DPI]
+    kesişim DPI Tuşu ↔ SW4 Plunger: 2.436 mm³, kutu x 0.07…1.27 y 12.745…13.445 z -3.863…-0.963
+    kesişim DPI Tuşu ↔ SW4 D2F Gövdesi: 0.0001 mm³, kutu x -2.03…3.37 y 12.445…12.445 z -5.113…0.287
+  [Tekerlek ↔ DPI]
+    kesişim yok
+--- en kısa mesafe (Measure, mm):
+  Tekerlek ↔ AltKabuk: 1,162 Tekerlek ↔ Alt Kenar Pahı 0.5; yüz kutuları x -3.49…2.52 y 2.962…3.471 z -20.05…-18.19 / x -4.5…4.5 y 1.8…1.8 z -22.19…-13.19
+  Tekerlek ↔ UstKabuk: 0,171 Tekerlek ↔ Üst Kabuk; yüz kutuları x 3.4…4.43 y 11.783…16.016 z -19.79…-15.59 / x 4.6…4.6 y 10.6…21.974 z -21.19…-14.19
+  Tekerlek ↔ SagTus: 5,946 Tekerlek ↔ Sağ Tuş; yüz kutuları x 4.27…8.05 y 12.222…15.379 z -19.19…-16.19 / x 7.95…7.95 y 17.195…38.547 z -44.24…20
+  Tekerlek ↔ SolTus: 4,405 Tekerlek ↔ Sol Tuş; yüz kutuları x -7.25…-7.03 y 11.888…16.883 z -20.19…-15.19 / x -26.17…-7.95 y 18.78…31.442 z -32.51…5.46
+  Tekerlek ↔ YanTus1: > 3
+  Tekerlek ↔ YanTus2: > 3
+  Tekerlek ↔ DPI: 1,091 Tekerlek ↔ DPI Tuşu; yüz kutuları x -3.11…2.97 y 11.581…13.704 z -6.95…-6.7 / x -2.53…3.87 y 12.745…13.745 z -5.61…0.79
+  Tekerlek ↔ PCB/Enkoder Göbek Silindiri: 0,05 Tekerlek ↔ Enkoder Göbek Silindiri; yüz kutuları x -9.36…-7.08 y 12.687…15.779 z -19.39…-15.99 / x -7.39…-7.39 y 11.845…17.045 z -20.29…-15.09
+  Tekerlek ↔ PCB/Enkoder Gövde Kutusu: 0,074 Tekerlek ↔ Enkoder Gövde Kutusu; yüz kutuları x -9.36…-7.08 y 12.687…15.779 z -19.39…-15.99 / x -13.59…-9.19 y 12.645…16.245 z -19.49…-15.89
+  Tekerlek ↔ PCB/Kart: 2,23 Tekerlek ↔ Kart; yüz kutuları x -3.23…2.84 y 8.884…10.88 z -7.93…-7.21 / x -24.89…24.89 y 7.445…7.445 z -30.86…30.86
+  Tekerlek ↔ PCB/SW2 D2F Gövdesi: 2,714 Tekerlek ↔ SW2 D2F Gövdesi; yüz kutuları x 13.13…13.52 y 12.444…14.527 z -18.73…-16.66 / x 16.15…16.15 y 7.445…12.445 z -26.59…-13.79
+  Tekerlek ↔ PCB/SW3 D2F Gövdesi: 0,013 Tekerlek ↔ SW3 D2F Gövdesi; yüz kutuları x 13.13…13.22 y 12.458…14.527 z -18.73…-16.66 / x 8.53…14.33 y 12.445…12.445 z -22.15…-9.35
+  Tekerlek ↔ PCB/SW4 D2F Gövdesi: 1,47 Tekerlek ↔ SW4 D2F Gövdesi; yüz kutuları x -3.11…2.97 y 11.581…13.704 z -6.95…-6.7 / x -3.86…8.94 y 7.445…12.445 z -5.31…-5.31
+  DPI ↔ AltKabuk: > 3
+  DPI ↔ UstKabuk: 0,2 DPI Tuşu ↔ Üst Kabuk; yüz kutuları x -1.13…2.47 y 13.745…28.9 z -4.21…-0.61 / x -7.6…7.6 y 20.575…32.793 z -32.62…4.6
+  DPI ↔ SagTus: > 3
+  DPI ↔ SolTus: > 3
+  DPI ↔ YanTus1: > 3
+  DPI ↔ YanTus2: > 3
+  DPI ↔ PCB/SW4 D2F Gövdesi: 0 DPI Tuşu ↔ SW4 D2F Gövdesi; yüz kutuları x -2.03…3.37 y 12.445…12.445 z -5.11…0.29 / x -3.86…8.94 y 12.445…12.445 z -5.31…0.49
+  DPI ↔ PCB/PMW3360 Sensörü: 2,857 DPI Tuşu ↔ PMW3360 Sensörü; yüz kutuları x -2.53…3.87 y 12.745…13.745 z -5.61…0.79 / x -4.55…4.55 y 7.445…10.745 z 2.83…2.83
+  Tekerlek konumda (ölçüm sonrası): True
+  DPI konumda (ölçüm sonrası): True
+  süre 34,9 sn
+geri alındı, hepsi tasarım konumunda: True; kirli True
+**********************
+Windows PowerShell transcript end
+End time: 20261126044918
+**********************

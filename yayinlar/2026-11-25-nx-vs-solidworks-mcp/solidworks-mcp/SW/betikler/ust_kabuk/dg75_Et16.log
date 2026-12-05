@@ -1,0 +1,98 @@
+açık belgeler (önce): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT
+deneme belgesi: Parça103  (Et 1.6, TusEt, SirtR 7.5, ters False, teğet açık False)
+  [DG] global değişkenler: 18 (TusEt = 1.6)
+  [DG] Ayrım Düzlemi [RefPlane] hata 0 uyarı False; unsur 1718; hacim NaNNaN mm³; kutu yok
+  [DG] eşleme denetimi (Ayrım Düzlemi): model (10, 2.4, -20)  taslak (10, 20) mm; şartname (x, -z) = (10, 20)
+  [DG] Gövde Kütüğü Taslağı durum 3
+  [DG] Gövde Kütüğü [Extrusion] hata 0 uyarı False; unsur 1920; hacim NaN333887,3 mm³; x -3232, y 2,450, z -4874
+  [DG] eşleme denetimi (Sağ Düzlem): model (0, 10, -20)  taslak (20, 10) mm; şartname (-z, y) = (20, 10)
+  [DG] Yan Siluet Taslağı durum 3
+  [DG] Yan Siluet Kesimi [ICE] hata 0 uyarı False; unsur 2122; hacim 333887,3195261,5 mm³; x -3232, y 2,439, z -4874
+  [DG] eşleme denetimi (Ön Düzlem): model (10, 20, 0)  taslak (10, 20) mm; şartname (x, y) = (10, 20)
+  [DG] Kesit Taslağı durum 3
+  [DG] Kesit Kesimi [ICE] hata 0 uyarı False; unsur 2324; hacim 195261,5191610,1 mm³; x -3232, y 2,439, z -4874
+  [DG] DG6 seçenek 194 (teğet yayılım kapalı), SirtR 7.5
+  [DG] DG6 seçilen kenar 10, zincir 2: zincir 5 kenar, x -30,9-19,4, z -2,156,4; zincir 5 kenar, x 19,430,9, z -2,156,4
+  [DG] Sırt Radyusu R7.5 [Fillet] hata 0 uyarı False; unsur 2425; hacim 191610,1191211,0 mm³; x -3232, y 2,439, z -4874
+  [DG] DG7 seçilen kenar 16, zincir 1: zincir 16 kenar, x -32,032,0, z -45,470,1
+  [DG] Üst Kenar Radyusları R6 [Fillet] hata 0 uyarı False; unsur 2526; hacim 191211,0190174,7 mm³; x -3232, y 2,439, z -4874
+  [DG] dolu gövde: hacim 190174.7 mm³ (radyussuz 191610.1), yüzler toplam=48 diger(4007)=30 duzlem=4 silindir=14 govde=1
+  [DG] Kabuk [Shell] hata 0; unsur 2627; hacim 190174,722506,8 mm³; x -3232, y 2,439, z -4874
+  [DG] ölçü bağları: 4 denklem; rebuild sonrası x -3232, y 2,439, z -4874, hacim 22506.8 mm³
+  [DG] klasör: Dış Gövde (7 unsur)
+Dis-Govde süresi 40,0 sn
+SONUÇ kutu: x -3232, y 2,439, z -4874
+SONUÇ hacim: 22506,8 mm³ (dolu 190174,7, radyussuz 191610,1)
+SONUÇ yüzler (dolu): toplam=48 diger(4007)=30 duzlem=4 silindir=14 govde=1
+SONUÇ yüzler (son): toplam=95 diger(4007)=60 duzlem=7 silindir=28 govde=1
+SONUÇ DG6: seçilen kenar 10, zincir 2: zincir 5 kenar, x -30,9-19,4, z -2,156,4; zincir 5 kenar, x 19,430,9, z -2,156,4
+SONUÇ DG7: seçilen kenar 16, zincir 1: zincir 16 kenar, x -32,032,0, z -45,470,1
+Sırt Radyusu R7.5 yüz sayısı 12
+   diğer(4007) alan     51,78 mm²  x -30,0-18,6 y 18,225,9 z -32,6-13,3
+   diğer(4007) alan     22,33 mm²  x 23,530,6 y 29,733,0 z 0,68,6
+   diğer(4007) alan    108,13 mm²  x -29,7-16,1 y 30,939,3 z 5,826,0
+   diğer(4007) alan    132,09 mm²  x -30,2-14,6 y 30,539,7 z 26,052,0
+   diğer(4007) alan     11,43 mm²  x -29,3-23,0 y 31,333,7 z 4,69,6
+   diğer(4007) alan     16,11 mm²  x -29,2-23,0 y 30,934,1 z 49,255,2
+   diğer(4007) alan     22,33 mm²  x -30,5-23,0 y 29,833,0 z 0,68,6
+   diğer(4007) alan    108,14 mm²  x 15,530,2 y 30,439,8 z 5,826,0
+   diğer(4007) alan     11,43 mm²  x 23,029,3 y 31,333,7 z 4,69,6
+   diğer(4007) alan    132,09 mm²  x 14,531,5 y 29,141,1 z 26,052,0
+   diğer(4007) alan     51,76 mm²  x 18,330,5 y 17,626,2 z -32,6-13,3
+   diğer(4007) alan     16,11 mm²  x 23,029,2 y 31,034,1 z 49,255,2
+Üst Kenar Radyusları R6 yüz sayısı 20
+   diğer(4007) alan     37,00 mm²  x 28,532,0 y 24,332,0 z 41,252,4
+   diğer(4007) alan     29,32 mm²  x 23,930,5 y 27,133,4 z 50,055,5
+   diğer(4007) alan    109,40 mm²  x 30,032,0 y 25,430,4 z 7,741,3
+   diğer(4007) alan    181,14 mm²  x 9,329,4 y 16,434,9 z 52,374,0
+   diğer(4007) alan     40,48 mm²  x 24,431,7 y 24,631,9 z 0,67,8
+   diğer(4007) alan     99,89 mm²  x -11,411,4 y 14,924,3 z 69,274,0
+   diğer(4007) alan    146,76 mm²  x 24,631,0 y 18,630,4 z -13,43,4
+   diğer(4007) alan    181,14 mm²  x -29,4-9,3 y 16,734,7 z 54,771,9
+   diğer(4007) alan     57,60 mm²  x 23,530,8 y 15,525,4 z -21,0-11,6
+   diğer(4007) alan     29,32 mm²  x -30,4-23,9 y 27,233,5 z 50,055,5
+   silindir   alan    112,81 mm²  x 23,930,8 y 14,521,4 z -33,4-19,2
+   diğer(4007) alan     37,00 mm²  x -33,0-27,5 y 24,233,0 z 41,252,4
+   diğer(4007) alan    127,31 mm²  x 18,830,0 y 14,120,5 z -45,4-33,1
+   diğer(4007) alan    109,40 mm²  x -32,0-30,0 y 25,430,4 z 7,741,3
+   diğer(4007) alan    360,40 mm²  x -20,420,4 y 13,920,1 z -48,0-40,0
+   diğer(4007) alan     40,48 mm²  x -31,7-24,4 y 24,632,0 z 0,67,8
+   diğer(4007) alan    127,31 mm²  x -30,0-18,8 y 14,120,5 z -45,4-33,1
+   diğer(4007) alan    146,76 mm²  x -31,0-24,6 y 18,630,4 z -13,43,4
+   silindir   alan    112,81 mm²  x -30,7-23,8 y 14,521,5 z -33,4-19,3
+   diğer(4007) alan     57,60 mm²  x -30,8-24,1 y 15,524,3 z -20,9-11,6
+Ağaç:
+   Gövde Kütüğü Taslağı [ProfileFeature] hata kodu 0, uyarı False
+   Gövde Kütüğü [Extrusion] hata kodu 0, uyarı False
+   Yan Siluet Taslağı [ProfileFeature] hata kodu 0, uyarı False
+   Yan Siluet Kesimi [ICE] hata kodu 0, uyarı False
+   Kesit Taslağı [ProfileFeature] hata kodu 0, uyarı False
+   Kesit Kesimi [ICE] hata kodu 0, uyarı False
+   Sırt Radyusu R7.5 [Fillet] hata kodu 0, uyarı False
+   Üst Kenar Radyusları R6 [Fillet] hata kodu 0, uyarı False
+   Kabuk [Shell] hata kodu 0, uyarı False
+denklemler (22):
+   "Et" = 2  2
+   "TusEt" = 1.6  1,6
+   "TusBosluk" = 0.35  0,35
+   "TekerYarikBosluk" = 0.6  0,6
+   "Kayar" = 0.2  0,2
+   "PlungerBosluk" = 0.2  0,2
+   "Strok" = 0.9  0,9
+   "AyrimY" = 2.4  2,4
+   "TabanAltY" = 0.4  0,4
+   "KartAltY" = 5.85  5,85
+   "KartUstY" = 7.445  7,445
+   "EksBosluk" = 0.25  0,25
+   "PenOfset" = 3  3
+   "TusOfset" = "PenOfset" + "TusBosluk"  3,35
+   "PulT" = 0.3  0,3
+   "CentikPayUSB" = 0.15  0,15
+   "KabloY" = "AyrimY" + 4.5 / 2  4,65
+   "DurBilezikCap" = 2  2
+   "AyrimY@Ayrım Düzlemi" = "AyrimY"  2,4
+   "OnYZ@Yan Siluet Taslağı" = "OnUcZ@Gövde Kütüğü Taslağı"  48
+   "KesitKapanisY@Kesit Taslağı" = "KapanisY@Yan Siluet Taslağı"  60
+   "KabukEt@Kabuk" = "TusEt"  1,6
+deneme belgesi kaydedilmeden kapatıldı: Parça103
+açık belgeler (sonra): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT

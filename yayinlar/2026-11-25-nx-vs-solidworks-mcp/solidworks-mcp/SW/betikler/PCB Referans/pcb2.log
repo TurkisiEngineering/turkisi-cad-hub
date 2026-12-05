@@ -1,0 +1,66 @@
+baülangçá hacmi 4403.32312882
+  Bileüen DÅzlemi: eksen[1] = 7,445 (beklenen 7,445)
+  Plunger DÅzlemi: eksen[1] = 12,445 (beklenen 12,445)
+  Dupont DÅzlemi: eksen[1] = 9,985 (beklenen 9,985)
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  taslak 'D2F Gîvdeleri Taslaßç' durum 3
+  unsur 'D2F Gîvdeleri': hata kodu 0, uyarç False ; unsur sayçsç 25
+  îláÅ: D2FGovdeYukseklik@D2F Gîvdeleri@261125-009 PCB Referans.Part
+  [D2F Gîvdeleri] hacim 6630,523 mm¸ (beklenen 6630,523; fark 0)
+  gîvdeler: SW4 D2F Gîvdesi, SW5 D2F Gîvdesi, SW1 D2F Gîvdesi, SW6 D2F Gîvdesi, SW2 D2F Gîvdesi, Kart, SW3 D2F Gîvdesi
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  taslak 'D2F Plungerlarç Taslaßç' durum 3
+  unsur 'D2F Plungerlarç': hata kodu 0, uyarç False ; unsur sayçsç 27
+  îláÅ: PlungerYukseklik@D2F Plungerlarç@261125-009 PCB Referans.Part
+  [D2F Plungerlarç] hacim 6651,403 mm¸ (beklenen 6651,403; fark 0)
+  gîvdeler: SW5 Plunger, SW4 D2F Gîvdesi, SW6 Plunger, SW5 D2F Gîvdesi, SW2 Plunger, SW1 Plunger, SW1 D2F Gîvdesi, SW6 D2F Gîvdesi, SW3 Plunger, SW2 D2F Gîvdesi, Kart, SW4 Plunger, SW3 D2F Gîvdesi
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  taslak 'PMW3360 SensîrÅ Taslaßç' durum 3
+  unsur 'PMW3360 SensîrÅ': hata kodu 0, uyarç False ; unsur sayçsç 29
+  îláÅ: SensorYukseklik@PMW3360 SensîrÅ@261125-009 PCB Referans.Part
+  [PMW3360 SensîrÅ] hacim 7137,889 mm¸ (beklenen 7137,889; fark 0)
+  gîvdeler: SW5 Plunger, SW4 D2F Gîvdesi, SW6 Plunger, SW5 D2F Gîvdesi, SW2 Plunger, SW1 Plunger, SW1 D2F Gîvdesi, SW6 D2F Gîvdesi, SW3 Plunger, SW2 D2F Gîvdesi, Kart, PMW3360 SensîrÅ, SW4 Plunger, SW3 D2F Gîvdesi
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  taslak 'RP2040 Taslaßç' durum 3
+  unsur 'RP2040': hata kodu 0, uyarç False ; unsur sayçsç 31
+  îláÅ: RP2040Yukseklik@RP2040@261125-009 PCB Referans.Part
+  [RP2040] hacim 7182,969 mm¸ (beklenen 7182,969; fark 0)
+  gîvdeler: SW5 Plunger, SW4 D2F Gîvdesi, SW6 Plunger, SW5 D2F Gîvdesi, SW2 Plunger, SW1 Plunger, SW1 D2F Gîvdesi, SW6 D2F Gîvdesi, SW3 Plunger, SW2 D2F Gîvdesi, Kart, RP2040, PMW3360 SensîrÅ, SW4 Plunger, SW3 D2F Gîvdesi
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  taslak 'EC10E Gîvdesi Taslaßç' durum 3
+  unsur 'EC10E Gîvdesi': hata kodu 0, uyarç False ; unsur sayçsç 33
+  îláÅ: EC10EYukseklik@EC10E Gîvdesi@261125-009 PCB Referans.Part
+  [EC10E Gîvdesi] hacim 7647,609 mm¸ (beklenen 7647,609; fark 0)
+  gîvdeler: SW5 Plunger, SW4 D2F Gîvdesi, SW6 Plunger, SW5 D2F Gîvdesi, SW2 Plunger, SW1 Plunger, SW1 D2F Gîvdesi, SW6 D2F Gîvdesi, SW3 Plunger, SW2 D2F Gîvdesi, Kart, RP2040, PMW3360 SensîrÅ, SW4 Plunger, SW3 D2F Gîvdesi, EC10E Gîvdesi
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  taslak 'USB Baülçßç Taslaßç' durum 3
+  unsur 'USB Baülçßç': hata kodu 0, uyarç False ; unsur sayçsç 35
+  îláÅ: USBYukseklik@USB Baülçßç@261125-009 PCB Referans.Part
+  [USB Baülçßç] hacim 7867,996 mm¸ (beklenen 7867,996; fark 0)
+  gîvdeler: SW5 Plunger, SW4 D2F Gîvdesi, SW6 Plunger, SW5 D2F Gîvdesi, SW2 Plunger, SW1 Plunger, SW1 D2F Gîvdesi, USB Baülçßç, SW6 D2F Gîvdesi, SW3 Plunger, SW2 D2F Gîvdesi, Kart, RP2040, PMW3360 SensîrÅ, SW4 Plunger, SW3 D2F Gîvdesi, EC10E Gîvdesi
+  poligon: 4 áizgi, birleütirilen 0, zaten birleüik 4
+  taslak 'Dupont Fiüi Taslaßç' durum 3
+  unsur 'Dupont Fiüi': hata kodu 0, uyarç False ; unsur sayçsç 37
+  îláÅ: DupontYukseklik@Dupont Fiüi@261125-009 PCB Referans.Part
+  [Dupont Fiüi] hacim 8265,405 mm¸ (beklenen 8265,405; fark 0)
+  gîvdeler: SW5 Plunger, SW4 D2F Gîvdesi, Dupont Fiüi, SW6 Plunger, SW5 D2F Gîvdesi, SW2 Plunger, SW1 Plunger, SW1 D2F Gîvdesi, USB Baülçßç, SW6 D2F Gîvdesi, SW3 Plunger, SW2 D2F Gîvdesi, Kart, RP2040, PMW3360 SensîrÅ, SW4 Plunger, SW3 D2F Gîvdesi, EC10E Gîvdesi
+  Gîbek DÅzlemi x = -15.39
+  taslak 'Encoder Gîbeßi Taslaßç' durum 3
+  unsur 'Encoder Gîbeßi': hata kodu 0, uyarç False ; unsur sayçsç 40
+  [Encoder Gîbeßi] hacim 8435,303 mm¸ (beklenen 8435,303; fark 0)
+  gîvdeler: SW5 Plunger, SW4 D2F Gîvdesi, Dupont Fiüi, SW6 Plunger, SW5 D2F Gîvdesi, SW2 Plunger, SW1 Plunger, SW1 D2F Gîvdesi, USB Baülçßç, SW6 D2F Gîvdesi, SW3 Plunger, SW2 D2F Gîvdesi, Kart, RP2040, PMW3360 SensîrÅ, SW4 Plunger, SW3 D2F Gîvdesi, EC10E Gîvdesi, Encoder Gîbeßi
+  gîbek x -15,39-7,39
+  [Yer kaplamalarç] kesin kutu X -24,89224,892  Y 5,8523,985  Z -30,86130,861 ; en bÅyÅk fark 0
+  gîvde sayçsç 19
+  KAYIT TAMAM: SaveAs3  0; dosya saati deßiüti; kirli False
+  aßaá: Kart Taslaßç [ProfileFeature] hata kodu 0, uyarç False | Kart Gîvdesi [Extrusion] hata kodu 0, uyarç False | D2F Gîvdeleri Taslaßç [ProfileFeature] hata kodu 0, uyarç False | D2F Gîvdeleri [ICE] hata kodu 0, uyarç False | D2F Plungerlarç Taslaßç [ProfileFeature] hata kodu 0, uyarç False | D2F Plungerlarç [ICE] hata kodu 0, uyarç False | PMW3360 SensîrÅ Taslaßç [ProfileFeature] hata kodu 0, uyarç False | PMW3360 SensîrÅ [ICE] hata kodu 0, uyarç False | RP2040 Taslaßç [ProfileFeature] hata kodu 0, uyarç False | RP2040 [ICE] hata kodu 0, uyarç False | EC10E Gîvdesi Taslaßç [ProfileFeature] hata kodu 0, uyarç False | EC10E Gîvdesi [ICE] hata kodu 0, uyarç False | USB Baülçßç Taslaßç [ProfileFeature] hata kodu 0, uyarç False | USB Baülçßç [ICE] hata kodu 0, uyarç False | Dupont Fiüi Taslaßç [ProfileFeature] hata kodu 0, uyarç False | Dupont Fiüi [ICE] hata kodu 0, uyarç False | Encoder Gîbeßi Taslaßç [ProfileFeature] hata kodu 0, uyarç False | Encoder Gîbeßi [ICE] hata kodu 0, uyarç False

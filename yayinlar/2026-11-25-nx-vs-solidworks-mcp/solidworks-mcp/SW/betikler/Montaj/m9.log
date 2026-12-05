@@ -1,0 +1,77 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126044528
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\_çalışma\03 Betikler\Montaj\m9_dur_kose.ps1
+Process ID: 76760
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+D2F gövdeleri: 6
+--- SagTus (SW2): dur θ = -0,022607 rad = -1,2953° (kesişim alt/üst 9,99E-08 / 1E-07 mm³; 3,6 sn)
+  plunger tepe: x 17,6…20,5, z -22,663…-21,463, y 13,445
+  plunger kesişimi (dur): 1,885 mm³, kutu x 17,8…20,3 y 12,721…13,445 z -22,663…-21,463 → kenarda en çok basılma 0,7244
+  köşe (x 17,6; z -22,663): gerçek köşe basılma -5,8486; temas çizgisi izdüşümü (x 19,05; z -22,663) basılma 0,7244 (tasarımda boşluk 0,2)
+  köşe (x 17,6; z -21,463): gerçek köşe basılma -6,1144; temas çizgisi izdüşümü (x 19,05; z -21,463) basılma 0,6973 (tasarımda boşluk 0,2)
+  köşe (x 20,5; z -22,663): gerçek köşe basılma -5,8486; temas çizgisi izdüşümü (x 19,05; z -22,663) basılma 0,7244 (tasarımda boşluk 0,2)
+  köşe (x 20,5; z -21,463): gerçek köşe basılma -6,1144; temas çizgisi izdüşümü (x 19,05; z -21,463) basılma 0,6973 (tasarımda boşluk 0,2)
+--- SolTus (SW1): dur θ = -0,022607 rad = -1,2953° (kesişim alt/üst 9,99E-08 / 1E-07 mm³; 3,7 sn)
+  plunger tepe: x -20,5…-17,6, z -22,663…-21,463, y 13,445
+  plunger kesişimi (dur): 1,885 mm³, kutu x -20,3…-17,8 y 12,721…13,445 z -22,663…-21,463 → kenarda en çok basılma 0,7244
+  köşe (x -20,5; z -22,663): gerçek köşe basılma -5,8486; temas çizgisi izdüşümü (x -19,05; z -22,663) basılma 0,7244 (tasarımda boşluk 0,2)
+  köşe (x -20,5; z -21,463): gerçek köşe basılma -6,1144; temas çizgisi izdüşümü (x -19,05; z -21,463) basılma 0,6973 (tasarımda boşluk 0,2)
+  köşe (x -17,6; z -22,663): gerçek köşe basılma -5,8486; temas çizgisi izdüşümü (x -19,05; z -22,663) basılma 0,7244 (tasarımda boşluk 0,2)
+  köşe (x -17,6; z -21,463): gerçek köşe basılma -6,1144; temas çizgisi izdüşümü (x -19,05; z -21,463) basılma 0,6973 (tasarımda boşluk 0,2)
+--- YanTus1 (SW5): dur θ = -0,114077 rad = -6,5361° (kesişim alt/üst 9,91E-08 / 1,33E-07 mm³; 2,3 sn)
+  plunger tepe: x -18,98…-17,78, z 3,757…6,657, y 13,445
+  plunger kesişimi (dur): 2,0455 mm³, kutu x -18,98…-17,78 y 12,701…13,445 z 3,757…6,657 → kenarda en çok basılma 0,7441
+  köşe (x -18,98; z 3,757): gerçek köşe basılma 0,1034; temas çizgisi izdüşümü (x -18,98; z 5,207) basılma 0,6066 (tasarımda boşluk 0,2)
+  köşe (x -18,98; z 6,657): gerçek köşe basılma 0,1034; temas çizgisi izdüşümü (x -18,98; z 5,207) basılma 0,6066 (tasarımda boşluk 0,2)
+  köşe (x -17,78; z 3,757): gerçek köşe basılma 0,2409; temas çizgisi izdüşümü (x -17,78; z 5,207) basılma 0,7441 (tasarımda boşluk 0,2)
+  köşe (x -17,78; z 6,657): gerçek köşe basılma 0,2409; temas çizgisi izdüşümü (x -17,78; z 5,207) basılma 0,7441 (tasarımda boşluk 0,2)
+--- YanTus2 (SW6): dur θ = -0,114077 rad = -6,5361° (kesişim alt/üst 9,91E-08 / 1,33E-07 mm³; 3,0 sn)
+  plunger tepe: x -18,98…-17,78, z 21,537…24,437, y 13,445
+  plunger kesişimi (dur): 2,0455 mm³, kutu x -18,98…-17,78 y 12,701…13,445 z 21,537…24,437 → kenarda en çok basılma 0,7441
+  köşe (x -18,98; z 21,537): gerçek köşe basılma 0,1034; temas çizgisi izdüşümü (x -18,98; z 22,987) basılma 0,6066 (tasarımda boşluk 0,2)
+  köşe (x -18,98; z 24,437): gerçek köşe basılma 0,1034; temas çizgisi izdüşümü (x -18,98; z 22,987) basılma 0,6066 (tasarımda boşluk 0,2)
+  köşe (x -17,78; z 21,537): gerçek köşe basılma 0,2409; temas çizgisi izdüşümü (x -17,78; z 22,987) basılma 0,7441 (tasarımda boşluk 0,2)
+  köşe (x -17,78; z 24,437): gerçek köşe basılma 0,2409; temas çizgisi izdüşümü (x -17,78; z 22,987) basılma 0,7441 (tasarımda boşluk 0,2)
+--- Tekerlek (SW3): dur θ = -0,043945 rad = -2,5179° (kesişim alt/üst 1E-07 / 1E-07 mm³; 2,6 sn)
+  plunger tepe: x 9,98…12,88, z -18,218…-17,018, y 13,445
+  plunger kesişimi (dur): 2,0468 mm³, kutu x 9,98…12,88 y 12,705…13,445 z -18,218…-17,018 → kenarda en çok basılma 0,7405
+  köşe (x 9,98; z -18,218): gerçek köşe basılma 0,4164; temas çizgisi izdüşümü (x 9,98; z -17,693) basılma 0,613 (tasarımda boşluk 0,2)
+  köşe (x 9,98; z -17,018): gerçek köşe basılma 0,242; temas çizgisi izdüşümü (x 9,98; z -17,693) basılma 0,613 (tasarımda boşluk 0,2)
+  köşe (x 12,88; z -18,218): gerçek köşe basılma 0,5439; temas çizgisi izdüşümü (x 12,88; z -17,693) basılma 0,7405 (tasarımda boşluk 0,2)
+  köşe (x 12,88; z -17,018): gerçek köşe basılma 0,3695; temas çizgisi izdüşümü (x 12,88; z -17,693) basılma 0,7405 (tasarımda boşluk 0,2)
+--- DPI (SW4): dur ötelemesi 0,90001 mm (2,2 sn)
+  köşe (x 0,07; z -3,863): basılma 0,7 (tasarımda boşluk 0,2)
+  köşe (x 0,07; z -0,963): basılma 0,7 (tasarımda boşluk 0,2)
+  köşe (x 1,27; z -3,863): basılma 0,7 (tasarımda boşluk 0,2)
+  köşe (x 1,27; z -0,963): basılma 0,7 (tasarımda boşluk 0,2)
+--- SagTus dur konumunda öteki gövdelerle kesişim (> 1e-6 mm³):
+    kesişim Sağ Tuş ↔ SW2 Plunger: 1.885 mm³, kutu x 17.8…20.3 y 12.721…13.445 z -22.663…-21.463
+--- SolTus dur konumunda öteki gövdelerle kesişim (> 1e-6 mm³):
+    kesişim Sol Tuş ↔ SW1 Plunger: 1.885 mm³, kutu x -20.3…-17.8 y 12.721…13.445 z -22.663…-21.463
+--- YanTus1 dur konumunda öteki gövdelerle kesişim (> 1e-6 mm³):
+    kesişim Yan Tuş ↔ SW5 Plunger: 2.0455 mm³, kutu x -18.98…-17.78 y 12.701…13.445 z 3.757…6.657
+--- YanTus2 dur konumunda öteki gövdelerle kesişim (> 1e-6 mm³):
+    kesişim Yan Tuş ↔ SW6 Plunger: 2.0455 mm³, kutu x -18.98…-17.78 y 12.701…13.445 z 21.537…24.437
+--- Tekerlek dur konumunda öteki gövdelerle kesişim (> 1e-6 mm³):
+    kesişim Tekerlek ↔ SW3 Plunger: 2.0468 mm³, kutu x 9.98…12.88 y 12.705…13.445 z -18.218…-17.018
+--- DPI dur konumunda öteki gövdelerle kesişim (> 1e-6 mm³):
+    kesişim DPI Tuşu ↔ SW4 Plunger: 2.436 mm³, kutu x 0.07…1.27 y 12.745…13.445 z -3.863…-0.963
+    kesişim DPI Tuşu ↔ SW4 D2F Gövdesi: 0.0001 mm³, kutu x -2.03…3.37 y 12.445…12.445 z -5.113…0.287
+montaj bileşenleri değişmedi (tasarım konumu): True; kirli False
+**********************
+Windows PowerShell transcript end
+End time: 20261126044621
+**********************

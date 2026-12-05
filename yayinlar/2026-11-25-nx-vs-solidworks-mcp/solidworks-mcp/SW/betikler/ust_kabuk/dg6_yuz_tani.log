@@ -1,0 +1,117 @@
+===== SirtR 7.5  (Parça97) =====
+  [DG] Yan Siluet Kesimi [ICE] hata 0 uyarı False; unsur 2122; hacim 333887,3195261,5 mm³; x -3232, y 2,439, z -4874
+  [DG] Kesit Kesimi [ICE] hata 0 uyarı False; unsur 2324; hacim 195261,5191610,1 mm³; x -3232, y 2,439, z -4874
+  [DG] DG6 seçenek 194 (teğet yayılım kapalı), SirtR 7.5
+  [DG] DG6 seçilen kenar 10, zincir 2: zincir 5 kenar, x -30,9-19,4, z -2,156,4; zincir 5 kenar, x 19,430,9, z -2,156,4
+  [DG] Sırt Radyusu R7.5 [Fillet] hata 0 uyarı False; unsur 2425; hacim 191610,1191211,0 mm³; x -3232, y 2,439, z -4874
+  [DG] UYARI DG6 radyusu kenar aralığının (z -2.156.4) dışına yayıldı: z -32,68,6; z -32,68,6
+  [DG] DG7 seçilen kenar 16, zincir 1: zincir 16 kenar, x -32,032,0, z -45,470,1
+  [DG] Üst Kenar Radyusları R6 [Fillet] hata 0 uyarı False; unsur 2526; hacim 191211,0190174,7 mm³; x -3232, y 2,439, z -4874
+  [DG] dolu gövde: hacim 190174.7 mm³ (radyussuz 191610.1), yüzler toplam=48 diger(4007)=30 duzlem=4 silindir=14 govde=1
+  [DG] Kabuk [Shell] hata 0; unsur 2627; hacim 190174,727882,1 mm³; x -3232, y 2,439, z -4874
+  [DG] ölçü bağları: 4 denklem; rebuild sonrası x -3232, y 2,439, z -4874, hacim 27882.1 mm³
+  [DG] klasör: Dış Gövde (7 unsur)
+SONUÇ: kabuklu hacim 27882.14, dolu 190174.75, radyussuz 191610.06; x -3232, y 2,439, z -4874
+SONUÇ yüzler dolu: toplam=48 diger(4007)=30 duzlem=4 silindir=14 govde=1; son: toplam=95 diger(4007)=60 duzlem=7 silindir=28 govde=1
+Sırt Radyusu RSystem.Collections.Hashtable yok
+Üst Kenar Radyusları R6 : 20 yüz
+   bspline/diğer(4007)    alan    37.00 mm²; GetBox z 41.252.4; gerçek x 29.1532.00 y 25.3631.41 z 41.1652.37 (54 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Kesit Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    29.32 mm²; GetBox z 50.055.5; gerçek x 23.8830.31 y 27.3633.04 z 50.4355.45 (99 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Sırt Radyusu R7.5×1
+   bspline/diğer(4007)    alan   109.40 mm²; GetBox z 7.741.3; gerçek x 29.9831.99 y 25.3830.35 z 7.6741.32 (15 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Kesit Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan   181.14 mm²; GetBox z 52.374.0; gerçek x 9.2629.39 y 18.7232.83 z 54.6571.90 (172 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Yan Siluet Kesimi×1
+   bspline/diğer(4007)    alan    40.48 mm²; GetBox z 0.67.8; gerçek x 25.0031.11 y 25.1831.39 z 0.617.83 (86 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Sırt Radyusu R7.5×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    99.89 mm²; GetBox z 69.274.0; gerçek x -11.3911.39 y 16.9523.38 z 70.0774.00 (129 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Yan Siluet Kesimi×1
+   bspline/diğer(4007)    alan   146.76 mm²; GetBox z -13.43.4; gerçek x 24.6131.00 y 18.6430.43 z -13.353.36 (39 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Yan Siluet Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan   181.14 mm²; GetBox z 54.771.9; gerçek x -29.39-9.26 y 18.7232.83 z 54.6571.93 (177 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Yan Siluet Kesimi×1
+   bspline/diğer(4007)    alan    57.60 mm²; GetBox z -21.0-11.6; gerçek x 24.6130.61 y 15.4924.34 z -20.60-11.64 (88 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Sırt Radyusu R7.5×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    29.32 mm²; GetBox z 50.055.5; gerçek x -30.31-23.88 y 27.3633.04 z 50.4355.45 (87 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Sırt Radyusu R7.5×1
+   silindir               alan   112.81 mm²; GetBox z -33.4-19.2; gerçek x 24.0530.40 y 14.5421.14 z -33.42-19.56 (31 üçgen)
+      komşu: Yan Siluet Kesimi×1, Sırt Radyusu R7.5×1, Üst Kenar Radyusları R6×2, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    37.00 mm²; GetBox z 41.252.4; gerçek x -32.00-29.15 y 25.3731.41 z 41.1652.37 (60 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Kesit Kesimi×1
+   bspline/diğer(4007)    alan   127.31 mm²; GetBox z -45.4-33.1; gerçek x 18.8330.04 y 14.0820.52 z -45.37-33.14 (89 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Yan Siluet Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan   109.40 mm²; GetBox z 7.741.3; gerçek x -31.99-29.98 y 25.3830.35 z 7.6741.32 (15 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Kesit Kesimi×1
+   bspline/diğer(4007)    alan   360.40 mm²; GetBox z -48.0-40.0; gerçek x -20.3620.36 y 13.9020.06 z -48.00-39.98 (89 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Yan Siluet Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    40.48 mm²; GetBox z 0.67.8; gerçek x -31.11-25.00 y 25.1831.39 z 0.617.83 (86 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Sırt Radyusu R7.5×1
+   bspline/diğer(4007)    alan   127.31 mm²; GetBox z -45.4-33.1; gerçek x -30.04-18.83 y 14.0820.52 z -45.37-33.14 (89 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Yan Siluet Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan   146.76 mm²; GetBox z -13.43.4; gerçek x -31.00-24.61 y 18.6430.43 z -13.353.36 (39 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Yan Siluet Kesimi×1
+   silindir               alan   112.81 mm²; GetBox z -33.4-19.3; gerçek x -30.40-24.05 y 14.5421.14 z -33.42-19.56 (30 üçgen)
+      komşu: Sırt Radyusu R7.5×1, Yan Siluet Kesimi×1, Üst Kenar Radyusları R6×2, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    57.60 mm²; GetBox z -20.9-11.6; gerçek x -30.61-24.61 y 15.4924.34 z -20.60-11.64 (87 üçgen)
+      komşu: Sırt Radyusu R7.5×1, Üst Kenar Radyusları R6×2, Gövde Kütüğü×1
+kaydedilmeden kapatıldı: Parça97
+===== SirtR 7  (Parça98) =====
+  [DG] Yan Siluet Kesimi [ICE] hata 0 uyarı False; unsur 2122; hacim 333887,3195261,5 mm³; x -3232, y 2,439, z -4874
+  [DG] Kesit Kesimi [ICE] hata 0 uyarı False; unsur 2324; hacim 195261,5191610,1 mm³; x -3232, y 2,439, z -4874
+  [DG] DG6 seçenek 194 (teğet yayılım kapalı), SirtR 7
+  [DG] DG6 seçilen kenar 10, zincir 2: zincir 5 kenar, x -30,9-19,4, z -2,156,4; zincir 5 kenar, x 19,430,9, z -2,156,4
+  [DG] Sırt Radyusu R7 [Fillet] hata 0 uyarı False; unsur 2425; hacim 191610,1191288,7 mm³; x -3232, y 2,439, z -4874
+  [DG] UYARI DG6 radyusu kenar aralığının (z -2.156.4) dışına yayıldı: z -32,68,3; z -32,68,3
+  [DG] DG7 seçilen kenar 16, zincir 1: zincir 16 kenar, x -32,032,0, z -45,470,1
+  [DG] Üst Kenar Radyusları R6 [Fillet] hata 0 uyarı False; unsur 2526; hacim 191288,7190230,3 mm³; x -3232, y 2,439, z -4874
+  [DG] dolu gövde: hacim 190230.3 mm³ (radyussuz 191610.1), yüzler toplam=48 diger(4007)=30 duzlem=4 silindir=14 govde=1
+  [DG] Kabuk [Shell] hata 0; unsur 2627; hacim 190230,327897,0 mm³; x -3232, y 2,439, z -4874
+  [DG] ölçü bağları: 4 denklem; rebuild sonrası x -3232, y 2,439, z -4874, hacim 27897 mm³
+  [DG] klasör: Dış Gövde (7 unsur)
+SONUÇ: kabuklu hacim 27896.96, dolu 190230.34, radyussuz 191610.06; x -3232, y 2,439, z -4874
+SONUÇ yüzler dolu: toplam=48 diger(4007)=30 duzlem=4 silindir=14 govde=1; son: toplam=95 diger(4007)=60 duzlem=7 silindir=28 govde=1
+Sırt Radyusu RSystem.Collections.Hashtable yok
+Üst Kenar Radyusları R6 : 20 yüz
+   bspline/diğer(4007)    alan    38.73 mm²; GetBox z 41.252.7; gerçek x 29.0032.00 y 25.3631.58 z 41.1652.71 (69 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Kesit Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    24.10 mm²; GetBox z 50.355.0; gerçek x 24.0430.20 y 27.5233.16 z 50.7155.01 (76 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Sırt Radyusu R7×1
+   bspline/diğer(4007)    alan   111.11 mm²; GetBox z 7.241.3; gerçek x 29.9631.99 y 25.3830.38 z 7.2241.32 (15 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Kesit Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan   185.47 mm²; GetBox z 54.271.9; gerçek x 9.2629.59 y 18.7233.01 z 54.1971.90 (184 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Yan Siluet Kesimi×1
+   bspline/diğer(4007)    alan    27.62 mm²; GetBox z 1.87.4; gerçek x 25.0431.10 y 25.9231.62 z 1.827.38 (88 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Sırt Radyusu R7×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    99.89 mm²; GetBox z 69.274.0; gerçek x -11.3911.39 y 16.9523.38 z 70.0774.00 (129 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Yan Siluet Kesimi×1
+   bspline/diğer(4007)    alan   215.74 mm²; GetBox z -18.94.7; gerçek x 24.4531.03 y 16.9231.11 z -18.894.67 (50 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Yan Siluet Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan   185.47 mm²; GetBox z 54.271.9; gerçek x -29.59-9.26 y 18.7233.01 z 54.1971.93 (188 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Yan Siluet Kesimi×1
+   bspline/diğer(4007)    alan    40.82 mm²; GetBox z -24.5-17.6; gerçek x 24.4530.45 y 15.2222.75 z -24.12-17.60 (67 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Sırt Radyusu R7×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    24.10 mm²; GetBox z 50.355.0; gerçek x -30.18-24.04 y 27.5233.15 z 50.7155.01 (86 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Sırt Radyusu R7×1
+   silindir               alan    82.52 mm²; GetBox z -33.4-23.0; gerçek x 24.0530.30 y 14.5420.95 z -33.42-23.30 (31 üçgen)
+      komşu: Yan Siluet Kesimi×1, Sırt Radyusu R7×1, Üst Kenar Radyusları R6×2, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    38.73 mm²; GetBox z 41.252.7; gerçek x -32.00-29.00 y 25.3631.58 z 41.1652.71 (73 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Kesit Kesimi×1
+   bspline/diğer(4007)    alan   127.31 mm²; GetBox z -45.4-33.1; gerçek x 18.8330.04 y 14.0820.52 z -45.37-33.14 (89 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Yan Siluet Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan   111.11 mm²; GetBox z 7.241.3; gerçek x -31.99-29.96 y 25.3830.38 z 7.2241.32 (15 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Kesit Kesimi×1
+   bspline/diğer(4007)    alan   360.40 mm²; GetBox z -48.0-40.0; gerçek x -20.3620.36 y 13.9020.06 z -48.00-39.98 (89 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Yan Siluet Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    27.62 mm²; GetBox z 1.87.4; gerçek x -31.10-25.04 y 25.9231.62 z 1.827.38 (88 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Sırt Radyusu R7×1
+   bspline/diğer(4007)    alan   127.31 mm²; GetBox z -45.4-33.1; gerçek x -30.04-18.83 y 14.0820.52 z -45.37-33.14 (89 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Yan Siluet Kesimi×1, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan   215.74 mm²; GetBox z -18.94.7; gerçek x -31.03-24.45 y 16.9231.11 z -18.894.67 (51 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Gövde Kütüğü×1, Yan Siluet Kesimi×1
+   silindir               alan    82.52 mm²; GetBox z -33.4-23.0; gerçek x -30.30-24.05 y 14.5420.95 z -33.42-23.30 (31 üçgen)
+      komşu: Sırt Radyusu R7×1, Yan Siluet Kesimi×1, Üst Kenar Radyusları R6×2, Gövde Kütüğü×1
+   bspline/diğer(4007)    alan    40.81 mm²; GetBox z -24.5-17.6; gerçek x -30.45-24.45 y 15.2222.75 z -24.12-17.60 (67 üçgen)
+      komşu: Sırt Radyusu R7×1, Üst Kenar Radyusları R6×2, Gövde Kütüğü×1
+kaydedilmeden kapatıldı: Parça98
+açık belgeler (sonra): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT

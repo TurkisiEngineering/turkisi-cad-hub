@@ -1,0 +1,27 @@
+belge diskten a‡ld: 261125-016 Oyuncu Faresi Montaj.SLDASM (11/26/2026 03:25:33)
+montaj diskten a‡ld (bu denetim): C:\Claude SolidWorks ™rnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montaj.SLDASM
+SolTus: xf ”teleme (0, 0, 0) M00 1 M11 1 M22 1
+YanTus1: xf ”teleme (0, 0, 0) M00 1 M11 1 M22 1
+YanTus2: xf ”teleme (0, 0, 17,78) M00 1 M11 1 M22 1
+=== yan tuŸ ? -0.11406 : aday pah yzeyinde (z_on = -5.793) en k‡k uzaklk, x -29.5  -26
+  pah z 0,8 è y 0,5: en k‡k 0,3 mm (x -28.5 y 23.75 z -4.993  sol tuŸ (-28.577; 24.011; -5.118))
+  pah z 1 è y 0,5: en k‡k 0,384 mm (st yz x -28.5 z -4.793)
+  pah z 1 è y 0,6: en k‡k 0,384 mm (x -28.5 y 23.75 z -4.793  sol tuŸ (-28.59; 24.086; -4.955))
+  pah z 1,2 è y 0,6: en k‡k 0,468 mm (x -28.5 y 23.75 z -4.593  sol tuŸ (-28.603; 24.161; -4.791))
+  pah z 1,2 è y 0,8: en k‡k 0,468 mm (st yz x -28.5 z -4.593)
+  pah z 1,5 è y 0,8: en k‡k 0,596 mm (st yz x -28.5 z -4.293)
+  pah z 1,5 è y 1: en k‡k 0,596 mm (st yz x -28.5 z -4.293)
+  kesim dŸ (x ? -29.5) ped st kenar en k‡k 0,956 mm
+=== yan tuŸ ? -0.115 : aday pah yzeyinde (z_on = -5.793) en k‡k uzaklk, x -29.5  -26
+  pah z 0,8 è y 0,5: en k‡k 0,3 mm (x -28.5 y 23.75 z -4.993  sol tuŸ (-28.586; 24.009; -5.118))
+  pah z 1 è y 0,5: en k‡k 0,384 mm (x -28.5 y 23.75 z -4.793  sol tuŸ (-28.6; 24.084; -4.954))
+  pah z 1 è y 0,6: en k‡k 0,384 mm (st yz x -28.5 z -4.793)
+  pah z 1,2 è y 0,6: en k‡k 0,468 mm (x -28.5 y 23.75 z -4.593  sol tuŸ (-28.613; 24.159; -4.791))
+  pah z 1,2 è y 0,8: en k‡k 0,468 mm (x -28.5 y 23.75 z -4.593  sol tuŸ (-28.613; 24.159; -4.791))
+  pah z 1,5 è y 0,8: en k‡k 0,592 mm (st yz x -28.75 z -4.293)
+  pah z 1,5 è y 1: en k‡k 0,592 mm (x -28.75 y 23.75 z -4.293  sol tuŸ (-28.633; 24.28; -4.531))
+  kesim dŸ (x ? -29.5) ped st kenar en k‡k 0,947 mm
+kapatlyor (kaydedilmeden; kirli True): 261125-016 Oyuncu Faresi Montaj.SLDASM
+a‡k belgeler (sonra):
+  261125-002 PCB Referans.SLDPRT <C:\Claude SolidWorks ™rnekleri\32 - Mouse PCB\261125-002 PCB Referans.SLDPRT>
+  261125-003 Alt Kabuk.SLDPRT <C:\Claude SolidWorks ™rnekleri\32 - Mouse PCB\261125-003 Alt Kabuk.SLDPRT>

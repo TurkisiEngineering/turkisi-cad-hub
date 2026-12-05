@@ -1,0 +1,215 @@
+=== Yan Tuş === C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT
+dosya: 154316 bayt, 11/26/2026 01:42:57, dizin C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi
+önceden açık: False
+belge diskten açıldı: 261125-011 Yan Tuş.SLDPRT (11/26/2026 01:42:57)
+başlık: 261125-011 Yan Tuş.SLDPRT; yol: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT; kirli: False
+dosya özellikleri:
+  Malzeme = 'PET' (ham '"SW-Malzeme@261125-011 Yan Tuş.SLDPRT"')
+  ÇizimTarihi = '' (ham '')
+  Boyut = '15,3x11,8x14' (ham '15,3x11,8x14')
+  Revizyon = '0' (ham '0')
+  HM Malzeme = 'PLA' (ham 'PLA')
+  Adet = '2' (ham '2')
+konfigürasyon 'Varsayılan' özellikleri:
+  Tanım = 'Fare yan tuşu (ileri/geri, 2 adet aynı parça)'
+konfigürasyon sayısı: 1
+SW malzemesi: 'PET' veritabanı 'solidworks materials'
+MaterialIdName: solidworks materials|PET|247
+unsur sayısı (GetFeatureCount): 33
+--- Agac (tam) ---
+0. Yorumlar [CommentsFolder] hata 0 uyarı False
+1. Sık Kullanılanlar [FavoriteFolder] hata 0 uyarı False
+2. Geçmiş [HistoryFolder] hata 0 uyarı False
+3. Seçim Setleri [SelectionSetFolder] hata 0 uyarı False
+4. Sensörler [SensorFolder] hata 0 uyarı False
+5. Tasarım Ciltçisi [DocsFolder] hata 0 uyarı False
+6. Detaylandırmalar [DetailCabinet] hata 0 uyarı False
+    - Notlar [NotesAreaFtrFolder] hata 0 uyarı False
+    - Notlar1___EndTag___ [NotesAreaFtrFolder] hata 0 uyarı False
+7. Yüzey Gövdeleri [SurfaceBodyFolder] hata 0 uyarı False
+8. Katı Gövdeler [SolidBodyFolder] hata 0 uyarı False
+9. Işıklar ve Kameralar [EnvFolder] hata 0 uyarı False
+    - Ortam [AmbientLight] hata 0 uyarı False
+    - Doğrusal1 [DirectionLight] hata 0 uyarı False
+    - Doğrusal2 [DirectionLight] hata 0 uyarı False
+    - Doğrusal3 [DirectionLight] hata 0 uyarı False
+10. İşaretlemeler [InkMarkupFolder] hata 0 uyarı False
+11. Denklemler [EqnFolder] hata 0 uyarı False
+12. PET [MaterialFolder] hata 0 uyarı False
+13. Ön Düzlem [RefPlane] hata 0 uyarı False Visible=1
+14. Üst Düzlem [RefPlane] hata 0 uyarı False Visible=1
+15. Sağ Düzlem [RefPlane] hata 0 uyarı False Visible=1
+16. Orijin [OriginProfileFeature] hata 0 uyarı False
+17. Kol Düzlemi [RefPlane] hata 0 uyarı False Visible=1 | GobekBasZ@Kol Düzlemi@261125-011 Yan Tuş.Part=1.793
+18. Göbek ve Bağlantı Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | GobekBasZ@Kol Düzlemi@261125-011 Yan Tuş.Part=1.793; GobekR@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=2; PimX@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=26; PimY@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=14; BagSagX@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=1; BagSolX@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=1.9; BagUstY@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=4.25
+19. Göbek ve Bağlantı [Extrusion] hata 0 uyarı False | GobekBasZ@Kol Düzlemi@261125-011 Yan Tuş.Part=1.793; GobekBoy@Göbek ve Bağlantı@261125-011 Yan Tuş.Part=9.3; GobekR@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=2; PimX@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=26; PimY@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=14; BagSagX@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=1; BagSolX@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=1.9; BagUstY@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=4.25
+    - Göbek ve Bağlantı Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | GobekBasZ@Kol Düzlemi@261125-011 Yan Tuş.Part=1.793; GobekR@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=2; PimX@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=26; PimY@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=14; BagSagX@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=1; BagSolX@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=1.9; BagUstY@Göbek ve Bağlantı Taslağı@261125-011 Yan Tuş.Part=4.25
+20. Ped Düzlemi [RefPlane] hata 0 uyarı False Visible=1 | PedBasZ@Ped Düzlemi@261125-011 Yan Tuş.Part=5.793
+21. Ped Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | PedBasZ@Ped Düzlemi@261125-011 Yan Tuş.Part=5.793; PedEn@Ped Taslağı@261125-011 Yan Tuş.Part=6.39; PedBoy@Ped Taslağı@261125-011 Yan Tuş.Part=5.5; PedSagX@Ped Taslağı@261125-011 Yan Tuş.Part=26; PedAltY@Ped Taslağı@261125-011 Yan Tuş.Part=18.25
+22. Ped [ICE] hata 0 uyarı False | PedBasZ@Ped Düzlemi@261125-011 Yan Tuş.Part=5.793; PedUzunluk@Ped@261125-011 Yan Tuş.Part=14; PedEn@Ped Taslağı@261125-011 Yan Tuş.Part=6.39; PedBoy@Ped Taslağı@261125-011 Yan Tuş.Part=5.5; PedSagX@Ped Taslağı@261125-011 Yan Tuş.Part=26; PedAltY@Ped Taslağı@261125-011 Yan Tuş.Part=18.25
+    - Ped Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | PedBasZ@Ped Düzlemi@261125-011 Yan Tuş.Part=5.793; PedEn@Ped Taslağı@261125-011 Yan Tuş.Part=6.39; PedBoy@Ped Taslağı@261125-011 Yan Tuş.Part=5.5; PedSagX@Ped Taslağı@261125-011 Yan Tuş.Part=26; PedAltY@Ped Taslağı@261125-011 Yan Tuş.Part=18.25
+23. Kol Kolu Düzlemi [RefPlane] hata 0 uyarı False Visible=1 | KolBasZ@Kol Kolu Düzlemi@261125-011 Yan Tuş.Part=3.207
+24. Kol Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | KolBasZ@Kol Kolu Düzlemi@261125-011 Yan Tuş.Part=3.207; KolBoy@Kol Taslağı@261125-011 Yan Tuş.Part=8.87; KolKalinlik@Kol Taslağı@261125-011 Yan Tuş.Part=2; KolSolX@Kol Taslağı@261125-011 Yan Tuş.Part=26; KolAltY@Kol Taslağı@261125-011 Yan Tuş.Part=14.145
+25. Kol [ICE] hata 0 uyarı False | KolBasZ@Kol Kolu Düzlemi@261125-011 Yan Tuş.Part=3.207; KolEn@Kol@261125-011 Yan Tuş.Part=4; KolBoy@Kol Taslağı@261125-011 Yan Tuş.Part=8.87; KolKalinlik@Kol Taslağı@261125-011 Yan Tuş.Part=2; KolSolX@Kol Taslağı@261125-011 Yan Tuş.Part=26; KolAltY@Kol Taslağı@261125-011 Yan Tuş.Part=14.145
+    - Kol Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | KolBasZ@Kol Kolu Düzlemi@261125-011 Yan Tuş.Part=3.207; KolBoy@Kol Taslağı@261125-011 Yan Tuş.Part=8.87; KolKalinlik@Kol Taslağı@261125-011 Yan Tuş.Part=2; KolSolX@Kol Taslağı@261125-011 Yan Tuş.Part=26; KolAltY@Kol Taslağı@261125-011 Yan Tuş.Part=14.145
+26. Kol Alt Düzlemi [RefPlane] hata 0 uyarı False Visible=1 | KolAltDuzlemY@Kol Alt Düzlemi@261125-011 Yan Tuş.Part=14.145
+27. Kol Nubu Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | KolAltDuzlemY@Kol Alt Düzlemi@261125-011 Yan Tuş.Part=14.145; NubCap@Kol Nubu Taslağı@261125-011 Yan Tuş.Part=2.5; NubX@Kol Nubu Taslağı@261125-011 Yan Tuş.Part=18.38; NubZ@Kol Nubu Taslağı@261125-011 Yan Tuş.Part=5.207
+28. Kol Nubu [ICE] hata 0 uyarı False | KolAltDuzlemY@Kol Alt Düzlemi@261125-011 Yan Tuş.Part=14.145; NubBoy@Kol Nubu@261125-011 Yan Tuş.Part=0.5; NubCap@Kol Nubu Taslağı@261125-011 Yan Tuş.Part=2.5; NubX@Kol Nubu Taslağı@261125-011 Yan Tuş.Part=18.38; NubZ@Kol Nubu Taslağı@261125-011 Yan Tuş.Part=5.207
+    - Kol Nubu Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | KolAltDuzlemY@Kol Alt Düzlemi@261125-011 Yan Tuş.Part=14.145; NubCap@Kol Nubu Taslağı@261125-011 Yan Tuş.Part=2.5; NubX@Kol Nubu Taslağı@261125-011 Yan Tuş.Part=18.38; NubZ@Kol Nubu Taslağı@261125-011 Yan Tuş.Part=5.207
+29. Kol Durdurucu Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | KolAltDuzlemY@Kol Alt Düzlemi@261125-011 Yan Tuş.Part=14.145; DurEn@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=1.5; DurBoy@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=4; DurX@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=22; DurZ@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=3.207
+30. Kol Durdurucu [ICE] hata 0 uyarı False | KolAltDuzlemY@Kol Alt Düzlemi@261125-011 Yan Tuş.Part=14.145; DurYukseklik@Kol Durdurucu@261125-011 Yan Tuş.Part=1.0504; DurEn@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=1.5; DurBoy@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=4; DurX@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=22; DurZ@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=3.207
+    - Kol Durdurucu Taslağı [ProfileFeature] hata 0 uyarı False taslakDurum=3 | KolAltDuzlemY@Kol Alt Düzlemi@261125-011 Yan Tuş.Part=14.145; DurEn@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=1.5; DurBoy@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=4; DurX@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=22; DurZ@Kol Durdurucu Taslağı@261125-011 Yan Tuş.Part=3.207
+31. Ø2 Pim Deliği [HoleWzd] hata 0 uyarı False | Thru Hole Dia.@Ø2 Pim Deliği Profili@261125-011 Yan Tuş.Part=2; Thru Hole Depth@Ø2 Pim Deliği Profili@261125-011 Yan Tuş.Part=10; PimDelikX@Ø2 Pim Deliği Konumları@261125-011 Yan Tuş.Part=26; PimDelikY@Ø2 Pim Deliği Konumları@261125-011 Yan Tuş.Part=14
+    - Ø2 Pim Deliği Konumları [ProfileFeature] hata 0 uyarı False taslakDurum=3 | PimDelikX@Ø2 Pim Deliği Konumları@261125-011 Yan Tuş.Part=26; PimDelikY@Ø2 Pim Deliği Konumları@261125-011 Yan Tuş.Part=14
+    - Ø2 Pim Deliği Profili [ProfileFeature] hata 0 uyarı False taslakDurum=3 | Thru Hole Dia.@Ø2 Pim Deliği Profili@261125-011 Yan Tuş.Part=2; Thru Hole Depth@Ø2 Pim Deliği Profili@261125-011 Yan Tuş.Part=10
+32. Ped Kenar Radyusları R0.8 [Fillet] hata 0 uyarı False | PedKenarR@Ped Kenar Radyusları R0.8@261125-011 Yan Tuş.Part=0.8
+
+--- Delik tanımları ---
+  Ø2 Pim Deliği: Type=25; EndCondition=1; FastenerSize=Ø2.0; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=2; HoleDiameter=0; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=10; HoleDepth=0; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0°; DrillAngle=0°; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0°; FarSideCounterSink=False; 
+--- Denklemler ---
+  0: "NubZ@Kol Nubu Taslağı" = "KolBasZ@Kol Kolu Düzlemi" + "KolEn@Kol" / 2  => 5.207
+  1: "DurZ@Kol Durdurucu Taslağı" = "KolBasZ@Kol Kolu Düzlemi"  => 3.207
+  2: "DurBoy@Kol Durdurucu Taslağı" = "KolEn@Kol"  => 4
+  3: "KolAltDuzlemY@Kol Alt Düzlemi" = "KolAltY@Kol Taslağı"  => 14.145
+  4: "PedAltY@Ped Taslağı" = "PimY@Göbek ve Bağlantı Taslağı" + "BagUstY@Göbek ve Bağlantı Taslağı"  => 18.25
+  5: "PedSagX@Ped Taslağı" = "PimX@Göbek ve Bağlantı Taslağı"  => 26
+  6: "KolSolX@Kol Taslağı" = "PimX@Göbek ve Bağlantı Taslağı"  => 26
+  7: "PimDelikX@Ø2 Pim Deliği Konumları" = "PimX@Göbek ve Bağlantı Taslağı"  => 26
+  8: "PimDelikY@Ø2 Pim Deliği Konumları" = "PimY@Göbek ve Bağlantı Taslağı"  => 14
+  9: "Strok"= 0.9  => 0.9
+  10: "PlungerBosluk"= 0.2  => 0.2
+  11: "KolAltY@Kol Taslağı" = 13.445 + "PlungerBosluk" + "NubBoy@Kol Nubu"  => 14.145
+  12: "DurYukseklik@Kol Durdurucu" = "KolAltY@Kol Taslağı" - 12.445 - "Strok" * ("PimX@Göbek ve Bağlantı Taslağı" - "DurX@Kol Durdurucu Taslağı" + "DurEn@Kol Durdurucu Taslağı") / ("PimX@Göbek ve Bağlantı Taslağı" - "NubX@Kol Nubu Taslağı")  => 1.05039
+  Status=12
+
+--- Gövde ---
+katı gövde (gizli dahil) 1
+yüzey gövde 0
+  'Yan Tuş' Check=1 Check3=null (hata yok) GovdeTipi=0
+
+ÖNCE  KesinKutu: X -32,39-17,13 Y 1223,75 Z -5,7938,207 (15,26 x 11,75 x 14)
+ÖNCE  Hacim (Sw): 709,9032 mm3; Hacim (Yuzey): 709,9032
+ForceRebuild3: True
+SONRA KesinKutu: X -32,39-17,13 Y 1223,75 Z -5,7938,207 (15,26 x 11,75 x 14)
+SONRA Hacim (Yuzey): 709,9032  (fark 0)
+--- Işınlar ---
+  [nub ekseni aşağı] (-18,38,30,5,207) yön (0,-1,0): vuruş 2: t=13.855 (-18.38,16.145,5.207) tip=17 n=(0,1,0) | t=16.355 (-18.38,13.645,5.207) tip=33 n=(0,-1,0) | 
+  [durdurucu ortası aşağı] (-21,25,30,5,207) yön (0,-1,0): vuruş 2: t=13.855 (-21.25,16.145,5.207) tip=17 n=(0,1,0) | t=16.9054 (-21.25,13.0946,5.207) tip=33 n=(0,-1,0) | 
+  [kol x-20.0 aşağı] (-20,30,5,207) yön (0,-1,0): vuruş 2: t=13.855 (-20,16.145,5.207) tip=17 n=(0,1,0) | t=15.855 (-20,14.145,5.207) tip=33 n=(0,-1,0) | 
+  [nub yatay y13.9 +X] (-30,13,9,5,207) yön (1,0,0): vuruş 8: t=2.0025 (-27.9975,13.9,5.207) tip=17 n=(-0.999,-0.05,0) | t=3.005 (-26.995,13.9,5.207) tip=33 n=(0.995,0.1,0) | t=4.995 (-25.005,13.9,5.207) tip=17 n=(-0.995,0.1,0) | t=5.9975 (-24.0025,13.9,5.207) tip=33 n=(0.999,-0.05,0) | t=8 (-22,13.9,5.207) tip=17 n=(-1,0,0) | t=9.5 (-20.5,13.9,5.207) tip=33 n=(1,0,0) | t=10.37 (-19.63,13.9,5.207) tip=17 n=(-1,0,0) | t=12.87 (-17.13,13.9,5.207) tip=33 n=(1,0,0) | 
+  [nub yatay y13.9 +Z] (-18,38,13,9,-10) yön (0,0,1): vuruş 2: t=13.957 (-18.38,13.9,3.957) tip=17 n=(0,0,-1) | t=16.457 (-18.38,13.9,6.457) tip=33 n=(0,0,1) | 
+  [durdurucu yatay y13.5 +X] (-30,13,5,5,207) yön (1,0,0): vuruş 6: t=2.0635 (-27.9365,13.5,5.207) tip=17 n=(-0.968,-0.25,0) | t=3.134 (-26.866,13.5,5.207) tip=33 n=(0.866,0.5,0) | t=4.866 (-25.134,13.5,5.207) tip=17 n=(-0.866,0.5,0) | t=5.9365 (-24.0635,13.5,5.207) tip=33 n=(0.968,-0.25,0) | t=8 (-22,13.5,5.207) tip=17 n=(-1,0,0) | t=9.5 (-20.5,13.5,5.207) tip=33 n=(1,0,0) | 
+  [durdurucu yatay y13.5 +Z] (-21,25,13,5,-10) yön (0,0,1): vuruş 2: t=13.207 (-21.25,13.5,3.207) tip=17 n=(0,0,-1) | t=17.207 (-21.25,13.5,7.207) tip=33 n=(0,0,1) | 
+  [göbek+delik yatay y13.9 z2.857 +X] (-40,13,9,2,857) yön (1,0,0): vuruş 4: t=12.0025 (-27.9975,13.9,2.857) tip=17 n=(-0.999,-0.05,0) | t=13.005 (-26.995,13.9,2.857) tip=33 n=(0.995,0.1,0) | t=14.995 (-25.005,13.9,2.857) tip=17 n=(-0.995,0.1,0) | t=15.9975 (-24.0025,13.9,2.857) tip=33 n=(0.999,-0.05,0) | 
+  [göbek+delik dikey x-26 z2.857] (-26,30,2,857) yön (0,-1,0): vuruş 7: t=6.25 (-26,23.75,2.857) tip=17 n=(0,1,0) | t=6.25 (-26,23.75,2.857) tip=52 n=(0,0,0) | t=11.75 (-26,18.25,2.857) tip=52 n=(0,0,0) | t=11.75 (-26,18.25,2.857) tip=17 n=(0,1,0) | t=15 (-26,15,2.857) tip=33 n=(0,-1,0) | t=17 (-26,13,2.857) tip=17 n=(0,1,0) | t=18 (-26,12,2.857) tip=33 n=(0,-1,0) | 
+  [pim ekseni +Z] (-26,14,-20) yön (0,0,1): vuruş 0 nokta null
+  [göbek duvarı r1.5 +Z] (-24,5,14,-20) yön (0,0,1): vuruş 2: t=18.207 (-24.5,14,-1.793) tip=17 n=(0,0,-1) | t=27.507 (-24.5,14,7.507) tip=33 n=(0,0,1) | 
+  [ped yatay y21 z1.207 +X] (-40,21,1,207) yön (1,0,0): vuruş 2: t=7.61 (-32.39,21,1.207) tip=17 n=(-1,0,0) | t=14 (-26,21,1.207) tip=33 n=(1,0,0) | 
+  [ped dikey x-29 z1.207] (-29,30,1,207) yön (0,-1,0): vuruş 2: t=6.25 (-29,23.75,1.207) tip=17 n=(0,1,0) | t=11.75 (-29,18.25,1.207) tip=33 n=(0,-1,0) | 
+  [ped R0.8 dikey x-32.29] (-32,29,30,1,207) yön (0,-1,0): vuruş 2: t=6.6627 (-32.29,23.3373,1.207) tip=17 n=(-0.875,0.484,0) | t=11.3373 (-32.29,18.6627,1.207) tip=33 n=(-0.875,-0.484,0) | 
+  [ped boyu +Z x-29 y21] (-29,21,-20) yön (0,0,1): vuruş 2: t=14.207 (-29,21,-5.793) tip=17 n=(0,0,-1) | t=28.207 (-29,21,8.207) tip=33 n=(0,0,1) | 
+  [kol boyu +Z x-20 y15] (-20,15,-20) yön (0,0,1): vuruş 2: t=23.207 (-20,15,3.207) tip=17 n=(0,0,-1) | t=27.207 (-20,15,7.207) tip=33 n=(0,0,1) | 
+  [bağlantı +X y16 z0] (-40,16,0) yön (1,0,0): vuruş 2: t=12.1 (-27.9,16,0) tip=17 n=(-1,0,0) | t=15 (-25,16,0) tip=33 n=(1,0,0) | 
+--- Yüzler ---
+GOVDE 0 'Yan Tuş' yuz 28
+Y0 tip=4001 alan=8.021 kutu=[-24.0053,14.145,3.207,-22,14.145,7.207] dongu=1 kenar=4 n=(0,1,0) p=(-26,14.145,7.207) yuzNormal=(0,-1,0)
+Y1 tip=4001 alan=9.3 kutu=[-26,18.25,-1.793,-25,18.25,7.507] dongu=1 kenar=4 n=(0,-1,0) p=(-25,18.25,7.507) yuzNormal=(0,1,0)
+Y2 tip=4002 alan=76.021 kutu=[-28,12,-1.793,-24,15.7321,7.507] dongu=1 kenar=8 o=(-26,14,7.507) eks=(0,0,-1) R=2
+Y3 tip=4001 alan=21.765 kutu=[-25,15.7321,-1.793,-25,18.25,7.507] dongu=1 kenar=8 n=(-1,0,0) p=(-25,15.7321,7.507) yuzNormal=(1,0,0)
+Y4 tip=4001 alan=33.717 kutu=[-27.9,14.6245,-1.793,-27.9,18.25,7.507] dongu=1 kenar=4 n=(1,0,0) p=(-27.9,18.25,7.507) yuzNormal=(-1,0,0)
+Y5 tip=4001 alan=16.737 kutu=[-28,12,7.507,-24,18.25,7.507] dongu=2 kenar=6 n=(0,0,1) p=(-26,14,7.507) yuzNormal=(0,0,1)
+Y6 tip=4001 alan=16.737 kutu=[-28,12,-1.793,-24,18.25,-1.793] dongu=2 kenar=6 n=(0,0,1) p=(-26,14,-1.793) yuzNormal=(0,0,-1)
+Y7 tip=4001 alan=60.59 kutu=[-31.59,18.25,-5.793,-26,18.25,8.207] dongu=1 kenar=8 n=(0,1,0) p=(-32.39,18.25,8.207) yuzNormal=(0,-1,0)
+Y8 tip=4001 alan=48.36 kutu=[-32.39,19.05,-4.993,-32.39,22.95,7.407] dongu=1 kenar=4 n=(1,0,0) p=(-32.39,23.75,8.207) yuzNormal=(-1,0,0)
+Y9 tip=4001 alan=77 kutu=[-26,18.25,-5.793,-26,23.75,8.207] dongu=1 kenar=6 n=(-1,0,0) p=(-26,18.25,8.207) yuzNormal=(1,0,0)
+Y10 tip=4001 alan=78.26 kutu=[-31.59,23.75,-5.793,-26,23.75,8.207] dongu=1 kenar=4 n=(0,-1,0) p=(-26,23.75,8.207) yuzNormal=(0,1,0)
+Y11 tip=4001 alan=30.745 kutu=[-31.59,18.25,8.207,-26,23.75,8.207] dongu=1 kenar=4 n=(0,0,1) p=(0,0,8.207) yuzNormal=(0,0,1)
+Y12 tip=4001 alan=30.745 kutu=[-31.59,18.25,-5.793,-26,23.75,-5.793] dongu=1 kenar=4 n=(0,0,1) p=(0,0,-5.793) yuzNormal=(0,0,-1)
+Y13 tip=4001 alan=8.571 kutu=[-20.5,14.145,3.207,-17.13,14.145,7.207] dongu=1 kenar=6 n=(0,1,0) p=(-26,14.145,7.207) yuzNormal=(0,-1,0)
+Y14 tip=4001 alan=31.48 kutu=[-25,16.145,3.207,-17.13,16.145,7.207] dongu=1 kenar=4 n=(0,-1,0) p=(-17.13,16.145,7.207) yuzNormal=(0,1,0)
+Y15 tip=4001 alan=16.232 kutu=[-25,13.0946,7.207,-17.13,16.145,7.207] dongu=1 kenar=9 n=(0,0,1) p=(0,0,7.207) yuzNormal=(0,0,1)
+Y16 tip=4001 alan=16.232 kutu=[-25,13.0946,3.207,-17.13,16.145,3.207] dongu=1 kenar=9 n=(0,0,1) p=(0,0,3.207) yuzNormal=(0,0,-1)
+Y17 tip=4001 alan=8 kutu=[-17.13,14.145,3.207,-17.13,16.145,7.207] dongu=1 kenar=5 n=(-1,0,0) p=(-17.13,14.145,7.207) yuzNormal=(1,0,0)
+Y18 tip=4002 alan=3.927 kutu=[-19.63,13.645,3.957,-17.13,14.145,6.457] dongu=2 kenar=2 o=(-18.38,13.645,5.207) eks=(0,1,0) R=1.25
+Y19 tip=4001 alan=4.909 kutu=[-19.63,13.645,3.957,-17.13,13.645,6.457] dongu=1 kenar=1 n=(0,1,0) p=(-18.38,13.645,5.207) yuzNormal=(0,-1,0)
+Y20 tip=4001 alan=4.202 kutu=[-22,13.0946,3.207,-22,14.145,7.207] dongu=1 kenar=4 n=(-1,0,0) p=(-22,13.0946,7.207) yuzNormal=(-1,0,0)
+Y21 tip=4001 alan=4.202 kutu=[-20.5,13.0946,3.207,-20.5,14.145,7.207] dongu=1 kenar=4 n=(1,0,0) p=(-20.5,13.0946,3.207) yuzNormal=(1,0,0)
+Y22 tip=4001 alan=6 kutu=[-22,13.0946,3.207,-20.5,13.0946,7.207] dongu=1 kenar=4 n=(0,-1,0) p=(0,13.0946,0) yuzNormal=(0,-1,0)
+Y23 tip=4002 alan=58.434 kutu=[-27,13,-1.793,-25,15,7.507] dongu=2 kenar=2 o=(-26,14,-1.793) eks=(0,0,-1) R=1
+Y24 tip=4002 alan=6.181 kutu=[-32.39,18.25,7.407,-31.59,23.75,8.207] dongu=1 kenar=4 o=(-31.59,0,7.407) eks=(0,1,0) R=0.8
+Y25 tip=4002 alan=16.862 kutu=[-32.39,22.95,-5.793,-31.59,23.75,8.207] dongu=1 kenar=4 o=(-31.59,22.95,8.207) eks=(0,0,-1) R=0.8
+Y26 tip=4002 alan=16.864 kutu=[-32.39,18.25,-5.793,-31.59,19.05,8.207] dongu=1 kenar=4 o=(-31.59,19.05,8.207) eks=(0,0,-1) R=0.8
+Y27 tip=4002 alan=6.181 kutu=[-32.39,18.25,-5.793,-31.59,23.75,-4.993] dongu=1 kenar=4 o=(-31.59,23.75,-4.993) eks=(0,-1,0) R=0.8
+
+--- Rapor3 ---
+KONTROL: sorun bulunmadı
+Rebuild hatası olan unsurlar: yok
+Varsayılan adlı unsur/taslak (anlamlı ad ver): yok
+Tam tanımlı olmayan taslaklar: yok
+Adsız ölçüler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazı): yok
+Boş kesim listesi öğeleri (Sw.DeleteFeature ile sil): yok
+Katı gövde sayısı: 1
+Hacim: 709,903 mm³   Kütle: 0,001 kg
+Dış ölçüler: 15,26 x 11,75 x 14 mm  (min -32,39,12,-5,79)
+Kesin dış ölçüler: 15,26 x 11,75 x 14 mm  (min -32,39,12,-5,79; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+Özellikler (konfigürasyon Varsayılan): -   eksik: Boyut, Adet, HM Malzeme
+Özellikler (dosya): Boyut = 15,3x11,8x14; Adet = 2; HM Malzeme = PLA
+Kaydedilmemiş değişiklik: VAR
+Kozmetik diş ölçüleri adsız (D1 derinlik, D2 çap; Sw.RenameDim): yok
+Delik Sihirbazı alt taslağı varsayılan adlı (Delik.Name2): yok
+Sac-Levha oto. boşaltma (yeni taban flanşında oturum içinde 0 okunur, ölçüm tuzağı: kaydet-kapat-aç sonrası yeniden çalıştır; yeniden açılmış belgede de 0 ise Sac.SetRelief): yok
+Ürün türü: plastik-talaşlı: plastik (SW malzemesi 'PET', sınıf Plastikler), serbest form yüz yok (Boyut = ham malzeme; döküm/şişirme ürünse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik çağıran tarafından EVET verildi)
+Boyut (cam/plastik, dosya): '15,3x11,8x14' = kesin dış kutu 15,26 x 11,75 x 14 mm (en büyük fark 0,05 mm)
+
+--- BoyutDenetim ---
+BOYUT: sorun bulunmadı
+Boyut (cam/plastik, dosya): '15,3x11,8x14' = kesin dış kutu 15,26 x 11,75 x 14 mm (en büyük fark 0,05 mm)
+
+--- Denklem bağlılık testi (bellekte) ---
+  indeksler: Strok 9 '"Strok"= 0.9'; PlungerBosluk 10 '"PlungerBosluk"= 0.2'
+  başlangıç: DurYukseklik 1,050394, KolAltY 14,145, hacim 709,9032, kutu X -32,39-17,13 Y 1223,75 Z -5,7938,207 (15,26 x 11,75 x 14)
+    durdurucu ışını: vuruş 2: t=13.855 (-21.25,16.145,5.207) tip=17 n=(0,1,0) | t=16.9054 (-21.25,13.0946,5.207) tip=33 n=(0,-1,0) | 
+    nub ışını: vuruş 2: t=13.855 (-18.38,16.145,5.207) tip=17 n=(0,1,0) | t=16.355 (-18.38,13.645,5.207) tip=33 n=(0,-1,0) | 
+    hatalı unsur: yok
+  denklem[9] yazıldı: '"Strok" = 1.0'  okunan '"Strok" = 1.0'
+  Strok 1.0: DurYukseklik 0,978215, KolAltY 14,145, hacim 709,4701, kutu X -32,39-17,13 Y 1223,75 Z -5,7938,207 (15,26 x 11,75 x 14)
+    durdurucu ışını: vuruş 2: t=13.855 (-21.25,16.145,5.207) tip=17 n=(0,1,0) | t=16.8332 (-21.25,13.1668,5.207) tip=33 n=(0,-1,0) | 
+    nub ışını: vuruş 2: t=13.855 (-18.38,16.145,5.207) tip=17 n=(0,1,0) | t=16.355 (-18.38,13.645,5.207) tip=33 n=(0,-1,0) | 
+    hatalı unsur: yok
+  denklem[9] yazıldı: '"Strok"= 0.9'  okunan '"Strok"= 0.9'
+  Strok geri: DurYukseklik 1,050394, KolAltY 14,145, hacim 709,9032, kutu X -32,39-17,13 Y 1223,75 Z -5,7938,207 (15,26 x 11,75 x 14)
+    durdurucu ışını: vuruş 2: t=13.855 (-21.25,16.145,5.207) tip=17 n=(0,1,0) | t=16.9054 (-21.25,13.0946,5.207) tip=33 n=(0,-1,0) | 
+    nub ışını: vuruş 2: t=13.855 (-18.38,16.145,5.207) tip=17 n=(0,1,0) | t=16.355 (-18.38,13.645,5.207) tip=33 n=(0,-1,0) | 
+    hatalı unsur: yok
+  denklem[10] yazıldı: '"PlungerBosluk" = 0.3'  okunan '"PlungerBosluk" = 0.3'
+  PlungerBosluk 0.3: DurYukseklik 1,150394, KolAltY 14,245, hacim 710,8993, kutu X -32,39-17,13 Y 1223,75 Z -5,7938,207 (15,26 x 11,75 x 14)
+    durdurucu ışını: vuruş 2: t=13.755 (-21.25,16.245,5.207) tip=17 n=(0,1,0) | t=16.9054 (-21.25,13.0946,5.207) tip=33 n=(0,-1,0) | 
+    nub ışını: vuruş 2: t=13.755 (-18.38,16.245,5.207) tip=17 n=(0,1,0) | t=16.255 (-18.38,13.745,5.207) tip=33 n=(0,-1,0) | 
+    hatalı unsur: yok
+  denklem[10] yazıldı: '"PlungerBosluk"= 0.2'  okunan '"PlungerBosluk"= 0.2'
+  PlungerBosluk geri: DurYukseklik 1,050394, KolAltY 14,145, hacim 709,9032, kutu X -32,39-17,13 Y 1223,75 Z -5,7938,207 (15,26 x 11,75 x 14)
+    durdurucu ışını: vuruş 2: t=13.855 (-21.25,16.145,5.207) tip=17 n=(0,1,0) | t=16.9054 (-21.25,13.0946,5.207) tip=33 n=(0,-1,0) | 
+    nub ışını: vuruş 2: t=13.855 (-18.38,16.145,5.207) tip=17 n=(0,1,0) | t=16.355 (-18.38,13.645,5.207) tip=33 n=(0,-1,0) | 
+    hatalı unsur: yok
+--- Denklemler (test sonrası) ---
+  0: "NubZ@Kol Nubu Taslağı" = "KolBasZ@Kol Kolu Düzlemi" + "KolEn@Kol" / 2  => 5.207
+  1: "DurZ@Kol Durdurucu Taslağı" = "KolBasZ@Kol Kolu Düzlemi"  => 3.207
+  2: "DurBoy@Kol Durdurucu Taslağı" = "KolEn@Kol"  => 4
+  3: "KolAltDuzlemY@Kol Alt Düzlemi" = "KolAltY@Kol Taslağı"  => 14.145
+  4: "PedAltY@Ped Taslağı" = "PimY@Göbek ve Bağlantı Taslağı" + "BagUstY@Göbek ve Bağlantı Taslağı"  => 18.25
+  5: "PedSagX@Ped Taslağı" = "PimX@Göbek ve Bağlantı Taslağı"  => 26
+  6: "KolSolX@Kol Taslağı" = "PimX@Göbek ve Bağlantı Taslağı"  => 26
+  7: "PimDelikX@Ø2 Pim Deliği Konumları" = "PimX@Göbek ve Bağlantı Taslağı"  => 26
+  8: "PimDelikY@Ø2 Pim Deliği Konumları" = "PimY@Göbek ve Bağlantı Taslağı"  => 14
+  9: "Strok"= 0.9  => 0.9
+  10: "PlungerBosluk"= 0.2  => 0.2
+  11: "KolAltY@Kol Taslağı" = 13.445 + "PlungerBosluk" + "NubBoy@Kol Nubu"  => 14.145
+  12: "DurYukseklik@Kol Durdurucu" = "KolAltY@Kol Taslağı" - 12.445 - "Strok" * ("PimX@Göbek ve Bağlantı Taslağı" - "DurX@Kol Durdurucu Taslağı" + "DurEn@Kol Durdurucu Taslağı") / ("PimX@Göbek ve Bağlantı Taslağı" - "NubX@Kol Nubu Taslağı")  => 1.05039
+  Status=12
+
+kirli (sonda): True
+kapatıldı (kaydedilmeden): 261125-011 Yan Tuş.SLDPRT
+dosya sonra: 154316 bayt, değişti mi: False
+yazıldı: C:\Users\<kullanıcı>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\denetim3_YanTu.txt

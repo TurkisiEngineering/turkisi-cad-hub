@@ -1,0 +1,27 @@
+yeni belge: Par‡a90
+  Tekerlek Dzlemi: eksen[2] = -17,693 (beklenen -17,693)
+  eŸleme: taslak (10, 20)  model (10, 20, -17,693); Ÿartname ™n Dzlem (u,v)=(x,y)
+  poligon: 15 ‡izgi, birleŸtirilen 0, zaten birleŸik 14
+  nokta says 16 (beklenen 16)
+  iliŸkilerden sonra durum 2
+  ”l‡lerden sonra durum 3
+  profil noktalar en ‡ok 0 mm sapyor
+  taslak 'Tekerlek Tasla§' durum 3
+  unsur 'Tekerlek G”vdesi': hata kodu 0, uyar False ; unsur says 20
+  [Tekerlek G”vdesi] kesin kutu X -9,5913,5  Y 3,44525,445  Z -28,693-6,693 ; en byk fark 0
+  [Tekerlek G”vdesi] hacim 2803,619 mmü (beklenen 2803,619; fark 0)
+  poligon: 4 ‡izgi, birleŸtirilen 0, zaten birleŸik 4
+  taslak 'Saplama D Yz Tasla§' durum 3
+  unsur 'Saplama D Yz': hata kodu 0, uyar False ; unsur says 22
+  [Saplama D Yz] hacim 2802,15 mmü (beklenen 2802,15; fark 0)
+  Sa§ Dzlem eŸleme: taslak (10, 20)  model (0, 20, -10); Ÿartname (u,v)=(-z,y)
+  poligon: 4 ‡izgi, birleŸtirilen 0, zaten birleŸik 4
+  taslak 'Kavrama Olu§u Tasla§' durum 3
+  unsur 'Kavrama Olu§u': hata kodu 0, uyar False ; unsur says 24
+  [Kavrama Olu§u] hacim 2797,976 mmü (beklenen 2797,976; fark 0)
+  unsur 'Oluk Deseni': hata kodu 0, uyar False ; unsur says 25
+  [Oluk Deseni] hacim 2701,986 mmü (beklenen 2701,986; fark 0)
+  [Oluk Deseni] kesin kutu X -9,5913,5  Y 3,45625,434  Z -28,682-6,704 ; en byk fark 0
+  KAYIT TAMAM: SaveAs3  0; dosya saati de§iŸti; kirli False
+  dosya 261125-010 Tekerlek.SLDPRT 167 KB, g”vde 1
+  a§a‡: Tekerlek Tasla§ [ProfileFeature] hata kodu 0, uyar False | Tekerlek G”vdesi [Revolution] hata kodu 0, uyar False | Saplama D Yz Tasla§ [ProfileFeature] hata kodu 0, uyar False | Saplama D Yz [ICE] hata kodu 0, uyar False | Kavrama Olu§u Tasla§ [ProfileFeature] hata kodu 0, uyar False | Kavrama Olu§u [ICE] hata kodu 0, uyar False | Oluk Deseni [CirPattern] hata kodu 0, uyar False

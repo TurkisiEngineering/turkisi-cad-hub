@@ -1,0 +1,75 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126034447
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File d4_basili_montaj.ps1
+Process ID: 67168
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+montaj zaten açık (yolla eşlendi)
+--- Measure öz sınaması (tasarım konumu; şartname: nub–plunger 0.200, kol nubu 0.200, DPI flanşı 0.200, aks ucu 0.200)
+  Sağ Tuş ↔ SW2 Plunger: 0.2 mm (15 çift, 0,9 sn) Sağ Tuş ↔ SW2 Plunger; yüz kutuları x 17.8…20.3 y 13.645…13.645 z -23.31…-20.81 / x 17.6…20.5 y 12.445…13.445 z -21.46…-21.46
+  Sol Tuş ↔ SW1 Plunger: 0.2 mm (15 çift, 0,7 sn) Sol Tuş ↔ SW1 Plunger; yüz kutuları x -20.3…-17.8 y 13.645…13.645 z -23.31…-20.81 / x -20.5…-17.6 y 12.445…13.445 z -21.46…-21.46
+  Yan Tuş 1 ↔ SW5 Plunger: 0.2 mm (21 çift, 0,6 sn) Yan Tuş ↔ SW5 Plunger; yüz kutuları x -19.63…-17.13 y 13.645…14.145 z 3.96…6.46 / x -18.98…-18.98 y 12.445…13.445 z 3.76…6.66
+  DPI ↔ SW4 Plunger: 0.2 mm (37 çift, 0,6 sn) DPI Tuşu ↔ SW4 Plunger; yüz kutuları x -1.33…2.67 y 13.645…13.645 z -4.41…-0.41 / x 1.27…1.27 y 12.445…13.445 z -3.86…-0.96
+  Tekerlek ↔ SW3 Plunger: 0.2 mm (11 çift, 1,5 sn) Tekerlek ↔ SW3 Plunger; yüz kutuları x 8.4…13.2 y 13.645…15.245 z -18.49…-16.89 / x 9.98…9.98 y 12.445…13.445 z -18.22…-17.02
+  Sol Tuş ↔ EC10E (tasarım): 1.828 mm (26 çift, 0,4 sn) Sol Tuş ↔ Enkoder Gövde Kutusu; yüz kutuları x -26.17…-7.95 y 18.78…31.442 z -32.51…5.46 / x -13.59…-13.59 y 7.445…18.445 z -22.49…-12.89
+  Üst Kabuk ↔ EC10E (şartname kubbe iç yüzü 1.43): 2.137 mm (21 çift, 2,4 sn) Üst Kabuk ↔ Enkoder Gövde Kutusu; yüz kutuları x -7.6…7.6 y 18.58…31.104 z -32.48…5.67 / x -9.19…-9.19 y 7.445…18.445 z -22.49…-12.89
+  DPI dur konumunda (rebuild sonrası en büyük fark 0)
+  YanTus2 dur konumunda (rebuild sonrası en büyük fark 0)
+  YanTus1 dur konumunda (rebuild sonrası en büyük fark 0)
+  SagTus dur konumunda (rebuild sonrası en büyük fark 0)
+  SolTus dur konumunda (rebuild sonrası en büyük fark 0)
+WhatsWrong: 0
+--- tam basılı boşluklar (Measure)
+  Sol Tuş (basılı) ↔ EC10E gövde kutusu: 0.864 mm (18 çift, 1,0 sn) Sol Tuş ↔ Enkoder Gövde Kutusu; yüz kutuları x -26.17…-7.95 y 17.641…31.158 z -32.46…5.78 / x -13.59…-13.59 y 7.445…18.445 z -22.49…-12.89
+  Sol Tuş (basılı) ↔ EC10E göbek silindiri: 2.16 mm (13 çift, 0,4 sn) Sol Tuş ↔ Enkoder Göbek Silindiri; yüz kutuları x -20.55…-17.55 y 12.444…12.512 z -18.54…-15.54 / x -15.39…-15.39 y 11.845…17.045 z -20.29…-15.09
+  Sağ Tuş (basılı) ↔ EC10E: > 4 mm (0 çift, 0,6 sn)
+  Sol Tuş (basılı) ↔ Tekerlek: 3.46 mm (18 çift, 1,9 sn) Sol Tuş ↔ Tekerlek; yüz kutuları x -26.17…-7.95 y 17.641…31.158 z -32.46…5.78 / x -7.14…-7.14 y 11.945…16.945 z -20.19…-15.19
+  Sağ Tuş (basılı) ↔ Tekerlek: 4.364 mm (23 çift, 0,8 sn) Sağ Tuş ↔ Tekerlek; yüz kutuları x 7.95…26.82 y 17.641…31.158 z -32.46…5.78 / x 4.35…8 y 12.945…15.945 z -19.19…-16.19
+  Sağ Tuş (basılı) ↔ Kart: > 4 mm (0 çift, 0,4 sn)
+  Sol Tuş (basılı) ↔ Dupont: > 4 mm (0 çift, 0,2 sn)
+  Sol Tuş (basılı) ↔ USB: > 4 mm (0 çift, 0,3 sn)
+  Sağ Tuş (basılı) ↔ Üst Kabuk: 0.287 mm (351 çift, 11,6 sn) Sağ Tuş ↔ Üst Kabuk; yüz kutuları x 7.95…28.08 y 30.239…38.977 z 19.87…20.06 / x 7.6…28.44 y 29.066…38.959 z 20.35…20.35
+  Sol Tuş (basılı) ↔ Üst Kabuk: 0.287 mm (323 çift, 9,4 sn) Sol Tuş ↔ Üst Kabuk; yüz kutuları x -28.08…-7.95 y 30.239…39.048 z 19.86…20.06 / x -28.44…-7.6 y 29.066…39.122 z 20.35…20.35
+  Sağ Tuş ↔ Sol Tuş (ikisi basılı): > 2 mm (0 çift, 0,2 sn)
+  Yan Tuş 1 (basılı) ↔ Üst Kabuk: 0.35 mm (63 çift, 2,2 sn) Yan Tuş ↔ Üst Kabuk; yüz kutuları x -31.04…-25.49 y 18.22…18.887 z -5.79…8.21 / x -31.99…-30.04 y 2.8…27.439 z -33.14…41.16
+  Yan Tuş 2 (basılı) ↔ Üst Kabuk: 0.35 mm (65 çift, 2,2 sn) Yan Tuş ↔ Üst Kabuk; yüz kutuları x -31.04…-25.49 y 18.22…18.887 z 11.99…25.99 / x -29.99…-28.04 y 2.8…27.335 z -33.08…41.21
+  Yan Tuş 1 (basılı) ↔ Kart: > 4 mm (0 çift, 0,2 sn)
+  DPI (basılı) ↔ Üst Kabuk: 0.2 mm (16 çift, 1,1 sn) DPI Tuşu ↔ Üst Kabuk; yüz kutuları x -1.13…2.47 y 13.745…28.9 z -4.21…-0.61 / x -7.6…7.6 y 20.575…32.793 z -32.62…4.6
+--- girişim, hepsi basılı (A: bileşenler arası)
+GİRİŞİM sayısı 10 (GetInterferenceCount 10)
+  ayar: çakışık=False çok gövde=False
+  #1: 261125-009 PCB Referans-1 ↔ 261125-012 DPI Tuşu-1 | hacim 2.436 mm³ kutu x 0.07…1.27, y 12.745…13.445, z -3.863…-0.963
+  #2: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-1 | hacim 2.1972 mm³ kutu x -18.98…-17.78, y 12.654…13.445, z 3.757…6.657
+  #3: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-2 | hacim 2.1972 mm³ kutu x -18.98…-17.78, y 12.654…13.445, z 21.537…24.437
+  #4: 261125-009 PCB Referans-1 ↔ 261125-015 Sol Tuş-1 | hacim 1.8873 mm³ kutu x -20.3…-17.8, y 12.72…13.445, z -22.663…-21.463
+  #5: 261125-009 PCB Referans-1 ↔ 261125-014 Sağ Tuş-1 | hacim 1.8873 mm³ kutu x 17.8…20.3, y 12.72…13.445, z -22.663…-21.463
+  #6: 261125-015 Sol Tuş-1 ↔ 261125-011 Yan Tuş-1 | hacim 0.0001 mm³ kutu x -27.407…-27.339, y 23.93…23.989, z -5.793…-5.663
+  #7: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-2 | hacim 0 mm³ kutu x -20.654…-20.647, y 12.444…12.445, z 20.987…24.987
+  #8: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-1 | hacim 0 mm³ kutu x -20.654…-20.647, y 12.444…12.445, z 3.207…7.207
+  #9: 261125-009 PCB Referans-1 ↔ 261125-015 Sol Tuş-1 | hacim 0 mm³ kutu x -19.431…-18.669, y 12.437…12.453, z -18.552…-18.489
+  #10: 261125-009 PCB Referans-1 ↔ 261125-014 Sağ Tuş-1 | hacim 0 mm³ kutu x 18.669…19.431, y 12.437…12.453, z -18.552…-18.489
+geri alındı, hepsi tasarım konumunda: True | WhatsWrong 0
+--- girişim, tasarım konumu (A, tekrar)
+GİRİŞİM sayısı 0 (GetInterferenceCount 0)
+  ayar: çakışık=False çok gövde=False
+kapatılıyor (kaydedilmeden; kirli True): 261125-016 Oyuncu Faresi Montajı.SLDASM
+açık belgeler (sonra):
+  261125-002 PCB Referans.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-002 PCB Referans.SLDPRT>
+  261125-003 Alt Kabuk.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-003 Alt Kabuk.SLDPRT>
+montaj dosyası: 548480 bayt, 2026-11-26 03:25:33 (önce 2026-11-26 03:25:33)
+**********************
+Windows PowerShell transcript end
+End time: 20261126034536
+**********************

@@ -1,0 +1,69 @@
+dosya: C:\Claude SolidWorks ôrnekleri\30 - DIY Oyuncu Faresi\261125-012 DPI Tuüu.SLDPRT (82214 bayt, 11/26/2026 01:39:21)
+belge diskten aáçldç: 261125-012 DPI Tuüu.SLDPRT (11/26/2026 01:39:21)
+belge: 261125-012 DPI Tuüu.SLDPRT (bu betik aátç: True)
+  înce: hacim 200,3535, kutu X -2,53  3,87, Y 13,345  31,3, Z -5,613  0,787; îzellikler: HM Malzeme = PLA; Adet = 1; Boyut = 6,4x18x6,4; Revizyon = 0
+  mevcut denklemler:
+  îláÅler:
+   Flanü DÅzlemi : FlansAltY@Flanü DÅzlemi@261125-012 DPI Tuüu.Part = 13.645
+   Flanü : FlansAltY@Flanü DÅzlemi@261125-012 DPI Tuüu.Part = 13.645
+   Flanü : FlansKalinlik@Flanü@261125-012 DPI Tuüu.Part = 1
+   Flanü : FlansCap@Flanü Taslaßç@261125-012 DPI Tuüu.Part = 6.4
+   Flanü : FlansX@Flanü Taslaßç@261125-012 DPI Tuüu.Part = 0.67
+   Flanü : FlansZ@Flanü Taslaßç@261125-012 DPI Tuüu.Part = 2.413
+   Dur Halkasç : FlansAltY@Flanü DÅzlemi@261125-012 DPI Tuüu.Part = 13.645
+   Dur Halkasç : HalkaYukseklik@Dur Halkasç@261125-012 DPI Tuüu.Part = 0.3
+   Dur Halkasç : HalkaDisCap@Dur Halkasç Taslaßç@261125-012 DPI Tuüu.Part = 5.4
+   Dur Halkasç : HalkaIcCap@Dur Halkasç Taslaßç@261125-012 DPI Tuüu.Part = 4
+   Sap : SapBoy@Sap@261125-012 DPI Tuüu.Part = 16.655
+   Sap : SapCap@Sap Taslaßç@261125-012 DPI Tuüu.Part = 3.6
+  îláÅ FlansAltY@Flanü DÅzlemi = 13.645
+  îláÅ HalkaYukseklik@Dur Halkasç = 0.3
+  îláÅ FlansKalinlik@Flanü = 1
+  îláÅ SapBoy@Sap = 16.655
+  Add2  0 : "Strok" = 0.9
+  Add2  1 : "PlungerBosluk" = 0.2
+  Add2  2 : "FlansAltY@Flanü DÅzlemi" = 13.445 + "PlungerBosluk"
+  Add2  3 : "HalkaYukseklik@Dur Halkasç" = "FlansAltY@Flanü DÅzlemi" - 12.445 - "Strok"
+  Add2  4 : "SapBoy@Sap" = 31.3 - "FlansAltY@Flanü DÅzlemi" - "FlansKalinlik@Flanü"
+  denklemlerden sonra: hacim 200,3535 (fark 0); kutu X -2,53  3,87, Y 13,345  31,3, Z -5,613  0,787; FlansAltY 13,645, HalkaYukseklik 0,3, SapBoy 16,655; hatalç 'yok'
+  [0] yeniden yazçldç: "Strok" = 1.0
+  Strok 1.0: HalkaYukseklik 0,199999999999999 (beklenen 0.2), hacim 199,3199 (beklenen 199,3199), kutu y alt 13,445 (beklenen 13.445); hatalç 'yok'
+  [0] yeniden yazçldç: "Strok" = 0.9
+  [1] yeniden yazçldç: "PlungerBosluk" = 0.3
+  PlungerBosluk 0.3: FlansAltY 13,745, HalkaYukseklik 0,399999999999999, SapBoy 16,555, kutu X -2,53  3,87, Y 13,345  31,3, Z -5,613  0,787; hatalç 'yok'
+  [1] yeniden yazçldç: "PlungerBosluk" = 0.2
+  geri: hacim 200,3535
+  son denklemler:
+    [0] "Strok" = 0.9   0,9
+    [1] "PlungerBosluk" = 0.2   0,2
+    [2] "FlansAltY@Flanü DÅzlemi" = 13.445 + "PlungerBosluk"   13,645
+    [3] "HalkaYukseklik@Dur Halkasç" = "FlansAltY@Flanü DÅzlemi" - 12.445 - "Strok"   0,299999999999999
+    [4] "SapBoy@Sap" = 31.3 - "FlansAltY@Flanü DÅzlemi" - "FlansKalinlik@Flanü"   16,655
+KONTROL RAPORU:
+KONTROL: sorun bulunmadç
+Rebuild hatasç olan unsurlar: yok
+Varsayçlan adlç unsur/taslak (anlamlç ad ver): yok
+Tam tançmlç olmayan taslaklar: yok
+Adsçz îláÅler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazç): yok
+Boü kesim listesi îßeleri (Sw.DeleteFeature ile sil): yok
+Katç gîvde sayçsç: 1
+Hacim: 200,353 mm¸   KÅtle: 0 kg
+Dçü îláÅler: 6,4 x 17,955 x 6,4 mm  (min -2,53,13,35,-5,61)
+Kesin dçü îláÅler: 6,4 x 17,955 x 6,4 mm  (min -2,53,13,35,-5,61; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+ôzellikler (konfigÅrasyon Varsayçlan): -   eksik: Boyut, Adet, HM Malzeme
+ôzellikler (dosya): Boyut = 6,4x18x6,4; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiü deßiüiklik: VAR
+Kozmetik diü îláÅleri adsçz (D1 derinlik, D2 áap; Sw.RenameDim): yok
+Delik Sihirbazç alt taslaßç varsayçlan adlç (Delik.Name2): yok
+Sac-Levha oto. boüaltma (yeni taban flanüçnda oturum iáinde 0 okunur, îláÅm tuzaßç: kaydet-kapat-aá sonrasç yeniden áalçütçr; yeniden aáçlmçü belgede de 0 ise Sac.SetRelief): yok
+örÅn tÅrÅ: plastik-talaülç: plastik (SW malzemesi 'PET', sçnçf Plastikler), serbest form yÅz yok (Boyut = ham malzeme; dîkÅm/üiüirme ÅrÅnse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik áaßçran tarafçndan EVET verildi)
+Boyut (cam/plastik, dosya): '6,4x18x6,4' = kesin dçü kutu 6,4 x 17,96 x 6,4 mm (en bÅyÅk fark 0,05 mm)
+
+  îzellikler: HM Malzeme = PLA; Adet = 1; Boyut = 6,4x18x6,4; Revizyon = 0
+  KAYIT TAMAM: SaveAs3  0; dosya saati deßiüti; kopya testi SaveAs3  0, 82396 bayt; kirli False
+kapatçldç: 261125-012 DPI Tuüu.SLDPRT
+belge diskten aáçldç: 261125-012 DPI Tuüu.SLDPRT (11/26/2026 04:13:29)
+  yeniden aáçlçnca: hacim 200,3535, HalkaYukseklik 0,299999999999999, denklem 5, gîvde 'DPI Tuüu', kirli False, hatalç 'yok'
+kapatçldç: 261125-012 DPI Tuüu.SLDPRT

@@ -1,0 +1,9 @@
+Boü paráa silindi: 261125-001 PCB Referans.SLDPRT
+HATA: Exception calling "Call" with "2" argument(s): "Nesne baüvurusu bir nesnenin îrneßine ayarlanmadç." @ satçr 25
+Where-Object : Exception calling "Call" with "2" argument(s): "Nesne baüvurusu bir nesnenin îrneßine ayarlanmadç."
+At C:\Claude SolidWorks ôrnekleri\30 - DIY Oyuncu Faresi\_áalçüma\03 Betikler\pcb\pcb_montaj_kaydet.ps1:25 char:25
++ ... anal = @($comps | Where-Object { [Sw]::Call($_, 'IsVirtual') }).Count
++                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Where-Object], MethodInvocationException
+    + FullyQualifiedErrorId : NullReferenceException,Microsoft.PowerShell.Commands.WhereObjectCommand
+ 

@@ -1,0 +1,61 @@
+belge: 261125-015 Sol Tuü.SLDPRT
+  baülangçá hacmi 22673.704
+  kontur: în yay Yay1, kîüe Yay3, yan Äizgi2
+    îláÅ TusOnR@Äizim10@261125-015 Sol Tuü.Part = 76,65 (ilk 76,65)
+    îláÅ TusIcX@Äizim10@261125-015 Sol Tuü.Part = 7,95 (ilk 7,951)
+    îláÅ TusArkaZ@Äizim10@261125-015 Sol Tuü.Part = 20 (ilk 20)
+  tuü áizgisi ilmeßi sonrasç durum: 3
+    kîüe yayç R: 9.65 (beklenen 9.65)
+    kîüe uálarç: (-19.503; -42.127) (-26.695; -33.047)
+    yan uálarç: (-26.695; -33.047) (-28.084; 20)
+    îláÅ KesimX@Äizim10@261125-015 Sol Tuü.Part = 40 (ilk 40)
+    îláÅ KesimOnZ@Äizim10@261125-015 Sol Tuü.Part = 55 (ilk 55)
+    îláÅ KesimArkaZ@Äizim10@261125-015 Sol Tuü.Part = 80 (ilk 80)
+  Tuü Äizgisi Kesimi Taslaßç durumu: 3
+  [Tuü Äizgisi Kesimi] hata kodu 0, uyarç False; unsur 44; gîvde 1; hacim 2232,162 (beklenen 2225,507 Ò71,7652094524802); kutu X -28,084-7,95 Y 13,27638,547 Z -44,23720
+  [Tuü Äizgisi Kesimi] kesin kutu X -28,084-7,95 Y 13,27638,547 Z -44,23720
+  dÅzlem öst Dur DÅzlemi: îteleme [0; 14,77; 0] mm
+    îláÅ: DilY@öst Dur DÅzlemi@261125-015 Sol Tuü.Part
+    îláÅ BagIcR@Äizim11@261125-015 Sol Tuü.Part = 75,85 (ilk 75,85)
+    îláÅ BagDisR@Äizim11@261125-015 Sol Tuü.Part = 76,45 (ilk 76,45)
+    îláÅ BagIcX@Äizim11@261125-015 Sol Tuü.Part = 13 (ilk 13)
+    îláÅ BagDisX@Äizim11@261125-015 Sol Tuü.Part = 19 (ilk 19)
+  öst Dur Baßç Taslaßç durumu: 3
+  îláÅ: BagBoy@öst Dur Baßç@261125-015 Sol Tuü.Part
+  [öst Dur Baßç] hata kodu 0, uyarç False; unsur 47; gîvde 1; hacim 2243,53 (beklenen 2243,545 Ò0,86912); kutu X -28,084-7,95 Y 13,27638,547 Z -44,23720
+    îláÅ DilKokR@Äizim12@261125-015 Sol Tuü.Part = 76,45 (ilk 76,45)
+    îláÅ DilUcR@Äizim12@261125-015 Sol Tuü.Part = 77,55 (ilk 77,55)
+    îláÅ DilIcX@Äizim12@261125-015 Sol Tuü.Part = 13 (ilk 13)
+    îláÅ DilDisX@Äizim12@261125-015 Sol Tuü.Part = 19 (ilk 19)
+  öst Dur Dili Taslaßç durumu: 3
+  îláÅ: DilKalinlik@öst Dur Dili@261125-015 Sol Tuü.Part
+  [öst Dur Dili] hata kodu 0, uyarç False; unsur 49; gîvde 1; hacim 2250,279 (beklenen 2250,282 Ò0,23504); kutu X -28,084-7,95 Y 13,27638,547 Z -44,45320
+  [öst Dur Dili] kesin kutu X -28,084-7,95 Y 13,27638,547 Z -44,45320
+  yÅzler: toplam=55 diger(4007)=18 duzlem=19 silindir=18 govde=1
+  KAYIT TAMAM: SaveAs3  0; dosya saati deßiüti; kirli False
+  kayçt denetimi: dosya 414569 bayt, katç gîvde 1
+aßaá:
+  Gîvde KÅtÅßÅ Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Gîvde KÅtÅßÅ [Extrusion] hata kodu 0, uyarç False
+  Yan Siluet Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Yan Siluet Kesimi [ICE] hata kodu 0, uyarç False
+  Kesit Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Kesit Kesimi [ICE] hata kodu 0, uyarç False
+  Sçrt Radyusu R7.5 [Fillet] hata kodu 0, uyarç False
+  öst Kenar Radyuslarç R6 [Fillet] hata kodu 0, uyarç False
+  Kabuk [Shell] hata kodu 0, uyarç False
+  Nub Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Nub [ICE] hata kodu 0, uyarç False
+  Strok Durdurucu Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Strok Durdurucu [ICE] hata kodu 0, uyarç False
+  Menteüe Kulaßç òá Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Menteüe Kulaßç òá [ICE] hata kodu 0, uyarç False
+  Menteüe Kulaßç Dçü Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Menteüe Kulaßç Dçü [ICE] hata kodu 0, uyarç False
+  Menteüe Delißi ù2.0 [HoleWzd] hata kodu 0, uyarç False
+  Tuü Äizgisi Kesimi Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  Tuü Äizgisi Kesimi [ICE] hata kodu 0, uyarç False
+  öst Dur Baßç Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  öst Dur Baßç [ICE] hata kodu 0, uyarç False
+  öst Dur Dili Taslaßç [ProfileFeature] hata kodu 0, uyarç False
+  öst Dur Dili [ICE] hata kodu 0, uyarç False

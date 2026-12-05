@@ -1,0 +1,54 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126034707
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File d5_soltus_yantus.ps1
+Process ID: 61416
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+belge diskten açıldı: 261125-016 Oyuncu Faresi Montajı.SLDASM (11/26/2026 03:25:33)
+montaj diskten açıldı (bu denetim): C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-016 Oyuncu Faresi Montajı.SLDASM
+--- tasarım konumu
+    Sol Tuş ↔ Yan Tuş 1: 0.742 mm (25 çift, 1,2 sn) Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.08…-24.61 y 21.975…29.028 z -12.86…1.75 / x -31.59…-26 y 23.75…23.75 z -5.79…8.21
+    Sol Tuş ↔ Yan Tuş 2: 6.443 mm (11 çift, 0,5 sn) Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.48…-26.32 y 18.057…32.942 z -33.05…20 / x -31.59…-26 y 23.75…23.75 z 11.99…25.99
+--- yalnız yan tuşlar basılı
+    Sol Tuş ↔ Yan Tuş 1: 0.518 mm (21 çift, 0,4 sn) Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.08…-24.61 y 21.975…29.028 z -12.86…1.75 / x -30.39…-24.84 y 23.68…24.348 z -5.79…8.21
+    Sol Tuş ↔ Yan Tuş 2: 6.078 mm (16 çift, 0,3 sn) Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.48…-26.32 y 18.057…32.942 z -33.05…20 / x -30.39…-24.84 y 23.68…24.348 z 11.99…25.99
+--- yalnız sol tuş basılı
+    Sol Tuş ↔ Yan Tuş 1: 0.164 mm (23 çift, 0,3 sn) Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.08…-24.61 y 21.279…28.661 z -12.76…2 / x -31.59…-26 y 23.75…23.75 z -5.79…8.21
+    Sol Tuş ↔ Yan Tuş 2: 6.489 mm (13 çift, 0,3 sn) Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.48…-26.32 y 16.905…32.987 z -33.03…20.34 / x -31.59…-26 y 23.75…23.75 z 11.99…25.99
+--- sol tuş ve yan tuşlar basılı
+    Sol Tuş ↔ Yan Tuş 1: 1.088 mm (32 çift, 0,5 sn) Sol Tuş ↔ Yan Tuş; yüz kutuları x -26.17…-7.95 y 17.641…31.158 z -32.46…5.78 / x -30.39…-24.84 y 23.68…24.348 z -5.79…8.21
+    Sol Tuş ↔ Yan Tuş 2: 6.124 mm (17 çift, 0,5 sn) Sol Tuş ↔ Yan Tuş; yüz kutuları x -28.48…-26.32 y 16.905…32.987 z -33.03…20.34 / x -30.39…-24.84 y 23.68…24.348 z 11.99…25.99
+    kesişim Sol Tuş ↔ Yan Tuş: 0.0001 mm³, kutu x -27.407…-27.339 y 23.93…23.989 z -5.793…-5.663
+GİRİŞİM sayısı 7 (GetInterferenceCount 7)
+  ayar: çakışık=False çok gövde=False
+  #1: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-1 | hacim 2.1972 mm³ kutu x -18.98…-17.78, y 12.654…13.445, z 3.757…6.657
+  #2: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-2 | hacim 2.1972 mm³ kutu x -18.98…-17.78, y 12.654…13.445, z 21.537…24.437
+  #3: 261125-009 PCB Referans-1 ↔ 261125-015 Sol Tuş-1 | hacim 1.8873 mm³ kutu x -20.3…-17.8, y 12.72…13.445, z -22.663…-21.463
+  #4: 261125-015 Sol Tuş-1 ↔ 261125-011 Yan Tuş-1 | hacim 0.0001 mm³ kutu x -27.407…-27.339, y 23.93…23.989, z -5.793…-5.663
+  #5: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-2 | hacim 0 mm³ kutu x -20.654…-20.647, y 12.444…12.445, z 20.987…24.987
+  #6: 261125-009 PCB Referans-1 ↔ 261125-011 Yan Tuş-1 | hacim 0 mm³ kutu x -20.654…-20.647, y 12.444…12.445, z 3.207…7.207
+  #7: 261125-009 PCB Referans-1 ↔ 261125-015 Sol Tuş-1 | hacim 0 mm³ kutu x -19.431…-18.669, y 12.437…12.453, z -18.552…-18.489
+  sol tuş basılıyken (montajdaki konum: yan tuş zaten dur konumunda) yan tuş 1'in ek dönmesiyle ilk temas: 0 rad (hacim 8,05474004131167E-05 / 0,181538750794508)
+  sol tuş tam basılı, yan tuş 1 tasarımdan döndürülürken ilk temas açısı: -0,0987223990257462 rad (dur açısı -0,11971426010131836) hacim 9,99950055278911E-08 / 1,00008031449545E-07
+geri alındı, hepsi tasarım konumunda: True
+kapatılıyor (kaydedilmeden; kirli True): 261125-016 Oyuncu Faresi Montajı.SLDASM
+açık belgeler (sonra):
+  261125-002 PCB Referans.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-002 PCB Referans.SLDPRT>
+  261125-003 Alt Kabuk.SLDPRT <C:\Claude SolidWorks Örnekleri\32 - Mouse PCB\261125-003 Alt Kabuk.SLDPRT>
+montaj dosyası: 548480 bayt, 2026-11-26 03:25:33 (önce 2026-11-26 03:25:33)
+**********************
+Windows PowerShell transcript end
+End time: 20261126034720
+**********************

@@ -1,0 +1,392 @@
+=== Sol Tuü === C:\Claude SolidWorks ôrnekleri\30 - DIY Oyuncu Faresi\261125-015 Sol Tuü.SLDPRT (413949 bayt, 11/26/2026 02:59:49)
+proje kîkÅndeki 261125 dosyalarç: 261125-008 Alt Kabuk.SLDPRT | 261125-009 PCB Referans.SLDPRT | 261125-010 Tekerlek.SLDPRT | 261125-011 Yan Tuü.SLDPRT | 261125-012 DPI Tuüu.SLDPRT | 261125-013 öst Kabuk.SLDPRT | 261125-014 Saß Tuü.SLDPRT | 261125-015 Sol Tuü.SLDPRT
+belge diskten aáçldç: 261125-015 Sol Tuü.SLDPRT (11/26/2026 02:59:49)
+AÄ: 261125-015 Sol Tuü.SLDPRT înceden aáçk=False kirli=False
+dosya îzellikleri:
+  Malzeme = 'PET' (ham '"SW-Malzeme@261125-015 Sol Tuü.SLDPRT"')
+  ÄizimTarihi = '' (ham '')
+  Boyut = '20,1x25,3x64,5' (ham '20,1x25,3x64,5')
+  Revizyon = '0' (ham '0')
+  HM Malzeme = 'PLA' (ham 'PLA')
+  Adet = '1' (ham '1')
+konfigÅrasyon 'Varsayçlan' îzellikleri:
+  Tançm = 'Fare sol ana tuüu (saß tuüun Saß DÅzlem aynasç; menteüe kulaklarç, nub, strok durdurucu, Åst dur dili), 3B baskç'
+konfigÅrasyon sayçsç: 1; MaterialIdName: solidworks materials|PET|247
+unsur sayçsç: 49
+--- Aßaá ---
+0. Yorumlar [CommentsFolder] hata 0 uyarç False
+1. Sçk Kullançlanlar [FavoriteFolder] hata 0 uyarç False
+2. Geámiü [HistoryFolder] hata 0 uyarç False
+3. Seáim Setleri [SelectionSetFolder] hata 0 uyarç False
+4. Sensîrler [SensorFolder] hata 0 uyarç False
+5. Tasarçm Ciltáisi [DocsFolder] hata 0 uyarç False
+6. Detaylandçrmalar [DetailCabinet] hata 0 uyarç False
+    - Notlar [NotesAreaFtrFolder] hata 0 uyarç False
+    - Notlar1___EndTag___ [NotesAreaFtrFolder] hata 0 uyarç False
+7. YÅzey Gîvdeleri [SurfaceBodyFolder] hata 0 uyarç False
+8. Katç Gîvdeler [SolidBodyFolder] hata 0 uyarç False
+9. Iüçklar ve Kameralar [EnvFolder] hata 0 uyarç False
+    - Ortam [AmbientLight] hata 0 uyarç False
+    - Doßrusal1 [DirectionLight] hata 0 uyarç False
+    - Doßrusal2 [DirectionLight] hata 0 uyarç False
+    - Doßrusal3 [DirectionLight] hata 0 uyarç False
+10. òüaretlemeler [InkMarkupFolder] hata 0 uyarç False
+11. Denklemler [EqnFolder] hata 0 uyarç False
+12. PET [MaterialFolder] hata 0 uyarç False
+13. ôn DÅzlem [RefPlane] hata 0 uyarç False Visible=1
+14. öst DÅzlem [RefPlane] hata 0 uyarç False Visible=1
+15. Saß DÅzlem [RefPlane] hata 0 uyarç False Visible=1
+16. Orijin [OriginProfileFeature] hata 0 uyarç False
+17. Dçü Gîvde [FtrFolder] hata 0 uyarç False
+18. Ayrçm DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | AyrimY@Ayrçm DÅzlemi@261125-015 Sol Tuü.Part=2.4
+19. Gîvde KÅtÅßÅ Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | AyrimY@Ayrçm DÅzlemi@261125-015 Sol Tuü.Part=2.4; OnR@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=80; KoseR@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=13; ArkaR@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=32; YanAci@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=1.5¯; OnUcZ@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=48; Boy@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=122
+20. Gîvde KÅtÅßÅ [Extrusion] hata 0 uyarç False | AyrimY@Ayrçm DÅzlemi@261125-015 Sol Tuü.Part=2.4; KutukBoy@Gîvde KÅtÅßÅ@261125-015 Sol Tuü.Part=47.6; OnR@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=80; KoseR@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=13; ArkaR@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=32; YanAci@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=1.5¯; OnUcZ@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=48; Boy@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=122
+    - Gîvde KÅtÅßÅ Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | AyrimY@Ayrçm DÅzlemi@261125-015 Sol Tuü.Part=2.4; OnR@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=80; KoseR@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=13; ArkaR@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=32; YanAci@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=1.5¯; OnUcZ@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=48; Boy@Gîvde KÅtÅßÅ Taslaßç@261125-015 Sol Tuü.Part=122
+21. Yan Siluet Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | OnYZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=48; OnY@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=19.5; OnEgim@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=69.8132; SilBasZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=63; IcR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=80; OnSirtR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=40; TepeZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=26; TepeY@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=39; ArkaSirtR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=70; SonR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=16; SonZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=76; SilSonZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=80; KapanisY@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=60
+22. Yan Siluet Kesimi [ICE] hata 0 uyarç False | OnYZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=48; OnY@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=19.5; OnEgim@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=69.8132; SilBasZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=63; IcR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=80; OnSirtR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=40; TepeZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=26; TepeY@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=39; ArkaSirtR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=70; SonR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=16; SonZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=76; SilSonZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=80; KapanisY@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=60
+    - Yan Siluet Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | OnYZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=48; OnY@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=19.5; OnEgim@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=69.8132; SilBasZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=63; IcR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=80; OnSirtR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=40; TepeZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=26; TepeY@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=39; ArkaSirtR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=70; SonR@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=16; SonZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=76; SilSonZ@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=80; KapanisY@Yan Siluet Taslaßç@261125-015 Sol Tuü.Part=60
+23. Kesit Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KesitTepe@Kesit Taslaßç@261125-015 Sol Tuü.Part=44; YanR@Kesit Taslaßç@261125-015 Sol Tuü.Part=16; DuseyX@Kesit Taslaßç@261125-015 Sol Tuü.Part=33; DuseyY@Kesit Taslaßç@261125-015 Sol Tuü.Part=21; KesitKapanisY@Kesit Taslaßç@261125-015 Sol Tuü.Part=60
+24. Kesit Kesimi [ICE] hata 0 uyarç False | KesitTepe@Kesit Taslaßç@261125-015 Sol Tuü.Part=44; YanR@Kesit Taslaßç@261125-015 Sol Tuü.Part=16; DuseyX@Kesit Taslaßç@261125-015 Sol Tuü.Part=33; DuseyY@Kesit Taslaßç@261125-015 Sol Tuü.Part=21; KesitKapanisY@Kesit Taslaßç@261125-015 Sol Tuü.Part=60
+    - Kesit Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KesitTepe@Kesit Taslaßç@261125-015 Sol Tuü.Part=44; YanR@Kesit Taslaßç@261125-015 Sol Tuü.Part=16; DuseyX@Kesit Taslaßç@261125-015 Sol Tuü.Part=33; DuseyY@Kesit Taslaßç@261125-015 Sol Tuü.Part=21; KesitKapanisY@Kesit Taslaßç@261125-015 Sol Tuü.Part=60
+25. Sçrt Radyusu R7.5 [Fillet] hata 0 uyarç False | SirtR@Sçrt Radyusu R7.5@261125-015 Sol Tuü.Part=7.5
+26. öst Kenar Radyuslarç R6 [Fillet] hata 0 uyarç False | UstKenarR@öst Kenar Radyuslarç R6@261125-015 Sol Tuü.Part=6
+27. Kabuk [Shell] hata 0 uyarç False | KabukEt@Kabuk@261125-015 Sol Tuü.Part=1.6
+28. Klasîr1___EndTag___ [FtrFolder] hata 0 uyarç False
+29. Nub DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | NubY@Nub DÅzlemi@261125-015 Sol Tuü.Part=13.645
+30. Nub Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | NubY@Nub DÅzlemi@261125-015 Sol Tuü.Part=13.645; NubCap@Nub Taslaßç@261125-015 Sol Tuü.Part=2.5; NubX@Nub Taslaßç@261125-015 Sol Tuü.Part=19.05; NubZ@Nub Taslaßç@261125-015 Sol Tuü.Part=22.063
+31. Nub [ICE] hata 0 uyarç False | NubY@Nub DÅzlemi@261125-015 Sol Tuü.Part=13.645; NubBoy@Nub@261125-015 Sol Tuü.Part=7.505; NubCap@Nub Taslaßç@261125-015 Sol Tuü.Part=2.5; NubX@Nub Taslaßç@261125-015 Sol Tuü.Part=19.05; NubZ@Nub Taslaßç@261125-015 Sol Tuü.Part=22.063
+    - Nub Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | NubY@Nub DÅzlemi@261125-015 Sol Tuü.Part=13.645; NubCap@Nub Taslaßç@261125-015 Sol Tuü.Part=2.5; NubX@Nub Taslaßç@261125-015 Sol Tuü.Part=19.05; NubZ@Nub Taslaßç@261125-015 Sol Tuü.Part=22.063
+32. Durdurucu DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | DurY@Durdurucu DÅzlemi@261125-015 Sol Tuü.Part=13.2762
+33. Strok Durdurucu Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | DurY@Durdurucu DÅzlemi@261125-015 Sol Tuü.Part=13.2762; DurCap@Strok Durdurucu Taslaßç@261125-015 Sol Tuü.Part=3; DurX@Strok Durdurucu Taslaßç@261125-015 Sol Tuü.Part=19.05; DurZ@Strok Durdurucu Taslaßç@261125-015 Sol Tuü.Part=17.5
+34. Strok Durdurucu [ICE] hata 0 uyarç False | DurY@Durdurucu DÅzlemi@261125-015 Sol Tuü.Part=13.2762; DurBoy@Strok Durdurucu@261125-015 Sol Tuü.Part=8.9738; DurCap@Strok Durdurucu Taslaßç@261125-015 Sol Tuü.Part=3; DurX@Strok Durdurucu Taslaßç@261125-015 Sol Tuü.Part=19.05; DurZ@Strok Durdurucu Taslaßç@261125-015 Sol Tuü.Part=17.5
+    - Strok Durdurucu Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | DurY@Durdurucu DÅzlemi@261125-015 Sol Tuü.Part=13.2762; DurCap@Strok Durdurucu Taslaßç@261125-015 Sol Tuü.Part=3; DurX@Strok Durdurucu Taslaßç@261125-015 Sol Tuü.Part=19.05; DurZ@Strok Durdurucu Taslaßç@261125-015 Sol Tuü.Part=17.5
+35. Menteüe Kulaßç òá DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | KulakX@Menteüe Kulaßç òá DÅzlemi@261125-015 Sol Tuü.Part=11.3
+36. Menteüe Kulaßç òá Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KulakX@Menteüe Kulaßç òá DÅzlemi@261125-015 Sol Tuü.Part=11.3; KulakOnZ@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=16; KulakArkaZ@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=20; KulakAltY@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=31; KulakUstY@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=37.3
+37. Menteüe Kulaßç òá [ICE] hata 0 uyarç False | KulakX@Menteüe Kulaßç òá DÅzlemi@261125-015 Sol Tuü.Part=11.3; KulakKalinlik@Menteüe Kulaßç òá@261125-015 Sol Tuü.Part=2; KulakOnZ@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=16; KulakArkaZ@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=20; KulakAltY@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=31; KulakUstY@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=37.3
+    - Menteüe Kulaßç òá Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KulakX@Menteüe Kulaßç òá DÅzlemi@261125-015 Sol Tuü.Part=11.3; KulakOnZ@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=16; KulakArkaZ@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=20; KulakAltY@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=31; KulakUstY@Menteüe Kulaßç òá Taslaßç@261125-015 Sol Tuü.Part=37.3
+38. Menteüe Kulaßç Dçü DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | KulakX@Menteüe Kulaßç Dçü DÅzlemi@261125-015 Sol Tuü.Part=17.2
+39. Menteüe Kulaßç Dçü Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KulakX@Menteüe Kulaßç Dçü DÅzlemi@261125-015 Sol Tuü.Part=17.2; KulakOnZ@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=16; KulakArkaZ@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=20; KulakAltY@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=31; KulakUstY@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=37.3
+40. Menteüe Kulaßç Dçü [ICE] hata 0 uyarç False | KulakX@Menteüe Kulaßç Dçü DÅzlemi@261125-015 Sol Tuü.Part=17.2; KulakKalinlik@Menteüe Kulaßç Dçü@261125-015 Sol Tuü.Part=2; KulakOnZ@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=16; KulakArkaZ@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=20; KulakAltY@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=31; KulakUstY@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=37.3
+    - Menteüe Kulaßç Dçü Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | KulakX@Menteüe Kulaßç Dçü DÅzlemi@261125-015 Sol Tuü.Part=17.2; KulakOnZ@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=16; KulakArkaZ@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=20; KulakAltY@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=31; KulakUstY@Menteüe Kulaßç Dçü Taslaßç@261125-015 Sol Tuü.Part=37.3
+41. Menteüe Delißi ù2.0 [HoleWzd] hata 0 uyarç False | Hole Dia.@Menteüe Delißi ù2.0 Profili@261125-015 Sol Tuü.Part=2; Hole Depth@Menteüe Delißi ù2.0 Profili@261125-015 Sol Tuü.Part=7.9; Drill Angle@Menteüe Delißi ù2.0 Profili@261125-015 Sol Tuü.Part=2059.4885; PimY@Menteüe Delißi ù2.0 Konumlarç@261125-015 Sol Tuü.Part=33; PimZ@Menteüe Delißi ù2.0 Konumlarç@261125-015 Sol Tuü.Part=18
+    - Menteüe Delißi ù2.0 Konumlarç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | PimY@Menteüe Delißi ù2.0 Konumlarç@261125-015 Sol Tuü.Part=33; PimZ@Menteüe Delißi ù2.0 Konumlarç@261125-015 Sol Tuü.Part=18
+    - Menteüe Delißi ù2.0 Profili [ProfileFeature] hata 0 uyarç False taslakDurum=3 | Hole Dia.@Menteüe Delißi ù2.0 Profili@261125-015 Sol Tuü.Part=2; Hole Depth@Menteüe Delißi ù2.0 Profili@261125-015 Sol Tuü.Part=7.9; Drill Angle@Menteüe Delißi ù2.0 Profili@261125-015 Sol Tuü.Part=2059.4885
+42. Tuü Äizgisi Kesimi Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | TusOnR@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=76.65; TusIcX@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=7.95; TusArkaZ@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=20; KesimX@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=40; KesimOnZ@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=55; KesimArkaZ@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=80
+43. Tuü Äizgisi Kesimi [ICE] hata 0 uyarç False | TusOnR@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=76.65; TusIcX@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=7.95; TusArkaZ@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=20; KesimX@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=40; KesimOnZ@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=55; KesimArkaZ@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=80
+    - Tuü Äizgisi Kesimi Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | TusOnR@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=76.65; TusIcX@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=7.95; TusArkaZ@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=20; KesimX@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=40; KesimOnZ@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=55; KesimArkaZ@Tuü Äizgisi Kesimi Taslaßç@261125-015 Sol Tuü.Part=80
+44. öst Dur DÅzlemi [RefPlane] hata 0 uyarç False Visible=1 | DilY@öst Dur DÅzlemi@261125-015 Sol Tuü.Part=14.77
+45. öst Dur Baßç Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | DilY@öst Dur DÅzlemi@261125-015 Sol Tuü.Part=14.77; BagIcR@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=75.85; BagDisR@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=76.45; BagIcX@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=13; BagDisX@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=19
+46. öst Dur Baßç [ICE] hata 0 uyarç False | DilY@öst Dur DÅzlemi@261125-015 Sol Tuü.Part=14.77; BagBoy@öst Dur Baßç@261125-015 Sol Tuü.Part=3.93; BagIcR@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=75.85; BagDisR@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=76.45; BagIcX@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=13; BagDisX@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=19
+    - öst Dur Baßç Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | DilY@öst Dur DÅzlemi@261125-015 Sol Tuü.Part=14.77; BagIcR@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=75.85; BagDisR@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=76.45; BagIcX@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=13; BagDisX@öst Dur Baßç Taslaßç@261125-015 Sol Tuü.Part=19
+47. öst Dur Dili Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | DilY@öst Dur DÅzlemi@261125-015 Sol Tuü.Part=14.77; DilKokR@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=76.45; DilUcR@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=77.55; DilIcX@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=13; DilDisX@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=19
+48. öst Dur Dili [ICE] hata 0 uyarç False | DilY@öst Dur DÅzlemi@261125-015 Sol Tuü.Part=14.77; DilKalinlik@öst Dur Dili@261125-015 Sol Tuü.Part=1; DilKokR@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=76.45; DilUcR@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=77.55; DilIcX@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=13; DilDisX@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=19
+    - öst Dur Dili Taslaßç [ProfileFeature] hata 0 uyarç False taslakDurum=3 | DilY@öst Dur DÅzlemi@261125-015 Sol Tuü.Part=14.77; DilKokR@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=76.45; DilUcR@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=77.55; DilIcX@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=13; DilDisX@öst Dur Dili Taslaßç@261125-015 Sol Tuü.Part=19
+
+--- Delik tançmlarç ---
+  Menteüe Delißi ù2.0: Type=22; EndCondition=0; FastenerSize=ù2; FastenerType2=143; Standard2=8; ThreadEndCondition=-1; CosmeticThreadType=-1; ThreadClass=""; ThreadDiameter=0; TapDrillDiameter=0; ThruTapDrillDiameter=0; ThruHoleDiameter=0; HoleDiameter=2; ThreadDepth=0; TapDrillDepth=0; ThruHoleDepth=0; HoleDepth=7,9; Depth=0; CounterBoreDiameter=0; CounterBoreDepth=0; CounterSinkDiameter=0; CounterSinkAngle=0¯; DrillAngle=118¯; NearSideCounterSink=False; NearCounterSinkDiameter=0; NearCounterSinkAngle=0¯; FarSideCounterSink=False; 
+--- Denklemler ---
+  0: "Et"= 2  => 2
+  1: "TusEt"= 1.6  => 1.6
+  2: "TusBosluk"= 0.35  => 0.35
+  3: "TekerYarikBosluk"= 0.6  => 0.6
+  4: "Kayar"= 0.2  => 0.2
+  5: "PlungerBosluk"= 0.2  => 0.2
+  6: "Strok"= 0.9  => 0.9
+  7: "AyrimY"= 2.4  => 2.4
+  8: "TabanAltY"= 0.4  => 0.4
+  9: "KartAltY"= 5.85  => 5.85
+  10: "KartUstY"= 7.445  => 7.445
+  11: "EksBosluk"= 0.25  => 0.25
+  12: "PenOfset"= 3  => 3
+  13: "TusOfset"= "PenOfset" + "TusBosluk"  => 3.35
+  14: "PulT"= 0.3  => 0.3
+  15: "CentikPayUSB"= 0.15  => 0.15
+  16: "KabloY"= "AyrimY" + 4.5 / 2  => 4.65
+  17: "DurBilezikCap"= 2  => 2
+  18: "AyrimY@Ayrçm DÅzlemi" = "AyrimY"  => 2.4
+  19: "OnYZ@Yan Siluet Taslaßç" = "OnUcZ@Gîvde KÅtÅßÅ Taslaßç"  => 48
+  20: "KesitKapanisY@Kesit Taslaßç" = "KapanisY@Yan Siluet Taslaßç"  => 60
+  21: "KabukEt@Kabuk" = "TusEt"  => 1.6
+  22: "TusOnR@Tuü Äizgisi Kesimi Taslaßç" = "OnR@Gîvde KÅtÅßÅ Taslaßç" - "TusOfset"  => 76.65
+  23: "BagIcR@öst Dur Baßç Taslaßç" = "OnR@Gîvde KÅtÅßÅ Taslaßç" - 4.15  => 75.85
+  24: "BagDisR@öst Dur Baßç Taslaßç" = "OnR@Gîvde KÅtÅßÅ Taslaßç" - 3.55  => 76.45
+  25: "DilKokR@öst Dur Dili Taslaßç" = "BagDisR@öst Dur Baßç Taslaßç"  => 76.45
+  26: "DilUcR@öst Dur Dili Taslaßç" = "OnR@Gîvde KÅtÅßÅ Taslaßç" - 2.45  => 77.55
+  27: "DilIcX@öst Dur Dili Taslaßç" = "BagIcX@öst Dur Baßç Taslaßç"  => 13
+  28: "DilDisX@öst Dur Dili Taslaßç" = "BagDisX@öst Dur Baßç Taslaßç"  => 19
+  29: "NubY@Nub DÅzlemi" = 13.445 + "PlungerBosluk"  => 13.645
+  30: "NubBoy@Nub" = 21.15 - "NubY@Nub DÅzlemi"  => 7.505
+  31: "DurX@Strok Durdurucu Taslaßç" = "NubX@Nub Taslaßç"  => 19.05
+  32: "DurY@Durdurucu DÅzlemi" = 12.445 + "Strok" * ("PimZ@Menteüe Delißi ù2.0 Konumlarç" + "DurZ@Strok Durdurucu Taslaßç" + "DurCap@Strok Durdurucu Taslaßç" / 2) / ("PimZ@Menteüe Delißi ù2.0 Konumlarç" + "NubZ@Nub Taslaßç")  => 13.27619
+  33: "DurBoy@Strok Durdurucu" = 22.25 - "DurY@Durdurucu DÅzlemi"  => 8.97381
+  34: "KulakOnZ@Menteüe Kulaßç Dçü Taslaßç" = "KulakOnZ@Menteüe Kulaßç òá Taslaßç"  => 16
+  35: "KulakArkaZ@Menteüe Kulaßç Dçü Taslaßç" = "KulakArkaZ@Menteüe Kulaßç òá Taslaßç"  => 20
+  36: "KulakAltY@Menteüe Kulaßç Dçü Taslaßç" = "KulakAltY@Menteüe Kulaßç òá Taslaßç"  => 31
+  37: "KulakUstY@Menteüe Kulaßç Dçü Taslaßç" = "KulakUstY@Menteüe Kulaßç òá Taslaßç"  => 37.3
+  38: "KulakKalinlik@Menteüe Kulaßç Dçü" = "KulakKalinlik@Menteüe Kulaßç òá"  => 2
+  Status=38
+
+--- Gîvde ---
+katç gîvde (gizli dahil) 1
+yÅzey gîvde 0
+  'Sol Tuü' Check=1 Check3=null (hata yok) GovdeTipi=0
+
+  'Sol Tuü': x -28.48-7.95 y 13.27639.004 z -44.45320 hacim 2250.279
+
+ôNCE KesinKutu: X -28,0837-7,95 Y 13,276238,5474 Z -44,452620 (20,1337 x 25,2712 x 64,4526); Hacim (Yuzey) 2250,2791; (Sw) 2250,2791
+ForceRebuild3 (bellekte): True; SONRA KesinKutu: X -28,0837-7,95 Y 13,276238,5474 Z -44,452620 (20,1337 x 25,2712 x 64,4526); Hacim 2250,2791
+rebuild sonrasç hata/uyarçlç unsur: yok
+--- Rapor3 ---
+KONTROL: sorun bulunmadç
+Rebuild hatasç olan unsurlar: yok
+Varsayçlan adlç unsur/taslak (anlamlç ad ver): yok
+Tam tançmlç olmayan taslaklar: yok
+Adsçz îláÅler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazç): yok
+Boü kesim listesi îßeleri (Sw.DeleteFeature ile sil): yok
+Katç gîvde sayçsç: 1
+Hacim: 2250,279 mm¸   KÅtle: 0,003 kg
+Dçü îláÅler: 20,53 x 25,728 x 64,453 mm  (min -28,48,13,28,-44,45)
+Kesin dçü îláÅler: 20,134 x 25,271 x 64,453 mm  (min -28,08,13,28,-44,45; Body2.GetExtremePoint)  <-- GetPartBox gevüek: îláÅ kontrolÅnde kesin îláÅyÅ kullan
+Malzeme: solidworks materials|PET|247
+ôzellikler (konfigÅrasyon Varsayçlan): -   eksik: Boyut, Adet, HM Malzeme
+ôzellikler (dosya): Boyut = 20,1x25,3x64,5; Adet = 1; HM Malzeme = PLA
+Kaydedilmemiü deßiüiklik: VAR
+Kozmetik diü îláÅleri adsçz (D1 derinlik, D2 áap; Sw.RenameDim): yok
+Delik Sihirbazç alt taslaßç varsayçlan adlç (Delik.Name2): yok
+Sac-Levha oto. boüaltma (yeni taban flanüçnda oturum iáinde 0 okunur, îláÅm tuzaßç: kaydet-kapat-aá sonrasç yeniden áalçütçr; yeniden aáçlmçü belgede de 0 ise Sac.SetRelief): yok
+örÅn tÅrÅ: plastik-talaülç: plastik (SW malzemesi 'PET', sçnçf Plastikler), serbest form yÅz yok (Boyut = ham malzeme; dîkÅm/üiüirme ÅrÅnse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik áaßçran tarafçndan EVET verildi)
+Boyut (cam/plastik, dosya): '20,1x25,3x64,5' = kesin dçü kutu 20,13 x 25,27 x 64,45 mm (en bÅyÅk fark 0,05 mm)
+
+--- BoyutDenetim ---
+BOYUT: sorun bulunmadç
+Boyut (cam/plastik, dosya): '20,1x25,3x64,5' = kesin dçü kutu 20,13 x 25,27 x 64,45 mm (en bÅyÅk fark 0,05 mm)
+
+--- YÅzler (tuü) ---
+GOVDE 0 'Sol Tuü' yuz 55
+Y0 tip=4007 alan=24.731 kutu=[-19.4429,16.9375,-44.2366,-7.95,18.4645,-39.8713] dongu=2 kenar=8 
+Y1 tip=4001 alan=7.069 kutu=[-20.55,13.2762,-19,-17.55,13.2762,-16] dongu=1 kenar=1 n=(0,1,0) p=(-19.05,13.2762,-17.5) yuzNormal=(0,-1,0)
+Y2 tip=4001 alan=4.909 kutu=[-20.3,13.645,-23.313,-17.8,13.645,-20.813] dongu=1 kenar=1 n=(0,1,0) p=(-19.05,13.645,-22.063) yuzNormal=(0,-1,0)
+Y3 tip=4002 alan=12.566 kutu=[-13.3,32,17,-11.3,34,19] dongu=2 kenar=2 o=(-11.3,33,18) eks=(1,0,0) R=1
+Y4 tip=4002 alan=12.566 kutu=[-19.2,32,17,-17.2,34,19] dongu=2 kenar=2 o=(-11.3,33,18) eks=(1,0,0) R=1
+Y5 tip=4002 alan=77.112 kutu=[-20.55,13.2762,-19,-17.55,21.9499,-16] dongu=2 kenar=2 o=(-19.05,22.25,-17.5) eks=(0,-1,0) R=1.5
+Y6 tip=4002 alan=53.035 kutu=[-20.3,13.645,-23.313,-17.8,20.7281,-20.813] dongu=2 kenar=2 o=(-19.05,21.15,-22.063) eks=(0,-1,0) R=1.25
+Y7 tip=4001 alan=8 kutu=[-13.3,31,16,-11.3,31,20] dongu=1 kenar=4 n=(0,-1,0) p=(-13.3,31,16) yuzNormal=(0,-1,0)
+Y8 tip=4001 alan=19.014 kutu=[-13.3,31,16,-13.3,36.9284,20] dongu=2 kenar=5 n=(-1,0,0) p=(-13.3,0,0) yuzNormal=(-1,0,0)
+Y9 tip=4001 alan=10.15 kutu=[-13.3,31,16,-11.3,36.0751,16] dongu=1 kenar=4 n=(0,0,-1) p=(-13.3,37.3,16) yuzNormal=(0,0,-1)
+Y10 tip=4001 alan=59.486 kutu=[-28.0837,30.193,20,-7.95,39.0043,20] dongu=1 kenar=16 n=(0,0,1) p=(-13.3,31,20) yuzNormal=(0,0,1)
+Y11 tip=4001 alan=19.014 kutu=[-11.3,31,16,-11.3,36.9284,20] dongu=2 kenar=5 n=(-1,0,0) p=(-11.3,0,0) yuzNormal=(1,0,0)
+Y12 tip=4001 alan=8 kutu=[-19.2,31,16,-17.2,31,20] dongu=1 kenar=4 n=(0,-1,0) p=(-19.2,31,16) yuzNormal=(0,-1,0)
+Y13 tip=4001 alan=19.014 kutu=[-17.2,31,16,-17.2,36.9284,20] dongu=2 kenar=5 n=(-1,0,0) p=(-17.2,0,0) yuzNormal=(1,0,0)
+Y14 tip=4001 alan=10.15 kutu=[-19.2,31,16,-17.2,36.0773,16] dongu=1 kenar=5 n=(0,0,-1) p=(-19.2,37.3,16) yuzNormal=(0,0,-1)
+Y15 tip=4001 alan=18.811 kutu=[-19.2,31,16,-19.2,36.8066,20] dongu=2 kenar=5 n=(-1,0,0) p=(-19.2,0,0) yuzNormal=(-1,0,0)
+Y16 tip=4007 alan=28.47 kutu=[-26.6979,17.0422,-42.1431,-18.8291,18.9251,-33.285] dongu=1 kenar=5 
+Y17 tip=4002 alan=31.304 kutu=[-27.0105,18.0421,-33.3057,-24.0455,19.9112,-20.9848] dongu=1 kenar=5 o=(-24.1101,14.7082,-30.5119) eks=(0.02611,-0.06973,-0.99722) R=4.4
+Y18 tip=4001 alan=138.596 kutu=[-24.2819,18.3241,-41.8786,-7.95,19.5563,-24.2575] dongu=1 kenar=6 n=(0,-0.99756,0.06976) p=(-32,16.855,-62.8884) yuzNormal=(0,-0.99756,0.06976)
+Y19 tip=4007 alan=6.414 kutu=[-28.3431,28.2519,1.385,-25.0013,30.6321,5.718] dongu=1 kenar=3 
+Y20 tip=4007 alan=43.706 kutu=[-28.0763,21.9747,-12.8561,-24.6084,29.0277,1.7491] dongu=1 kenar=4 
+Y21 tip=4007 alan=9.086 kutu=[-28.2251,19.9789,-18.3695,-23.4622,22.8182,-12.645] dongu=1 kenar=3 
+Y22 tip=4007 alan=59.192 kutu=[-27.1396,29.9722,6.576,-19.0307,37.0893,20] dongu=1 kenar=6 
+Y23 tip=4007 alan=8.441 kutu=[-27.8167,30.5023,5.4551,-22.9852,32.3026,9.5604] dongu=1 kenar=5 
+Y24 tip=4007 alan=15.165 kutu=[-28.1164,28.4519,1.3868,-22.9495,31.6061,8.2941] dongu=1 kenar=4 
+Y25 tip=4002 alan=43.298 kutu=[-27.1396,29.9722,9.5604,-21.5142,37.0893,20] dongu=1 kenar=3 o=(0,3.8571,-48) eks=(0,0,1) R=38.5429
+Y26 tip=4002 alan=12.728 kutu=[-28.0837,30.193,8.883,-27.1396,31.2249,20] dongu=1 kenar=4 o=(-17,21,-48) eks=(0,0,1) R=14.4
+Y27 tip=4002 alan=182.507 kutu=[-23.5168,31.4417,5.4551,-7.95,36.9284,20] dongu=1 kenar=11 o=(-32,-1,26) eks=(1,0,0) R=38.4
+Y28 tip=4007 alan=41.805 kutu=[-28.2251,18.5454,-32.5107,-18.5579,24.381,-12.8521] dongu=1 kenar=5 
+Y29 tip=4002 alan=618.512 kutu=[-26.1712,18.7804,-32.5107,-7.95,31.4417,5.4551] dongu=3 kenar=8 o=(-32,100.3804,-38.2029) eks=(1,0,0) R=81.6
+Y30 tip=4002 alan=23.263 kutu=[-26.6946,17.0422,-42.1272,-19.5034,20.4552,-33.0474] dongu=1 kenar=6 o=(-17.0479,2.4,-32.7948) eks=(0,-1,0) R=9.65
+Y31 tip=4001 alan=109.587 kutu=[-28.0837,18.0568,-33.0474,-26.6946,32.9421,20] dongu=1 kenar=19 n=(0.99966,0,0.02618) p=(-26.6946,2.4,-33.0474) yuzNormal=(-0.99966,0,-0.02618)
+Y32 tip=4002 alan=21.992 kutu=[-19.5034,16.9375,-44.2366,-7.95,20.3447,-42.1272] dongu=1 kenar=6 o=(0,2.4,32) eks=(0,-1,0) R=76.65
+Y33 tip=4001 alan=108.653 kutu=[-7.95,17.1945,-44.2366,-7.95,38.5474,20] dongu=1 kenar=10 n=(-1,0,0) p=(-7.95,2.4,20) yuzNormal=(1,0,0)
+Y34 tip=4007 alan=44.852 kutu=[-27.1005,20.2679,-32.6223,-18.5798,25.8799,-13.3492] dongu=1 kenar=5 
+Y35 tip=4002 alan=618.455 kutu=[-26.1492,20.5753,-32.6223,-7.95,32.7935,4.599] dongu=1 kenar=6 o=(-32,100.3804,-38.2029) eks=(1,0,0) R=80
+Y36 tip=4002 alan=206.58 kutu=[-24.2768,32.7935,4.599,-7.95,39,20] dongu=1 kenar=5 o=(-32,-1,26) eks=(1,0,0) R=40
+Y37 tip=4001 alan=137.234 kutu=[-24.2639,19.9202,-41.9903,-7.95,21.1043,-25.0571] dongu=1 kenar=6 n=(0,-0.99756,0.06976) p=(-32,18.4511,-63) yuzNormal=(0,0.99756,-0.06976)
+Y38 tip=4002 alan=40.623 kutu=[-28.0837,32.5408,10.1712,-22.4073,37.1642,20] dongu=1 kenar=3 o=(0,3.8571,-48) eks=(0,0,1) R=40.1429
+Y39 tip=4007 alan=15.536 kutu=[-28.0353,29.9876,0.6106,-22.9519,33.0024,7.0565] dongu=1 kenar=4 
+Y40 tip=4007 alan=8.646 kutu=[-27.9735,32.2769,4.599,-22.9852,33.7309,9.0456] dongu=1 kenar=4 
+Y41 tip=4007 alan=81.404 kutu=[-27.8798,32.2137,5.7666,-16.6423,39.0043,20] dongu=1 kenar=5 
+Y42 tip=4007 alan=6.416 kutu=[-27.3139,22.2925,-17.5489,-24.6084,24.339,-13.2258] dongu=1 kenar=3 
+Y43 tip=4002 alan=27.861 kutu=[-26.9844,19.9093,-33.4248,-24.0455,21.5423,-21.981] dongu=1 kenar=5 o=(-24.1101,14.7082,-30.5119) eks=(0.02611,-0.06973,-0.99722) R=6
+Y44 tip=4007 alan=41.03 kutu=[-28.4797,23.7528,-13.3546,-24.6084,30.4268,0.8421] dongu=1 kenar=4 
+Y45 tip=4007 alan=26.5 kutu=[-26.6979,18.9131,-42.1515,-18.8291,20.5212,-33.3966] dongu=1 kenar=5 
+Y46 tip=4007 alan=4.637 kutu=[-27.909,29.8877,0.6081,-25.0013,31.8247,3.8635] dongu=1 kenar=3 
+Y47 tip=4007 alan=26.53 kutu=[-19.4107,18.4289,-44.2366,-7.95,20.0606,-39.983] dongu=1 kenar=4 
+Y48 tip=4002 alan=19.928 kutu=[-19,14.77,-42.7277,-13,18.3116,-41.4318] dongu=1 kenar=4 o=(0,18.7,32) eks=(0,-1,0) R=75.85
+Y49 tip=4001 alan=2.97 kutu=[-13,14.77,-44.4526,-13,17.9739,-42.7277] dongu=1 kenar=6 n=(-1,0,0) p=(-13,18.7,-42.7277) yuzNormal=(1,0,0)
+Y50 tip=4002 alan=11.7 kutu=[-19,15.77,-43.3366,-13,17.9694,-42.0514] dongu=1 kenar=4 o=(0,18.7,32) eks=(0,-1,0) R=76.45
+Y51 tip=4001 alan=3.076 kutu=[-19,14.77,-43.1865,-19,18.0627,-41.4318] dongu=1 kenar=6 n=(1,0,0) p=(-19,18.7,-41.4318) yuzNormal=(-1,0,0)
+Y52 tip=4001 alan=10.433 kutu=[-19,14.77,-44.4526,-13,14.77,-41.4318] dongu=1 kenar=4 n=(0,1,0) p=(0,14.77,32) yuzNormal=(0,-1,0)
+Y53 tip=4002 alan=6.134 kutu=[-19,14.77,-44.4526,-13,15.77,-43.1865] dongu=1 kenar=4 o=(0,15.77,32) eks=(0,-1,0) R=77.55
+Y54 tip=4001 alan=6.749 kutu=[-19,15.77,-44.4526,-13,15.77,-42.0514] dongu=1 kenar=4 n=(0,1,0) p=(0,15.77,32) yuzNormal=(0,1,0)
+
+--- Normal et (beklenen 1.6) ---
+  (-12,-35): ust=(-12,20.409,-35) n=(0,0.998,-0.07) dusey vurus: 20.409 18.805 | NORMAL ET = 1.6
+  (-20,-30): ust=(-20,20.802,-30) n=(0,0.995,-0.103) dusey vurus: 20.802 19.194 | NORMAL ET = 1.6
+  (-15,-10): ust=(-15,25.517,-10) n=(0,0.936,-0.353) dusey vurus: 25.517 23.809 | NORMAL ET = 1.6
+  (-25,-5): ust=(-25,27.594,-5) n=(-0.026,0.909,-0.415) dusey vurus: 27.594 25.837 | NORMAL ET = 1.6
+  (-10,10): ust=(-10,35.661,10) n=(0,0.917,-0.4) dusey vurus: 35.661 33.908 | NORMAL ET = 1.6
+  (-22,15): ust=(-22,36.979,15) n=(-0.324,0.933,-0.158) dusey vurus: 36.979 35.247 | NORMAL ET = 1.6
+  (-26,-25): ust=(-26,20.852,-25) n=(-0.289,0.954,-0.074) dusey vurus: 20.852 19.146 | NORMAL ET = 1.6
+  (-9,-20): ust=(-9,22.479,-20) n=(0,0.974,-0.228) dusey vurus: 22.479 20.837 | NORMAL ET = 1.6
+  (-18,5): ust=(-18,33.044,5) n=(0,0.851,-0.525) dusey vurus: 33.044 31.156 | NORMAL ET = 1.6
+  (-27,0): ust=(-27,29.693,0) n=(-0.337,0.824,-0.455) dusey vurus: 29.693 27.707 | NORMAL ET = 1.6
+  (-14,-42): ust=(-14,19.85,-42) n=(-0.028,0.976,-0.217) dusey vurus: 19.85 18.195 | NORMAL ET = 1.6
+  (-23,-38): ust=(-23,20.165,-38) n=(-0.083,0.987,-0.136) dusey vurus: 20.165 18.537 | NORMAL ET = 1.6
+--- Iüçnlar (tuü) ---
+  [nub ekseni aüaßç] (-19,05,45,-22,063) yîn (0,-1,0): 2: (-19.05,22.0254,-22.063) n(0,0.979,-0.202) | (-19.05,13.645,-22.063) n(0,-1,0) | 
+  [nub r1.3 aüaßç] (-20,35,45,-22,063) yîn (0,-1,0): 2: (-20.35,22.0254,-22.063) n(0,0.979,-0.202) | (-20.35,20.3925,-22.063) n(0,-0.98,0.198) | 
+  [nub áapç +X y14.5] (-15,14,5,-22,063) yîn (-1,0,0): 2: (-17.8,14.5,-22.063) n(1,0,0) | (-20.3,14.5,-22.063) n(-1,0,0) | 
+  [nub áapç +Z y14.5] (-19,05,14,5,-27) yîn (0,0,1): 4: (-19.05,14.5,-23.313) n(0,0,-1) | (-19.05,14.5,-20.813) n(0,0,1) | (-19.05,14.5,-19) n(0,0,-1) | (-19.05,14.5,-16) n(0,0,1) | 
+  [durdurucu ekseni aüaßç] (-19,05,45,-17,5) yîn (0,-1,0): 2: (-19.05,23.1057,-17.5) n(0,0.966,-0.259) | (-19.05,13.2762,-17.5) n(0,-1,0) | 
+  [durdurucu áapç +X y15] (-15,15,-17,5) yîn (-1,0,0): 2: (-17.55,15,-17.5) n(1,0,0) | (-20.55,15,-17.5) n(-1,0,0) | 
+  [durdurucu áapç +Z y15] (-19,05,15,-22) yîn (0,0,1): 3: (-19.05,15,-20.813) n(0,0,1) | (-19.05,15,-19) n(0,0,-1) | (-19.05,15,-16) n(0,0,1) | 
+  [menteüe ekseni +X] (-10,33,18) yîn (-1,0,0): 2: (-25.2239,33,18) n(0.654,-0.756,0) | (-27.6069,33,18) n(-0.688,0.726,0) | 
+  [menteüe y33.9 +X (delik iái)] (-10,33,9,18) yîn (-1,0,0): 2: (-24.1449,33.9,18) n(0.626,-0.779,0) | (-26.6247,33.9,18) n(-0.663,0.748,0) | 
+  [menteüe y34.1 +X (delik dçüç)] (-10,34,1,18) yîn (-1,0,0): 6: (-11.3,34.1,18) n(1,0,0) | (-13.3,34.1,18) n(-1,0,0) | (-17.2,34.1,18) n(1,0,0) | (-19.2,34.1,18) n(-1,0,0) | (-23.894,34.1,18) n(0.62,-0.785,0) | (-26.3973,34.1,18) n(-0.658,0.753,0) | 
+  [kulak iá x12.3 aüaßç z18] (-12,3,45,18) yîn (0,-1,0): 4: (-12.3,38.1918,18) n(0,0.98,-0.2) | (-12.3,34,18) n(0,-1,0) | (-12.3,32,18) n(0,1,0) | (-12.3,31,18) n(0,-1,0) | 
+  [kulak dçü x18.2 aüaßç z18] (-18,2,45,18) yîn (0,-1,0): 4: (-18.2,38.1918,18) n(0,0.98,-0.2) | (-18.2,34,18) n(0,-1,0) | (-18.2,32,18) n(0,1,0) | (-18.2,31,18) n(0,-1,0) | 
+  [kulak iá x12.3 +Z y33] (-12,3,33,10) yîn (0,0,1): 4: (-12.3,33,16) n(0,0,-1) | (-12.3,33,17) n(0,0,1) | (-12.3,33,19) n(0,0,-1) | (-12.3,33,20) n(0,0,1) | 
+  [kulak dçü x18.2 +Z y33] (-18,2,33,10) yîn (0,0,1): 4: (-18.2,33,16) n(0,0,-1) | (-18.2,33,17) n(0,0,1) | (-18.2,33,19) n(0,0,-1) | (-18.2,33,20) n(0,0,1) | 
+  [kulak iá x12.3 +Z y36] (-12,3,36,10) yîn (0,0,1): 4: (-12.3,36,10.8013) n(0,0.925,-0.38) | (-12.3,36,15.7258) n(0,-0.964,0.268) | (-12.3,36,16) n(0,0,-1) | (-12.3,36,20) n(0,0,1) | 
+  [kulaklar +X y31.5 z17] (-5,31,5,17) yîn (-1,0,0): 6: (-11.3,31.5,17) n(1,0,0) | (-13.3,31.5,17) n(-1,0,0) | (-17.2,31.5,17) n(1,0,0) | (-19.2,31.5,17) n(-1,0,0) | (-26.8593,31.5,17) n(0.697,-0.717,0) | (-28.0052,31.5,17) n(-1,0,-0.026) | 
+  [dil/baß x16 R77.3 aüaßç] (-16,45,-43,626) yîn (0,-1,0): 2: (-16,15.77,-43.626) n(0,1,0) | (-16,14.77,-43.626) n(0,-1,0) | 
+  [dil/baß x16 R76.55 aüaßç] (-16,45,-42,859) yîn (0,-1,0): 4: (-16,19.4509,-42.8592) n(-0.076,0.905,-0.418) | (-16,17.6053,-42.8592) n(0.11,-0.815,0.569) | (-16,15.77,-42.8592) n(0,1,0) | (-16,14.77,-42.8592) n(0,-1,0) | 
+  [dil/baß x16 R76.1 aüaßç] (-16,45,-42,399) yîn (0,-1,0): 2: (-16,19.6417,-42.399) n(-0.06,0.937,-0.345) | (-16,14.77,-42.399) n(0,-1,0) | 
+  [radyal x16 yînÅ y15.27 (dil)] (-16,15,27,-40,25) yîn (-0,216,0,-0,976): 2: (-16.4,15.27,-42.0558) n(0.216,0,0.976) | (-16.7676,15.27,-43.7156) n(-0.216,0,-0.976) | 
+  [radyal x16 yînÅ y17 (baß)] (-16,17,-40,25) yîn (-0,216,0,-0,976): 2: (-16.4,17,-42.0558) n(0.216,0,0.976) | (-16.5297,17,-42.6416) n(-0.216,0,-0.976) | 
+  [dil x yînÅ y15.27 R77] (-10,15,27,-43,319) yîn (-1,0,0): 2: (-13,15.27,-43.3193) n(1,0,0) | (-18.4663,15.27,-43.3193) n(-0.238,0,-0.971) | 
+  [iá kenar -X y28 z0] (-12,28,0) yîn (1,0,0): 0: 
+  [arka kenar +Z x20 y36] (-20,36,10) yîn (0,0,1): 2: (-20,36,10.8013) n(0,0.925,-0.38) | (-20,36,15.9931) n(0.146,-0.966,0.214) | 
+belge diskten aáçldç: 261125-013 öst Kabuk.SLDPRT (11/26/2026 02:26:24)
+AÄ: 261125-013 öst Kabuk.SLDPRT înceden aáçk=False kirli=False
+öst Kabuk denklemleri:
+  0: "Et"= 2  => 2
+  1: "TusEt"= 1.6  => 1.6
+  2: "TusBosluk"= 0.35  => 0.35
+  3: "TekerYarikBosluk"= 0.6  => 0.6
+  4: "Kayar"= 0.2  => 0.2
+  5: "PlungerBosluk"= 0.2  => 0.2
+  6: "Strok"= 0.9  => 0.9
+  7: "AyrimY"= 2.4  => 2.4
+  8: "TabanAltY"= 0.4  => 0.4
+  9: "KartAltY"= 5.85  => 5.85
+  10: "KartUstY"= 7.445  => 7.445
+  11: "EksBosluk"= 0.25  => 0.25
+  12: "PenOfset"= 3  => 3
+  13: "TusOfset"= "PenOfset" + "TusBosluk"  => 3.35
+  14: "PulT"= 0.3  => 0.3
+  15: "CentikPayUSB"= 0.15  => 0.15
+  16: "KabloY"= "AyrimY" + 4.5 / 2  => 4.65
+  17: "DurBilezikCap"= 2  => 2
+  18: "AyrimY@Ayrçm DÅzlemi" = "AyrimY"  => 2.4
+  19: "OnYZ@Yan Siluet Taslaßç" = "OnUcZ@Gîvde KÅtÅßÅ Taslaßç"  => 48
+  20: "KesitKapanisY@Kesit Taslaßç" = "KapanisY@Yan Siluet Taslaßç"  => 60
+  21: "KabukEt@Kabuk" = "Et"  => 2
+  22: "PenOnR@Saß Tuü Penceresi Taslaßç" = "OnR@Gîvde KÅtÅßÅ Taslaßç" - "PenOfset"  => 77
+  23: "YarikX@Tekerlek Yarçßç Taslaßç" = 7 / 2 + "TekerYarikBosluk"  => 4.1
+  24: "KuleY@Kule DÅzlemi" = "KartUstY"  => 7.445
+  25: "DelikAraX@Arka Insert Delikleri ù3.2x4 Konumlarç" = "KuleAraX@Arka Insert Kuleleri Taslaßç"  => 45.72
+  26: "DelikZ@Arka Insert Delikleri ù3.2x4 Konumlarç" = "KuleArkaZ@Arka Insert Kuleleri Taslaßç"  => 28.829
+  27: "DelikAraX@ôn Insert Delikleri ù3.2x4 Konumlarç" = "KuleAraX@ôn Insert Kuleleri - Alt BîlÅm Taslaßç"  => 45.72
+  28: "DelikZ@ôn Insert Delikleri ù3.2x4 Konumlarç" = "KuleOnZ@ôn Insert Kuleleri - Alt BîlÅm Taslaßç"  => 28.829
+  29: "DelikAraX@ôn Vida Geáiü Delikleri ù2.4 Konumlarç" = "KuleAraX@ôn Insert Kuleleri - Alt BîlÅm Taslaßç"  => 45.72
+  30: "DelikZ@ôn Vida Geáiü Delikleri ù2.4 Konumlarç" = "KuleOnZ@ôn Insert Kuleleri - Alt BîlÅm Taslaßç"  => 28.829
+  31: "KabloY@Kablo Äçkçüç Taslaßç" = "KabloY"  => 4.65
+  32: "KabloAltY@Kablo Äçkçüç Taslaßç" = "AyrimY"  => 2.4
+  33: "OnYZ@Siluet Tekrar Kesimi Taslaßç" = "OnYZ@Yan Siluet Taslaßç"  => 48
+  34: "OnY@Siluet Tekrar Kesimi Taslaßç" = "OnY@Yan Siluet Taslaßç"  => 19.5
+  35: "OnEgim@Siluet Tekrar Kesimi Taslaßç" = "OnEgim@Yan Siluet Taslaßç"  => 4
+  36: "SilBasZ@Siluet Tekrar Kesimi Taslaßç" = "SilBasZ@Yan Siluet Taslaßç"  => 63
+  37: "IcR@Siluet Tekrar Kesimi Taslaßç" = "IcR@Yan Siluet Taslaßç"  => 80
+  38: "OnSirtR@Siluet Tekrar Kesimi Taslaßç" = "OnSirtR@Yan Siluet Taslaßç"  => 40
+  39: "TepeZ@Siluet Tekrar Kesimi Taslaßç" = "TepeZ@Yan Siluet Taslaßç"  => 26
+  40: "TepeY@Siluet Tekrar Kesimi Taslaßç" = "TepeY@Yan Siluet Taslaßç"  => 39
+  41: "ArkaSirtR@Siluet Tekrar Kesimi Taslaßç" = "ArkaSirtR@Yan Siluet Taslaßç"  => 70
+  42: "SonR@Siluet Tekrar Kesimi Taslaßç" = "SonR@Yan Siluet Taslaßç"  => 16
+  43: "SonZ@Siluet Tekrar Kesimi Taslaßç" = "SonZ@Yan Siluet Taslaßç"  => 76
+  44: "SilSonZ@Siluet Tekrar Kesimi Taslaßç" = "SilSonZ@Yan Siluet Taslaßç"  => 80
+  45: "KapanisY@Siluet Tekrar Kesimi Taslaßç" = "KapanisY@Yan Siluet Taslaßç"  => 60
+  Status=45
+
+--- öst Kabuk: dil ÅstÅ bant iá yÅzÅ (dil ÅstÅ 15.77; beklenen fark >= 0.05) ---
+  x -13,05 R 77,02: y vuruülarç 19,1646 16,6028 | iá yÅz - 15.77 = 0,8328
+  x -13,05 R 77,3: y vuruülarç 18,9905 16,2399 | iá yÅz - 15.77 = 0,4699
+  x -13,05 R 77,54: y vuruülarç 18,8235 15,8412 | iá yÅz - 15.77 = 0,0712
+  x -14,5 R 77,02: y vuruülarç 19,1824 16,6206 | iá yÅz - 15.77 = 0,8506
+  x -14,5 R 77,3: y vuruülarç 19,0082 16,2575 | iá yÅz - 15.77 = 0,4875
+  x -14,5 R 77,54: y vuruülarç 18,841 15,8587 | iá yÅz - 15.77 = 0,0887
+  x -16 R 77,02: y vuruülarç 19,2029 16,641 | iá yÅz - 15.77 = 0,871
+  x -16 R 77,3: y vuruülarç 19,0285 16,2777 | iá yÅz - 15.77 = 0,5077
+  x -16 R 77,54: y vuruülarç 18,8612 15,8788 | iá yÅz - 15.77 = 0,1088
+  x -17,5 R 77,02: y vuruülarç 19,2254 16,6635 | iá yÅz - 15.77 = 0,8935
+  x -17,5 R 77,3: y vuruülarç 19,0509 16,3001 | iá yÅz - 15.77 = 0,5301
+  x -17,5 R 77,54: y vuruülarç 18,8834 15,901 | iá yÅz - 15.77 = 0,131
+  x -18,95 R 77,02: y vuruülarç 19,2493 16,6873 | iá yÅz - 15.77 = 0,9173
+  x -18,95 R 77,3: y vuruülarç 19,0745 16,3237 | iá yÅz - 15.77 = 0,5537
+  x -18,95 R 77,54: y vuruülarç 18,9069 15,9244 | iá yÅz - 15.77 = 0,1544
+--- öst Kabuk çüçnlarç (pencere/kulak) ---
+  [UK menteüe ekseni +X] (-5,33,18) yîn (-1,0,0): 0: 
+  [UK menteüe y33.85 +X] (-5,33,85,18) yîn (-1,0,0): 2: (-21.03,33.85,18) n(0.857,-0.515,0) | (-21.5,33.85,18) n(-1,0,0) | 
+  [UK pencere iá kenar -X z0 y28] (-12,28,0) yîn (1,0,0): 4: (-7.6,28,0) n(-1,0,0) | (7.6,28,0) n(1,0,0) | (27.9101,28,0) n(-1,0,0.026) | (29.2884,28,0) n(0.721,0.604,-0.339) | 
+  [UK pencere arka +Z x20 y36] (-20,36,10) yîn (0,0,1): 4: (-20,36,20.55) n(0,0,-1) | (-20,36,24) n(0,0,1) | (-20,36,36.3499) n(0.264,-0.96,-0.092) | (-20,36,46.2731) n(0,0.957,0.29) | 
+--- Kontrol: tuü ? tuü (beklenen = tuü hacmi) ---
+  Sol Tuü ? Sol Tuü: hata 0, paráa 1, hacim 2250.279075 mm3
+  TOPLAM kesiüim 2250.279075 mm3
+
+--- Kesiüim tuü ? öst Kabuk (beklenen 0) ---
+  Sol Tuü ? öst Kabuk: hata 0, paráa 0, hacim 0 mm3
+  TOPLAM kesiüim 0 mm3
+
+belge diskten aáçldç: 261125-009 PCB Referans.SLDPRT (11/26/2026 01:13:21)
+AÄ: 261125-009 PCB Referans.SLDPRT înceden aáçk=False kirli=False
+--- PCB Referans gîvdeleri ---
+  'SW4 D2F Gîvdesi': x -3.868.94 y 7.44512.445 z -5.3130.487 hacim 371.2
+  'Enkoder Gîvde Kutusu': x -13.59-9.19 y 7.44518.445 z -22.493-12.893 hacim 419.853
+  'SW2 D2F Gîvdesi': x 16.1521.95 y 7.44512.445 z -26.593-13.793 hacim 371.2
+  'Kart': x -24.89224.892 y 5.857.445 z -30.86130.861 hacim 4142.315
+  'Enkoder Gîbek Silindiri': x -15.39-7.39 y 11.84517.045 z -20.293-15.093 hacim 88.467
+  'PMW3360 SensîrÅ': x -4.554.55 y 7.44510.745 z 2.82719.027 hacim 486.486
+  'Dupont Fiüi': x -20.41-10.05 y 9.98523.985 z 27.71330.453 hacim 397.41
+  'SW5 Plunger': x -18.98-17.78 y 12.44513.445 z 3.7576.657 hacim 3.48
+  'SW3 Plunger': x 9.9812.88 y 12.44513.445 z -18.218-17.018 hacim 3.48
+  'SW1 Plunger': x -20.5-17.6 y 12.44513.445 z -22.663-21.463 hacim 3.48
+  'SW5 D2F Gîvdesi': x -22.91-10.11 y 7.44512.445 z 2.3078.107 hacim 371.2
+  'USB Baülçßç': x -20.31-10.15 y 7.44515.985 z 27.81330.353 hacim 220.387
+  'SW3 D2F Gîvdesi': x 8.5314.33 y 7.44512.445 z -22.148-9.348 hacim 371.2
+  'RP2040 Yongasç': x 14.28521.285 y 7.4458.365 z 12.11619.116 hacim 45.08
+  'SW1 D2F Gîvdesi': x -21.95-16.15 y 7.44512.445 z -26.593-13.793 hacim 371.2
+  'SW6 Plunger': x -18.98-17.78 y 12.44513.445 z 21.53724.437 hacim 3.48
+  'SW4 Plunger': x 0.071.27 y 12.44513.445 z -3.863-0.963 hacim 3.48
+  'SW2 Plunger': x 17.620.5 y 12.44513.445 z -22.663-21.463 hacim 3.48
+  'SW6 D2F Gîvdesi': x -22.91-10.11 y 7.44512.445 z 20.08725.887 hacim 371.2
+
+--- Kesiüim tuü ? PCB (beklenen 0) ---
+  Sol Tuü ? SW4 D2F Gîvdesi: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? Enkoder Gîvde Kutusu: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW2 D2F Gîvdesi: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? Kart: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? Enkoder Gîbek Silindiri: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? PMW3360 SensîrÅ: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? Dupont Fiüi: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW5 Plunger: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW3 Plunger: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW1 Plunger: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW5 D2F Gîvdesi: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? USB Baülçßç: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW3 D2F Gîvdesi: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? RP2040 Yongasç: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW1 D2F Gîvdesi: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW6 Plunger: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW4 Plunger: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW2 Plunger: hata 0, paráa 0, hacim 0 mm3
+  Sol Tuü ? SW6 D2F Gîvdesi: hata 0, paráa 0, hacim 0 mm3
+  TOPLAM kesiüim 0 mm3
+
+kirli (sonda) 261125-015 Sol Tuü.SLDPRT: True
+kirli (sonda) 261125-013 öst Kabuk.SLDPRT: False
+kirli (sonda) 261125-009 PCB Referans.SLDPRT: False
+kapatçldç (kaydedilmeden): 261125-015 Sol Tuü.SLDPRT
+kapatçldç (kaydedilmeden): 261125-013 öst Kabuk.SLDPRT
+kapatçldç (kaydedilmeden): 261125-009 PCB Referans.SLDPRT
+tuü dosyasç deßiüti mi: False

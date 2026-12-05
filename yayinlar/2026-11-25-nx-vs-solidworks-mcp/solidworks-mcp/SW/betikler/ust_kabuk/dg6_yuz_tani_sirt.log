@@ -1,0 +1,31 @@
+SW kilidi dolu, bekleniyor: Sahip: fare-yan-tus-strok | PID: 97548 | Başlangıç: 2026-11-26 01:41:45 | Tahmini bitiş: 02:01 | 
+===== SirtR 7.5  (Parça99) =====
+SONUÇ: kabuklu hacim 27882.14, dolu 190174.75, radyussuz 191610.06; x -3232, y 2,439, z -4874
+SONUÇ yüzler dolu: toplam=48 diger(4007)=30 duzlem=4 silindir=14 govde=1; son: toplam=95 diger(4007)=60 duzlem=7 silindir=28 govde=1
+Sırt Radyusu R7.5 : 12 yüz
+   bspline/diğer(4007)    alan    51.78 mm²; GetBox z -32.6-13.3; gerçek x -29.41-20.12 y 18.6724.34 z -32.62-13.35 (57 üçgen)
+      komşu: Üst Kenar Radyusları R6×2, Yan Siluet Kesimi×2
+   bspline/diğer(4007)    alan    22.33 mm²; GetBox z 0.68.6; gerçek x 23.5229.98 y 30.3533.00 z 0.618.61 (32 üçgen)
+      komşu: Kesit Kesimi×1, Üst Kenar Radyusları R6×1, Yan Siluet Kesimi×1, Sırt Radyusu R7.5×1
+   bspline/diğer(4007)    alan   108.13 mm²; GetBox z 5.826.0; gerçek x -28.27-17.36 y 32.3639.00 z 5.7726.00 (117 üçgen)
+      komşu: Sırt Radyusu R7.5×2, Kesit Kesimi×1, Yan Siluet Kesimi×1
+   bspline/diğer(4007)    alan   132.09 mm²; GetBox z 26.052.0; gerçek x -28.27-17.36 y 32.3639.00 z 26.0051.98 (98 üçgen)
+      komşu: Sırt Radyusu R7.5×2, Yan Siluet Kesimi×1, Kesit Kesimi×1
+   bspline/diğer(4007)    alan    11.43 mm²; GetBox z 4.69.6; gerçek x -29.27-22.99 y 31.2733.73 z 4.609.56 (20 üçgen)
+      komşu: Sırt Radyusu R7.5×2, Kesit Kesimi×1, Yan Siluet Kesimi×1
+   bspline/diğer(4007)    alan    16.11 mm²; GetBox z 49.255.2; gerçek x -29.15-22.99 y 31.4134.05 z 49.2054.74 (18 üçgen)
+      komşu: Kesit Kesimi×1, Üst Kenar Radyusları R6×1, Yan Siluet Kesimi×1, Sırt Radyusu R7.5×1
+   bspline/diğer(4007)    alan    22.33 mm²; GetBox z 0.68.6; gerçek x -29.98-23.52 y 30.3533.00 z 0.618.61 (33 üçgen)
+      komşu: Yan Siluet Kesimi×1, Üst Kenar Radyusları R6×1, Kesit Kesimi×1, Sırt Radyusu R7.5×1
+   bspline/diğer(4007)    alan   108.14 mm²; GetBox z 5.826.0; gerçek x 17.3628.27 y 32.3639.00 z 5.7726.00 (106 üçgen)
+      komşu: Sırt Radyusu R7.5×2, Kesit Kesimi×1, Yan Siluet Kesimi×1
+   bspline/diğer(4007)    alan    11.43 mm²; GetBox z 4.69.6; gerçek x 22.9929.27 y 31.2733.73 z 4.609.56 (20 üçgen)
+      komşu: Sırt Radyusu R7.5×2, Yan Siluet Kesimi×1, Kesit Kesimi×1
+   bspline/diğer(4007)    alan   132.09 mm²; GetBox z 26.052.0; gerçek x 17.3628.27 y 32.3639.00 z 26.0051.98 (108 üçgen)
+      komşu: Sırt Radyusu R7.5×2, Kesit Kesimi×1, Yan Siluet Kesimi×1
+   bspline/diğer(4007)    alan    51.76 mm²; GetBox z -32.6-13.3; gerçek x 20.1229.41 y 18.6724.34 z -32.62-13.35 (52 üçgen)
+      komşu: Yan Siluet Kesimi×2, Üst Kenar Radyusları R6×2
+   bspline/diğer(4007)    alan    16.11 mm²; GetBox z 49.255.2; gerçek x 22.9929.15 y 31.4134.05 z 49.2054.74 (19 üçgen)
+      komşu: Yan Siluet Kesimi×1, Üst Kenar Radyusları R6×1, Kesit Kesimi×1, Sırt Radyusu R7.5×1
+kaydedilmeden kapatıldı: Parça99
+açık belgeler (sonra): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT

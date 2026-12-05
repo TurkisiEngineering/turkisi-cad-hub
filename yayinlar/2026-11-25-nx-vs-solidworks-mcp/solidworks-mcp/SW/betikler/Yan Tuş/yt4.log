@@ -1,0 +1,75 @@
+SW kilidi dolu, bekleniyor: Sahip: fare-A-dg6-yuz-tani | PID: 17728 | Başlangıç: 2026-11-26 01:41:52 | Tahmini bitiş: 01:51 | 
+dosya: C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-011 Yan Tuş.SLDPRT
+belge diskten açıldı: 261125-011 Yan Tuş.SLDPRT (11/26/2026 01:23:41)
+belge: 261125-011 Yan Tuş.SLDPRT (bu betik açtı: True); kirli: False
+  önce: hacim 709,9008, kutu X -32,39  -17,13, Y 12  23,75, Z -5,793  8,207, gövde 'Ped Kenar Radyusları R0.8'
+  mevcut denklemler:
+    [0] "NubZ@Kol Nubu Taslağı" = "KolBasZ@Kol Kolu Düzlemi" + "KolEn@Kol" / 2   5,207
+    [1] "DurZ@Kol Durdurucu Taslağı" = "KolBasZ@Kol Kolu Düzlemi"   3,207
+    [2] "DurBoy@Kol Durdurucu Taslağı" = "KolEn@Kol"   4
+    [3] "KolAltDuzlemY@Kol Alt Düzlemi" = "KolAltY@Kol Taslağı"   14,145
+    [4] "PedAltY@Ped Taslağı" = "PimY@Göbek ve Bağlantı Taslağı" + "BagUstY@Göbek ve Bağlantı Taslağı"   18,25
+    [5] "PedSagX@Ped Taslağı" = "PimX@Göbek ve Bağlantı Taslağı"   26
+    [6] "KolSolX@Kol Taslağı" = "PimX@Göbek ve Bağlantı Taslağı"   26
+    [7] "PimDelikX@Ø2 Pim Deliği Konumları" = "PimX@Göbek ve Bağlantı Taslağı"   26
+    [8] "PimDelikY@Ø2 Pim Deliği Konumları" = "PimY@Göbek ve Bağlantı Taslağı"   14
+  ölçü PimX@Göbek ve Bağlantı Taslağı = 26 (beklenen 26)
+  ölçü NubX@Kol Nubu Taslağı = 18.38 (beklenen 18.38)
+  ölçü NubBoy@Kol Nubu = 0.5 (beklenen 0.5)
+  ölçü KolAltY@Kol Taslağı = 14.145 (beklenen 14.145)
+  ölçü DurX@Kol Durdurucu Taslağı = 22 (beklenen 22)
+  ölçü DurEn@Kol Durdurucu Taslağı = 1.5 (beklenen 1.5)
+  ölçü DurYukseklik@Kol Durdurucu = 1.05 (beklenen 1.05)
+  ölçü KolAltDuzlemY@Kol Alt Düzlemi = 14.145 (beklenen 14.145)
+  gövde adı: 'Yan Tuş'
+  Add2  9 : "Strok" = 0.9
+  Add2  10 : "PlungerBosluk" = 0.2
+  Add2  11 : "KolAltY@Kol Taslağı" = 13.445 + "PlungerBosluk" + "NubBoy@Kol Nubu"
+  Add2  12 : "DurYukseklik@Kol Durdurucu" = "KolAltY@Kol Taslağı" - 12.445 - "Strok" * ("PimX@Göbek ve Bağlantı Taslağı" - "DurX@Kol Durdurucu Taslağı" + "DurEn@Kol Durdurucu Taslağı") / ("PimX@Göbek ve Bağlantı Taslağı" - "NubX@Kol Nubu Taslağı")
+  denklemlerden sonra: KolAltY 14.145, NubBoy 0.5, DurYukseklik 1.0503937007874 (beklenen 1,050394); hacim 709,9032 (fark 0,0024); kutu X -32,39  -17,13, Y 12  23,75, Z -5,793  8,207; hatalı 'yok'
+  durdurucu alt yüzü y 13,094606'da: True
+  Strok=1.0: Strok değeri 1, DurYukseklik 0,978215 (beklenen 0,978215), alt yüz y 13,166785'da True, nub ucu y 13.645'te True; hacim 709,4701 (beklenen 709,4701); kutu X -32,39  -17,13, Y 12  23,75, Z -5,793  8,207; hatalı 'yok'
+  geri (Strok 0.9): DurYukseklik 1,050394, hacim 709,9032
+  son denklemler:
+    [0] "NubZ@Kol Nubu Taslağı" = "KolBasZ@Kol Kolu Düzlemi" + "KolEn@Kol" / 2   5,207
+    [1] "DurZ@Kol Durdurucu Taslağı" = "KolBasZ@Kol Kolu Düzlemi"   3,207
+    [2] "DurBoy@Kol Durdurucu Taslağı" = "KolEn@Kol"   4
+    [3] "KolAltDuzlemY@Kol Alt Düzlemi" = "KolAltY@Kol Taslağı"   14,145
+    [4] "PedAltY@Ped Taslağı" = "PimY@Göbek ve Bağlantı Taslağı" + "BagUstY@Göbek ve Bağlantı Taslağı"   18,25
+    [5] "PedSagX@Ped Taslağı" = "PimX@Göbek ve Bağlantı Taslağı"   26
+    [6] "KolSolX@Kol Taslağı" = "PimX@Göbek ve Bağlantı Taslağı"   26
+    [7] "PimDelikX@Ø2 Pim Deliği Konumları" = "PimX@Göbek ve Bağlantı Taslağı"   26
+    [8] "PimDelikY@Ø2 Pim Deliği Konumları" = "PimY@Göbek ve Bağlantı Taslağı"   14
+    [9] "Strok" = 0.9   0,9
+    [10] "PlungerBosluk" = 0.2   0,2
+    [11] "KolAltY@Kol Taslağı" = 13.445 + "PlungerBosluk" + "NubBoy@Kol Nubu"   14,145
+    [12] "DurYukseklik@Kol Durdurucu" = "KolAltY@Kol Taslağı" - 12.445 - "Strok" * ("PimX@Göbek ve Bağlantı Taslağı" - "DurX@Kol Durdurucu Taslağı" + "DurEn@Kol Durdurucu Taslağı") / ("PimX@Göbek ve Bağlantı Taslağı" - "NubX@Kol Nubu Taslağı")   1,0503937007874
+KONTROL RAPORU:
+KONTROL: sorun bulunmadı
+Rebuild hatası olan unsurlar: yok
+Varsayılan adlı unsur/taslak (anlamlı ad ver): yok
+Tam tanımlı olmayan taslaklar: yok
+Adsız ölçüler (D1 gibi): yok
+Delik verisi (unsurlar.md, Delik Sihirbazı): yok
+Boş kesim listesi öğeleri (Sw.DeleteFeature ile sil): yok
+Katı gövde sayısı: 1
+Hacim: 709,903 mm³   Kütle: 0,001 kg
+Dış ölçüler: 15,26 x 11,75 x 14 mm  (min -32,39,12,-5,79)
+Kesin dış ölçüler: 15,26 x 11,75 x 14 mm  (min -32,39,12,-5,79; Body2.GetExtremePoint)
+Malzeme: solidworks materials|PET|247
+Özellikler (konfigürasyon Varsayılan): -   eksik: Boyut, Adet, HM Malzeme
+Özellikler (dosya): Boyut = 15,3x11,8x14; Adet = 2; HM Malzeme = PLA
+Kaydedilmemiş değişiklik: VAR
+Kozmetik diş ölçüleri adsız (D1 derinlik, D2 çap; Sw.RenameDim): yok
+Delik Sihirbazı alt taslağı varsayılan adlı (Delik.Name2): yok
+Sac-Levha oto. boşaltma (yeni taban flanşında oturum içinde 0 okunur, ölçüm tuzağı: kaydet-kapat-aç sonrası yeniden çalıştır; yeniden açılmış belgede de 0 ise Sac.SetRelief): yok
+Ürün türü: plastik-talaşlı: plastik (SW malzemesi 'PET', sınıf Plastikler), serbest form yüz yok (Boyut = ham malzeme; döküm/şişirme ürünse Rapor3(doc, ayriGovdeBeklenen, true))  (cam/plastik çağıran tarafından EVET verildi)
+Boyut (cam/plastik, dosya): '15,3x11,8x14' = kesin dış kutu 15,26 x 11,75 x 14 mm (en büyük fark 0,05 mm)
+
+  kesin kutu: X -32,39  -17,13, Y 12  23,75, Z -5,793  8,207; hacim 709,9032; kütle 1,008 g
+  KAYIT TAMAM: SaveAs3  0; dosya saati değişti; kopya testi SaveAs3  0, 112421 bayt; kirli False
+  kayıt denetimi: dosya 154316 bayt, katı gövde 1
+kapatıldı: 261125-011 Yan Tuş.SLDPRT
+belge diskten açıldı: 261125-011 Yan Tuş.SLDPRT (11/26/2026 01:42:57)
+  yeniden açılınca: gövde 'Yan Tuş' (1), hacim 709,9032, DurYukseklik 1,050394, KolAltY 14,145, denklem 13, kirli False
+kapatıldı: 261125-011 Yan Tuş.SLDPRT

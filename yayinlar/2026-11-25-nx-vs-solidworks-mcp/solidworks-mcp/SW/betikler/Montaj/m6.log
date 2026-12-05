@@ -1,0 +1,38 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261126032525
+Username: <gizlendi>
+RunAs User: <gizlendi>
+Configuration Name: 
+Machine: <gizlendi>
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File m6_ekran_kapat.ps1
+Process ID: 57580
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+etkinleştirme: ''
+Kaydedildi: C:\Users\<kullanıcı>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\montaj_izometrik.png
+Kaydedildi: C:\Users\<kullanıcı>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\montaj_alt.png
+montaj kaydedilmemiş değişiklik: True
+kayıt: KAYIT TAMAM: SaveAs3 → 0; dosya saati değişti; kirli False
+açık belgeler (önce): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT | 261125-011 Yan Tuş.SLDPRT | 261125-015 Sol Tuş.SLDPRT | 261125-013 Üst Kabuk.SLDPRT | 261125-012 DPI Tuşu.SLDPRT | 261125-009 PCB Referans.SLDPRT | 261125-010 Tekerlek.SLDPRT | 261125-008 Alt Kabuk.SLDPRT | 261125-014 Sağ Tuş.SLDPRT | 261125-016 Oyuncu Faresi Montajı.SLDASM
+  kapatıldı: 261125-016 Oyuncu Faresi Montajı.SLDASM (kirli bayrağı False; hâlâ açık: False)
+  kapatıldı: 261125-011 Yan Tuş.SLDPRT (kirli bayrağı True; hâlâ açık: False)
+  kapatıldı: 261125-015 Sol Tuş.SLDPRT (kirli bayrağı True; hâlâ açık: False)
+  kapatıldı: 261125-013 Üst Kabuk.SLDPRT (kirli bayrağı True; hâlâ açık: False)
+  kapatıldı: 261125-012 DPI Tuşu.SLDPRT (kirli bayrağı True; hâlâ açık: False)
+  kapatıldı: 261125-009 PCB Referans.SLDPRT (kirli bayrağı True; hâlâ açık: False)
+  kapatıldı: 261125-010 Tekerlek.SLDPRT (kirli bayrağı True; hâlâ açık: False)
+  kapatıldı: 261125-008 Alt Kabuk.SLDPRT (kirli bayrağı True; hâlâ açık: False)
+  kapatıldı: 261125-014 Sağ Tuş.SLDPRT (kirli bayrağı True; hâlâ açık: False)
+açık belgeler (sonra): 261125-002 PCB Referans.SLDPRT | 261125-003 Alt Kabuk.SLDPRT
+**********************
+Windows PowerShell transcript end
+End time: 20261126032536
+**********************

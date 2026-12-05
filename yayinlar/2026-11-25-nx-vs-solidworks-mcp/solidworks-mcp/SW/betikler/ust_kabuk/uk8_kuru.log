@@ -1,0 +1,21 @@
+﻿önceden açık: False
+belge diskten açıldı: 261125-013 Üst Kabuk.SLDPRT (11/26/2026 02:26:24)
+belge: 261125-013 Üst Kabuk.SLDPRT (C:\Claude SolidWorks Örnekleri\30 - DIY Oyuncu Faresi\261125-013 Üst Kabuk.SLDPRT)
+ÖNCE: hacim 23422.661 mm³; kesin kutu x -3232, y 2.439, z -4874; hata/uyarılı unsur: yok
+  U10 tanım: Ø1.8, Ø1.8 kör 12, uç 118°, tip 22
+  U9  tanım: Ø3.2, Ø3.2 kör 4, uç 118°, tip 22
+  koni yükseklikleri: Ø1.8  0.5408, Ø3.2  0.9614
+    [U10 ÖNCE x+ r0.02] vuruşlar (x): 
+    [U10 ÖNCE x- r0.02] vuruşlar (x): 
+    [U9 ÖNCE x+ r0.02 aşağı] vuruşlar (y): 36.8413 / 34.3757 / 12.745 / 12.3944
+    [U9 ÖNCE x- r0.02 aşağı] vuruşlar (y): 36.869 / 34.4057 / 12.745 / 12.3944
+--- (3) Ön kule üst bölümünün çentik üstü aşağı bakan yüzleri (y ? 12.745) ---
+    yüz: normal (0,1,0), alan 10.1426 mm², kutu x -28.208-25.096, z -30.829-26.829
+    yüz: normal (0,1,0), alan 10.1426 mm², kutu x 25.09628.208, z -30.829-26.829
+    yüz: normal (0,-1,0), alan 0.8044 mm², kutu x -22.15-20.657, z -26.793-25.914
+    yüz: normal (0,-1,0), alan 0.8044 mm², kutu x 20.65722.15, z -26.793-25.914
+    çentik köşesi eksene 2.156 (dx 0.71, dz 2.036); vida geçişi Ø2.4 eti 0.956; çentik sürdürülürse insert Ø3.2 eti 0.556
+    [ön kule ekseni x+ r0.02 aşağı] vuruşlar (y): 
+    [ön kule ekseni x- r0.02 aşağı] vuruşlar (y): 
+KURU ÇALIŞMA: değişiklik yapılmadı
+kuru çalışma: kaydedilmeden kapatıldı: 261125-013 Üst Kabuk.SLDPRT

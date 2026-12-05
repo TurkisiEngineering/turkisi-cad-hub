@@ -1,0 +1,22 @@
+Kaydedildi: C:\Users\<kullanici>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\grupB_PCBReferans.png
+  ekran: C:\Users\<kullanici>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\grupB_PCBReferans.png
+belge diskten aáçldç: 261125-009 PCB Referans.SLDPRT (11/26/2026 01:13:21)
+261125-009 PCB Referans.SLDPRT: yeniden aáçldç; gîvde 19; hacim 8048,078; kutu X -24,89224,892  Y 5,8523,985  Z -30,86130,861; malzeme Steel
+  gîvdeler: SW3 Plunger, SW1 Plunger, SW5 D2F Gîvdesi, USB Baülçßç, SW3 D2F Gîvdesi, RP2040 Yongasç, SW1 D2F Gîvdesi, SW6 Plunger, SW4 Plunger, SW2 Plunger, SW6 D2F Gîvdesi, SW4 D2F Gîvdesi, Enkoder Gîvde Kutusu, SW2 D2F Gîvdesi, Kart, Enkoder Gîbek Silindiri, PMW3360 SensîrÅ, Dupont Fiüi, SW5 Plunger
+  îzellikler: HM Malzeme='Referans (basçlmaz)' Adet='1' Boyut='49,8x18,1x61,7' Revizyon='0'
+  Tançm='Fare PCB referansç: kart + yer kaplama gîvdeleri (basçlmaz)'
+  kapatçldç
+Kaydedildi: C:\Users\<kullanici>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\grupB_Tekerlek.png
+  ekran: C:\Users\<kullanici>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\grupB_Tekerlek.png
+belge diskten aáçldç: 261125-010 Tekerlek.SLDPRT (11/26/2026 01:18:47)
+261125-010 Tekerlek.SLDPRT: yeniden aáçldç; gîvde 1; hacim 2690,72; kutu X -9,5913,5  Y 3,45625,434  Z -28,682-6,704; malzeme solidworks materials|PET|247
+  îzellikler: HM Malzeme='PLA' Adet='1' Boyut='23,1x22x22' Revizyon='0'
+  Tançm='Fare tekerleßi ù22x7, 24 oluk; tek paráa aks (D saplama, orta tçk ucu)'
+  kapatçldç
+Kaydedildi: C:\Users\<kullanici>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\grupB_DPTuu.png
+  ekran: C:\Users\<kullanici>\AppData\Local\Temp\claude\c5c9f59a6380552f\909a1c12-d428-407f-ad78-5cdad5b29eeb\scratchpad\grupB_DPTuu.png
+belge diskten aáçldç: 261125-012 DPI Tuüu.SLDPRT (11/26/2026 01:21:27)
+261125-012 DPI Tuüu.SLDPRT: yeniden aáçldç; gîvde 1; hacim 200,353; kutu X -2,533,87  Y 13,34531,3  Z -5,6130,787; malzeme solidworks materials|PET|247
+  îzellikler: HM Malzeme='PLA' Adet='1' Boyut='6,4x18x6,4' Revizyon='0'
+  Tançm='DPI tuüu: kapak ucu R1.5 + ù3.6 sap + tutucu flanü ù6.4, dur halkasç'
+  kapatçldç

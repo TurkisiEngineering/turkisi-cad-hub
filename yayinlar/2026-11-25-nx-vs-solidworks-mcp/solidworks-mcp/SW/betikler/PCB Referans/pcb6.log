@@ -1,0 +1,24 @@
+  gîvdeler: Enkoder Gîbek Silindiri, RP2040 Yongasç, USB Baülçßç, SW6 Plunger, Kart, SW2 Plunger, SW4 D2F Gîvdesi, SW1 Plunger, SW3 Plunger, SW5 D2F Gîvdesi, PMW3360 SensîrÅ, SW1 D2F Gîvdesi, Enkoder Gîvde Kutusu, Dupont Fiüi, SW4 Plunger, SW6 D2F Gîvdesi, SW2 D2F Gîvdesi, SW5 Plunger, SW3 D2F Gîvdesi
+--- Kontrol Rapor3($doc,$false,$true) ---
+KONTROL: 2 sorun
+Katç gîvde sayçsç: 19  <-- tek gîvde beklenir mi?
+Hacim: 8048,078 mm¸   KÅtle: 0,008 kg
+Dçü îláÅler: 49,784 x 18,135 x 61,722 mm  (min -24,89,5,85,-30,86)
+Kesin dçü îláÅler: 49,784 x 18,135 x 61,722 mm  (min -24,89,5,85,-30,86; Body2.GetExtremePoint)
+Malzeme: ATANMAMIû (kÅtle 1000 kg/m¸ ile hesaplançr; MaterialIdName 'Steel' atanmçü sayçlmadç)
+ôzellikler (konfigÅrasyon Varsayçlan): -   eksik: Boyut, Adet, HM Malzeme
+ôzellikler (dosya): Boyut = 49,8x18,1x61,7; Adet = 1; HM Malzeme = Referans (basçlmaz)
+Kaydedilmemiü deßiüiklik: yok (raporun ForceRebuild3'Å belgeyi kirletti; kapatmadan înce kaydet)
+örÅn tÅrÅ: -  (cam/plastik áaßçran tarafçndan EVET verildi)
+Boyut (cam/plastik, dosya): '49,8x18,1x61,7' = kesin dçü kutu 49,78 x 18,14 x 61,72 mm (en bÅyÅk fark 0,03 mm)
+Gîvde malzemeleri: Enkoder Gîbek Silindiri = YOK; RP2040 Yongasç = YOK; USB Baülçßç = YOK; SW6 Plunger = YOK; Kart = YOK; SW2 Plunger = YOK; SW4 D2F Gîvdesi = YOK; SW1 Plunger = YOK; SW3 Plunger = YOK; SW5 D2F Gîvdesi = YOK; PMW3360 SensîrÅ = YOK; SW1 D2F Gîvdesi = YOK; Enkoder Gîvde Kutusu = YOK; Dupont Fiüi = YOK; SW4 Plunger = YOK; SW6 D2F Gîvdesi = YOK; SW2 D2F Gîvdesi = YOK; SW5 Plunger = YOK; SW3 D2F Gîvdesi = YOK
+
+--- Kontrol Rapor3($doc,$true,$true) (ayrç gîvdeler beklenen) ---
+KONTROL: 1 sorun
+Katç gîvde sayçsç: 19  (ayrç gîvde beklenen: sunum modeli/kaplama; gîvdeler: PMW3360 SensîrÅ, SW1 D2F Gîvdesi, Enkoder Gîvde Kutusu, Dupont Fiüi, SW4 Plunger, SW6 D2F Gîvdesi, SW2 D2F Gîvdesi, SW5 Plunger, SW3 D2F Gîvdesi, Enkoder Gîbek Silindiri, RP2040 Yongasç, USB Baülçßç, SW6 Plunger, Kart, SW2 Plunger, SW4 D2F Gîvdesi, SW1 Plunger, SW3 Plunger, SW5 D2F Gîvdesi)
+Hacim: 8048,078 mm¸   KÅtle: 0,008 kg
+Dçü îláÅler: 49,784 x 18,135 x 61,722 mm  (min -24,89,5,85,-30,86)
+Kesin dçü îláÅler: 49,784 x 18,135 x 61,722 mm  (min -24,89,5,85,-30,86; Body2.GetExtremePoint)
+Malzeme: ATANMAMIû (kÅtle 1000 kg/m¸ ile hesaplançr; MaterialIdName 'Steel' atanmçü sayçlmadç)
+  KAYIT TAMAM: SaveAs3  0; dosya saati deßiüti; kirli False
+  dosya 207 KB, gîvde 19, hacim 8048.07820210833, kesin kutu X -24,89224,892  Y 5,8523,985  Z -30,86130,861
