@@ -74,6 +74,10 @@ _Henüz listelenecek proje yok._
 
 Kendi reponu bu listeye eklemek istiyorsan **Projelerimiz** kategorisinde paylaş. Düzenli katkı yapan üyeler `community/members.yml` dosyasına eklenir.
 
+## Kurs: Sıfırdan Yapay Zekâ ile CAD
+
+10 bölümlük canlı yayın serisi, her Salı ve Perşembe 21:00 (TRT), 8 Aralık 2026 → 7 Ocak 2027. Takvim, bölüm programları ve kurs dosyaları: [kurs/sifirdan-cad/](kurs/sifirdan-cad/).
+
 ## Yayın dosyaları
 
 Canlı yayınlarda kullandığımız girdiler ve ajanların sonuçları (STEP, STL, NX dosyaları, renderlar): [yayinlar/](yayinlar/).
