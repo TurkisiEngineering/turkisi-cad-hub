@@ -164,7 +164,7 @@ function d1() {
     ok(cx(i) + CW / 2, 854, cx(i) + CW / 2, 880, C.gumus, 4);
   });
   // CAD programları
-  const CAD = [["solidcraft", "SolidCraft", "kendi MCP sunucusu"], ["build123d", "build123d", "skill + Python"], ["freecad", "FreeCAD", "freecad-mcp"], ["fusion", "Fusion 360", "resmî yerel MCP"]];
+  const CAD = [["solidcraft", "SolidCraft", "kendi MCP + skill'leri"], ["build123d", "build123d", "build123d-mcp"], ["freecad", "FreeCAD", "freecad-mcp"], ["fusion", "Fusion 360", "fusion360-mcp-server"]];
   const cw = (1440 - 3 * 32) / 4;
   CAD.forEach(([k, ad, yol], i) => {
     at(el(`<div class="kart satir" style="padding:0 18px;gap:16px">${logo(k, 62)}<span style="display:flex;flex-direction:column;gap:2px"><span class="ad" style="font-size:30px">${ad}</span><span style="font:500 22px Bahnschrift,sans-serif;color:var(--gumus)">${yol}</span></span></div>`),

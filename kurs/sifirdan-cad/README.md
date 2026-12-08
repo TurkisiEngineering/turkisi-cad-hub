@@ -2,7 +2,7 @@
 
 Türkişi Engineering'in canlı yayın serisi. Yapay zekâ araçlarıyla (Claude, Codex, Antigravity) CAD modellemeyi sıfırdan, yayında birlikte yapıyoruz: kurulumdan metinle modellemeye, STEP düzenlemeden tersine mühendisliğe, uçtan uca ürün geliştirmeye kadar.
 
-- **10 bölüm**, her **Salı ve Perşembe 21:00** (TRT), her yayın 1 saat
+- **10 bölüm**, her **Salı ve Perşembe**, **21:00 ile 23:00 arasında** (TRT), her yayın 1 saat. Bazen 21:00'de, bazen 22:00'de başlıyoruz; kesin saat her yayının YouTube sayfasında.
 - **Tanıtım:** 6 Aralık 2026 Pazar 21:00
 - **İlk bölüm:** 8 Aralık 2026 Salı · **Final:** 7 Ocak 2027 Perşembe
 - **Oynatma listesi:** [YouTube'da seri](https://www.youtube.com/playlist?list=PLRKbOqLnVLfQ)
@@ -13,7 +13,7 @@ Yapay zekâ ile CAD yapmak isteyen herkes için: CAD bilen ama yapay zekâ araç
 
 ## Takvim
 
-| Bölüm | Tarih (21:00 TRT) | Konu | Yayın |
+| Bölüm | Tarih | Konu | Yayın |
 |---|---|---|---|
 | Tanıtım | 6 Aralık 2026 Pazar | Seri tanıtımı: agentic CAD sohbeti ve içerik talepleri | [YouTube](https://youtu.be/MPJ_jjerwaE) |
 | Bölüm 1 | 8 Aralık 2026 Salı (bu bölüm 22:00) | Kurulum: Claude, Codex, Antigravity + CAD araçları | [YouTube](https://youtu.be/xC7chdxmgaU) |
