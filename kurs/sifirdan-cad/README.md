@@ -16,7 +16,7 @@ Yapay zekâ ile CAD yapmak isteyen herkes için: CAD bilen ama yapay zekâ araç
 | Bölüm | Tarih (21:00 TRT) | Konu | Yayın |
 |---|---|---|---|
 | Tanıtım | 6 Aralık 2026 Pazar | Seri tanıtımı: agentic CAD sohbeti ve içerik talepleri | [YouTube](https://youtu.be/MPJ_jjerwaE) |
-| Bölüm 1 | 8 Aralık 2026 Salı | Kurulum: Claude, Codex, Antigravity + CAD araçları | [YouTube](https://youtu.be/xC7chdxmgaU) |
+| Bölüm 1 | 8 Aralık 2026 Salı (bu bölüm 22:00) | Kurulum: Claude, Codex, Antigravity + CAD araçları | [YouTube](https://youtu.be/xC7chdxmgaU) |
 | Bölüm 2 | 10 Aralık 2026 Perşembe | Yazıyla CAD: MCP + GUI ile metinden modele | [YouTube](https://youtu.be/gL2FTqF2HKw) |
 | Bölüm 3 | 15 Aralık 2026 Salı | Bağlam yönetimi ve çok ajanlı orkestrasyon | [YouTube](https://youtu.be/-xk1bCAbWKs) |
 | Bölüm 4 | 17 Aralık 2026 Perşembe | design-spec.md: kaliteli girdi nasıl hazırlanır | [YouTube](https://youtu.be/Uyi-0OIiNaU) |
@@ -44,7 +44,7 @@ Araçlar: Claude, Codex, Antigravity, SolidCraft, build123d, FreeCAD, Fusion 360
 
 ### Bölüm 1: Kurulum: Claude, Codex, Antigravity + CAD araçları
 
-8 Aralık 2026 Salı, 21:00 · [yayın](https://youtu.be/xC7chdxmgaU) · [dosyalar](bolum-01/)
+8 Aralık 2026 Salı, 22:00 · [yayın](https://youtu.be/xC7chdxmgaU) · [dosyalar](bolum-01/)
 
 Yapay zekâ araçlarının (Claude, Codex, Antigravity) kurulumu; SolidCraft, Python, build123d ve FreeCAD kurulumları; Fusion 360 MCP; hepsinden smoke test.
 
