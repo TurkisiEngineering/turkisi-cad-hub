@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Sıfırdan Yapay Zekâ ile CAD · Bölüm 1 · mimari diyagramları</title>
-<!-- diyagram.html?d=1..6&v=<varlık klasörünün file:// adresi>   (1920x1080)
+<!-- diyagram.html?d=1..7&v=<varlık klasörünün file:// adresi>   (1920x1080)
      Üretim: python uret.py  (Chrome + Playwright, OBS katmanlarıyla aynı yöntem: Archivo 900 condensed, JetBrains Mono, Bahnschrift).
      Renkler yalnız Türkişi paletinden (brand/palette.json v5); aşağıdaki C nesnesi o dosyanın kopyasıdır, elle yeni hex yazılmaz.
      Logolar ve KUMPAS ?v= ile verilen yerel klasörden okunur (repoya konmaz; PNG'ler commit edilir). -->
@@ -11,7 +11,7 @@
 <style>
 :root { --gece:#070C11; --derin:#0D161F; --zemin:#141F2B; --panel:#202E3C; --gunmetal:#394A5A; --titanyum:#808E9B; --gumus:#B7C3CD; --krom:#ECF1F5;
   --celik:#39659B; --kirmizi:#AF1537; --gecti:#46D193; --hata:#FB5F64;
-  --cyan:#00E5FF; --mandalina:#FF9A4D; --lime:#9DFF2E; --fosfor:#E6FF1F; --v:#00E5FF; }
+  --cyan:#00E5FF; --mandalina:#FF9A4D; --lime:#9DFF2E; --fosfor:#E6FF1F; --el:#64BFFF; --kagit:#FCFCFA; --v:#00E5FF; }
 * { box-sizing: border-box; }
 html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--zemin); }
 body { font-family: Bahnschrift, "Segoe UI", sans-serif; color: var(--krom); }
@@ -69,7 +69,20 @@ canvas#zemin, svg#oklar { left: 0; top: 0; }
 .alan { display: flex; flex-direction: column; padding: 16px 20px; }
 .kod { font: 500 23px "JetBrains Mono", monospace; line-height: 1.3; white-space: pre; }
 .kod .a { color: var(--lime); } .kod .t { color: var(--titanyum); } .kod .g { color: var(--gumus); }
+/* 07 kaynaklar */
+.qr { background: var(--kagit); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex: none; }
+.qr svg { display: block; }
+.prg { border-top: 10px solid var(--k); padding: 6px 12px 10px; display: flex; flex-direction: column; }
+.prg .bas { display: flex; align-items: center; gap: 12px; height: 40px; white-space: nowrap; font: 600 28px Bahnschrift, sans-serif; color: var(--krom); }
+.prg .kol { display: flex; gap: 12px; margin-top: 6px; }
+.prg .k1 { display: flex; flex-direction: column; flex: none; }
+.prg .ad { font: 700 24px Bahnschrift, sans-serif; color: var(--krom); margin-top: 5px; line-height: 1.1; white-space: nowrap; }
+.url { font: 700 22px "JetBrains Mono", monospace; color: var(--krom); line-height: 1.18; white-space: nowrap; }
+.url .g { color: var(--titanyum); font-weight: 500; }
+.url .v { color: var(--k, var(--cyan)); }
+.rol { font: 500 22px Bahnschrift, sans-serif; color: var(--gumus); line-height: 1.2; white-space: nowrap; }
 </style>
+<script src="qr07.js"></script><!-- uret.py yazar: 07'deki QR matrisleri (OpenCV, yerelde) -->
 </head>
 <body>
 <div id="sahne"></div>
@@ -81,7 +94,8 @@ const W = 1920, H = 1080;
 // Türkişi paleti v5 (brand/palette.json) kopyası; başka hex yok
 const C = { gece: "#070C11", derin: "#0D161F", zemin: "#141F2B", panel: "#202E3C", gunmetal: "#394A5A", titanyum: "#808E9B", gumus: "#B7C3CD", krom: "#ECF1F5",
   celik: "#39659B", kirmizi: "#AF1537", gecti: "#46D193", hata: "#FB5F64",
-  cyan: "#00E5FF", mandalina: "#FF9A4D", lime: "#9DFF2E", fosfor: "#E6FF1F" };
+  cyan: "#00E5FF", mandalina: "#FF9A4D", lime: "#9DFF2E", fosfor: "#E6FF1F",
+  el: "#64BFFF", kagit: "#FCFCFA" };   // el = COL.elektrik_isigi, kagit = COL.kagit (07'deki QR zemini)
 const KAT = { 1: C.mandalina, 2: C.cyan, 3: C.lime };   // katman serileri: 1 PROGRAM + MCP, 2 SKILL, 3 BİLGİ
 const LOGO = { claude: "claude.svg", codex: "codex.png", antigravity: "antigravity_icon.png", solidcraft: "solidcraft_icon.png",
   build123d: "build123d.png", freecad: "freecad.png", fusion: "fusion360.png" };
@@ -376,11 +390,96 @@ function d6() {
   at(el(`<div style="font:500 30px Bahnschrift,sans-serif;color:var(--gumus);white-space:nowrap">Kurulum: Claude, Codex, Antigravity + CAD araçları</div>`), 200, 990);
 }
 
+// ================= 07 · Kaynaklar ve linkler =================
+// Bu akşamki kurulumda gereken bütün linkler, her biri QR'lı. QR matrisleri qr07.js'te (uret.py, OpenCV QRCodeEncoder, yerelde);
+// küçük kartlar sürüm 3 (modül 5 px, sessiz bölge 3 modül), büyük iki kart 5-6 px modül. Sağ üst köşe (x > 1460, y < 214) BOŞ (KUMPAS solunda):
+// OBS 14 · Kaynaklar sahnesinde sohbet paneli oraya biner, hiçbir QR ya da yazı orada değil.
+const LINK07 = {
+  ders: { url: "https://github.com/TurkisiEngineering/turkisi-cad-hub/tree/main/kurs/sifirdan-cad/bolum-01", buyuk: 1 },
+  hub: { url: "https://github.com/TurkisiEngineering/turkisi-cad-agent", buyuk: 1 },
+  solidcraft: { url: "https://github.com/tangency-labs/solidcraft" },
+  b3dmcp: { url: "https://github.com/pzfreo/build123d-mcp" },
+  b3d: { url: "https://github.com/gumyr/build123d" },
+  fcmcp: { url: "https://github.com/neka-nat/freecad-mcp" },
+  fc: { url: "https://www.freecad.org" },
+  fusion: { url: "https://github.com/faust-machines/fusion360-mcp-server" },
+  claude: { url: "https://claude.com/claude-code" },
+  codex: { url: "https://openai.com/codex" },
+  antigravity: { url: "https://antigravity.google" },
+  uv: { url: "https://docs.astral.sh/uv/" },
+};
+window.URL07 = Object.values(LINK07).map(l => ({ url: l.url, buyuk: !!l.buyuk }));
+function qr07(key, kutu) {   // beyaz (kâğıt) kutu, ortada tam sayı modüllü QR; sessiz bölge en az 3 modül
+  const url = LINK07[key].url, m = (window.QR07 || {})[url];
+  if (!m) return `<div class="qr" style="width:${kutu}px;height:${kutu}px"></div>`;
+  const k = Math.floor(kutu / (m.n + 6)), s = k * m.n; let d = "";
+  m.rows.forEach((r, y) => { for (let x = 0; x < m.n; x++) if (r[x] === "1") d += `M${x} ${y}h1v1h-1z`; });
+  return `<div class="qr" data-url="${url}" data-k="${k}" style="width:${kutu}px;height:${kutu}px"><svg width="${s}" height="${s}" viewBox="0 0 ${m.n} ${m.n}" shape-rendering="crispEdges"><path d="${d}" fill="${C.gece}"/></svg></div>`;
+}
+const urlS = (sat, son) => sat.map((t, i) => i === 0 && t.endsWith("/") && sat.length > 1 && /\.(com|org|sh|google)\/$/.test(t) ? `<div class="g">${t}</div>`
+  : `<div class="${i === sat.length - 1 && son !== false ? "v" : ""}">${t}</div>`).join("");
+function d7() {
+  zemin(900, 520, 940);
+  baslik(C.cyan, SERI + `<span class="tag v">KAYNAKLAR</span>`, `BU AKŞAM GEREKEN <span class="hl">BÜTÜN LİNKLER</span>`, null, 1380, 80);
+  // KUMPAS sohbet köşesinin solunda: OBS'te panel yarı saydam, köşede bir şey kalırsa arkadan görünür
+  maskot(1296, 12, 156, "mutlu").classList.add("m7");
+  at(el(`<div class="alt" style="color:var(--krom)">telefonla QR'ı okut</div>`), 944, 52);
+  // 1 · ders + hub (en büyük iki QR)
+  const BUY = [
+    { key: "ders", tag: "1 · BUGÜNÜN DERSİ", ad: "BÖLÜM 1 DERS SAYFASI", rol: "bu akşamın planı, adımları ve mimari görselleri",
+      url: ["github.com/", "TurkisiEngineering/", "turkisi-cad-hub/", "kurs/sifirdan-cad/", "bolum-01"] },
+    { key: "hub", tag: "2 · KLONLANACAK HUB", ad: "TURKISI-CAD-AGENT", rol: "bugün klonlayıp birlikte dolduracağımız hub",
+      url: ["github.com/", "TurkisiEngineering/", "turkisi-cad-agent"] },
+  ];
+  const buyukKart = (b, y, h) => {
+    const n = at(el(`<div class="kart k2" style="border-top:10px solid var(--cyan);padding:12px 18px 14px"></div>`), 60, y, 560, h);
+    n.innerHTML = `<div class="satir" style="justify-content:space-between"><span class="ktag">${b.tag}</span></div>
+      <div class="disp" style="font-size:46px;margin-top:12px">${b.ad}</div>
+      <div style="display:flex;gap:18px;margin-top:14px">${qr07(b.key, 236)}
+        <div style="display:flex;flex-direction:column;min-width:0"><div class="rol" style="font-size:24px;white-space:normal;line-height:1.25">${b.rol}</div>
+        <div class="url" style="margin-top:12px">${urlS(b.url)}</div></div></div>`;
+    sigdir(n.querySelector(".disp"), 520, null, 30);
+  };
+  // 2 · CAD programları ve MCP sunucuları (programa göre renk)
+  at(el(`<span class="tag ce">CAD PROGRAMLARI VE MCP SUNUCULARI · PROGRAMA GÖRE</span>`), 640, 184);
+  const kol = (key, ad, url, rol, w) => `<div class="k1" style="width:${w}px">${qr07(key, 175)}<div class="ad">${ad}</div><div class="url" style="margin-top:2px">${urlS(url)}</div><div class="rol" style="margin-top:2px">${rol}</div></div>`;
+  const PRG = (x, y, k, bas, kollar, w) => {
+    const n = at(el(`<div class="kart prg" style="--k:${k}"></div>`), x, y);
+    n.innerHTML = `<div class="bas">${bas}</div><div class="kol">${kollar.map(c => kol(...c, w)).join("")}</div>`;
+    return n;
+  };
+  const CW = 220, CW2 = 207, Y1 = 226;
+  let x = 640;
+  const a1 = PRG(x, Y1, C.el, `${logo("solidcraft", 40)}SolidCraft`, [["solidcraft", "SolidCraft", ["github.com/", "tangency-labs/", "solidcraft"], "CAD, MCP, skill, CLI"]], CW);
+  x = bw(a1).right + 16;
+  const a2 = PRG(x, Y1, C.fosfor, `${logo("build123d", 40)}build123d`, [["b3dmcp", "build123d MCP", ["github.com/", "pzfreo/", "build123d-mcp"], "ajanı bağlayan MCP"],
+    ["b3d", "build123d", ["github.com/", "gumyr/", "build123d"], "Python ile CAD"]], CW);
+  x = bw(a2).right + 16;
+  PRG(x, Y1, C.lime, `${logo("freecad", 40)}FreeCAD`, [["fcmcp", "FreeCAD MCP", ["github.com/", "neka-nat/", "freecad-mcp"], "ajanı bağlayan MCP"],
+    ["fc", "FreeCAD", ["www.freecad.org"], "açık kaynak CAD"]], CW);
+  const Y2 = Math.round(Math.max(...[...sahne.querySelectorAll(".prg")].map(n => bw(n).bottom))) + 14;
+  x = 640;
+  const b1 = PRG(x, Y2, C.mandalina, `${logo("fusion", 40)}Fusion 360`, [["fusion", "Fusion 360 MCP", ["github.com/", "faust-machines/", "fusion360-mcp-server"], "ajanı Fusion'a bağlar"]], 272);
+  x = bw(b1).right + 16;
+  // 3 · ajan araçları (biri yeter)
+  const b2 = PRG(x, Y2, C.gumus, `<span>AJAN ARAÇLARI</span><span style="font:500 22px Bahnschrift,sans-serif;color:var(--gumus)">· biri yeter</span>`,
+    [["claude", `<span class="satir" style="gap:8px">${logo("claude", 26)}Claude Code</span>`, ["claude.com/", "claude-code"], "ajan · Anthropic"],
+     ["codex", `<span class="satir" style="gap:8px">${logo("codex", 26)}Codex</span>`, ["openai.com/", "codex"], "ajan · OpenAI"],
+     ["antigravity", `<span class="satir" style="gap:8px">${logo("antigravity", 26)}Antigravity</span>`, ["antigravity", ".google"], "ajan IDE · Google"]], CW2);
+  x = bw(b2).right + 16;
+  // 4 · yardımcı
+  PRG(x, Y2, C.celik, `<span>YARDIMCI</span>`, [["uv", "uv", ["docs.astral.sh/", "uv/"], "MCP'leri çalıştırır"]], CW2);
+  const Y3 = Math.round(Math.max(...[...sahne.querySelectorAll(".prg")].map(n => bw(n).bottom)));
+  buyukKart(BUY[0], Y1, Y2 - 14 - Y1); buyukKart(BUY[1], Y2, Y3 - Y2);
+  at(el(`<div style="font:500 22px Bahnschrift,sans-serif;color:var(--titanyum);white-space:nowrap">linkler 8 Aralık 2026'da açılarak denendi</div>`), 62, Math.max(Y3 + 10, 1030));
+  window.ALT07 = { Y1, Y2, Y3 };
+}
+
 // ======== çizim fontlar yüklendikten sonra (ölçüler doğru fontla alınsın), sonra denetim: font, görsel, taşma, en küçük punto ========
 window.HAZIR = (async () => {
   await Promise.all(['900 40px Archivo', '500 20px "JetBrains Mono"', '700 20px "JetBrains Mono"', '800 20px "JetBrains Mono"'].map(f => document.fonts.load(f, "AĞİŞÇÖÜâ")));
   await document.fonts.ready;
-  ({ 1: d1, 2: d2, 3: d3, 4: d4, 5: d5, 6: d6 })[D]();
+  ({ 1: d1, 2: d2, 3: d3, 4: d4, 5: d5, 6: d6, 7: d7 })[D]();
   marka();
   await document.fonts.ready;
   await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
@@ -395,6 +494,13 @@ window.HAZIR = (async () => {
     const yazi = [...n.childNodes].some(c => c.nodeType === 3 && c.textContent.trim());
     if (yazi && parseFloat(getComputedStyle(n).fontSize) < 22) kucuk.push(n.textContent.trim().slice(0, 30) + " " + getComputedStyle(n).fontSize);
   });
+  // 07: sağ üst köşe (x > 1460, y < 214) boş (OBS'te sohbet paneli oraya biner); marka kutusuna da bir şey binmesin
+  if (D === 7) {
+    const mk = sahne.querySelector(".marka").getBoundingClientRect();
+    sahne.querySelectorAll(".kart, .tag, .alt, .disp, .qr, img.m7").forEach(n => { const r = n.getBoundingClientRect();
+      if (r.right > 1460 && r.top < 214) tas.push("sohbet köşesi: " + (n.className || n.tagName));
+      if (r.right > mk.left && r.left < mk.right && r.bottom > mk.top + 6 && r.top < mk.bottom) tas.push("marka: " + (n.className || n.tagName)); });
+  }
   // kart içinden taşan çocuk (kart sınırını aşan yazı)
   sahne.querySelectorAll(".kart, .hucre, .kutu").forEach(k => {
     const kr = k.getBoundingClientRect();
