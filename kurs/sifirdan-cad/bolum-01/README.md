@@ -2,6 +2,8 @@
 
 **Sıfırdan Yapay Zekâ ile CAD** · 8 Aralık 2026 Salı, 22:00 (TRT)
 
+Saat notu: seri yayınları Salı ve Perşembe, 21:00 ile 23:00 arasında. Bazen 21:00'de, bazen 22:00'de başlıyoruz; bu akşam 22:00. Kesin saat her yayının YouTube sayfasında.
+
 Yayın: https://youtu.be/xC7chdxmgaU
 
 ← [Kurs sayfası](../README.md)
@@ -41,7 +43,7 @@ Kurulum komutları ve sürüm numaraları bilerek burada yok: hepsini yayında, 
 
 **CAD tarafı**
 
-- [ ] SolidCraft
+- [ ] [SolidCraft](https://github.com/tangency-labs/solidcraft)
 - [ ] [Python](https://www.python.org)
 - [ ] [build123d](https://github.com/gumyr/build123d)
 - [ ] [FreeCAD](https://www.freecad.org)
@@ -51,6 +53,19 @@ Kurulum komutları ve sürüm numaraları bilerek burada yok: hepsini yayında, 
 
 - [ ] Her ajan aracı bir soruya cevap veriyor
 - [ ] Her CAD programına ajan üzerinden basit bir parça çizdirildi ve ölçüldü
+
+## Araçların üç katmanı: birincil kaynaklar
+
+Her CAD aracının üç katmanı var: **programın kendisi**, onu ajana açan **MCP sunucusu** ve işi tarif eden **skill'ler**. Bu katmanları nereden aldığımız önemli. İlk yayında birincil kaynakları kullanıyoruz; eksik kalanı seri ilerledikçe [turkisi-cad-agent](https://github.com/TurkisiEngineering/turkisi-cad-agent) içinde kapatacağız.
+
+| Program | CAD | MCP | Skill |
+|---|---|---|---|
+| SolidCraft | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | aynı repo (programla birlikte gelir) | aynı repo: [`skills/`](https://github.com/tangency-labs/solidcraft/tree/main/skills) |
+| build123d | [gumyr/build123d](https://github.com/gumyr/build123d) | [pzfreo/build123d-mcp](https://github.com/pzfreo/build123d-mcp) | aynı repo, MCP ile birlikte gelir |
+| Fusion 360 | [Autodesk Fusion 360](https://www.autodesk.com/products/fusion-360) | [faust-machines/fusion360-mcp-server](https://github.com/faust-machines/fusion360-mcp-server) | kaynakta yok: hub'da yazacağız |
+| FreeCAD | [FreeCAD](https://www.freecad.org) | [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp) | kaynakta yok: hub'da yazacağız |
+
+SolidCraft isteğe bağlı olarak komut satırından (CLI) da kullanılabilir; o da aynı repoda.
 
 ## turkisi-cad-agent mimarisi
 
@@ -97,7 +112,7 @@ Biz yalnız tek yeri düzenleriz (`AGENTS.md`, `programs/`, `skills/`, `knowledg
 
 1. `AGENTS.md` programı tanır: FreeCAD.
 2. Yalnız `cad-freecad` skill'i yüklenir; diğer üç programın skill'i bağlama girmez.
-3. MCP: `freecad` (freecad-mcp, eklenti + RPC; yayında doğrulanacak).
+3. MCP: `freecad` ([freecad-mcp](https://github.com/neka-nat/freecad-mcp), eklenti + RPC; yayında doğrulanacak).
 4. Bilgi: `knowledge/INDEX.md` üzerinden yalnız `sheet-metal-design` ve `sheet-metal-dfm` kartları okunur.
 5. Doğrula: `cad-verify` ölçer, şartnameyle karşılaştırır.
 6. `design-review` karar verir: ONAY ya da DÜZELT.
