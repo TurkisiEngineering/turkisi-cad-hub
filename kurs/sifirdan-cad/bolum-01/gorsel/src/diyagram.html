@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Sıfırdan Yapay Zekâ ile CAD · Bölüm 1 · mimari diyagramları</title>
+<!-- diyagram.html?d=1..6&v=<varlık klasörünün file:// adresi>   (1920x1080)
+     Üretim: python uret.py  (Chrome + Playwright, OBS katmanlarıyla aynı yöntem: Archivo 900 condensed, JetBrains Mono, Bahnschrift).
+     Renkler yalnız Türkişi paletinden (brand/palette.json v5); aşağıdaki C nesnesi o dosyanın kopyasıdır, elle yeni hex yazılmaz.
+     Logolar ve KUMPAS ?v= ile verilen yerel klasörden okunur (repoya konmaz; PNG'ler commit edilir). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@500;700;800&display=swap">
+<style>
+:root { --gece:#070C11; --derin:#0D161F; --zemin:#141F2B; --panel:#202E3C; --gunmetal:#394A5A; --titanyum:#808E9B; --gumus:#B7C3CD; --krom:#ECF1F5;
+  --celik:#39659B; --kirmizi:#AF1537; --gecti:#46D193; --hata:#FB5F64;
+  --cyan:#00E5FF; --mandalina:#FF9A4D; --lime:#9DFF2E; --fosfor:#E6FF1F; --v:#00E5FF; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--zemin); }
+body { font-family: Bahnschrift, "Segoe UI", sans-serif; color: var(--krom); }
+#sahne { position: absolute; inset: 0; }
+#sahne > * { position: absolute; }
+canvas#zemin, svg#oklar { left: 0; top: 0; }
+.serit { left: 0; top: 0; width: 12px; height: 1080px; background: var(--kirmizi); }
+.disp { font-family: Archivo, "Arial Narrow", Impact, sans-serif; font-weight: 900; font-stretch: 62%; line-height: .9; letter-spacing: .5px; white-space: nowrap; }
+.mono { font-family: "JetBrains Mono", Consolas, monospace; }
+.hl { background: var(--v); color: var(--derin); padding: .06em .14em .02em; display: inline-block; }
+.golge { text-shadow: 0 6px 16px rgba(7,12,17,.6); }
+.tag { font: 800 22px "JetBrains Mono", monospace; letter-spacing: 2px; border-radius: 5px; padding: .34em .7em .3em; white-space: nowrap; display: inline-block; line-height: 1.1; }
+.tag.ce { background: var(--celik); color: var(--krom); }
+.tag.v { background: var(--v); color: var(--derin); }
+.tag.ko { background: var(--derin); color: var(--krom); border: 2px solid var(--gunmetal); }
+.satir { display: flex; align-items: center; gap: 14px; white-space: nowrap; }
+.alt { font: 800 24px "JetBrains Mono", monospace; letter-spacing: 3px; color: var(--gumus); white-space: nowrap; }
+.kart { background: linear-gradient(180deg, var(--panel), rgba(32,46,60,.82)); border: 2px solid var(--gunmetal); border-radius: 14px; box-shadow: 0 14px 28px rgba(7,12,17,.5); }
+.kutu { background: rgba(13,22,31,.9); border: 2px solid var(--gunmetal); border-radius: 10px; }
+.rozetl { display: inline-flex; align-items: center; justify-content: center; background: var(--krom); box-shadow: 0 6px 14px rgba(7,12,17,.5); flex: none; }
+.rozetl img { display: block; }
+.marka { display: flex; align-items: center; gap: 14px; font: 700 22px "JetBrains Mono", monospace; letter-spacing: 5px; color: var(--krom); white-space: nowrap; }
+.b24 { font: 500 24px Bahnschrift, sans-serif; color: var(--gumus); }
+.ad { font: 600 32px Bahnschrift, sans-serif; color: var(--krom); white-space: nowrap; }
+.yol { font: 700 24px "JetBrains Mono", monospace; color: var(--krom); white-space: nowrap; }
+/* katman renkleri (seri olarak) */
+.k1 { --k: var(--mandalina); } .k2 { --k: var(--cyan); } .k3 { --k: var(--lime); }
+.ktag { font: 800 22px "JetBrains Mono", monospace; letter-spacing: 2px; border-radius: 5px; padding: .3em .6em .26em; white-space: nowrap; display: inline-block; line-height: 1.1;
+  background: var(--k); color: var(--derin); }
+.kat { border-top: 10px solid var(--k); }
+.mad { display: flex; align-items: center; gap: 14px; white-space: nowrap; font: 700 25px "JetBrains Mono", monospace; color: var(--krom); }
+.mad::before { content: ""; width: 12px; height: 12px; border-radius: 3px; background: var(--k, var(--gumus)); flex: none; }
+/* 02 ağaç */
+.agac { font: 500 24px "JetBrains Mono", monospace; }
+.agac .r { display: flex; align-items: center; height: 33px; white-space: nowrap; border-left: 6px solid transparent; padding-left: 14px; }
+.agac .r.k1, .agac .r.k2, .agac .r.k3 { border-left-color: var(--k); background: linear-gradient(90deg, rgba(13,22,31,.55), rgba(13,22,31,0) 70%); }
+.agac .p { color: var(--titanyum); white-space: pre; }
+.agac .n { color: var(--krom); font-weight: 800; }
+.agac .n.ust { min-width: 236px; display: inline-block; }
+.agac .n.ince { font-weight: 500; color: var(--krom); }
+.agac .d { font: 500 24px Bahnschrift, sans-serif; color: var(--gumus); margin-left: 18px; }
+.agac .ktag { margin-left: 4px; margin-right: 6px; }
+/* 03 tablo */
+.hucre { background: var(--panel); border: 2px solid var(--gunmetal); border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+/* 04 adımlar */
+.adim { display: flex; align-items: center; }
+.no { width: 66px; height: 66px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 900 44px Archivo, sans-serif; font-stretch: 62%;
+  color: var(--derin); background: var(--k, var(--celik)); box-shadow: 0 0 0 4px var(--zemin); flex: none; }
+.no.ce { background: var(--celik); color: var(--krom); }
+.cipy { display: inline-flex; align-items: center; gap: 10px; font: 700 24px "JetBrains Mono", monospace; border-radius: 6px; padding: 5px 12px; white-space: nowrap;
+  background: var(--derin); border: 2px solid var(--k, var(--gunmetal)); color: var(--krom); }
+.cipy.soluk { opacity: .38; text-decoration: line-through; border-color: var(--gunmetal); }
+.durum { display: inline-flex; align-items: center; gap: 10px; font: 800 26px "JetBrains Mono", monospace; letter-spacing: 2px; border-radius: 6px; padding: 6px 16px; color: var(--derin); white-space: nowrap; }
+/* 05 */
+.alan { display: flex; flex-direction: column; padding: 16px 20px; }
+.kod { font: 500 23px "JetBrains Mono", monospace; line-height: 1.3; white-space: pre; }
+.kod .a { color: var(--lime); } .kod .t { color: var(--titanyum); } .kod .g { color: var(--gumus); }
+</style>
+</head>
+<body>
+<div id="sahne"></div>
+<script>
+const Q = new URLSearchParams(location.search);
+const D = +(Q.get("d") || 1);
+const V = (Q.get("v") || "../../../../../../../obs/varlik").replace(/\/$/, "");
+const W = 1920, H = 1080;
+// Türkişi paleti v5 (brand/palette.json) kopyası; başka hex yok
+const C = { gece: "#070C11", derin: "#0D161F", zemin: "#141F2B", panel: "#202E3C", gunmetal: "#394A5A", titanyum: "#808E9B", gumus: "#B7C3CD", krom: "#ECF1F5",
+  celik: "#39659B", kirmizi: "#AF1537", gecti: "#46D193", hata: "#FB5F64",
+  cyan: "#00E5FF", mandalina: "#FF9A4D", lime: "#9DFF2E", fosfor: "#E6FF1F" };
+const KAT = { 1: C.mandalina, 2: C.cyan, 3: C.lime };   // katman serileri: 1 PROGRAM + MCP, 2 SKILL, 3 BİLGİ
+const LOGO = { claude: "claude.svg", codex: "codex.png", antigravity: "antigravity_icon.png", solidcraft: "solidcraft_icon.png",
+  build123d: "build123d.png", freecad: "freecad.png", fusion: "fusion360.png" };
+
+const sahne = document.getElementById("sahne");
+const el = (html) => { const t = document.createElement("template"); t.innerHTML = html.trim(); const n = t.content.firstChild; sahne.appendChild(n); return n; };
+const at = (n, x, y, w, h) => { Object.assign(n.style, { left: x + "px", top: y + "px" }); if (w != null) n.style.width = w + "px"; if (h != null) n.style.height = h + "px"; return n; };
+const rgba = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${n >> 8 & 255},${n & 255},${a})`; };
+const bw = (n) => n.getBoundingClientRect();
+function sigdir(n, maxW, maxH, minFs = 22) {
+  let fs = parseFloat(getComputedStyle(n).fontSize);
+  while (fs > minFs && (bw(n).width > maxW || (maxH && bw(n).height > maxH))) { fs -= 1; n.style.fontSize = fs + "px"; }
+  return n;
+}
+const sagaYasla = (n, sag) => { n.style.left = (sag - bw(n).width) + "px"; return n; };
+const logo = (k, h) => `<span class="rozetl" style="width:${h}px;height:${h}px;border-radius:${Math.round(h * .22)}px"><img src="${V}/${LOGO[k]}" style="max-width:${Math.round(h * .72)}px;max-height:${Math.round(h * .72)}px"></span>`;
+
+function zemin(sx, sy, ufuk) {
+  const c = el('<canvas id="zemin" width="1920" height="1080"></canvas>').getContext("2d");
+  let g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, C.panel); g.addColorStop(.55, C.zemin); g.addColorStop(1, C.derin); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  g = c.createRadialGradient(sx, sy, 60, sx, sy, 1000); g.addColorStop(0, rgba(C.gumus, .12)); g.addColorStop(1, rgba(C.gumus, 0)); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.save(); c.beginPath(); c.rect(0, ufuk, W, H - ufuk); c.clip(); c.strokeStyle = rgba(C.krom, .05); c.lineWidth = 1.5; c.beginPath();
+  for (let x = -2100; x <= W + 2100; x += 180) { c.moveTo(sx + (x - sx) * .18, ufuk); c.lineTo(x, H); }
+  for (let t = .08; t <= 1; t += .13) { const y = ufuk + (H - ufuk) * t * t; c.moveTo(0, y); c.lineTo(W, y); } c.stroke(); c.restore();
+  el('<div class="serit"></div>');
+  el(`<svg id="oklar" width="1920" height="1080"><defs></defs></svg>`);
+}
+let okNo = 0;
+function ok(x1, y1, x2, y2, renk, kal = 4, kesik) {   // ok çizgisi, uçta üçgen
+  const s = document.getElementById("oklar"), id = "u" + (okNo++);
+  s.querySelector("defs").insertAdjacentHTML("beforeend", `<marker id="${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="${kal < 5 ? 4.5 : 3.6}" markerHeight="${kal < 5 ? 4.5 : 3.6}" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="${renk}"/></marker>`);
+  s.insertAdjacentHTML("beforeend", `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${renk}" stroke-width="${kal}" ${kesik ? `stroke-dasharray="${kesik}"` : ""} marker-end="url(#${id})"/>`);
+}
+function cizgi(x1, y1, x2, y2, renk, kal = 4, kesik) {
+  document.getElementById("oklar").insertAdjacentHTML("beforeend", `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${renk}" stroke-width="${kal}" ${kesik ? `stroke-dasharray="${kesik}"` : ""}/>`);
+}
+function maskot(x, y, h, ruh) { return at(el(`<img src="${V}/B_kumpas_${ruh || "mutlu"}.png" style="height:${h}px;filter:drop-shadow(0 10px 16px rgba(7,12,17,.6))">`), x, y); }
+function marka() {
+  const m = `<svg width="62" height="62" viewBox="0 0 100 100"><rect x="16" y="20" width="42" height="11" fill="${C.krom}"/><rect x="31" y="20" width="12" height="52" fill="${C.krom}"/><rect x="64" y="38" width="12" height="34" fill="${C.krom}"/><rect x="12" y="72" width="76" height="3.5" fill="${C.krom}"/><circle cx="70" cy="27" r="6.5" fill="${C.kirmizi}"/></svg>`;
+  sagaYasla(at(el(`<div class="marka">${m}<span>TÜRKİŞİ ENGINEERING</span></div>`), 0, 1014), 1884);
+}
+function baslik(vurgu, tags, h1, alt, maxW = 1780, fs = 92) {
+  document.documentElement.style.setProperty("--v", vurgu);
+  at(el(`<div class="satir">${tags}</div>`), 60, 40);
+  sigdir(at(el(`<div class="disp golge" style="font-size:${fs}px">${h1}</div>`), 58, 98), maxW, null, 60);
+  if (alt) sigdir(at(el(`<div class="alt">${alt}</div>`), 62, 194), maxW);
+}
+const SERI = `<span class="tag ce">SIFIRDAN YAPAY ZEKÂ İLE CAD</span><span class="tag ko">BÖLÜM 1 / 10</span>`;
+
+// ================= 01 · Büyük resim =================
+function d1() {
+  zemin(760, 560, 900);
+  baslik(C.cyan, SERI + `<span class="tag v">BÜYÜK RESİM</span>`, `TEK HUB, <span class="hl">ÜÇ AJAN ARACI</span>, DÖRT CAD PROGRAMI`,
+    "turkisi-cad-agent · modelden bağımsız CAD ajan merkezi", 1600, 84);
+  maskot(1700, 18, 190, "mutlu");
+  const X0 = 60, CW = 440, GP = 60, cx = (i) => X0 + i * (CW + GP);
+  // ajan araçları
+  [["claude", "Claude Code"], ["codex", "OpenAI Codex"], ["antigravity", "Google Antigravity"]].forEach(([k, ad], i) => {
+    at(el(`<div class="kart satir" style="padding:0 22px;gap:20px">${logo(k, 62)}<span class="ad">${ad}</span></div>`), cx(i), 250, CW, 86);
+    ok(cx(i) + CW / 2, 338, cx(i) + CW / 2, 366, C.gumus, 4);
+  });
+  // yönlendirici bandı
+  at(el(`<div class="satir" style="background:${C.celik};border-radius:12px;padding:0 28px;justify-content:space-between;box-shadow:0 12px 24px rgba(7,12,17,.45)">
+    <span class="satir" style="gap:18px"><span class="mono" style="font-size:36px;font-weight:800">AGENTS.md</span><span style="font:500 30px Bahnschrift,sans-serif">· yönlendirici: program → skill → MCP tablosu</span></span>
+    <span class="mono" style="font-size:22px;font-weight:700;background:${C.derin};border-radius:6px;padding:6px 12px">CLAUDE.md → @AGENTS.md</span></div>`), X0, 370, 1440, 76);
+  // katmanlar
+  const KATM = [
+    { k: 1, tag: "KATMAN 1", yol: "programs/", ad: "PROGRAM + MCP", alt: "programa bağlanmak", m: ["solidcraft/", "build123d/", "freecad/", "fusion360/"], s: "PROGRAM.md · mcp.json · smoke-test.md" },
+    { k: 2, tag: "KATMAN 2", yol: "skills/", ad: "SKILL", alt: "nasıl yapılır", m: ["using-cad-agent", "cad-freecad", "cad-verify", "design-review"], s: "her skill bir klasör: SKILL.md" },
+    { k: 3, tag: "KATMAN 3", yol: "knowledge/", ad: "BİLGİ", alt: "ihtiyaç olunca okunur", m: ["snap-fits", "iso-286-fits", "sheet-metal-dfm", "gears"], s: "INDEX.md + 11 alan, 51 kart" },
+  ];
+  KATM.forEach((L, i) => {
+    ok(cx(i) + CW / 2, 448, cx(i) + CW / 2, 478, C.gumus, 4);
+    const n = at(el(`<div class="kart kat k${L.k}" style="padding:16px 26px"></div>`), cx(i), 480, CW, 372);
+    n.innerHTML = `<div class="satir" style="justify-content:space-between"><span class="ktag">${L.tag}</span><span class="mono" style="font-size:26px;font-weight:800;color:var(--k)">${L.yol}</span></div>
+      <div class="disp" style="font-size:54px;margin-top:10px">${L.ad}</div>
+      <div class="b24" style="margin-top:6px">${L.alt}</div>
+      <div style="display:flex;flex-direction:column;gap:5px;margin-top:10px">${L.m.map(t => `<div class="mad">${t}</div>`).join("")}</div>
+      <div style="font:500 22px Bahnschrift,sans-serif;color:var(--titanyum);margin-top:8px;white-space:nowrap">${L.s}</div>`;
+    ok(cx(i) + CW / 2, 854, cx(i) + CW / 2, 880, C.gumus, 4);
+  });
+  // CAD programları
+  const CAD = [["solidcraft", "SolidCraft", "kendi MCP sunucusu"], ["build123d", "build123d", "skill + Python"], ["freecad", "FreeCAD", "freecad-mcp"], ["fusion", "Fusion 360", "resmî yerel MCP"]];
+  const cw = (1440 - 3 * 32) / 4;
+  CAD.forEach(([k, ad, yol], i) => {
+    at(el(`<div class="kart satir" style="padding:0 18px;gap:16px">${logo(k, 62)}<span style="display:flex;flex-direction:column;gap:2px"><span class="ad" style="font-size:30px">${ad}</span><span style="font:500 22px Bahnschrift,sans-serif;color:var(--gumus)">${yol}</span></span></div>`),
+      X0 + i * (cw + 32), 882, cw, 96);
+  });
+  // yan şerit: roller
+  const R = ["spec-writer", "cad-modeler", "verifier", "design-reviewer", "dfm-reviewer", "drafter", "renderer"];
+  const s = at(el(`<div class="kart" style="padding:22px 24px"></div>`), 1540, 250, 340, 728);
+  s.innerHTML = `<span class="tag ce">agents/</span><div class="disp" style="font-size:56px;margin-top:16px">ROLLER</div>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-top:18px">${R.map(r => `<div class="kutu mad" style="padding:8px 14px;font-size:24px">${r}</div>`).join("")}</div>
+    <div style="font:500 22px Bahnschrift,sans-serif;color:var(--titanyum);margin-top:16px;line-height:1.3">üç araca alt ajan<br>olarak üretilir</div>`;
+}
+
+// ================= 02 · Klasör yapısı =================
+function d2() {
+  zemin(900, 500, 940);
+  baslik(C.cyan, SERI + `<span class="tag v">KLASÖR YAPISI</span>`, `TURKISI-CAD-AGENT: <span class="hl">ELLE YAZILAN</span> VE ÜRETİLEN`, null, 1780, 84);
+  const T = "├── ", I = "│   ", L = "└── ", B = "    ";
+  const r = (p, n, d, o = {}) => `<div class="r ${o.k ? "k" + o.k : ""}"><span class="p">${p}</span><span class="n ${o.ust ? "ust" : ""} ${o.ince ? "ince" : ""}">${n}</span>${o.tag ? `<span class="ktag">${o.tag}</span>` : ""}${d ? `<span class="d">${d}</span>` : ""}</div>`;
+  const rows = [
+    r("", "turkisi-cad-agent/", "", {}),
+    r(T, "AGENTS.md", "yönlendirici: tek elle yazılan bağlam dosyası (program → skill → MCP tablosu)", { ust: 1 }),
+    r(T, "CLAUDE.md", "tek satır: @AGENTS.md", { ust: 1 }),
+    r(T, "programs/", "her CAD programı için bir adaptör", { ust: 1, k: 1, tag: "KATMAN 1 · PROGRAM + MCP" }),
+    r(I + T, "solidcraft/  build123d/  freecad/  fusion360/", "", { k: 1 }),
+    r(I + I + "  ", "PROGRAM.md · mcp.json · install-windows.md · smoke-test.md", "", { k: 1, ince: 1 }),
+    r(I + I + "  ", "conventions.md · known-traps.md · verify.md · examples/", "", { k: 1, ince: 1 }),
+    r(T, "skills/", "nasıl yapılır (Agent Skills, SKILL.md)", { ust: 1, k: 2, tag: "KATMAN 2 · SKILL" }),
+    r(I + T, "using-cad-agent/", "önce programı tanı, yalnız onu yükle", { k: 2 }),
+    r(I + T, "cad-solidcraft/  cad-build123d/  cad-freecad/  cad-fusion360/", "programa özel modelleme", { k: 2 }),
+    r(I + L, "design-spec/  cad-verify/  design-review/  dfm-review/", "", { k: 2, ince: 1 }),
+    r(I + B, "step-exchange/  render-views/  technical-drawing/  reverse-engineering/", "", { k: 2, ince: 1 }),
+    r(T, "knowledge/", "mühendislik kartları, ihtiyaç olunca okunur (INDEX.md + 11 alan, 51 kart)", { ust: 1, k: 3, tag: "KATMAN 3 · BİLGİ" }),
+    r(I + "    ", "materials · tolerancing · fastening-joining · mechanisms · machine-elements · dfm-moulding", "", { k: 3, ince: 1 }),
+    r(I + "    ", "dfm-machining · dfm-additive · dfm-other · assembly · enclosures", "", { k: 3, ince: 1 }),
+    r(T, "agents/", "roller: spec-writer · cad-modeler · verifier · design-reviewer · dfm-reviewer · drafter · renderer", { ust: 1 }),
+    r(T, "shared/", "herkesin uyduğu kurallar: birimler ve eksenler, \"ölçmeden konuşmayız\", çıktı biçimi", { ust: 1 }),
+    r(T, "templates/", "kopyala, başla: skill, program, bilgi kartı, ajan şablonu", { ust: 1 }),
+    r(L, "tools/", "sync.py (tek kaynaktan üç araca üretir) · validate.py (denetler)", { ust: 1 }),
+  ];
+  const kutu = at(el(`<div class="kart" style="padding:44px 26px 14px"></div>`), 60, 214, 1820, 0);
+  kutu.innerHTML = `<div class="agac">${rows.join("")}</div>`;
+  kutu.style.height = "auto";
+  at(el(`<span class="tag v">ELLE YAZILAN · TEK KAYNAK</span>`), 86, 196);
+  const alt = bw(kutu).bottom;
+  const u = at(el(`<div class="satir" style="border:3px dashed ${C.gunmetal};border-radius:14px;padding:0 26px;background:rgba(13,22,31,.7);gap:22px"></div>`), 60, alt + 24, 1420, 72);
+  u.innerHTML = `<span class="tag ce">ÜRETİLEN · elle düzenlenmez</span><span class="mono" style="font-size:26px;font-weight:800;color:var(--gumus)">.claude/ · .agents/ · .codex/ · .mcp.json · registry.json</span>`;
+  window.ALT02 = alt;
+}
+
+// ================= 03 · Tek kaynak, üç araç =================
+function d3() {
+  zemin(1000, 500, 940);
+  baslik(C.fosfor, SERI + `<span class="tag v">TEK KAYNAK</span>`, `BİR YERDE YAZ, <span class="hl">SYNC.PY</span> ÜÇ ARACA DAĞITSIN`, "elle yalnız kaynak düzenlenir · araçlara özel kopyalar üretilir", 1780, 88);
+  // kaynak
+  const KY = [["AGENTS.md", "yönlendirici, talimat"], ["programs/", "program + MCP"], ["skills/", "skill'ler"], ["knowledge/", "bilgi kartları"], ["agents/", "roller, alt ajanlar"]];
+  const k = at(el(`<div class="kart" style="padding:22px 24px"></div>`), 60, 252, 430, 700);
+  k.innerHTML = `<div class="satir"><span class="tag ce">TEK KAYNAK</span><span class="b24">elle yazılır</span></div>
+    <div style="display:flex;flex-direction:column;gap:14px;margin-top:22px">${KY.map(([a, b]) => `<div class="kutu" style="padding:12px 20px"><div class="mono" style="font-size:32px;font-weight:800">${a}</div><div class="b24" style="margin-top:4px">${b}</div></div>`).join("")}</div>`;
+  // sync
+  ok(494, 560, 552, 560, C.fosfor, 6);
+  at(el(`<div style="background:${C.fosfor};color:${C.derin};border-radius:14px;padding:22px 18px;box-shadow:0 0 0 3px ${C.gece},0 0 36px ${rgba(C.fosfor, .28)};text-align:center">
+    <div class="mono" style="font-size:24px;font-weight:700">python</div><div class="mono" style="font-size:30px;font-weight:800;margin-top:8px">tools/</div>
+    <div class="mono" style="font-size:40px;font-weight:800;line-height:1.1">sync.py</div><div style="font:600 24px Bahnschrift,sans-serif;margin-top:10px">üretir</div></div>`), 556, 440, 232, 0).style.height = "auto";
+  at(el(`<div class="kutu" style="padding:16px 14px;text-align:center"><div class="mono" style="font-size:24px;font-weight:700;color:var(--gumus)">tools/</div>
+    <div class="mono" style="font-size:30px;font-weight:800">validate.py</div><div style="font:500 22px Bahnschrift,sans-serif;color:var(--gumus);margin-top:8px;line-height:1.3">denetler: ad,<br>boyut, bağlantı</div></div>`), 556, 730, 232, 0).style.height = "auto";
+  ok(792, 560, 838, 560, C.fosfor, 6);
+  ok(552, 815, 496, 815, C.gumus, 3, "8 6");
+  // tablo
+  const TX = 846, CWd = 332, GP = 19, cx = (i) => TX + i * (CWd + GP);
+  [["claude", "Claude Code"], ["codex", "Codex"], ["antigravity", "Antigravity"]].forEach(([kk, ad], i) =>
+    at(el(`<div class="kart satir" style="padding:0 18px;gap:16px">${logo(kk, 58)}<span class="ad">${ad}</span></div>`), cx(i), 252, CWd, 84));
+  const SAT = [["TALİMAT", ["CLAUDE.md → @AGENTS.md", "AGENTS.md", "AGENTS.md"]], ["SKILL", [".claude/skills/", ".agents/skills/", ".agents/skills/"]],
+    ["MCP", [".mcp.json", ".codex/config.toml", ".agents/mcp_config.json"]], ["ALT AJAN", [".claude/agents/*.md", ".codex/agents/*.toml", ".agents/agents/*.md"]]];
+  SAT.forEach(([lab, h], j) => {
+    const y = 356 + j * 144;
+    at(el(`<span class="tag ce">${lab}</span>`), TX, y);
+    h.forEach((t, i) => { const c = at(el(`<div class="hucre"><span class="yol">${t}</span></div>`), cx(i), y + 46, CWd, 82); sigdir(c.firstChild, CWd - 24); });
+  });
+  sagaYasla(at(el(`<div style="font:500 22px Bahnschrift,sans-serif;color:var(--titanyum);white-space:nowrap">araçların belgelerinden doğrulandı · 8 Aralık 2026</div>`), 0, 936), 1880);
+  at(el(`<div class="satir" style="border:2px solid ${C.gunmetal};background:rgba(13,22,31,.85);border-radius:10px;padding:10px 20px;gap:16px">
+    <span class="mono" style="font-size:24px;font-weight:800;color:var(--fosfor)">!</span><span style="font:600 26px Bahnschrift,sans-serif">Kopya üretilir, symlink yok: Windows'ta bozulmaz</span></div>`), 60, 990);
+}
+
+// ================= 04 · Bir istek nasıl yol alır =================
+function d4() {
+  zemin(700, 500, 960);
+  baslik(C.cyan, SERI + `<span class="tag v">YÖNLENDİRME</span>`, `BİR İSTEK <span class="hl">NASIL YOL ALIR</span>`, "örnek: bir istek, altı adım · yalnız gereken yüklenir", 1300, 92);
+  at(el(`<div class="satir" style="background:${C.derin};border:2px solid ${C.gunmetal};border-left:8px solid ${C.cyan};border-radius:12px;padding:0 24px;gap:22px">
+    <span class="tag ce">KULLANICI</span><span style="font:600 36px Bahnschrift,sans-serif">“FreeCAD'de 2 mm sacdan L braket çiz”</span></div>`), 60, 238, 1320, 80);
+  const Y0 = 340, DY = 110, AH = 96;
+  cizgi(60 + 20 + 33, Y0 + 30, 60 + 20 + 33, Y0 + 5 * DY + 60, C.gunmetal, 4);
+  ok(113, 318, 113, Y0 - 2, C.gunmetal, 4);
+  const A = [
+    { k: 0, t: "AGENTS.md", d: `programı tanır:`, x: `<span class="cipy">${logo("freecad", 34)}FreeCAD</span>` },
+    { k: 2, t: "skill: cad-freecad", d: "yalnız bu yüklenir", x: ["cad-solidcraft", "cad-build123d", "cad-fusion360"].map(s => `<span class="cipy soluk" style="font-size:22px;padding:4px 10px">${s}</span>`).join("") },
+    { k: 1, t: "MCP: freecad", d: "freecad-mcp (eklenti + RPC) · yayında doğrulanacak", x: "" },
+    { k: 3, t: "bilgi: knowledge/INDEX.md", d: "→", x: ["sheet-metal-design", "sheet-metal-dfm"].map(s => `<span class="cipy k3">${s}</span>`).join("") },
+    { k: 2, t: "doğrula: cad-verify", d: "ölç, şartnameyle karşılaştır", x: "" },
+    { k: 2, t: "design-review", d: "karar:", x: `<span class="durum" style="background:${C.gecti}">✓ ONAY</span><span class="durum" style="background:${C.hata}">✕ DÜZELT</span>` },
+  ];
+  A.forEach((a, i) => {
+    const y = Y0 + i * DY;
+    const n = at(el(`<div class="adim kart ${a.k ? "k" + a.k : ""}" style="padding:0 20px;gap:18px"></div>`), 60, y, 1320, AH);
+    n.innerHTML = `<span class="no ${a.k ? "" : "ce"}">${i + 1}</span><span class="mono" style="font-size:30px;font-weight:800;white-space:nowrap">${a.t}</span>
+      <span style="font:500 26px Bahnschrift,sans-serif;color:var(--gumus);white-space:nowrap">${a.d}</span><span class="satir" style="gap:10px">${a.x}</span>`;  });
+  // kademeli yükleme
+  const p = at(el(`<div class="kart" style="padding:22px 24px"></div>`), 1420, 238, 460, 750);
+  p.innerHTML = `<span class="tag v">KADEMELİ YÜKLEME</span><div class="b24" style="margin-top:12px">bağlam bütçesi, bu istek için</div>`;
+  const BX = 1450, BT = 350, BH = 520, BW = 96;
+  const seg = [ // aşağıdan yukarı: [yükseklik, renk, etiket]
+    [34, C.celik, "AGENTS.md"],
+    [44, C.gunmetal, "bütün skill'lerin yalnız<br>adı + açıklaması"],
+    [96, C.cyan, "SKILL.md:<br>cad-freecad, cad-verify,<br>design-review"],
+    [56, C.lime, "2 bilgi kartı"],
+  ];
+  at(el(`<div style="border:3px dashed ${C.gunmetal};border-radius:8px;background:rgba(13,22,31,.6)"></div>`), BX, BT, BW, BH);
+  let yb = BT + BH - 3; const ly = [];
+  seg.forEach(([h, r, e]) => { yb -= h; at(el(`<div style="background:${r};border-radius:4px"></div>`), BX + 3, yb, BW - 6, h - 3); ly.push([yb + h / 2, e]); });
+  // etiketler (çakışmasın diye yukarıdan aşağı aralıklı)
+  const LX = BX + BW + 22, LW = 1880 - 24 - LX;
+  const etk = [[BT + 40, "boş: işe kalan yer", C.titanyum]].concat(ly.slice().reverse().map(([yy, e]) => [yy, e, C.krom]));
+  let son = 0;
+  etk.forEach(([yy, e, r], i) => {
+    const n = at(el(`<div style="font:500 22px Bahnschrift,sans-serif;color:${r};line-height:1.25">${e}</div>`), LX, 0, LW);
+    const h = bw(n).height; let top = Math.max(yy - h / 2, son + 10);
+    n.style.top = top + "px"; son = top + h;
+    cizgi(BX + BW + 2, yy, LX - 6, top + Math.min(h / 2, 14), C.gunmetal, 2);
+  });
+  at(el(`<div style="font:500 22px Bahnschrift,sans-serif;color:var(--gumus);line-height:1.3">yüklenmeyen: 3 program skill'i,<br>49 bilgi kartı</div>`), BX, BT + BH + 22, 420);
+  at(el(`<div style="font:500 22px Bahnschrift,sans-serif;color:var(--titanyum)">oranlar temsilî, ölçüm değil</div>`), BX, BT + BH + 90, 420);
+}
+
+// ================= 05 · Bilgi katmanı =================
+function d5() {
+  zemin(700, 500, 960);
+  baslik(C.lime, SERI + `<span class="tag v">BİLGİ KATMANI</span>`, `KNOWLEDGE/: <span class="hl">11 ALAN, 51 KART</span>`, "ihtiyaç olunca okunur · vektör veritabanı yok: INDEX.md + düz dosya", 1780, 92);
+  const AL = [["materials", 3, ["plastics-selection", "metals-selection"]], ["tolerancing", 5, ["iso-286-fits", "tolerance-stack-up", "gdt-basics"]], ["fastening-joining", 7, ["snap-fits", "threaded-inserts-and-bosses"]],
+    ["mechanisms", 7, ["kinematics-and-motion-analysis", "gears"]], ["machine-elements", 7, ["living-hinges", "bearings"]], ["dfm-moulding", 5, ["injection-moulding-dfm", "mould-design-basics"]],
+    ["dfm-machining", 3, ["cnc-milling-dfm"]], ["dfm-additive", 4, ["fdm-dfm"]], ["dfm-other", 3, ["sheet-metal-design", "sheet-metal-dfm", "die-casting-dfm"]],
+    ["assembly", 2, ["design-for-assembly"]], ["enclosures", 5, ["electronics-enclosure-design", "pcb-mounting"]]];
+  const GX = 60, CWd = 404, CH = 172, GP = 16, GY = 246;
+  AL.forEach(([a, n, ex], i) => {
+    const c = i % 3, r = Math.floor(i / 3);
+    const k = at(el(`<div class="kart alan k3"></div>`), GX + c * (CWd + GP), GY + r * (CH + GP), CWd, CH);
+    k.innerHTML = `<div class="satir" style="justify-content:space-between;align-items:flex-start"><span class="mono" style="font-size:27px;font-weight:800;margin-top:6px">${a}</span>
+      <span style="text-align:right"><span class="disp" style="font-size:60px;color:var(--lime)">${n}</span><span style="font:500 22px Bahnschrift,sans-serif;color:var(--gumus);margin-left:6px">kart</span></span></div>
+      <div style="display:flex;flex-direction:column;gap:3px;margin-top:4px">${ex.length ? ex.map(e => `<div style="font:500 23px Bahnschrift,sans-serif;color:var(--gumus);white-space:nowrap">· ${e}</div>`).join("")
+        : `<div style="font:500 23px Bahnschrift,sans-serif;color:var(--titanyum);white-space:nowrap">örnek kartlar yayında</div>`}</div>`;
+  });
+  const m = at(el(`<div class="alan" style="border:3px dashed ${C.gunmetal};border-radius:14px;background:rgba(13,22,31,.6)"></div>`), GX + 2 * (CWd + GP), GY + 3 * (CH + GP), CWd, CH);
+  m.innerHTML = `<div class="satir" style="justify-content:space-between"><span class="mono" style="font-size:27px;font-weight:800;color:var(--gumus)">00-meta</span><span class="tag ko">sayılmaz</span></div>
+    <div style="font:500 23px Bahnschrift,sans-serif;color:var(--gumus);margin-top:14px;line-height:1.35">kart şablonu<br>TR-EN sözlük</div>`;
+  // anatomi
+  const p = at(el(`<div class="kart" style="padding:22px 26px"></div>`), 1340, 246, 540, 0);
+  p.innerHTML = `<span class="tag v">BİR KARTIN ANATOMİSİ</span>
+    <div class="kutu kod" style="margin-top:16px;padding:12px 18px"><span class="t">---</span>
+<span class="a">id:</span> <span class="g">sheet-metal-dfm</span>
+<span class="a">title:</span>
+<span class="a">domain:</span> <span class="g">dfm-other</span>
+<span class="a">summary:</span>
+<span class="a">when_to_use:</span>
+<span class="a">keywords:</span>
+<span class="a">status:</span> <span class="g">stub</span>
+<span class="a">sources:</span>
+<span class="t">---</span></div>
+    <div class="kod" style="margin-top:12px;padding:0 6px"><span class="t">##</span> Özet
+<span class="t">##</span> Temel kurallar
+<span class="t">##</span> Sayılar
+   <span class="g">değer | birim | kaynak</span>
+<span class="t">##</span> Kontrol listesi
+<span class="t">##</span> CAD'de doğrula</div>`;
+  p.style.height = "auto";
+  const b = bw(p).bottom;
+  at(el(`<div style="border:3px solid ${C.lime};background:rgba(13,22,31,.88);border-radius:12px;padding:12px 20px;font:600 25px Bahnschrift,sans-serif;line-height:1.3">Bugün hepsi taslak (stub):<br>seri boyunca birlikte dolduracağız</div>`), 1340, b + 18, 540);
+}
+
+// ================= 06 · Bölüm 1 planı =================
+function d6() {
+  zemin(960, 520, 900);
+  baslik(C.cyan, `<span class="tag ce">SIFIRDAN YAPAY ZEKÂ İLE CAD</span><span class="tag v">BÖLÜM 1 / 10</span><span class="tag ko">8 ARALIK 2026 SALI</span>`,
+    `BÖLÜM 1 PLANI · <span class="hl">KURULUM GÜNÜ</span>`, "60 dakika · altı adım · hepsi canlı, birlikte", 1780, 96);
+  const X0 = 60, N = 6, GP = 20, CWd = (1820 - (N - 1) * GP) / N, cx = (i) => X0 + i * (CWd + GP);
+  // grup bantları
+  at(el(`<div class="satir" style="background:${C.celik};border-radius:8px;padding:0 18px;font:800 24px 'JetBrains Mono',monospace;letter-spacing:3px">KURULUM</div>`), cx(0), 262, cx(3) + CWd - cx(0), 46);
+  at(el(`<div class="satir" style="background:${C.celik};border-radius:8px;padding:0 18px;font:800 24px 'JetBrains Mono',monospace;letter-spacing:2px">TURKISI-CAD-AGENT</div>`), cx(4), 262, cx(5) + CWd - cx(4), 46);
+  const LY = 372;
+  cizgi(cx(0) + CWd / 2, LY, cx(5) + CWd / 2, LY, C.gunmetal, 6);
+  const ADIM = [
+    { t: "AJAN ARAÇLARI", d: "Claude, Codex, Antigravity kurulumu", l: ["claude", "codex", "antigravity"] },
+    { t: "CAD TARAFI", d: "SolidCraft + Python + build123d + FreeCAD", l: ["solidcraft", "build123d", "freecad"] },
+    { t: "FUSION 360 MCP", d: "Fusion 360 MCP bağlantısı", l: ["fusion"] },
+    { t: "SMOKE TEST", d: "Hepsi çalışıyor mu? Her araçtan küçük bir deneme", c: ["smoke-test.md"] },
+    { t: "HUB'I GEZ", d: "<span style='white-space:nowrap'>turkisi-cad-agent'ı</span> klonla, mimariyi gez", c: ["AGENTS.md", "programs/", "skills/"] },
+    { t: "İLK DOSYALAR", d: "İlk dosyaları birlikte doldur: bir PROGRAM.md, bir smoke-test", c: ["PROGRAM.md", "smoke-test.md"] },
+  ];
+  ADIM.forEach((a, i) => {
+    const x = cx(i);
+    at(el(`<div class="no" style="width:76px;height:76px;font-size:50px;background:var(--cyan);box-shadow:0 0 0 6px ${C.zemin},0 0 26px ${rgba(C.cyan, .35)}">${i + 1}</div>`), x + CWd / 2 - 38, LY - 38);
+    ok(x + CWd / 2, LY + 44, x + CWd / 2, 448, C.gunmetal, 4);
+    const k = at(el(`<div class="kart" style="padding:22px 18px;display:flex;flex-direction:column"></div>`), x, 452, CWd, 450);
+    k.innerHTML = `<div class="disp" style="font-size:46px;display:inline-block;align-self:flex-start">${a.t}</div>
+      <div class="ack" style="font:500 29px Bahnschrift,sans-serif;color:var(--gumus);margin-top:16px;line-height:1.3">${a.d}</div>
+      <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:10px">${(a.l || []).map(l => logo(l, 62)).join("")}${(a.c || []).map(c => `<span class="cipy" style="font-size:22px;padding:4px 10px">${c}</span>`).join("")}</div>`;
+    sigdir(k.firstChild, CWd - 36, null, 30);
+    const ac = k.querySelector(".ack span"); if (ac) while (bw(ac).width > CWd - 36) { const f = parseFloat(getComputedStyle(k.querySelector(".ack")).fontSize) - 1; k.querySelector(".ack").style.fontSize = f + "px"; }
+  });
+  maskot(26, 926, 150, "mutlu");
+  at(el(`<div style="font:500 30px Bahnschrift,sans-serif;color:var(--gumus);white-space:nowrap">Kurulum: Claude, Codex, Antigravity + CAD araçları</div>`), 200, 990);
+}
+
+// ======== çizim fontlar yüklendikten sonra (ölçüler doğru fontla alınsın), sonra denetim: font, görsel, taşma, en küçük punto ========
+window.HAZIR = (async () => {
+  await Promise.all(['900 40px Archivo', '500 20px "JetBrains Mono"', '700 20px "JetBrains Mono"', '800 20px "JetBrains Mono"'].map(f => document.fonts.load(f, "AĞİŞÇÖÜâ")));
+  await document.fonts.ready;
+  ({ 1: d1, 2: d2, 3: d3, 4: d4, 5: d5, 6: d6 })[D]();
+  marka();
+  await document.fonts.ready;
+  await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
+  const font = document.fonts.check('900 40px Archivo') && document.fonts.check('800 20px "JetBrains Mono"');
+  const img = [...document.images].filter(i => !i.naturalWidth).map(i => i.src);
+  const tas = [], kucuk = [];
+  sahne.querySelectorAll("*").forEach(n => {
+    if (n.closest("svg")) return;
+    const r = n.getBoundingClientRect();
+    if (r.width && (r.left < 0 || r.top < 0 || r.right > W + .5 || r.bottom > H + .5)) tas.push((n.className || n.tagName) + " " + Math.round(r.right) + "," + Math.round(r.bottom));
+    if (n.scrollWidth > n.clientWidth + 2 && getComputedStyle(n).overflow !== "visible") tas.push("kırp " + n.className);
+    const yazi = [...n.childNodes].some(c => c.nodeType === 3 && c.textContent.trim());
+    if (yazi && parseFloat(getComputedStyle(n).fontSize) < 22) kucuk.push(n.textContent.trim().slice(0, 30) + " " + getComputedStyle(n).fontSize);
+  });
+  // kart içinden taşan çocuk (kart sınırını aşan yazı)
+  sahne.querySelectorAll(".kart, .hucre, .kutu").forEach(k => {
+    const kr = k.getBoundingClientRect();
+    k.querySelectorAll("*").forEach(c => { const r = c.getBoundingClientRect(); if (r.width && (r.right > kr.right + 1 || r.bottom > kr.bottom + 1)) tas.push("kart taşması: " + c.textContent.trim().slice(0, 30)); });
+  });
+  return { font, img, tas: [...new Set(tas)], kucuk: [...new Set(kucuk)] };
+})();
+</script>
+</body>
+</html>
