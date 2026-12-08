@@ -10,7 +10,7 @@ Yayın: https://youtu.be/xC7chdxmgaU
 
 Serinin ilk bölümü kurulum günü. Üç yapay zekâ ajan aracını (Claude Code, OpenAI Codex, Google Antigravity) ve dört CAD tarafını (SolidCraft, build123d, FreeCAD, Fusion 360) kuruyor, hepsinin gerçekten çalıştığını yayında deniyoruz. Sonra serinin geri kalanında birlikte büyüteceğimiz ajan merkezini, [turkisi-cad-agent](https://github.com/TurkisiEngineering/turkisi-cad-agent)'ı kurmaya başlıyoruz.
 
-> **Durum:** bugün yalnız yapı var. turkisi-cad-agent'ın klasörleri, şablonları ve araçları hazır; içerik (program adaptörleri, skill'ler, bilgi kartları) yayında birlikte yazılacak. Aşağıdaki program yolları aday, yayında doğrulanacak.
+> **Durum (8 Aralık 2026):** turkisi-cad-agent'ta dört program adaptörü, 13 skill, 7 rol ve ortak kurallar ilk taslak olarak yazıldı. **SolidCraft ve build123d** MCP'si bir Windows makinede çalıştırıldı ve duman testi parçası ölçüldü (40 x 30 x 10 mm blok, Ø8 delik, 11497.345 mm³). **FreeCAD ve Fusion 360** kaynak repolardan yazıldı, henüz denenmedi: yayında birlikte deneyeceğiz. 51 bilgi kartı hâlâ taslak (stub). Repoyu klonlayıp `programs/<program>/smoke-test.md` adımlarını kendi bilgisayarınızda deneyebilirsiniz.
 
 ## Bu bölümde
 
@@ -66,6 +66,12 @@ Her CAD aracının üç katmanı var: **programın kendisi**, onu ajana açan **
 | FreeCAD | [FreeCAD](https://www.freecad.org) | [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp) | kaynakta yok: hub'da yazacağız |
 
 SolidCraft isteğe bağlı olarak komut satırından (CLI) da kullanılabilir; o da aynı repoda.
+
+### Bütün linkler tek görüntüde
+
+Telefonla QR'ı okutun: ders sayfası, hub, dört programın kaynakları, ajan araçları ve uv.
+
+[![Bu akşam gereken bütün linkler QR kod olarak](gorsel/07-kaynaklar-1280.png)](gorsel/07-kaynaklar.png)
 
 ## turkisi-cad-agent mimarisi
 
@@ -143,13 +149,14 @@ Sağdaki çubuk **kademeli yükleme**yi gösterir: önce yalnız skill adları v
 
 Bu yapıyı kurmadan önce en çok yıldız alan açık kaynak ajan repolarını inceledik ve işe yarayan kalıpları aldık: [obra/superpowers](https://github.com/obra/superpowers), [anthropics/skills](https://github.com/anthropics/skills), [wshobson/agents](https://github.com/wshobson/agents), [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills), [github/awesome-copilot](https://github.com/github/awesome-copilot). Skill biçimi [agentskills.io](https://agentskills.io) belirtimine, bağlam dosyası [agents.md](https://agents.md) standardına dayanıyor. Bu sayede aynı içerik üç aracın her birinde kendi yerinden okunuyor ve hiçbir araca bağlı kalmıyoruz.
 
-## Yayında birlikte dolduracaklarımız
+## Yayında birlikte yapacaklarımız
 
-- [ ] Bir programın `PROGRAM.md` dosyası
-- [ ] O programın `smoke-test.md` dosyası
-- [ ] O programın skill'i: `skills/cad-<program>/SKILL.md`
-- [ ] Dört programın MCP yolunun doğrulanması (bugün hepsi aday)
-- [ ] `python tools/sync.py` ve `python tools/validate.py` ile ilk üretim ve denetim
+- [x] Dört programın `PROGRAM.md`, `smoke-test.md` ve skill dosyalarının ilk taslağı (yayın öncesi yazıldı)
+- [x] SolidCraft ve build123d MCP yolu doğrulandı (bir Windows makinede)
+- [ ] Herkes kendi bilgisayarında: repoyu klonla, bir programın `smoke-test.md` adımlarını uygula, hacmi ölç
+- [ ] FreeCAD ve Fusion 360 duman testi (geçerse `mcp.json` içinde `active` yapılır)
+- [ ] Codex ve Antigravity ile aynı hub'ın denenmesi
+- [ ] `python tools/sync.py` ve `python tools/validate.py` ile üretim ve denetim
 
 ## Sonraki bölüm
 
