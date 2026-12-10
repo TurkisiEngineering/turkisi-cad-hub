@@ -1,0 +1,76 @@
+SIFIRDAN YAPAY ZEKÂ İLE CAD · BÖLÜM 2 · YAZIYLA CAD · PROMPTLAR
+10 Aralık 2026 · SolidCraft (MCP + GUI) · birim mm · 3D baskıya uygun
+Kopyala → ajana yapıştır → GUI'de bak → sonraki adım.
+
+GENEL KURAL (ilk mesajda bir kez)
+---------------------------------
+SolidCraft'ta çalışacağız, pencere açık, ben GUI'den izliyorum. Birim mm. Parçalar 3D yazıcıya uygun olsun: duvar en az 2 mm, destek gerektirmesin (45 dereceden sert çıkıntı yok), alt yüz düz. Her ölçüyü parametre yap. Her adımdan sonra hacmi ve sınır kutusunu ölç, elle hesapla karşılaştır, kısa yaz. Ben "devam" demeden sonraki adıma geçme.
+
+
+=====================================================
+PROJE 1 · TELEFON STANDI
+=====================================================
+
+1) Yeni tasarım aç. Parametreler: W=80, L=90, T=8, aci=65, t=6, h=100. Önce 80 x 90 x 8 taban plakası.
+   (beklenen: 57600 mm³, 80 x 90 x 8)
+
+2) Tabanın üstüne geriye yatık sırt ekle: aci derece eğimli, dik kalınlığı t, düşeyde h yüksek. Ön alt kenarı tabanın önünden 18 mm geride olsun. Tabana birleştir.
+   (beklenen: 110562.1 mm³, kutu 80 x 90 x 108)
+
+3) Telefon kaymasın diye ön kenara dudak ekle: 6 mm derin, 14 mm yüksek, tam genişlik.
+   (beklenen: 117282.1 mm³)
+
+4) Şarj kablosu için ortada 14 mm geniş geçiş aç: dudakta tam boy, tabanda 4 mm derin kanal sırta kadar.
+   (beklenen: 115434.1 mm³)
+
+5) Dış kenarları R3, sırtın üst kenarını R2 yuvarlat. Hacmi ölç.
+
+6) aci'yi 60 yap, ölç. Sonra 70 yap, ölç. Sonra 65'e geri al.
+   (fillet öncesi beklenen: 60 → 117897.6, 70 → 113552.5; filletli hâlde yalnız ölç)
+
+7) Alt yüze 4 adet 10 mm çap, 1 mm derin kaydırmaz ped cebi aç (köşelerden 10 mm içeride).
+
+8) Kaydet, STEP ve STL dışa aktar. Son hacmi, kutuyu ve yaklaşık filament miktarını yaz.
+
+
+=====================================================
+PROJE 2 · MASAÜSTÜ ORGANİZER (kalemlik + kart + telefon yuvası)
+=====================================================
+
+1) Yeni tasarım. Parametreler: W=160, D=90, H=70, duvar=2.5, taban=3. Üstü açık kutu: dış ölçü W x D x H, duvar ve taban kalınlığı parametre.
+
+2) İçini 3 bölmeye ayır: solda kalemlik (genişliği 60), ortada kartvizit yuvası (genişliği 30), sağda kalan bölme. Ara duvarlar duvar kalınlığında.
+
+3) Kartvizit bölmesinin yüksekliğini 45 yap (üstten kes), kartlar görünsün.
+
+4) Sağ bölmenin ön duvarına telefon için 70 mm geniş, 30 mm derin U oyuk aç (alttan 25 mm yukarıda başlasın).
+
+5) Kalemlik bölmesinin tabanına 4 mm çap temizlik deliği aç.
+
+6) Dış dikey kenarları R6, üst kenarları R1 yuvarlat. Hacmi ve kutuyu ölç.
+
+7) Parametre testi: W=200 yap. Bölmeler doğru takip ediyor mu kontrol et, ölç. Sonra 160'a geri al.
+
+8) Ön yüze 0.6 mm derin "TÜRKİŞİ" yazısı kazı (ortada, 8 mm yükseklik). Kaydet, STEP + STL.
+
+
+=====================================================
+HIZLI EK FİKİRLER (zaman kalırsa, tek prompt)
+=====================================================
+
+A) Kulaklık askısı: masa kenarına 18-30 mm kalınlığa geçen C kelepçe + 60 mm dışarı uzanan kanca, kanca içi R12. Duvar 4 mm. Desteksiz basılacak yönü seç, ölç.
+
+B) Kablo düzenleyici: 100 x 25 x 15 blok, üstte 5 adet 6 mm kablo kanalı (ağız 4.5 mm, kablo klipsle girsin), alt yüz düz. Ölç.
+
+C) Kartvizit standı: 95 x 60 taban, 15 derece geriye yatık 3 mm arkalık, önde 5 mm dudak. Ölç.
+
+
+=====================================================
+KARŞILAŞTIRMA TURU (Delil + Ahmet Talha, aynı anda)
+=====================================================
+
+Herkes aynı promptu yapıştırır (Proje 1, tek seferde):
+
+SolidCraft ile parametrik telefon standı modelle, birim mm. Parametreler: W=80, L=90, T=8, aci=65, t=6, h=100. Taban W x L x T; üstünde aci derece geriye yatık, dik kalınlığı t, düşeyde h yüksek sırt, ön alt kenarı 18 mm geride; önde 6 x 14 dudak; ortada 14 mm kablo geçişi (dudakta tam, tabanda 4 mm kanal); dış kenarlar R3. Her aşamada hacim ve kutuyu ölç. Sonda aci=60 ve 70 için ölç, geri al, kaydet.
+
+Karne: model / efor · süre · son hacim (fillet öncesi 115434.1) · kutu 80x90x108 mi · açı testi geçti mi · kaç düzeltme.
