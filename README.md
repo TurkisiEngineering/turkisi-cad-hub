@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Türkişi CAD Hub — agentic CAD topluluğu" src="assets/banner-light.svg" width="100%">
+    <img alt="Türkişi CAD Hub • KUMPAS ekibiyle Türkçe CAD topluluğu" src="assets/banner-light.svg" width="100%">
   </picture>
 </p>
 
@@ -34,6 +34,8 @@ Türkişi Engineering YouTube kanalının agentic CAD topluluğu burada yaşıyo
 Bu repoda kod yok. Her şey **[Discussions](https://github.com/TurkisiEngineering/turkisi-cad-hub/discussions)** sekmesinde.
 
 ## Nasıl katılırım?
+
+[![KUMPAS ekibiyle tanış, soru sor, projeni paylaş ve CAD Ligi’ne katıl](assets/kumpas-topluluk.svg)](https://github.com/TurkisiEngineering/turkisi-cad-hub/discussions "Topluluğa gir")
 
 1. Ücretsiz bir [GitHub hesabı](https://github.com/signup) aç. Adım adım anlatım: [GitHub'a ilk adım](https://github.com/TurkisiEngineering/turkisi-cad-hub/discussions/categories/duyurular).
 2. **[Merhaba](https://github.com/TurkisiEngineering/turkisi-cad-hub/discussions/categories/merhaba)** kategorisinde kendini kısaca anlat.
