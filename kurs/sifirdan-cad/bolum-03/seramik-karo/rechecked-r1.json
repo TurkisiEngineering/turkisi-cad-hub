@@ -1,0 +1,191 @@
+{
+  "V0": {
+    "value": 1,
+    "how": "BRep katı listesi"
+  },
+  "V5": {
+    "value": 1,
+    "how": "Geçerlilik, kapalı kabuk ve her kenarda iki yüz"
+  },
+  "V1": {
+    "value": 234706.99999769227,
+    "how": "build123d katı hacmi"
+  },
+  "V2": {
+    "value": [
+      0.0,
+      150.0
+    ],
+    "how": "BRep kutusunun X uçları"
+  },
+  "V3": {
+    "value": [
+      0.0,
+      150.0
+    ],
+    "how": "BRep kutusunun Y uçları"
+  },
+  "V4": {
+    "value": [
+      0.0,
+      12.0
+    ],
+    "how": "BRep kutusunun Z uçları"
+  },
+  "D1": {
+    "value": 150.0,
+    "how": "Dış X yüzleri arası"
+  },
+  "D2": {
+    "value": 150.0,
+    "how": "Dış Y yüzleri arası"
+  },
+  "D18": {
+    "value": 7.0,
+    "how": "A (40,114) düşey doğru ile tek dolu aralık"
+  },
+  "D19": {
+    "value": 7.0,
+    "how": "B (45,35) düşey doğru ile tek dolu aralık"
+  },
+  "D20": {
+    "value": 7.0,
+    "how": "C (140,15) düşey doğru ile tek dolu aralık"
+  },
+  "D21": {
+    "value": 9.0,
+    "how": "D (110,100) düşey doğru ile tek dolu aralık"
+  },
+  "D22": {
+    "value": 11.0,
+    "how": "E (90,135) düşey doğru ile tek dolu aralık"
+  },
+  "D23": {
+    "value": 11.0,
+    "how": "F (50,75) düşey doğru ile tek dolu aralık"
+  },
+  "D24": {
+    "value": 12.0,
+    "how": "G (15,75) düşey doğru ile tek dolu aralık"
+  },
+  "D25": {
+    "value": 12.0,
+    "how": "H (100,40) düşey doğru ile tek dolu aralık"
+  },
+  "D3": {
+    "value": 31.0,
+    "how": "G üst sınırında ΔX"
+  },
+  "D4": {
+    "value": 119.0,
+    "how": "E üst sınırında ΔX"
+  },
+  "D5": {
+    "value": 31.0,
+    "how": "G alt sınırında ΔX"
+  },
+  "D6": {
+    "value": 68.999,
+    "how": "H alt sınırında ΔX"
+  },
+  "D7": {
+    "value": 50.0,
+    "how": "C alt sınırında ΔX"
+  },
+  "D8": {
+    "value": 47.0,
+    "how": "C sağ sınırında ΔY"
+  },
+  "D9": {
+    "value": 37.0,
+    "how": "H sağ sınırında ΔY"
+  },
+  "D10": {
+    "value": 39.0,
+    "how": "D sağ sınırında ΔY"
+  },
+  "D11": {
+    "value": 27.0,
+    "how": "E sağ sınırında ΔY"
+  },
+  "D13": {
+    "value": 50.0,
+    "how": "F sol sınırında ΔY"
+  },
+  "D14": {
+    "value": 18.0,
+    "how": "A sol sınırında ΔY"
+  },
+  "D15": {
+    "value": 21.0,
+    "how": "A üst sınırında ΔX"
+  },
+  "D16": {
+    "value": 48.0,
+    "how": "F alt sınırında ΔX"
+  },
+  "D17": {
+    "value": 43.0,
+    "how": "B üst sınırında ΔX"
+  },
+  "D26": {
+    "value": 28.0,
+    "how": "H üst sınırında ΔX"
+  },
+  "D12": {
+    "value": 55.0,
+    "how": "Arka yüz altından F altına ΔY"
+  },
+  "D27": {
+    "value": 52.0,
+    "how": "A sağ sınırı"
+  },
+  "D28": {
+    "value": 79.0,
+    "how": "F sağ sınırı"
+  },
+  "D29": {
+    "value": 122.0,
+    "how": "H sol eğik üst X"
+  },
+  "D30": {
+    "value": 100.0,
+    "how": "H sağ eğik alt X"
+  },
+  "D31": {
+    "value": 84.0,
+    "how": "H sol eğik üst Y"
+  },
+  "D32": {
+    "value": 105.0,
+    "how": "F üst sınırı"
+  },
+  "D33": {
+    "value": 123.0,
+    "how": "E alt sınırı"
+  },
+  "D34": {
+    "value": 31.001,
+    "how": "H sol eğik alt X"
+  },
+  "D35": {
+    "value": 0.0009230769230769232,
+    "how": "H sol eğik alt Y"
+  },
+  "D36": {
+    "value": 0.0,
+    "how": "C ve A düzlemlerinin ΔZ değeri"
+  },
+  "D37": {
+    "value": 2.0,
+    "how": "D ve A düzlemlerinin ΔZ değeri"
+  },
+  "D38": {
+    "value": 4.0,
+    "how": "F ve A düzlemlerinin ΔZ değeri"
+  },
+  "D39": {
+    "value": 5.0,
+    "how": "H ve A düzlemlerinin ΔZ değeri"
+  }
+}

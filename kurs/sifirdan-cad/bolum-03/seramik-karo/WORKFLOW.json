@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "task": "reverse",
+  "program": "build123d",
+  "outputs": [
+    "step",
+    "views"
+  ],
+  "model": "seramik-karo-r1.py",
+  "revision": 1,
+  "round": 1,
+  "history": [],
+  "records": {
+    "intake": {
+      "actor": "anon-29fa406ebbea356e",
+      "verdict": "OK",
+      "hashes": {
+        "PARAM_TABLE.md": "a100dbf2e0f1a3612c4834006fc3a2e8606849a2ac8492ceeca495ce65393c07",
+        "RE_INTAKE.md": "3465f036e5a81833d1e6b282e82c5fbf8d88027f9b336622719aaf4de509e3d4"
+      }
+    },
+    "spec": {
+      "actor": "anon-15f6925ab8330b27",
+      "verdict": "OK",
+      "hashes": {
+        "DESIGN_SPEC.md": "e48c7fad41295b505b9bb54f6e0e2aa1957092d865b6517be4c23bb221657b69"
+      }
+    },
+    "model": {
+      "actor": "anon-dd7892a5cdf20e38",
+      "verdict": "OK",
+      "hashes": {
+        "MODEL_LOG.md": "da7b80ccaa3482b6d718e7e8d599e2df7c1fc1e927e7b012d4918227781612a7",
+        "seramik-karo-r1.py": "f2e2e10df55c1da01f17bf429e4e18576ec30af2f6fd55b309514fa7ca8aa8c0"
+      }
+    },
+    "verify": {
+      "actor": "anon-5c351fbff0ddb805",
+      "verdict": "OK",
+      "hashes": {
+        "measured-r1.json": "71099c188cff502bf94f2545c45d4470106349fa1096dbeece64b80edff37195",
+        "VERIFY_R1.md": "c4c8cb006754fa0def65bacae53cc9461cce416da93077f20366b2208c6b42f4"
+      }
+    },
+    "review": {
+      "actor": "anon-7a1dfdaf7d7e9841",
+      "verdict": "OK",
+      "hashes": {
+        "DEVIATION_R1.md": "d5c15154bc1d4a3ece173ae1828d014322d3ce7ed700cb4c309ef8c9a182f437",
+        "rechecked-r1.json": "0c160684b48ed6ce1355037f0ff95f29f9b94953c9511df93846b6f2d8c4467d",
+        "REVIEW_R1.md": "1b08ab4d872bf98a767a07d296c0fbfc1229188d275912d201f7217d0bd5a17e",
+        "views/seramik-karo-r1-izo.png": "0f32ce3252a677a4083ea12bb62f585485128917876f3f8dc066a35bb69c46bf",
+        "views/seramik-karo-r1-kesit-x110.png": "35a731c34fc732ddbbb057bfbfacec1b0668f322d556274f8f99fe50550edf51",
+        "views/seramik-karo-r1-kesit-y95.png": "dc0f87c5b3ee1bfe9365cbaef9b17a38ea7a9bde25e707390df99da24a3a2472",
+        "views/seramik-karo-r1-kesit-z10.png": "82691de38a3813f587b1e03486b7cf03c495b367d940cdcd1c12144c47cf37ad"
+      }
+    },
+    "step": {
+      "actor": "anon-4ff7f863ef739500",
+      "verdict": "OK",
+      "hashes": {
+        "EXCHANGE_R1.md": "00d9df9a9844928d74b4fc2d609a545ee53ba7d6b07d14fe2c3253bf7ca65efd",
+        "seramik-karo-r1.step": "48ac227ade489a57692f1845afb02cc15ef952f9636fdd96744e7f646c53e9a0"
+      }
+    },
+    "views": {
+      "actor": "anon-7cc0d79e27915191",
+      "verdict": "OK",
+      "hashes": {
+        "views/seramik-karo-r1-izo.png": "0f32ce3252a677a4083ea12bb62f585485128917876f3f8dc066a35bb69c46bf",
+        "views/seramik-karo-r1-kesit-x110.png": "35a731c34fc732ddbbb057bfbfacec1b0668f322d556274f8f99fe50550edf51",
+        "views/seramik-karo-r1-kesit-y95.png": "dc0f87c5b3ee1bfe9365cbaef9b17a38ea7a9bde25e707390df99da24a3a2472",
+        "views/seramik-karo-r1-kesit-z10.png": "82691de38a3813f587b1e03486b7cf03c495b367d940cdcd1c12144c47cf37ad",
+        "views/seramik-karo-r1-on.png": "603f02bad28d1f151452ae4e5e8b8f3d4623c565c4536dcfdba42a48603ec57f",
+        "views/seramik-karo-r1-sag.png": "799409593ec0b10276f2493ac92d317dc7bd5ed6f80723e1573ca98838f9f3c0",
+        "views/seramik-karo-r1-ust.png": "a34d0ccb1d20b441ec35ecddd1a68c78f2c5ee01b4b47155003e849dc35a924c",
+        "VIEWS.md": "25c7b6b353ba0babae73172181b7cc0e410cbfb595ded62070c2e0120ba8d180"
+      }
+    },
+    "output-review": {
+      "actor": "anon-cb4331eddad485aa",
+      "verdict": "OK",
+      "hashes": {
+        "OUTPUT_REVIEW_R1.md": "da3d79c0949e9ff43368cc2ac134c17e81b19ad8b8affa1565ca592c66583e47"
+      }
+    }
+  },
+  "inputs": {
+    "task": "reverse",
+    "program": "build123d",
+    "outputs": [
+      "step",
+      "views"
+    ],
+    "model": "seramik-karo-r1.py",
+    "files": {
+      "girdi/01-ilan/ilan.md": "7d736f4b68ccdf8bbd0dccc5aadc74cff0131a9ffd87a55005ed08636bdbcf27",
+      "girdi/02-sartname/karo-rev-c.pdf": "6f07bd69ad7f0d5c21b9b137a670168a5caa2fd92d64cf642c602933e3b028fe",
+      "girdi/02-sartname/okuma-notu.md": "e0c6c829c14960d4334f8e95230aff9b7724d85413e0679a3f1f9a3afc45d7ca",
+      "girdi/03-referans/karo-fotografi.png": "6cb8e055e82a8c5376691a5bce9545095984a070968941fcd834c97903049866",
+      "girdi/04-ders/kapsam.md": "0365391d6cafbee3a2f40796474e5017a33b8ae71e6efc028683fd3f62b6fbce",
+      "REQUEST.md": "1cbf3bff35e67395e133022477cebad2d774bec0ef3e4cd7d3ac1cfc12a9da5c"
+    }
+  }
+}
