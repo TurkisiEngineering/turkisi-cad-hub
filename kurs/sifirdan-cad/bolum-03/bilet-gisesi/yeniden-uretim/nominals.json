@@ -1,0 +1,2154 @@
+{
+  "title": "Bilet gişesi R1 | tasarım hedefleri",
+  "unit": "mm",
+  "params": {
+    "width": 2438.4,
+    "depth": 1219.2,
+    "height": 2438.4,
+    "crown_depth": 1371.6,
+    "desk_top": 1016,
+    "window_h": 1016,
+    "window_w": 2095.5,
+    "post_w": 152.4,
+    "wing": 381,
+    "projection": 76.2,
+    "rear_depth": 57.15,
+    "panel": 18,
+    "entry_right": 0,
+    "shelf_recess": 0,
+    "shelf_gap": 180,
+    "return_depth": 90,
+    "lip_h": 36,
+    "rear_stud": 36,
+    "rail_h": 90,
+    "rail_step": 762,
+    "trim_h": 54,
+    "cross_h": 90
+  },
+  "formulas": {
+    "finish": "(width-window_w-2*post_w)/2",
+    "head": "desk_top+window_h",
+    "overhang": "(crown_depth-depth)/2",
+    "rear_end": "depth+rear_depth",
+    "half_w": "width/2",
+    "shelf_end": "wing-shelf_recess",
+    "shelf_top": "desk_top-panel-shelf_gap",
+    "rear_pitch": "(width-rear_stud)/4",
+    "entry_x": "entry_right*(width-panel)",
+    "closed_x": "(1-entry_right)*(width-panel)"
+  },
+  "parts": [
+    {
+      "id": "P01",
+      "name": "p01-taban-sol",
+      "label": "Taban sol",
+      "group": "Taban",
+      "source": "K, Y, A, T1",
+      "x": [
+        0,
+        1219.2
+      ],
+      "y": [
+        0,
+        1276.35
+      ],
+      "z": [
+        0,
+        18
+      ],
+      "size": [
+        1219.2,
+        1276.35,
+        18
+      ],
+      "volume": 28010266.56,
+      "expr": {
+        "x": [
+          "0",
+          "half_w"
+        ],
+        "y": [
+          "0",
+          "rear_end"
+        ],
+        "z": [
+          "0",
+          "panel"
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "name": "p02-taban-sag",
+      "label": "Taban sağ",
+      "group": "Taban",
+      "source": "K, Y, A, T1",
+      "x": [
+        1219.2,
+        2438.4
+      ],
+      "y": [
+        0,
+        1276.35
+      ],
+      "z": [
+        0,
+        18
+      ],
+      "size": [
+        1219.2,
+        1276.35,
+        18
+      ],
+      "volume": 28010266.56,
+      "expr": {
+        "x": [
+          "half_w",
+          "width"
+        ],
+        "y": [
+          "0",
+          "rear_end"
+        ],
+        "z": [
+          "0",
+          "panel"
+        ]
+      }
+    },
+    {
+      "id": "P03",
+      "name": "p03-bitis-sol",
+      "label": "Ön bitiş sol",
+      "group": "Duvar",
+      "source": "Ö, D, T2",
+      "x": [
+        0,
+        19.05
+      ],
+      "y": [
+        0,
+        18
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        19.05,
+        18,
+        2014
+      ],
+      "volume": 690600.6,
+      "expr": {
+        "x": [
+          "0",
+          "finish"
+        ],
+        "y": [
+          "0",
+          "panel"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P04",
+      "name": "p04-bitis-sag",
+      "label": "Ön bitiş sağ",
+      "group": "Duvar",
+      "source": "Ö, D, T2",
+      "x": [
+        2419.35,
+        2438.4
+      ],
+      "y": [
+        0,
+        18
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        19.05,
+        18,
+        2014
+      ],
+      "volume": 690600.6,
+      "expr": {
+        "x": [
+          "width-finish",
+          "width"
+        ],
+        "y": [
+          "0",
+          "panel"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P05",
+      "name": "p05-yan-giris",
+      "label": "Giriş yanı",
+      "group": "Duvar",
+      "source": "Y, G, D, T2",
+      "x": [
+        0,
+        18
+      ],
+      "y": [
+        18,
+        381
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        18,
+        363,
+        2014
+      ],
+      "volume": 13159476,
+      "expr": {
+        "x": [
+          "entry_x",
+          "entry_x+panel"
+        ],
+        "y": [
+          "panel",
+          "wing"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P06",
+      "name": "p06-yan-kapali",
+      "label": "Kapalı yan",
+      "group": "Duvar",
+      "source": "K, D, T2",
+      "x": [
+        2420.4,
+        2438.4
+      ],
+      "y": [
+        18,
+        1219.2
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        18,
+        1201.2,
+        2014
+      ],
+      "volume": 43545902.4,
+      "expr": {
+        "x": [
+          "closed_x",
+          "closed_x+panel"
+        ],
+        "y": [
+          "panel",
+          "depth"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P07",
+      "name": "p07-on-sol",
+      "label": "Ön panel sol",
+      "group": "Duvar",
+      "source": "Ö, D, T1",
+      "x": [
+        19.05,
+        1219.2
+      ],
+      "y": [
+        0,
+        18
+      ],
+      "z": [
+        18,
+        998
+      ],
+      "size": [
+        1200.15,
+        18,
+        980
+      ],
+      "volume": 21170646,
+      "expr": {
+        "x": [
+          "finish",
+          "half_w"
+        ],
+        "y": [
+          "0",
+          "panel"
+        ],
+        "z": [
+          "panel",
+          "desk_top-panel"
+        ]
+      }
+    },
+    {
+      "id": "P08",
+      "name": "p08-on-sag",
+      "label": "Ön panel sağ",
+      "group": "Duvar",
+      "source": "Ö, D, T1",
+      "x": [
+        1219.2,
+        2419.35
+      ],
+      "y": [
+        0,
+        18
+      ],
+      "z": [
+        18,
+        998
+      ],
+      "size": [
+        1200.15,
+        18,
+        980
+      ],
+      "volume": 21170646,
+      "expr": {
+        "x": [
+          "half_w",
+          "width-finish"
+        ],
+        "y": [
+          "0",
+          "panel"
+        ],
+        "z": [
+          "panel",
+          "desk_top-panel"
+        ]
+      }
+    },
+    {
+      "id": "P09",
+      "name": "p09-arka-sol",
+      "label": "Arka panel sol",
+      "group": "Duvar",
+      "source": "Y, A, D, T1",
+      "x": [
+        0,
+        1219.2
+      ],
+      "y": [
+        1219.2,
+        1237.2
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        1219.2,
+        18,
+        2014
+      ],
+      "volume": 44198438.4,
+      "expr": {
+        "x": [
+          "0",
+          "half_w"
+        ],
+        "y": [
+          "depth",
+          "depth+panel"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P10",
+      "name": "p10-arka-sag",
+      "label": "Arka panel sağ",
+      "group": "Duvar",
+      "source": "Y, A, D, T1",
+      "x": [
+        1219.2,
+        2438.4
+      ],
+      "y": [
+        1219.2,
+        1237.2
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        1219.2,
+        18,
+        2014
+      ],
+      "volume": 44198438.4,
+      "expr": {
+        "x": [
+          "half_w",
+          "width"
+        ],
+        "y": [
+          "depth",
+          "depth+panel"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P11",
+      "name": "p11-raf-alt-destek",
+      "label": "Raf altı orta destek",
+      "group": "Banko",
+      "source": "G, D, T3",
+      "x": [
+        1210.2,
+        1228.2
+      ],
+      "y": [
+        18,
+        381
+      ],
+      "z": [
+        18,
+        800
+      ],
+      "size": [
+        18,
+        363,
+        782
+      ],
+      "volume": 5109588,
+      "expr": {
+        "x": [
+          "half_w-panel/2",
+          "half_w+panel/2"
+        ],
+        "y": [
+          "panel",
+          "shelf_end"
+        ],
+        "z": [
+          "panel",
+          "shelf_top-panel"
+        ]
+      }
+    },
+    {
+      "id": "P12",
+      "name": "p12-raf-alt",
+      "label": "Alt raf",
+      "group": "Banko",
+      "source": "G, D, T3",
+      "x": [
+        18,
+        2420.4
+      ],
+      "y": [
+        18,
+        381
+      ],
+      "z": [
+        800,
+        818
+      ],
+      "size": [
+        2402.4,
+        363,
+        18
+      ],
+      "volume": 15697281.6,
+      "expr": {
+        "x": [
+          "panel",
+          "width-panel"
+        ],
+        "y": [
+          "panel",
+          "shelf_end"
+        ],
+        "z": [
+          "shelf_top-panel",
+          "shelf_top"
+        ]
+      }
+    },
+    {
+      "id": "P13",
+      "name": "p13-raf-ara-destek",
+      "label": "Raf üstü orta destek",
+      "group": "Banko",
+      "source": "G, D, T3",
+      "x": [
+        1210.2,
+        1228.2
+      ],
+      "y": [
+        18,
+        381
+      ],
+      "z": [
+        818,
+        998
+      ],
+      "size": [
+        18,
+        363,
+        180
+      ],
+      "volume": 1176120,
+      "expr": {
+        "x": [
+          "half_w-panel/2",
+          "half_w+panel/2"
+        ],
+        "y": [
+          "panel",
+          "shelf_end"
+        ],
+        "z": [
+          "shelf_top",
+          "desk_top-panel"
+        ]
+      }
+    },
+    {
+      "id": "P14",
+      "name": "p14-banko-ic",
+      "label": "Banko iç tabla",
+      "group": "Banko",
+      "source": "Ö, Y, D, T3",
+      "x": [
+        18,
+        2420.4
+      ],
+      "y": [
+        18,
+        381
+      ],
+      "z": [
+        998,
+        1016
+      ],
+      "size": [
+        2402.4,
+        363,
+        18
+      ],
+      "volume": 15697281.6,
+      "expr": {
+        "x": [
+          "panel",
+          "width-panel"
+        ],
+        "y": [
+          "panel",
+          "wing"
+        ],
+        "z": [
+          "desk_top-panel",
+          "desk_top"
+        ]
+      }
+    },
+    {
+      "id": "P15",
+      "name": "p15-banko-burun",
+      "label": "Banko ön tabla",
+      "group": "Banko",
+      "source": "Ö, Y, D, T3",
+      "x": [
+        19.05,
+        2419.35
+      ],
+      "y": [
+        -76.2,
+        18
+      ],
+      "z": [
+        998,
+        1016
+      ],
+      "size": [
+        2400.3,
+        94.2,
+        18
+      ],
+      "volume": 4069948.68,
+      "expr": {
+        "x": [
+          "finish",
+          "width-finish"
+        ],
+        "y": [
+          "-projection",
+          "panel"
+        ],
+        "z": [
+          "desk_top-panel",
+          "desk_top"
+        ]
+      }
+    },
+    {
+      "id": "P16",
+      "name": "p16-banko-kayit",
+      "label": "Banko ön kayıt",
+      "group": "Banko",
+      "source": "Y, P, T3",
+      "x": [
+        19.05,
+        2419.35
+      ],
+      "y": [
+        -76.2,
+        -58.2
+      ],
+      "z": [
+        962,
+        998
+      ],
+      "size": [
+        2400.3,
+        18,
+        36
+      ],
+      "volume": 1555394.4,
+      "expr": {
+        "x": [
+          "finish",
+          "width-finish"
+        ],
+        "y": [
+          "-projection",
+          "-projection+panel"
+        ],
+        "z": [
+          "desk_top-panel-lip_h",
+          "desk_top-panel"
+        ]
+      }
+    },
+    {
+      "id": "P17",
+      "name": "p17-dikme-sol",
+      "label": "Ön dikme sol",
+      "group": "Pencere",
+      "source": "Ö, D",
+      "x": [
+        19.05,
+        171.45
+      ],
+      "y": [
+        0,
+        18
+      ],
+      "z": [
+        1016,
+        2032
+      ],
+      "size": [
+        152.4,
+        18,
+        1016
+      ],
+      "volume": 2787091.2,
+      "expr": {
+        "x": [
+          "finish",
+          "finish+post_w"
+        ],
+        "y": [
+          "0",
+          "panel"
+        ],
+        "z": [
+          "desk_top",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P18",
+      "name": "p18-dikme-sag",
+      "label": "Ön dikme sağ",
+      "group": "Pencere",
+      "source": "Ö, D",
+      "x": [
+        2266.95,
+        2419.35
+      ],
+      "y": [
+        0,
+        18
+      ],
+      "z": [
+        1016,
+        2032
+      ],
+      "size": [
+        152.4,
+        18,
+        1016
+      ],
+      "volume": 2787091.2,
+      "expr": {
+        "x": [
+          "width-finish-post_w",
+          "width-finish"
+        ],
+        "y": [
+          "0",
+          "panel"
+        ],
+        "z": [
+          "desk_top",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P19",
+      "name": "p19-donus-sol",
+      "label": "Dikme dönüşü sol",
+      "group": "Pencere",
+      "source": "P, G, T4",
+      "x": [
+        153.45,
+        171.45
+      ],
+      "y": [
+        18,
+        108
+      ],
+      "z": [
+        1016,
+        2032
+      ],
+      "size": [
+        18,
+        90,
+        1016
+      ],
+      "volume": 1645920,
+      "expr": {
+        "x": [
+          "finish+post_w-panel",
+          "finish+post_w"
+        ],
+        "y": [
+          "panel",
+          "panel+return_depth"
+        ],
+        "z": [
+          "desk_top",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P20",
+      "name": "p20-donus-sag",
+      "label": "Dikme dönüşü sağ",
+      "group": "Pencere",
+      "source": "P, G, T4",
+      "x": [
+        2266.95,
+        2284.95
+      ],
+      "y": [
+        18,
+        108
+      ],
+      "z": [
+        1016,
+        2032
+      ],
+      "size": [
+        18,
+        90,
+        1016
+      ],
+      "volume": 1645920,
+      "expr": {
+        "x": [
+          "width-finish-post_w",
+          "width-finish-post_w+panel"
+        ],
+        "y": [
+          "panel",
+          "panel+return_depth"
+        ],
+        "z": [
+          "desk_top",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P21",
+      "name": "p21-arka-dikme-1",
+      "label": "Arka dikme 1",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        0,
+        36
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        36,
+        39.15,
+        2014
+      ],
+      "volume": 2838531.6,
+      "expr": {
+        "x": [
+          "0*rear_pitch",
+          "0*rear_pitch+rear_stud"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P22",
+      "name": "p22-arka-dikme-2",
+      "label": "Arka dikme 2",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        600.6,
+        636.6
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        36,
+        39.15,
+        2014
+      ],
+      "volume": 2838531.6,
+      "expr": {
+        "x": [
+          "1*rear_pitch",
+          "1*rear_pitch+rear_stud"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P23",
+      "name": "p23-arka-dikme-3",
+      "label": "Arka dikme 3",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        1201.2,
+        1237.2
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        36,
+        39.15,
+        2014
+      ],
+      "volume": 2838531.6,
+      "expr": {
+        "x": [
+          "2*rear_pitch",
+          "2*rear_pitch+rear_stud"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P24",
+      "name": "p24-arka-dikme-4",
+      "label": "Arka dikme 4",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        1801.8,
+        1837.8
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        36,
+        39.15,
+        2014
+      ],
+      "volume": 2838531.6,
+      "expr": {
+        "x": [
+          "3*rear_pitch",
+          "3*rear_pitch+rear_stud"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P25",
+      "name": "p25-arka-dikme-5",
+      "label": "Arka dikme 5",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        2402.4,
+        2438.4
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        18,
+        2032
+      ],
+      "size": [
+        36,
+        39.15,
+        2014
+      ],
+      "volume": 2838531.6,
+      "expr": {
+        "x": [
+          "4*rear_pitch",
+          "4*rear_pitch+rear_stud"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "panel",
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "P26",
+      "name": "p26-arka-alt-1",
+      "label": "Arka alt kayıt 1",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        36,
+        600.6
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        18,
+        108
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "0*rear_pitch+rear_stud",
+          "1*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "panel",
+          "panel+rail_h"
+        ]
+      }
+    },
+    {
+      "id": "P27",
+      "name": "p27-arka-alt-2",
+      "label": "Arka alt kayıt 2",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        636.6,
+        1201.2
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        18,
+        108
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "1*rear_pitch+rear_stud",
+          "2*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "panel",
+          "panel+rail_h"
+        ]
+      }
+    },
+    {
+      "id": "P28",
+      "name": "p28-arka-alt-3",
+      "label": "Arka alt kayıt 3",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        1237.2,
+        1801.8
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        18,
+        108
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "2*rear_pitch+rear_stud",
+          "3*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "panel",
+          "panel+rail_h"
+        ]
+      }
+    },
+    {
+      "id": "P29",
+      "name": "p29-arka-alt-4",
+      "label": "Arka alt kayıt 4",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        1837.8,
+        2402.4
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        18,
+        108
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "3*rear_pitch+rear_stud",
+          "4*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "panel",
+          "panel+rail_h"
+        ]
+      }
+    },
+    {
+      "id": "P30",
+      "name": "p30-arka-orta-1",
+      "label": "Arka orta kayıt 1",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        36,
+        600.6
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        717,
+        807
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "0*rear_pitch+rear_stud",
+          "1*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "rail_step-rail_h/2",
+          "rail_step+rail_h/2"
+        ]
+      }
+    },
+    {
+      "id": "P31",
+      "name": "p31-arka-orta-2",
+      "label": "Arka orta kayıt 2",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        636.6,
+        1201.2
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        717,
+        807
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "1*rear_pitch+rear_stud",
+          "2*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "rail_step-rail_h/2",
+          "rail_step+rail_h/2"
+        ]
+      }
+    },
+    {
+      "id": "P32",
+      "name": "p32-arka-orta-3",
+      "label": "Arka orta kayıt 3",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        1237.2,
+        1801.8
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        717,
+        807
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "2*rear_pitch+rear_stud",
+          "3*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "rail_step-rail_h/2",
+          "rail_step+rail_h/2"
+        ]
+      }
+    },
+    {
+      "id": "P33",
+      "name": "p33-arka-orta-4",
+      "label": "Arka orta kayıt 4",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        1837.8,
+        2402.4
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        717,
+        807
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "3*rear_pitch+rear_stud",
+          "4*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "rail_step-rail_h/2",
+          "rail_step+rail_h/2"
+        ]
+      }
+    },
+    {
+      "id": "P34",
+      "name": "p34-arka-ust-1",
+      "label": "Arka üst kayıt 1",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        36,
+        600.6
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        1479,
+        1569
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "0*rear_pitch+rear_stud",
+          "1*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "2*rail_step-rail_h/2",
+          "2*rail_step+rail_h/2"
+        ]
+      }
+    },
+    {
+      "id": "P35",
+      "name": "p35-arka-ust-2",
+      "label": "Arka üst kayıt 2",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        636.6,
+        1201.2
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        1479,
+        1569
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "1*rear_pitch+rear_stud",
+          "2*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "2*rail_step-rail_h/2",
+          "2*rail_step+rail_h/2"
+        ]
+      }
+    },
+    {
+      "id": "P36",
+      "name": "p36-arka-ust-3",
+      "label": "Arka üst kayıt 3",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        1237.2,
+        1801.8
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        1479,
+        1569
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "2*rear_pitch+rear_stud",
+          "3*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "2*rail_step-rail_h/2",
+          "2*rail_step+rail_h/2"
+        ]
+      }
+    },
+    {
+      "id": "P37",
+      "name": "p37-arka-ust-4",
+      "label": "Arka üst kayıt 4",
+      "group": "Arka",
+      "source": "A, Y, T5",
+      "x": [
+        1837.8,
+        2402.4
+      ],
+      "y": [
+        1237.2,
+        1276.35
+      ],
+      "z": [
+        1479,
+        1569
+      ],
+      "size": [
+        564.6,
+        39.15,
+        90
+      ],
+      "volume": 1989368.1,
+      "expr": {
+        "x": [
+          "3*rear_pitch+rear_stud",
+          "4*rear_pitch"
+        ],
+        "y": [
+          "depth+panel",
+          "rear_end"
+        ],
+        "z": [
+          "2*rail_step-rail_h/2",
+          "2*rail_step+rail_h/2"
+        ]
+      }
+    },
+    {
+      "id": "P38",
+      "name": "p38-tavan-sol",
+      "label": "Tavan sol",
+      "group": "Alınlık",
+      "source": "A, G, T1, T6",
+      "x": [
+        36,
+        1219.2
+      ],
+      "y": [
+        -40.2,
+        1259.4
+      ],
+      "z": [
+        2032,
+        2050
+      ],
+      "size": [
+        1183.2,
+        1299.6,
+        18
+      ],
+      "volume": 27678360.96,
+      "expr": {
+        "x": [
+          "2*panel",
+          "half_w"
+        ],
+        "y": [
+          "-overhang+2*panel",
+          "depth+overhang-2*panel"
+        ],
+        "z": [
+          "head",
+          "head+panel"
+        ]
+      }
+    },
+    {
+      "id": "P39",
+      "name": "p39-tavan-sag",
+      "label": "Tavan sağ",
+      "group": "Alınlık",
+      "source": "A, G, T1, T6",
+      "x": [
+        1219.2,
+        2402.4
+      ],
+      "y": [
+        -40.2,
+        1259.4
+      ],
+      "z": [
+        2032,
+        2050
+      ],
+      "size": [
+        1183.2,
+        1299.6,
+        18
+      ],
+      "volume": 27678360.96,
+      "expr": {
+        "x": [
+          "half_w",
+          "width-2*panel"
+        ],
+        "y": [
+          "-overhang+2*panel",
+          "depth+overhang-2*panel"
+        ],
+        "z": [
+          "head",
+          "head+panel"
+        ]
+      }
+    },
+    {
+      "id": "P40",
+      "name": "p40-alinlik-on",
+      "label": "Alınlık ön",
+      "group": "Alınlık",
+      "source": "P, A, D, T6",
+      "x": [
+        18,
+        2420.4
+      ],
+      "y": [
+        -58.2,
+        -40.2
+      ],
+      "z": [
+        2032,
+        2438.4
+      ],
+      "size": [
+        2402.4,
+        18,
+        406.4
+      ],
+      "volume": 17574036.48,
+      "expr": {
+        "x": [
+          "panel",
+          "width-panel"
+        ],
+        "y": [
+          "-overhang+panel",
+          "-overhang+2*panel"
+        ],
+        "z": [
+          "head",
+          "height"
+        ]
+      }
+    },
+    {
+      "id": "P41",
+      "name": "p41-alinlik-arka",
+      "label": "Alınlık arka",
+      "group": "Alınlık",
+      "source": "P, A, D, T6",
+      "x": [
+        18,
+        2420.4
+      ],
+      "y": [
+        1259.4,
+        1277.4
+      ],
+      "z": [
+        2032,
+        2438.4
+      ],
+      "size": [
+        2402.4,
+        18,
+        406.4
+      ],
+      "volume": 17574036.48,
+      "expr": {
+        "x": [
+          "panel",
+          "width-panel"
+        ],
+        "y": [
+          "depth+overhang-2*panel",
+          "depth+overhang-panel"
+        ],
+        "z": [
+          "head",
+          "height"
+        ]
+      }
+    },
+    {
+      "id": "P42",
+      "name": "p42-alinlik-sol",
+      "label": "Alınlık sol",
+      "group": "Alınlık",
+      "source": "P, A, D, T6",
+      "x": [
+        18,
+        36
+      ],
+      "y": [
+        -40.2,
+        1259.4
+      ],
+      "z": [
+        2032,
+        2438.4
+      ],
+      "size": [
+        18,
+        1299.6,
+        406.4
+      ],
+      "volume": 9506833.92,
+      "expr": {
+        "x": [
+          "panel",
+          "2*panel"
+        ],
+        "y": [
+          "-overhang+2*panel",
+          "depth+overhang-2*panel"
+        ],
+        "z": [
+          "head",
+          "height"
+        ]
+      }
+    },
+    {
+      "id": "P43",
+      "name": "p43-alinlik-sag",
+      "label": "Alınlık sağ",
+      "group": "Alınlık",
+      "source": "P, A, D, T6",
+      "x": [
+        2402.4,
+        2420.4
+      ],
+      "y": [
+        -40.2,
+        1259.4
+      ],
+      "z": [
+        2032,
+        2438.4
+      ],
+      "size": [
+        18,
+        1299.6,
+        406.4
+      ],
+      "volume": 9506833.92,
+      "expr": {
+        "x": [
+          "width-2*panel",
+          "width-panel"
+        ],
+        "y": [
+          "-overhang+2*panel",
+          "depth+overhang-2*panel"
+        ],
+        "z": [
+          "head",
+          "height"
+        ]
+      }
+    },
+    {
+      "id": "P44",
+      "name": "p44-kusak-alt-on",
+      "label": "Alt kuşak ön",
+      "group": "Kuşak",
+      "source": "Ö, P, A, D, T6",
+      "x": [
+        0,
+        2438.4
+      ],
+      "y": [
+        -76.2,
+        -58.2
+      ],
+      "z": [
+        2032,
+        2086
+      ],
+      "size": [
+        2438.4,
+        18,
+        54
+      ],
+      "volume": 2370124.8,
+      "expr": {
+        "x": [
+          "0",
+          "width"
+        ],
+        "y": [
+          "-overhang",
+          "-overhang+panel"
+        ],
+        "z": [
+          "head",
+          "head+trim_h"
+        ]
+      }
+    },
+    {
+      "id": "P45",
+      "name": "p45-kusak-alt-arka",
+      "label": "Alt kuşak arka",
+      "group": "Kuşak",
+      "source": "Ö, P, A, D, T6",
+      "x": [
+        0,
+        2438.4
+      ],
+      "y": [
+        1277.4,
+        1295.4
+      ],
+      "z": [
+        2032,
+        2086
+      ],
+      "size": [
+        2438.4,
+        18,
+        54
+      ],
+      "volume": 2370124.8,
+      "expr": {
+        "x": [
+          "0",
+          "width"
+        ],
+        "y": [
+          "depth+overhang-panel",
+          "depth+overhang"
+        ],
+        "z": [
+          "head",
+          "head+trim_h"
+        ]
+      }
+    },
+    {
+      "id": "P46",
+      "name": "p46-kusak-alt-sol",
+      "label": "Alt kuşak sol",
+      "group": "Kuşak",
+      "source": "Ö, P, A, D, T6",
+      "x": [
+        0,
+        18
+      ],
+      "y": [
+        -58.2,
+        1277.4
+      ],
+      "z": [
+        2032,
+        2086
+      ],
+      "size": [
+        18,
+        1335.6,
+        54
+      ],
+      "volume": 1298203.2,
+      "expr": {
+        "x": [
+          "0",
+          "panel"
+        ],
+        "y": [
+          "-overhang+panel",
+          "depth+overhang-panel"
+        ],
+        "z": [
+          "head",
+          "head+trim_h"
+        ]
+      }
+    },
+    {
+      "id": "P47",
+      "name": "p47-kusak-alt-sag",
+      "label": "Alt kuşak sağ",
+      "group": "Kuşak",
+      "source": "Ö, P, A, D, T6",
+      "x": [
+        2420.4,
+        2438.4
+      ],
+      "y": [
+        -58.2,
+        1277.4
+      ],
+      "z": [
+        2032,
+        2086
+      ],
+      "size": [
+        18,
+        1335.6,
+        54
+      ],
+      "volume": 1298203.2,
+      "expr": {
+        "x": [
+          "width-panel",
+          "width"
+        ],
+        "y": [
+          "-overhang+panel",
+          "depth+overhang-panel"
+        ],
+        "z": [
+          "head",
+          "head+trim_h"
+        ]
+      }
+    },
+    {
+      "id": "P48",
+      "name": "p48-kusak-ust-on",
+      "label": "Üst kuşak ön",
+      "group": "Kuşak",
+      "source": "Ö, P, A, D, T6",
+      "x": [
+        0,
+        2438.4
+      ],
+      "y": [
+        -76.2,
+        -58.2
+      ],
+      "z": [
+        2384.4,
+        2438.4
+      ],
+      "size": [
+        2438.4,
+        18,
+        54
+      ],
+      "volume": 2370124.8,
+      "expr": {
+        "x": [
+          "0",
+          "width"
+        ],
+        "y": [
+          "-overhang",
+          "-overhang+panel"
+        ],
+        "z": [
+          "height-trim_h",
+          "height"
+        ]
+      }
+    },
+    {
+      "id": "P49",
+      "name": "p49-kusak-ust-arka",
+      "label": "Üst kuşak arka",
+      "group": "Kuşak",
+      "source": "Ö, P, A, D, T6",
+      "x": [
+        0,
+        2438.4
+      ],
+      "y": [
+        1277.4,
+        1295.4
+      ],
+      "z": [
+        2384.4,
+        2438.4
+      ],
+      "size": [
+        2438.4,
+        18,
+        54
+      ],
+      "volume": 2370124.8,
+      "expr": {
+        "x": [
+          "0",
+          "width"
+        ],
+        "y": [
+          "depth+overhang-panel",
+          "depth+overhang"
+        ],
+        "z": [
+          "height-trim_h",
+          "height"
+        ]
+      }
+    },
+    {
+      "id": "P50",
+      "name": "p50-kusak-ust-sol",
+      "label": "Üst kuşak sol",
+      "group": "Kuşak",
+      "source": "Ö, P, A, D, T6",
+      "x": [
+        0,
+        18
+      ],
+      "y": [
+        -58.2,
+        1277.4
+      ],
+      "z": [
+        2384.4,
+        2438.4
+      ],
+      "size": [
+        18,
+        1335.6,
+        54
+      ],
+      "volume": 1298203.2,
+      "expr": {
+        "x": [
+          "0",
+          "panel"
+        ],
+        "y": [
+          "-overhang+panel",
+          "depth+overhang-panel"
+        ],
+        "z": [
+          "height-trim_h",
+          "height"
+        ]
+      }
+    },
+    {
+      "id": "P51",
+      "name": "p51-kusak-ust-sag",
+      "label": "Üst kuşak sağ",
+      "group": "Kuşak",
+      "source": "Ö, P, A, D, T6",
+      "x": [
+        2420.4,
+        2438.4
+      ],
+      "y": [
+        -58.2,
+        1277.4
+      ],
+      "z": [
+        2384.4,
+        2438.4
+      ],
+      "size": [
+        18,
+        1335.6,
+        54
+      ],
+      "volume": 1298203.2,
+      "expr": {
+        "x": [
+          "width-panel",
+          "width"
+        ],
+        "y": [
+          "-overhang+panel",
+          "depth+overhang-panel"
+        ],
+        "z": [
+          "height-trim_h",
+          "height"
+        ]
+      }
+    },
+    {
+      "id": "P52",
+      "name": "p52-ust-enine-1",
+      "label": "Üst enine kayıt 1",
+      "group": "Üst",
+      "source": "A, T6",
+      "x": [
+        803.8,
+        821.8
+      ],
+      "y": [
+        -40.2,
+        1259.4
+      ],
+      "z": [
+        2348.4,
+        2438.4
+      ],
+      "size": [
+        18,
+        1299.6,
+        90
+      ],
+      "volume": 2105352,
+      "expr": {
+        "x": [
+          "1*width/3-panel/2",
+          "1*width/3+panel/2"
+        ],
+        "y": [
+          "-overhang+2*panel",
+          "depth+overhang-2*panel"
+        ],
+        "z": [
+          "height-cross_h",
+          "height"
+        ]
+      }
+    },
+    {
+      "id": "P53",
+      "name": "p53-ust-enine-2",
+      "label": "Üst enine kayıt 2",
+      "group": "Üst",
+      "source": "A, T6",
+      "x": [
+        1616.6,
+        1634.6
+      ],
+      "y": [
+        -40.2,
+        1259.4
+      ],
+      "z": [
+        2348.4,
+        2438.4
+      ],
+      "size": [
+        18,
+        1299.6,
+        90
+      ],
+      "volume": 2105352,
+      "expr": {
+        "x": [
+          "2*width/3-panel/2",
+          "2*width/3+panel/2"
+        ],
+        "y": [
+          "-overhang+2*panel",
+          "depth+overhang-2*panel"
+        ],
+        "z": [
+          "height-cross_h",
+          "height"
+        ]
+      }
+    }
+  ],
+  "volume": 463484472.12,
+  "limits": [
+    [
+      0,
+      2438.4
+    ],
+    [
+      -76.2,
+      1295.4
+    ],
+    [
+      0,
+      2438.4
+    ]
+  ],
+  "voids": {
+    "entry": [
+      [
+        0,
+        2420.4
+      ],
+      [
+        381,
+        1219.2
+      ],
+      [
+        18,
+        2032
+      ]
+    ],
+    "window": [
+      [
+        171.45,
+        2266.95
+      ],
+      [
+        -76.2,
+        1219.2
+      ],
+      [
+        1016,
+        2032
+      ]
+    ]
+  }
+}

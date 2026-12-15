@@ -1,0 +1,1308 @@
+{
+  "V0": {
+    "value": 53,
+    "how": "SolidCraft inspect.measure, tek kabuklu gövdelerin sayımı"
+  },
+  "V1": {
+    "value": 463484472.1200001,
+    "how": "SolidCraft inspect.measure, gövde hacimleri toplamı (math.fsum)"
+  },
+  "V2": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure, tüm X uçlarının alt ve üst sınırı"
+  },
+  "V3": {
+    "value": [
+      -76.2,
+      1295.4
+    ],
+    "how": "SolidCraft inspect.measure, tüm Y uçlarının alt ve üst sınırı"
+  },
+  "V4": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure, tüm Z uçlarının alt ve üst sınırı"
+  },
+  "V5": {
+    "value": 1,
+    "how": "SolidCraft SMLib each_feature ve kapalı katı topolojisi, D35 / V0 tamlığı"
+  },
+  "D1": {
+    "value": 2438.4,
+    "how": "SolidCraft inspect.measure, P02.xmax − P01.xmin"
+  },
+  "D2": {
+    "value": 1219.2,
+    "how": "SolidCraft inspect.measure, P06.ymax − P03.ymin"
+  },
+  "D3": {
+    "value": 2438.4,
+    "how": "SolidCraft inspect.measure, P48.zmax − P01.zmin"
+  },
+  "D4": {
+    "value": 1371.6,
+    "how": "SolidCraft inspect.measure, P45.ymax − P44.ymin"
+  },
+  "D5": {
+    "value": 76.19999999999993,
+    "how": "SolidCraft inspect.measure, P03.ymin − P44.ymin"
+  },
+  "D6": {
+    "value": 76.20000000000005,
+    "how": "SolidCraft inspect.measure, P45.ymax − P06.ymax"
+  },
+  "D7": {
+    "value": 76.2,
+    "how": "SolidCraft inspect.measure, P03.ymin − P15.ymin"
+  },
+  "D8": {
+    "value": 57.15000000000009,
+    "how": "SolidCraft inspect.measure, P21.ymax − P09.ymin"
+  },
+  "D9": {
+    "value": 1276.3500000000001,
+    "how": "SolidCraft inspect.measure, P01.ymax − P01.ymin"
+  },
+  "D10": {
+    "value": 381.0,
+    "how": "SolidCraft inspect.measure, P05.ymax − P03.ymin"
+  },
+  "D11": {
+    "value": 838.2,
+    "how": "SolidCraft inspect.measure, P09.ymin − P05.ymax"
+  },
+  "D12": {
+    "value": 2014.0,
+    "how": "SolidCraft inspect.measure, P46.zmin − P01.zmax"
+  },
+  "D13": {
+    "value": 2095.5,
+    "how": "SolidCraft inspect.measure, P18.xmin − P17.xmax"
+  },
+  "D14": {
+    "value": 1016.0,
+    "how": "SolidCraft inspect.measure, P38.zmin − P15.zmax"
+  },
+  "D15": {
+    "value": 1016.0,
+    "how": "SolidCraft inspect.measure, P15.zmax"
+  },
+  "D16": {
+    "value": 2032.0,
+    "how": "SolidCraft inspect.measure, P38.zmin"
+  },
+  "D17": {
+    "value": 406.4000000000001,
+    "how": "SolidCraft inspect.measure, P40.zmax − P40.zmin"
+  },
+  "D18": {
+    "value": 19.05000000000004,
+    "how": "SolidCraft inspect.measure, P03.xmax − P03.xmin"
+  },
+  "D19": {
+    "value": 19.050000000000182,
+    "how": "SolidCraft inspect.measure, P04.xmax − P04.xmin"
+  },
+  "D20": {
+    "value": 152.4,
+    "how": "SolidCraft inspect.measure, P17.xmax − P17.xmin"
+  },
+  "D21": {
+    "value": 152.4000000000001,
+    "how": "SolidCraft inspect.measure, P18.xmax − P18.xmin"
+  },
+  "D22": {
+    "value": 18.0,
+    "how": "SolidCraft inspect.measure, P01.zmax − P01.zmin"
+  },
+  "D23": {
+    "value": 363.0,
+    "how": "SolidCraft inspect.measure, P12.ymax − P12.ymin"
+  },
+  "D24": {
+    "value": 818.0,
+    "how": "SolidCraft inspect.measure, P12.zmax"
+  },
+  "D25": {
+    "value": 180.0,
+    "how": "SolidCraft inspect.measure, P14.zmin − P12.zmax"
+  },
+  "D26": {
+    "value": 457.2,
+    "how": "SolidCraft inspect.measure, P14.ymax − P15.ymin"
+  },
+  "D27": {
+    "value": 19.049999999999955,
+    "how": "SolidCraft inspect.measure, P45.ymax − P21.ymax"
+  },
+  "D28": {
+    "value": 1.0500000000000398,
+    "how": "SolidCraft inspect.measure, P15.xmin − P14.xmin"
+  },
+  "D29": {
+    "value": 1.050000000000182,
+    "how": "SolidCraft inspect.measure, P14.xmax − P15.xmax"
+  },
+  "D30": {
+    "value": 5,
+    "how": "SolidCraft inspect.measure, arka kaplama arkasında tam boy katılar"
+  },
+  "D31": {
+    "value": 4,
+    "how": "SolidCraft inspect.measure, ardışık arka dikmeler arasında pozitif X aralıkları"
+  },
+  "D32": {
+    "value": 12,
+    "how": "SolidCraft inspect.measure, arka pakette iki dikmeye değen yatay parçalar"
+  },
+  "D33": {
+    "value": 8,
+    "how": "SolidCraft inspect.measure, alınlıkta dış X sınırlarına değen çevre kayıtları"
+  },
+  "D34": {
+    "value": 2,
+    "how": "SolidCraft inspect.measure, üstte tavan iç açıklığı üstünde Y yönlü kayıtlar"
+  },
+  "D35": {
+    "value": 53,
+    "how": "SolidCraft each_feature, SMLib tek kabuk, altı düz yüz, pozitif hacim, kapalı gövde ve zaman çizelgesi"
+  },
+  "D36": {
+    "value": 0,
+    "how": "SolidCraft inspect.measure ve model.faces, 1378 çift için üç eksenli örtüşme ve inspect.interference"
+  },
+  "D37": {
+    "value": 0,
+    "how": "SolidCraft inspect.measure ve model.faces, giriş boşluğuna göre 53 katıda üç eksenli örtüşme"
+  },
+  "D38": {
+    "value": 0,
+    "how": "SolidCraft inspect.measure ve model.faces, servis boşluğuna göre 53 katıda üç eksenli örtüşme"
+  },
+  "D39": {
+    "value": 1,
+    "how": "SolidCraft model.faces ve inspect.measure, pozitif alanlı temaslar üzerinden bağlı bileşenler"
+  },
+  "D40": {
+    "value": 2,
+    "how": "SolidCraft inspect.measure, ön düzlemde banko ile tavan arasında tam boy dikmeler"
+  },
+  "D41": {
+    "value": [
+      0.0,
+      1219.2
+    ],
+    "how": "SolidCraft inspect.measure P01 X min ve maks, model.faces ile teyit"
+  },
+  "D42": {
+    "value": [
+      0.0,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P01 Y min ve maks, model.faces ile teyit"
+  },
+  "D43": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P01 Z min ve maks, model.faces ile teyit"
+  },
+  "D44": {
+    "value": [
+      1219.2,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P02 X min ve maks, model.faces ile teyit"
+  },
+  "D45": {
+    "value": [
+      0.0,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P02 Y min ve maks, model.faces ile teyit"
+  },
+  "D46": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P02 Z min ve maks, model.faces ile teyit"
+  },
+  "D47": {
+    "value": [
+      0.0,
+      19.05000000000004
+    ],
+    "how": "SolidCraft inspect.measure P03 X min ve maks, model.faces ile teyit"
+  },
+  "D48": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P03 Y min ve maks, model.faces ile teyit"
+  },
+  "D49": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P03 Z min ve maks, model.faces ile teyit"
+  },
+  "D50": {
+    "value": [
+      2419.35,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P04 X min ve maks, model.faces ile teyit"
+  },
+  "D51": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P04 Y min ve maks, model.faces ile teyit"
+  },
+  "D52": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P04 Z min ve maks, model.faces ile teyit"
+  },
+  "D53": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P05 X min ve maks, model.faces ile teyit"
+  },
+  "D54": {
+    "value": [
+      18.0,
+      381.0
+    ],
+    "how": "SolidCraft inspect.measure P05 Y min ve maks, model.faces ile teyit"
+  },
+  "D55": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P05 Z min ve maks, model.faces ile teyit"
+  },
+  "D56": {
+    "value": [
+      2420.4,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P06 X min ve maks, model.faces ile teyit"
+  },
+  "D57": {
+    "value": [
+      18.0,
+      1219.2
+    ],
+    "how": "SolidCraft inspect.measure P06 Y min ve maks, model.faces ile teyit"
+  },
+  "D58": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P06 Z min ve maks, model.faces ile teyit"
+  },
+  "D59": {
+    "value": [
+      19.049999999999955,
+      1219.2
+    ],
+    "how": "SolidCraft inspect.measure P07 X min ve maks, model.faces ile teyit"
+  },
+  "D60": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P07 Y min ve maks, model.faces ile teyit"
+  },
+  "D61": {
+    "value": [
+      18.0,
+      998.0
+    ],
+    "how": "SolidCraft inspect.measure P07 Z min ve maks, model.faces ile teyit"
+  },
+  "D62": {
+    "value": [
+      1219.2,
+      2419.35
+    ],
+    "how": "SolidCraft inspect.measure P08 X min ve maks, model.faces ile teyit"
+  },
+  "D63": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P08 Y min ve maks, model.faces ile teyit"
+  },
+  "D64": {
+    "value": [
+      18.0,
+      998.0
+    ],
+    "how": "SolidCraft inspect.measure P08 Z min ve maks, model.faces ile teyit"
+  },
+  "D65": {
+    "value": [
+      0.0,
+      1219.2
+    ],
+    "how": "SolidCraft inspect.measure P09 X min ve maks, model.faces ile teyit"
+  },
+  "D66": {
+    "value": [
+      1219.2,
+      1237.2
+    ],
+    "how": "SolidCraft inspect.measure P09 Y min ve maks, model.faces ile teyit"
+  },
+  "D67": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P09 Z min ve maks, model.faces ile teyit"
+  },
+  "D68": {
+    "value": [
+      1219.2,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P10 X min ve maks, model.faces ile teyit"
+  },
+  "D69": {
+    "value": [
+      1219.2,
+      1237.2
+    ],
+    "how": "SolidCraft inspect.measure P10 Y min ve maks, model.faces ile teyit"
+  },
+  "D70": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P10 Z min ve maks, model.faces ile teyit"
+  },
+  "D71": {
+    "value": [
+      1210.2,
+      1228.2
+    ],
+    "how": "SolidCraft inspect.measure P11 X min ve maks, model.faces ile teyit"
+  },
+  "D72": {
+    "value": [
+      18.0,
+      381.0
+    ],
+    "how": "SolidCraft inspect.measure P11 Y min ve maks, model.faces ile teyit"
+  },
+  "D73": {
+    "value": [
+      18.0,
+      800.0
+    ],
+    "how": "SolidCraft inspect.measure P11 Z min ve maks, model.faces ile teyit"
+  },
+  "D74": {
+    "value": [
+      18.0,
+      2420.4
+    ],
+    "how": "SolidCraft inspect.measure P12 X min ve maks, model.faces ile teyit"
+  },
+  "D75": {
+    "value": [
+      18.0,
+      381.0
+    ],
+    "how": "SolidCraft inspect.measure P12 Y min ve maks, model.faces ile teyit"
+  },
+  "D76": {
+    "value": [
+      800.0,
+      818.0
+    ],
+    "how": "SolidCraft inspect.measure P12 Z min ve maks, model.faces ile teyit"
+  },
+  "D77": {
+    "value": [
+      1210.2,
+      1228.2
+    ],
+    "how": "SolidCraft inspect.measure P13 X min ve maks, model.faces ile teyit"
+  },
+  "D78": {
+    "value": [
+      18.0,
+      381.0
+    ],
+    "how": "SolidCraft inspect.measure P13 Y min ve maks, model.faces ile teyit"
+  },
+  "D79": {
+    "value": [
+      818.0,
+      998.0
+    ],
+    "how": "SolidCraft inspect.measure P13 Z min ve maks, model.faces ile teyit"
+  },
+  "D80": {
+    "value": [
+      18.0,
+      2420.4
+    ],
+    "how": "SolidCraft inspect.measure P14 X min ve maks, model.faces ile teyit"
+  },
+  "D81": {
+    "value": [
+      18.0,
+      381.0
+    ],
+    "how": "SolidCraft inspect.measure P14 Y min ve maks, model.faces ile teyit"
+  },
+  "D82": {
+    "value": [
+      998.0,
+      1016.0
+    ],
+    "how": "SolidCraft inspect.measure P14 Z min ve maks, model.faces ile teyit"
+  },
+  "D83": {
+    "value": [
+      19.05000000000004,
+      2419.35
+    ],
+    "how": "SolidCraft inspect.measure P15 X min ve maks, model.faces ile teyit"
+  },
+  "D84": {
+    "value": [
+      -76.2,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P15 Y min ve maks, model.faces ile teyit"
+  },
+  "D85": {
+    "value": [
+      998.0,
+      1016.0
+    ],
+    "how": "SolidCraft inspect.measure P15 Z min ve maks, model.faces ile teyit"
+  },
+  "D86": {
+    "value": [
+      19.05000000000004,
+      2419.35
+    ],
+    "how": "SolidCraft inspect.measure P16 X min ve maks, model.faces ile teyit"
+  },
+  "D87": {
+    "value": [
+      -76.2,
+      -58.2
+    ],
+    "how": "SolidCraft inspect.measure P16 Y min ve maks, model.faces ile teyit"
+  },
+  "D88": {
+    "value": [
+      962.0,
+      998.0
+    ],
+    "how": "SolidCraft inspect.measure P16 Z min ve maks, model.faces ile teyit"
+  },
+  "D89": {
+    "value": [
+      19.05000000000004,
+      171.45000000000005
+    ],
+    "how": "SolidCraft inspect.measure P17 X min ve maks, model.faces ile teyit"
+  },
+  "D90": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P17 Y min ve maks, model.faces ile teyit"
+  },
+  "D91": {
+    "value": [
+      1016.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P17 Z min ve maks, model.faces ile teyit"
+  },
+  "D92": {
+    "value": [
+      2266.95,
+      2419.35
+    ],
+    "how": "SolidCraft inspect.measure P18 X min ve maks, model.faces ile teyit"
+  },
+  "D93": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P18 Y min ve maks, model.faces ile teyit"
+  },
+  "D94": {
+    "value": [
+      1016.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P18 Z min ve maks, model.faces ile teyit"
+  },
+  "D95": {
+    "value": [
+      153.45000000000005,
+      171.45000000000005
+    ],
+    "how": "SolidCraft inspect.measure P19 X min ve maks, model.faces ile teyit"
+  },
+  "D96": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "SolidCraft inspect.measure P19 Y min ve maks, model.faces ile teyit"
+  },
+  "D97": {
+    "value": [
+      1016.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P19 Z min ve maks, model.faces ile teyit"
+  },
+  "D98": {
+    "value": [
+      2266.95,
+      2284.95
+    ],
+    "how": "SolidCraft inspect.measure P20 X min ve maks, model.faces ile teyit"
+  },
+  "D99": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "SolidCraft inspect.measure P20 Y min ve maks, model.faces ile teyit"
+  },
+  "D100": {
+    "value": [
+      1016.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P20 Z min ve maks, model.faces ile teyit"
+  },
+  "D101": {
+    "value": [
+      0.0,
+      36.0
+    ],
+    "how": "SolidCraft inspect.measure P21 X min ve maks, model.faces ile teyit"
+  },
+  "D102": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P21 Y min ve maks, model.faces ile teyit"
+  },
+  "D103": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P21 Z min ve maks, model.faces ile teyit"
+  },
+  "D104": {
+    "value": [
+      600.6,
+      636.6
+    ],
+    "how": "SolidCraft inspect.measure P22 X min ve maks, model.faces ile teyit"
+  },
+  "D105": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P22 Y min ve maks, model.faces ile teyit"
+  },
+  "D106": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P22 Z min ve maks, model.faces ile teyit"
+  },
+  "D107": {
+    "value": [
+      1201.2,
+      1237.2
+    ],
+    "how": "SolidCraft inspect.measure P23 X min ve maks, model.faces ile teyit"
+  },
+  "D108": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P23 Y min ve maks, model.faces ile teyit"
+  },
+  "D109": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P23 Z min ve maks, model.faces ile teyit"
+  },
+  "D110": {
+    "value": [
+      1801.8000000000002,
+      1837.8000000000002
+    ],
+    "how": "SolidCraft inspect.measure P24 X min ve maks, model.faces ile teyit"
+  },
+  "D111": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P24 Y min ve maks, model.faces ile teyit"
+  },
+  "D112": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P24 Z min ve maks, model.faces ile teyit"
+  },
+  "D113": {
+    "value": [
+      2402.4,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P25 X min ve maks, model.faces ile teyit"
+  },
+  "D114": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P25 Y min ve maks, model.faces ile teyit"
+  },
+  "D115": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "SolidCraft inspect.measure P25 Z min ve maks, model.faces ile teyit"
+  },
+  "D116": {
+    "value": [
+      36.0,
+      600.6
+    ],
+    "how": "SolidCraft inspect.measure P26 X min ve maks, model.faces ile teyit"
+  },
+  "D117": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P26 Y min ve maks, model.faces ile teyit"
+  },
+  "D118": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "SolidCraft inspect.measure P26 Z min ve maks, model.faces ile teyit"
+  },
+  "D119": {
+    "value": [
+      636.6,
+      1201.2
+    ],
+    "how": "SolidCraft inspect.measure P27 X min ve maks, model.faces ile teyit"
+  },
+  "D120": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P27 Y min ve maks, model.faces ile teyit"
+  },
+  "D121": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "SolidCraft inspect.measure P27 Z min ve maks, model.faces ile teyit"
+  },
+  "D122": {
+    "value": [
+      1237.2,
+      1801.8000000000002
+    ],
+    "how": "SolidCraft inspect.measure P28 X min ve maks, model.faces ile teyit"
+  },
+  "D123": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P28 Y min ve maks, model.faces ile teyit"
+  },
+  "D124": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "SolidCraft inspect.measure P28 Z min ve maks, model.faces ile teyit"
+  },
+  "D125": {
+    "value": [
+      1837.8000000000002,
+      2402.4
+    ],
+    "how": "SolidCraft inspect.measure P29 X min ve maks, model.faces ile teyit"
+  },
+  "D126": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P29 Y min ve maks, model.faces ile teyit"
+  },
+  "D127": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "SolidCraft inspect.measure P29 Z min ve maks, model.faces ile teyit"
+  },
+  "D128": {
+    "value": [
+      36.0,
+      600.6
+    ],
+    "how": "SolidCraft inspect.measure P30 X min ve maks, model.faces ile teyit"
+  },
+  "D129": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P30 Y min ve maks, model.faces ile teyit"
+  },
+  "D130": {
+    "value": [
+      717.0,
+      807.0
+    ],
+    "how": "SolidCraft inspect.measure P30 Z min ve maks, model.faces ile teyit"
+  },
+  "D131": {
+    "value": [
+      636.6,
+      1201.2
+    ],
+    "how": "SolidCraft inspect.measure P31 X min ve maks, model.faces ile teyit"
+  },
+  "D132": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P31 Y min ve maks, model.faces ile teyit"
+  },
+  "D133": {
+    "value": [
+      717.0,
+      807.0
+    ],
+    "how": "SolidCraft inspect.measure P31 Z min ve maks, model.faces ile teyit"
+  },
+  "D134": {
+    "value": [
+      1237.2,
+      1801.8000000000002
+    ],
+    "how": "SolidCraft inspect.measure P32 X min ve maks, model.faces ile teyit"
+  },
+  "D135": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P32 Y min ve maks, model.faces ile teyit"
+  },
+  "D136": {
+    "value": [
+      717.0,
+      807.0
+    ],
+    "how": "SolidCraft inspect.measure P32 Z min ve maks, model.faces ile teyit"
+  },
+  "D137": {
+    "value": [
+      1837.8000000000002,
+      2402.4
+    ],
+    "how": "SolidCraft inspect.measure P33 X min ve maks, model.faces ile teyit"
+  },
+  "D138": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P33 Y min ve maks, model.faces ile teyit"
+  },
+  "D139": {
+    "value": [
+      717.0,
+      807.0
+    ],
+    "how": "SolidCraft inspect.measure P33 Z min ve maks, model.faces ile teyit"
+  },
+  "D140": {
+    "value": [
+      36.0,
+      600.6
+    ],
+    "how": "SolidCraft inspect.measure P34 X min ve maks, model.faces ile teyit"
+  },
+  "D141": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P34 Y min ve maks, model.faces ile teyit"
+  },
+  "D142": {
+    "value": [
+      1479.0,
+      1569.0
+    ],
+    "how": "SolidCraft inspect.measure P34 Z min ve maks, model.faces ile teyit"
+  },
+  "D143": {
+    "value": [
+      636.6,
+      1201.2
+    ],
+    "how": "SolidCraft inspect.measure P35 X min ve maks, model.faces ile teyit"
+  },
+  "D144": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P35 Y min ve maks, model.faces ile teyit"
+  },
+  "D145": {
+    "value": [
+      1479.0,
+      1569.0
+    ],
+    "how": "SolidCraft inspect.measure P35 Z min ve maks, model.faces ile teyit"
+  },
+  "D146": {
+    "value": [
+      1237.2,
+      1801.8000000000002
+    ],
+    "how": "SolidCraft inspect.measure P36 X min ve maks, model.faces ile teyit"
+  },
+  "D147": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P36 Y min ve maks, model.faces ile teyit"
+  },
+  "D148": {
+    "value": [
+      1479.0,
+      1569.0
+    ],
+    "how": "SolidCraft inspect.measure P36 Z min ve maks, model.faces ile teyit"
+  },
+  "D149": {
+    "value": [
+      1837.8000000000002,
+      2402.4
+    ],
+    "how": "SolidCraft inspect.measure P37 X min ve maks, model.faces ile teyit"
+  },
+  "D150": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "SolidCraft inspect.measure P37 Y min ve maks, model.faces ile teyit"
+  },
+  "D151": {
+    "value": [
+      1479.0,
+      1569.0
+    ],
+    "how": "SolidCraft inspect.measure P37 Z min ve maks, model.faces ile teyit"
+  },
+  "D152": {
+    "value": [
+      36.0,
+      1219.2
+    ],
+    "how": "SolidCraft inspect.measure P38 X min ve maks, model.faces ile teyit"
+  },
+  "D153": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "SolidCraft inspect.measure P38 Y min ve maks, model.faces ile teyit"
+  },
+  "D154": {
+    "value": [
+      2032.0,
+      2050.0
+    ],
+    "how": "SolidCraft inspect.measure P38 Z min ve maks, model.faces ile teyit"
+  },
+  "D155": {
+    "value": [
+      1219.2,
+      2402.4
+    ],
+    "how": "SolidCraft inspect.measure P39 X min ve maks, model.faces ile teyit"
+  },
+  "D156": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "SolidCraft inspect.measure P39 Y min ve maks, model.faces ile teyit"
+  },
+  "D157": {
+    "value": [
+      2032.0,
+      2050.0
+    ],
+    "how": "SolidCraft inspect.measure P39 Z min ve maks, model.faces ile teyit"
+  },
+  "D158": {
+    "value": [
+      18.0,
+      2420.4
+    ],
+    "how": "SolidCraft inspect.measure P40 X min ve maks, model.faces ile teyit"
+  },
+  "D159": {
+    "value": [
+      -58.19999999999993,
+      -40.19999999999993
+    ],
+    "how": "SolidCraft inspect.measure P40 Y min ve maks, model.faces ile teyit"
+  },
+  "D160": {
+    "value": [
+      2032.0,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P40 Z min ve maks, model.faces ile teyit"
+  },
+  "D161": {
+    "value": [
+      18.0,
+      2420.4
+    ],
+    "how": "SolidCraft inspect.measure P41 X min ve maks, model.faces ile teyit"
+  },
+  "D162": {
+    "value": [
+      1259.4,
+      1277.4
+    ],
+    "how": "SolidCraft inspect.measure P41 Y min ve maks, model.faces ile teyit"
+  },
+  "D163": {
+    "value": [
+      2032.0,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P41 Z min ve maks, model.faces ile teyit"
+  },
+  "D164": {
+    "value": [
+      18.0,
+      36.0
+    ],
+    "how": "SolidCraft inspect.measure P42 X min ve maks, model.faces ile teyit"
+  },
+  "D165": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "SolidCraft inspect.measure P42 Y min ve maks, model.faces ile teyit"
+  },
+  "D166": {
+    "value": [
+      2032.0,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P42 Z min ve maks, model.faces ile teyit"
+  },
+  "D167": {
+    "value": [
+      2402.4,
+      2420.4
+    ],
+    "how": "SolidCraft inspect.measure P43 X min ve maks, model.faces ile teyit"
+  },
+  "D168": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "SolidCraft inspect.measure P43 Y min ve maks, model.faces ile teyit"
+  },
+  "D169": {
+    "value": [
+      2032.0,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P43 Z min ve maks, model.faces ile teyit"
+  },
+  "D170": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P44 X min ve maks, model.faces ile teyit"
+  },
+  "D171": {
+    "value": [
+      -76.19999999999993,
+      -58.19999999999993
+    ],
+    "how": "SolidCraft inspect.measure P44 Y min ve maks, model.faces ile teyit"
+  },
+  "D172": {
+    "value": [
+      2032.0,
+      2086.0
+    ],
+    "how": "SolidCraft inspect.measure P44 Z min ve maks, model.faces ile teyit"
+  },
+  "D173": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P45 X min ve maks, model.faces ile teyit"
+  },
+  "D174": {
+    "value": [
+      1277.4,
+      1295.4
+    ],
+    "how": "SolidCraft inspect.measure P45 Y min ve maks, model.faces ile teyit"
+  },
+  "D175": {
+    "value": [
+      2032.0,
+      2086.0
+    ],
+    "how": "SolidCraft inspect.measure P45 Z min ve maks, model.faces ile teyit"
+  },
+  "D176": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P46 X min ve maks, model.faces ile teyit"
+  },
+  "D177": {
+    "value": [
+      -58.19999999999993,
+      1277.4
+    ],
+    "how": "SolidCraft inspect.measure P46 Y min ve maks, model.faces ile teyit"
+  },
+  "D178": {
+    "value": [
+      2032.0,
+      2086.0
+    ],
+    "how": "SolidCraft inspect.measure P46 Z min ve maks, model.faces ile teyit"
+  },
+  "D179": {
+    "value": [
+      2420.4,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P47 X min ve maks, model.faces ile teyit"
+  },
+  "D180": {
+    "value": [
+      -58.19999999999993,
+      1277.4
+    ],
+    "how": "SolidCraft inspect.measure P47 Y min ve maks, model.faces ile teyit"
+  },
+  "D181": {
+    "value": [
+      2032.0,
+      2086.0
+    ],
+    "how": "SolidCraft inspect.measure P47 Z min ve maks, model.faces ile teyit"
+  },
+  "D182": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P48 X min ve maks, model.faces ile teyit"
+  },
+  "D183": {
+    "value": [
+      -76.19999999999993,
+      -58.19999999999993
+    ],
+    "how": "SolidCraft inspect.measure P48 Y min ve maks, model.faces ile teyit"
+  },
+  "D184": {
+    "value": [
+      2384.4,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P48 Z min ve maks, model.faces ile teyit"
+  },
+  "D185": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P49 X min ve maks, model.faces ile teyit"
+  },
+  "D186": {
+    "value": [
+      1277.4,
+      1295.4
+    ],
+    "how": "SolidCraft inspect.measure P49 Y min ve maks, model.faces ile teyit"
+  },
+  "D187": {
+    "value": [
+      2384.4,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P49 Z min ve maks, model.faces ile teyit"
+  },
+  "D188": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "SolidCraft inspect.measure P50 X min ve maks, model.faces ile teyit"
+  },
+  "D189": {
+    "value": [
+      -58.19999999999993,
+      1277.4
+    ],
+    "how": "SolidCraft inspect.measure P50 Y min ve maks, model.faces ile teyit"
+  },
+  "D190": {
+    "value": [
+      2384.4,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P50 Z min ve maks, model.faces ile teyit"
+  },
+  "D191": {
+    "value": [
+      2420.4,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P51 X min ve maks, model.faces ile teyit"
+  },
+  "D192": {
+    "value": [
+      -58.19999999999993,
+      1277.4
+    ],
+    "how": "SolidCraft inspect.measure P51 Y min ve maks, model.faces ile teyit"
+  },
+  "D193": {
+    "value": [
+      2384.4,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P51 Z min ve maks, model.faces ile teyit"
+  },
+  "D194": {
+    "value": [
+      803.8000000000001,
+      821.8000000000001
+    ],
+    "how": "SolidCraft inspect.measure P52 X min ve maks, model.faces ile teyit"
+  },
+  "D195": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "SolidCraft inspect.measure P52 Y min ve maks, model.faces ile teyit"
+  },
+  "D196": {
+    "value": [
+      2348.4,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P52 Z min ve maks, model.faces ile teyit"
+  },
+  "D197": {
+    "value": [
+      1616.6000000000001,
+      1634.6000000000001
+    ],
+    "how": "SolidCraft inspect.measure P53 X min ve maks, model.faces ile teyit"
+  },
+  "D198": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "SolidCraft inspect.measure P53 Y min ve maks, model.faces ile teyit"
+  },
+  "D199": {
+    "value": [
+      2348.4,
+      2438.4
+    ],
+    "how": "SolidCraft inspect.measure P53 Z min ve maks, model.faces ile teyit"
+  }
+}

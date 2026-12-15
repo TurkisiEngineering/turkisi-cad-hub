@@ -1,0 +1,121 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bilet gişesi | R1 parça incelemesi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px "Segoe UI",Arial,sans-serif;color:#163637;background:#f6f5ef}
+header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:90px;padding:0 3vw;border-bottom:1px solid #c6d2cc}h1{font-size:28px;margin:2px 0;letter-spacing:-.8px}
+small{font-size:12px;font-weight:650;letter-spacing:1.7px;color:#1b7264}header div:last-child{text-align:right;color:#47625e}
+main{display:grid;grid-template-columns:minmax(0,1fr) min(360px,32vw);height:calc(100dvh - 132px);min-height:490px}
+section{display:flex;flex-direction:column;min-height:0;padding:22px 2vw;position:relative}
+nav{flex-wrap:wrap;justify-content:center;gap:6px;z-index:1}button,input,select{font:inherit;color:inherit;border:1px solid #c9d4ce;background:#ffffffbd;border-radius:6px;padding:8px 13px;cursor:pointer}button:hover{background:#eef2eb;border-color:#587a72}
+button[aria-pressed=true]{background:#185950;color:white;border-color:#185950}
+button:focus-visible{outline:3px solid #dc8258}
+canvas{width:100%;height:100%;touch-action:none;cursor:grab;position:absolute;inset:0}
+canvas:active{cursor:grabbing}.area{flex:1;min-height:0;position:relative}
+aside{display:flex;flex-direction:column;border-left:1px solid #c6d2cc;background:#fff;padding:24px 18px 0;min-height:0}
+h2{margin:0;font-size:20px;letter-spacing:-.5px}#list{overflow-y:auto;padding-right:4px}
+#list button{display:grid;grid-template-columns:45px 1fr;width:100%;align-items:center;padding:12px 7px;border:0;border-radius:3px;text-align:left;border-bottom:1px solid #e2e9e4}
+#list b{font-size:12px;letter-spacing:1px;color:#487d72}#list button[aria-pressed=true] b{color:#fff}
+#filters{display:grid;gap:9px;margin:18px 0}input,select{width:100%;padding:9px}#n{color:#50706a;font-size:14px}
+#info{font-size:16px;font-weight:600}#size{font-size:14px;color:#436661;display:block;margin-top:4px}
+#zoom{display:flex;gap:4px;flex-shrink:0}#zoom button{padding:6px 11px}
+footer{padding:0 3vw;height:42px;border-top:1px solid #c6d2cc;font-size:13px;color:#42685e}
+@media(max-width:780px){header{height:74px}header div:last-child{font-size:12px}h1{font-size:22px}small{font-size:10px}main{display:block;height:auto}section{height:65dvh;padding:12px;min-height:440px}aside{height:55dvh;padding:16px;border-top:1px solid #c6d2cc}nav button{font-size:13px;padding:6px 9px}#size{font-size:12px}footer{height:auto;padding:12px;display:block}footer span{display:block}#filters{grid-template-columns:1fr 1fr}}
+.links{display:flex;gap:15px;align-items:center;font-size:14px}.links a{color:#15564c;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#8eb9ad}
+.links a:hover{color:#993b17}
+@media(max-width:950px){header{display:grid;grid-template-columns:1fr auto;align-content:center;height:108px;gap:7px}header .links{grid-row:2;grid-column:1/-1;font-size:13px;flex-wrap:wrap;gap:7px 14px}header div:last-child{font-size:12px}main{height:calc(100dvh - 150px)}}
+@media(max-width:780px){main{height:auto}header{height:115px}}
+@media(max-width:355px){header{height:auto;padding:12px}h1{font-size:18px}}
+</style>
+<header><div><small>ÖN TASARIM &nbsp; / &nbsp; R1</small><h1>Modüler bilet gişesi</h1></div>
+<div class="links"><a href="bilet-gisesi-r1-drawing.pdf">Ölçülü pafta</a><a href="views/bilet-gisesi-r1-sunum.png">Sunum</a><a href="bilet-gisesi-r1-adet.csv" download>Adetler</a><a href="bilet-gisesi-r1.sc" download>SolidCraft</a><a href="bilet-gisesi-r1.step" download>STEP</a></div>
+<div>SolidCraft &nbsp;·&nbsp; mm<br>15 Aralık 2026</div></header>
+<main><section><nav id="angles" aria-label="Bakış yönü"></nav><div class="area"><canvas aria-label="Döndürülebilir gişe modeli"></canvas></div>
+<div class="row"><div><div id="info"></div><span id="size"></span></div><div id="zoom"><button id="minus" title="Uzaklaştır">−</button><button id="plus" title="Yaklaştır">+</button><button id="reset" title="Görünüşü ve listeyi sıfırla">Sıfırla</button></div></div>
+</section><aside><div class="row"><h2>Parça listesi</h2><span id="n"></span></div><div id="filters"><input type="search" placeholder="Parça ara" aria-label="Parça ara" id="search"><select id="filter" aria-label="Parça grubu"><option value="">Tüm gruplar</option></select></div><div id="list"></div></aside></main>
+<footer><span>Sürükleyerek döndürün. Parçayı modelden veya listeden seçin.</span><span>Renkler temsilidir. İmalat için onay verilmemiştir.</span></footer>
+<script>
+const parts=[{"id": "P01", "label": "Taban sol", "g": "Taban", "lo": [0.0, 0.0, 0.0], "hi": [1219.2, 1276.35, 18.0]}, {"id": "P02", "label": "Taban sağ", "g": "Taban", "lo": [1219.2, 0.0, 0.0], "hi": [2438.4, 1276.35, 18.0]}, {"id": "P03", "label": "Ön bitiş sol", "g": "Duvar", "lo": [0.0, 0.0, 18.0], "hi": [19.05, 18.0, 2032.0]}, {"id": "P04", "label": "Ön bitiş sağ", "g": "Duvar", "lo": [2419.35, 0.0, 18.0], "hi": [2438.4, 18.0, 2032.0]}, {"id": "P05", "label": "Giriş yanı", "g": "Duvar", "lo": [0.0, 18.0, 18.0], "hi": [18.0, 381.0, 2032.0]}, {"id": "P06", "label": "Kapalı yan", "g": "Duvar", "lo": [2420.4, 18.0, 18.0], "hi": [2438.4, 1219.2, 2032.0]}, {"id": "P07", "label": "Ön panel sol", "g": "Duvar", "lo": [19.05, 0.0, 18.0], "hi": [1219.2, 18.0, 998.0]}, {"id": "P08", "label": "Ön panel sağ", "g": "Duvar", "lo": [1219.2, 0.0, 18.0], "hi": [2419.35, 18.0, 998.0]}, {"id": "P09", "label": "Arka panel sol", "g": "Duvar", "lo": [0.0, 1219.2, 18.0], "hi": [1219.2, 1237.2, 2032.0]}, {"id": "P10", "label": "Arka panel sağ", "g": "Duvar", "lo": [1219.2, 1219.2, 18.0], "hi": [2438.4, 1237.2, 2032.0]}, {"id": "P11", "label": "Raf altı orta destek", "g": "Banko", "lo": [1210.2, 18.0, 18.0], "hi": [1228.2, 381.0, 800.0]}, {"id": "P12", "label": "Alt raf", "g": "Banko", "lo": [18.0, 18.0, 800.0], "hi": [2420.4, 381.0, 818.0]}, {"id": "P13", "label": "Raf üstü orta destek", "g": "Banko", "lo": [1210.2, 18.0, 818.0], "hi": [1228.2, 381.0, 998.0]}, {"id": "P14", "label": "Banko iç tabla", "g": "Banko", "lo": [18.0, 18.0, 998.0], "hi": [2420.4, 381.0, 1016.0]}, {"id": "P15", "label": "Banko ön tabla", "g": "Banko", "lo": [19.05, -76.2, 998.0], "hi": [2419.35, 18.0, 1016.0]}, {"id": "P16", "label": "Banko ön kayıt", "g": "Banko", "lo": [19.05, -76.2, 962.0], "hi": [2419.35, -58.2, 998.0]}, {"id": "P17", "label": "Ön dikme sol", "g": "Pencere", "lo": [19.05, 0.0, 1016.0], "hi": [171.45, 18.0, 2032.0]}, {"id": "P18", "label": "Ön dikme sağ", "g": "Pencere", "lo": [2266.95, 0.0, 1016.0], "hi": [2419.35, 18.0, 2032.0]}, {"id": "P19", "label": "Dikme dönüşü sol", "g": "Pencere", "lo": [153.45, 18.0, 1016.0], "hi": [171.45, 108.0, 2032.0]}, {"id": "P20", "label": "Dikme dönüşü sağ", "g": "Pencere", "lo": [2266.95, 18.0, 1016.0], "hi": [2284.95, 108.0, 2032.0]}, {"id": "P21", "label": "Arka dikme 1", "g": "Arka", "lo": [0.0, 1237.2, 18.0], "hi": [36.0, 1276.35, 2032.0]}, {"id": "P22", "label": "Arka dikme 2", "g": "Arka", "lo": [600.6, 1237.2, 18.0], "hi": [636.6, 1276.35, 2032.0]}, {"id": "P23", "label": "Arka dikme 3", "g": "Arka", "lo": [1201.2, 1237.2, 18.0], "hi": [1237.2, 1276.35, 2032.0]}, {"id": "P24", "label": "Arka dikme 4", "g": "Arka", "lo": [1801.8, 1237.2, 18.0], "hi": [1837.8, 1276.35, 2032.0]}, {"id": "P25", "label": "Arka dikme 5", "g": "Arka", "lo": [2402.4, 1237.2, 18.0], "hi": [2438.4, 1276.35, 2032.0]}, {"id": "P26", "label": "Arka alt kayıt 1", "g": "Arka", "lo": [36.0, 1237.2, 18.0], "hi": [600.6, 1276.35, 108.0]}, {"id": "P27", "label": "Arka alt kayıt 2", "g": "Arka", "lo": [636.6, 1237.2, 18.0], "hi": [1201.2, 1276.35, 108.0]}, {"id": "P28", "label": "Arka alt kayıt 3", "g": "Arka", "lo": [1237.2, 1237.2, 18.0], "hi": [1801.8, 1276.35, 108.0]}, {"id": "P29", "label": "Arka alt kayıt 4", "g": "Arka", "lo": [1837.8, 1237.2, 18.0], "hi": [2402.4, 1276.35, 108.0]}, {"id": "P30", "label": "Arka orta kayıt 1", "g": "Arka", "lo": [36.0, 1237.2, 717.0], "hi": [600.6, 1276.35, 807.0]}, {"id": "P31", "label": "Arka orta kayıt 2", "g": "Arka", "lo": [636.6, 1237.2, 717.0], "hi": [1201.2, 1276.35, 807.0]}, {"id": "P32", "label": "Arka orta kayıt 3", "g": "Arka", "lo": [1237.2, 1237.2, 717.0], "hi": [1801.8, 1276.35, 807.0]}, {"id": "P33", "label": "Arka orta kayıt 4", "g": "Arka", "lo": [1837.8, 1237.2, 717.0], "hi": [2402.4, 1276.35, 807.0]}, {"id": "P34", "label": "Arka üst kayıt 1", "g": "Arka", "lo": [36.0, 1237.2, 1479.0], "hi": [600.6, 1276.35, 1569.0]}, {"id": "P35", "label": "Arka üst kayıt 2", "g": "Arka", "lo": [636.6, 1237.2, 1479.0], "hi": [1201.2, 1276.35, 1569.0]}, {"id": "P36", "label": "Arka üst kayıt 3", "g": "Arka", "lo": [1237.2, 1237.2, 1479.0], "hi": [1801.8, 1276.35, 1569.0]}, {"id": "P37", "label": "Arka üst kayıt 4", "g": "Arka", "lo": [1837.8, 1237.2, 1479.0], "hi": [2402.4, 1276.35, 1569.0]}, {"id": "P38", "label": "Tavan sol", "g": "Alınlık", "lo": [36.0, -40.2, 2032.0], "hi": [1219.2, 1259.4, 2050.0]}, {"id": "P39", "label": "Tavan sağ", "g": "Alınlık", "lo": [1219.2, -40.2, 2032.0], "hi": [2402.4, 1259.4, 2050.0]}, {"id": "P40", "label": "Alınlık ön", "g": "Alınlık", "lo": [18.0, -58.2, 2032.0], "hi": [2420.4, -40.2, 2438.4]}, {"id": "P41", "label": "Alınlık arka", "g": "Alınlık", "lo": [18.0, 1259.4, 2032.0], "hi": [2420.4, 1277.4, 2438.4]}, {"id": "P42", "label": "Alınlık sol", "g": "Alınlık", "lo": [18.0, -40.2, 2032.0], "hi": [36.0, 1259.4, 2438.4]}, {"id": "P43", "label": "Alınlık sağ", "g": "Alınlık", "lo": [2402.4, -40.2, 2032.0], "hi": [2420.4, 1259.4, 2438.4]}, {"id": "P44", "label": "Alt kuşak ön", "g": "Kuşak", "lo": [0.0, -76.2, 2032.0], "hi": [2438.4, -58.2, 2086.0]}, {"id": "P45", "label": "Alt kuşak arka", "g": "Kuşak", "lo": [0.0, 1277.4, 2032.0], "hi": [2438.4, 1295.4, 2086.0]}, {"id": "P46", "label": "Alt kuşak sol", "g": "Kuşak", "lo": [0.0, -58.2, 2032.0], "hi": [18.0, 1277.4, 2086.0]}, {"id": "P47", "label": "Alt kuşak sağ", "g": "Kuşak", "lo": [2420.4, -58.2, 2032.0], "hi": [2438.4, 1277.4, 2086.0]}, {"id": "P48", "label": "Üst kuşak ön", "g": "Kuşak", "lo": [0.0, -76.2, 2384.4], "hi": [2438.4, -58.2, 2438.4]}, {"id": "P49", "label": "Üst kuşak arka", "g": "Kuşak", "lo": [0.0, 1277.4, 2384.4], "hi": [2438.4, 1295.4, 2438.4]}, {"id": "P50", "label": "Üst kuşak sol", "g": "Kuşak", "lo": [0.0, -58.2, 2384.4], "hi": [18.0, 1277.4, 2438.4]}, {"id": "P51", "label": "Üst kuşak sağ", "g": "Kuşak", "lo": [2420.4, -58.2, 2384.4], "hi": [2438.4, 1277.4, 2438.4]}, {"id": "P52", "label": "Üst enine kayıt 1", "g": "Üst", "lo": [803.8, -40.2, 2348.4], "hi": [821.8, 1259.4, 2438.4]}, {"id": "P53", "label": "Üst enine kayıt 2", "g": "Üst", "lo": [1616.6, -40.2, 2348.4], "hi": [1634.6, 1259.4, 2438.4]}], el=q=>document.querySelector(q),canvas=el("canvas"),ctx=canvas.getContext("2d"),axes=[0,1,2],rad=Math.PI/180;
+const tint=n=>[7,8,40,41,42,43].includes(n)?[23,101,98]:n>=44&&n<=51?[243,234,214]:[1,2,14,15,16].includes(n)?[146,96,63]:[5,6,9,10,11,12,13,38,39].includes(n)?[225,188,137]:[203,144,89];
+const groups=[...new Set(parts.map(p=>p.g))],center=axes.map(k=>(Math.min(...parts.map(p=>p.lo[k]))+Math.max(...parts.map(p=>p.hi[k])))/2);
+const search=el("#search"),filter=el("#filter"),list=el("#list"),f=n=>n.toLocaleString("tr-TR",{maximumFractionDigits:3,useGrouping:false});
+for(const g of groups)filter.add(new Option(g,g));
+let angle,tilt,zoom=1,selected=null,shown=parts,targets=[],drag=null;
+const views=[["Genel", -35,19],["Ön",0,0],["Giriş",-90,0],["Sağ",90,0],["Arka",180,0],["Üst",0,90],["İzometrik",45,35.26439]];
+function setView(i){[,angle,tilt]=views[i];zoom=1;draw()}
+views.forEach(([name],i)=>{const b=document.createElement("button");b.textContent=name;b.onclick=()=>setView(i);el("nav").append(b)});
+function norm(t){return t.toLocaleLowerCase("tr-TR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replaceAll("ı","i")}
+function refresh(){
+ shown=parts.filter(p=>(!filter.value||filter.value===p.g)&&norm(p.id+" "+p.label).includes(norm(search.value)));
+ if(!shown.includes(selected))selected=null;
+ list.textContent="";el("#n").textContent=shown.length+" / "+parts.length;
+ for(const p of shown){let b=document.createElement("button");b.innerHTML="<b>"+p.id+"</b><span>"+p.label+"</span>";b.onclick=()=>select(p);list.append(b)}
+ draw()
+}
+function select(p,fromModel=false){selected=selected===p?null:p;draw();if(selected&&fromModel)list.children[shown.indexOf(p)].scrollIntoView({block:"nearest"})}
+function draw(){
+ const w=canvas.clientWidth,h=canvas.clientHeight,px=Math.min(2,devicePixelRatio||1);
+ canvas.width=w*px;canvas.height=h*px;ctx.scale(px,px);
+ [...el("nav").children].forEach((n,i)=>n.setAttribute("aria-pressed",angle===views[i][1]&&tilt===views[i][2]));
+ [...list.children].forEach((n,i)=>n.setAttribute("aria-pressed",shown[i]===selected));
+ el("#info").textContent=selected?selected.id+"  ·  "+selected.label:shown.length===parts.length?"Tek gişe  ·  "+parts.length+" parça":"Görünen parça sayısı  "+shown.length;
+ el("#size").textContent=selected?"X × Y × Z     "+axes.map(k=>f(selected.hi[k]-selected.lo[k])).join(" × ")+" mm":shown.length?"Bir parçayı seçerek boyutlarını görün.":"Arama veya grup seçimini değiştirin.";
+ targets=[];if(!w||!h)return;
+ const a=angle*rad,b=tilt*rad,ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b),dir=[sa*cb,-ca*cb,sb];
+ const size=axes.map(i=>Math.max(...parts.map(p=>p.hi[i]))-Math.min(...parts.map(p=>p.lo[i])));
+ const fitX=Math.abs(ca)*size[0]+Math.abs(sa)*size[1],fitY=Math.abs(sb)*(Math.abs(sa)*size[0]+Math.abs(ca)*size[1])+Math.abs(cb)*size[2];
+ const scale=zoom*Math.min(w/fitX,h/fitY)*.88;
+ function point(v){let [x,y,z]=v.map((e,i)=>e-center[i]);return [w/2+scale*(ca*x+sa*y),h/2+scale*(sb*(sa*x-ca*y)-cb*z)]}
+ const planes=dir.map(x=>x>0?"hi":"lo");
+ function before(p,q){
+ let front=false,behind=false;
+ for(let i of axes){
+  if(p.hi[i]<=q.lo[i]||q.hi[i]<=p.lo[i]){
+   if(Math.abs(dir[i])<1e-6)return false;
+   if((p.hi[i]<=q.lo[i])===(dir[i]>0))behind=true;else front=true;
+  }
+ }return behind&&!front}
+ const sorted=[],added=new Set();
+ function visit(p){if(added.has(p))return;added.add(p);for(let q of shown)if(q!==p&&before(q,p))visit(q);sorted.push(p)}
+ shown.forEach(visit);
+ for(const p of sorted){
+ const base=p===selected?[233,107,48]:tint(Number(p.id.slice(1)));
+ for(let i of axes){if(Math.abs(dir[i])<1e-6)continue;
+ let u=(i+1)%3,v=(i+2)%3,path=new Path2D();
+ for(let [j,k] of [[0,0],[1,0],[1,1],[0,1]]){
+ let pt=[...p.lo];pt[i]=p[planes[i]][i];pt[u]=(j?p.hi:p.lo)[u];pt[v]=(k?p.hi:p.lo)[v];path.lineTo(...point(pt))}
+ path.closePath();targets.push([p,path]);
+ let l=[dir[0]<0?.85:.8,dir[1]<0?1:.91,dir[2]>0?1.19:.70][i];
+ ctx.fillStyle="rgb("+base.map(c=>{let x=c*l;return Math.min(255,Math.round(selected&&p!==selected?x*.5+119:x))}).join(",")+")";
+ ctx.fill(path);ctx.lineWidth=p===selected?1.5:.85;ctx.strokeStyle=p===selected?"#9b471e":selected?"#7e908a":"#244a49";ctx.lineJoin="round";ctx.stroke(path);
+ }}
+ if(!selected && shown.length===parts.length && tilt===0 && Math.abs(angle)===90){
+   const door=angle<0, p=i=>parts[i-1];
+   const minY=door?p(5).hi[1]:p(6).hi[1]/2-685.8/2, maxY=door?p(9).lo[1]:minY+685.8;
+   const minZ=door?p(1).hi[2]:p(15).hi[2],maxZ=p(46).lo[2];
+   const [x,y]=point([0,door?maxY:minY,maxZ]),u=(maxY-minY)*scale,v=(maxZ-minZ)*scale;
+   ctx.save();ctx.fillStyle=door?"rgba(240,255,249,.45)":"rgba(255,255,252,.77)";ctx.fillRect(x,y,u,v);
+   ctx.lineWidth=1.6;ctx.strokeStyle="#16574f";ctx.setLineDash([5,4]);ctx.strokeRect(x,y,u,v);
+   ctx.fillStyle="#173538";ctx.textAlign="center";ctx.textBaseline="middle";
+   ctx.font="bold "+Math.min(16,u/7.7)+"px Segoe UI, sans-serif";
+   ctx.fillText(door?"Perdeli giriş":"Afiş alanı",x+u/2,y+v/2-10);
+   ctx.font=Math.min(14,u/8)+"px Segoe UI, sans-serif";
+   ctx.fillText(door?f(maxY-minY)+" × "+f(maxZ-minZ):"27″ × 40″",x+u/2,y+v/2+11);
+   ctx.restore();
+ }
+ if(selected){
+   ctx.save();ctx.setLineDash([4,3]);ctx.strokeStyle="#ac3f11";ctx.lineWidth=1.6;ctx.fillStyle="#ec5b1e30";
+   for(let [p,path] of targets)if(p===selected){ctx.fill(path);ctx.stroke(path)}
+   ctx.restore();
+   let tip=point(axes.map(i=>(selected.lo[i]+selected.hi[i])/2));ctx.beginPath();ctx.arc(...tip,5,0,7);ctx.fillStyle="#ed6425";ctx.fill();ctx.lineWidth=2;ctx.strokeStyle="#fff";ctx.stroke()
+ }
+}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,a:angle,t:tilt,m:false}};
+canvas.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.hypot(dx,dy)>3){drag.m=true;angle=drag.a+dx*.4;tilt=Math.max(-88,Math.min(90,drag.t+dy*.35));draw()}};
+canvas.onpointerup=e=>{if(drag&&!drag.m){let r=canvas.getBoundingClientRect(),px=canvas.width/r.width,hit=targets.slice().reverse().find(t=>ctx.isPointInPath(t[1],(e.clientX-r.left)*px,(e.clientY-r.top)*px));select(hit?hit[0]:null,true)}drag=null};
+canvas.onpointercancel=()=>drag=null;
+function closer(r){zoom=Math.max(.55,Math.min(3.8,zoom*r));draw()}
+el("#plus").onclick=()=>closer(1.2);el("#minus").onclick=()=>closer(1/1.2);canvas.onwheel=e=>{e.preventDefault();closer(e.deltaY<0?1.1:1/1.1)};
+filter.onchange=refresh;search.oninput=refresh;el("#reset").onclick=()=>{search.value=filter.value="";selected=null;list.scrollTop=0;setView(0);refresh()};
+new ResizeObserver(draw).observe(canvas);setView(0);refresh();
+</script></html>

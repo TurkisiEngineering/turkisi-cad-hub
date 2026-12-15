@@ -2,15 +2,33 @@
 
 **Sıfırdan Yapay Zekâ ile CAD** · 15 Aralık 2026 Salı · 21.00 TRT
 
-[Canlı yayını izle](https://youtu.be/-xk1bCAbWKs) · [Yayın sunumunu aç](seramik-karo/00-YAYIN.pdf) · [Serinin tüm bölümleri](../README.md)
+[Canlı yayını izle](https://youtu.be/-xk1bCAbWKs) · [Serinin tüm bölümleri](../README.md) · [Toplulukta soru sor](https://github.com/TurkisiEngineering/turkisi-cad-hub/discussions)
 
-**Paftada 0 yazan bir bölgenin kalınlığı kaç milimetredir?** Bu bölümde bir seramik karo ilanından yola çıkıyoruz. İlanı, çizimi ve fotoğrafı birlikte okuyup her bilginin hangi karara dayanak olduğunu belirliyoruz. Ardından farklı ajanlar aynı parçayı kuruyor, ölçüyor ve teslim edilen STEP’i yeniden açıyor.
+Bu bölümde bir ilandan gelen metni, çizimi ve görselleri iki ayrı projede kullanıyoruz. Bir ajan ölçüyü seçiyor, diğeri geometriyi kuruyor. Son kontrolü yapacak kişinin aynı kararı hangi dosyadan doğrulayabileceğini sen de bul.
+
+| [Modüler bilet gişesi · SolidCraft](bilet-gisesi/) | [Kabartmalı seramik karo · build123d](#seramik-karo) |
+|:---:|:---:|
+| [<img src="bilet-gisesi/views/bilet-gisesi-r1-sunum.png" width="320" alt="Soldan girişli ahşap gişe">](bilet-gisesi/) | [<img src="seramik-karo/views/seramik-karo-r1-izo.png" width="320" alt="Seramik karo üzerindeki eğik bantlar">](#seramik-karo) |
+| İki derinlik ölçüsünden 53 parçalı bir tasarıma | Bir paftadaki dört kottan tek katı modele |
+| [Ders rehberi](bilet-gisesi/README.md) · [Sunu](bilet-gisesi/00-YAYIN.pdf) · [Tam ders ZIP’i](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/kurs/sifirdan-cad/bolum-03/bilet-gisesi/bilet-gisesi-r1-ders.zip) | [Ders rehberi](#seramik-karo) · [Sunu](seramik-karo/00-YAYIN.pdf) · [Tam ders ZIP’i](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/kurs/sifirdan-cad/bolum-03/paketler/bolum-03-tam.zip) |
+
+## Modüler bilet gişesi
+
+**Gişe 4 ft mi, 4 ft 6 inç mi?** [Başlangıç paketini indir](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/kurs/sifirdan-cad/bolum-03/bilet-gisesi/bilet-gisesi-r1-baslangic.zip), iki PDF’yi yan yana aç ve ölçülerin uçlarını işaretle. Ardından [15 ajanın iş bölümünü ve örnek istemleri](bilet-gisesi/CANLI-DERS.md) incele.
+
+- **Kurulum yapmadan dene.** [Tam ders ZIP’ini](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/kurs/sifirdan-cad/bolum-03/bilet-gisesi/bilet-gisesi-r1-ders.zip) çıkarıp `bilet-gisesi/ders.html` dosyasını aç. Beş soruyu çöz, gişeyi döndür ve rafı bul.
+- **Modeli yeniden kur.** [SolidCraft atölyesinde](bilet-gisesi/UYGULAMA.md) girişi sağa al, raf boşluğunu değiştir ve sabit kalan ölçüleri kontrol et.
+- **Sonucu karşılaştır.** [Ölçülü paftayı](bilet-gisesi/bilet-gisesi-r1-drawing.pdf), [205 kontrolü](bilet-gisesi/kontrol/OLCUMLER.md) ve [teslim paketini](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/kurs/sifirdan-cad/bolum-03/bilet-gisesi/bilet-gisesi-r1-teslim.zip) aç. [Gişenin tüm dosyalarına git →](bilet-gisesi/)
+
+## Seramik karo
+
+**Paftada 0 yazan bir bölgenin kalınlığı kaç milimetredir?** Bu uygulamada bir seramik karo ilanından yola çıkıyoruz. İlanı, çizimi ve fotoğrafı birlikte okuyup her bilginin hangi karara dayanak olduğunu belirliyoruz. Ardından farklı ajanlar aynı parçayı kuruyor, ölçüyor ve teslim edilen STEP’i yeniden açıyor.
 
 | Paftadaki referans fotoğrafı | Yayında oluşturulan parametrik model |
 |:---:|:---:|
 | [![Kabartmalı seramik karonun referans fotoğrafı](seramik-karo/girdi/03-referans/karo-fotografi.png)](seramik-karo/girdi/02-sartname/karo-rev-c.pdf) | [![R1 modelinin izometrik görünüşü](seramik-karo/views/seramik-karo-r1-izo.png)](seramik-karo/views/seramik-karo-r1-izo.png) |
 
-## Nereden başlamak istersin?
+### Karo projesine nereden başlamak istersin?
 
 | Amacın | İlk adım | Sonra |
 |---|---|---|
@@ -21,7 +39,7 @@
 
 Başlangıç paketinde görev metni ve beş girdi var. Sunum cevapları gösterdiği için ayrıca bağlantısını verdik. Tam pakette bunların yanında sunum, çözüm, betikler ve bağımsız kontrol kayıtları bulunuyor. İki paketi ayrı klasörlere çıkar.
 
-## Yayınla birlikte ilerle
+### Yayınla birlikte ilerle
 
 ### 1 · Ölçülerin kaynağını ayır
 

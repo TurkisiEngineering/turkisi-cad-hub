@@ -1,0 +1,2957 @@
+{
+  "bodies": [
+    {
+      "area_mm2": 3202091.6400000006,
+      "bbox": {
+        "max": [
+          1219.2,
+          1276.3500000000001,
+          18.0
+        ],
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "center_of_mass": [
+        609.6,
+        638.1750000000001,
+        9.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 36133.243862400006,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p01-taban-sol",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 28010266.56
+    },
+    {
+      "area_mm2": 3202091.6400000006,
+      "bbox": {
+        "max": [
+          2438.4,
+          1276.3500000000001,
+          18.0
+        ],
+        "min": [
+          1219.2,
+          0.0,
+          0.0
+        ]
+      },
+      "center_of_mass": [
+        1828.8000000000002,
+        638.1750000000001,
+        9.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 36133.24386240001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p02-taban-sag",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 28010266.560000006
+    },
+    {
+      "area_mm2": 149923.20000000016,
+      "bbox": {
+        "max": [
+          19.05000000000004,
+          18.0,
+          2032.0
+        ],
+        "min": [
+          0.0,
+          0.0,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        9.52500000000002,
+        8.999999999999998,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 890.8747740000016,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p03-bitis-sol",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 690600.6000000013
+    },
+    {
+      "area_mm2": 149923.20000000074,
+      "bbox": {
+        "max": [
+          2438.4,
+          18.0,
+          2032.0
+        ],
+        "min": [
+          2419.35,
+          0.0,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        2428.875,
+        8.999999999999998,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 890.8747740000083,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p04-bitis-sag",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 690600.6000000065
+    },
+    {
+      "area_mm2": 1547736.0,
+      "bbox": {
+        "max": [
+          18.0,
+          381.0,
+          2032.0
+        ],
+        "min": [
+          0.0,
+          18.0,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        9.0,
+        199.50000000000003,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 16975.724039999997,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p05-yan-giris",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 13159476.0
+    },
+    {
+      "area_mm2": 4954180.800000001,
+      "bbox": {
+        "max": [
+          2438.4,
+          1219.2,
+          2032.0
+        ],
+        "min": [
+          2420.4,
+          18.0,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        2429.4,
+        618.6000000000001,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 56174.21409600002,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p06-yan-kapali",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 43545902.40000001
+    },
+    {
+      "area_mm2": 2430779.4000000004,
+      "bbox": {
+        "max": [
+          1219.2,
+          18.0,
+          998.0
+        ],
+        "min": [
+          19.049999999999955,
+          0.0,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        619.125,
+        9.0,
+        508.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 27310.13334,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p07-on-sol",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 21170646.0
+    },
+    {
+      "area_mm2": 2430779.3999999994,
+      "bbox": {
+        "max": [
+          2419.35,
+          18.0,
+          998.0
+        ],
+        "min": [
+          1219.2,
+          0.0,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        1819.2749999999999,
+        9.0,
+        508.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 27310.133339999997,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p08-on-sag",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 21170645.999999996
+    },
+    {
+      "area_mm2": 5027332.800000001,
+      "bbox": {
+        "max": [
+          1219.2,
+          1237.2,
+          2032.0
+        ],
+        "min": [
+          0.0,
+          1219.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        609.6,
+        1228.2,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 57015.98553600001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p09-arka-sol",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 44198438.400000006
+    },
+    {
+      "area_mm2": 5027332.800000001,
+      "bbox": {
+        "max": [
+          2438.4,
+          1237.2,
+          2032.0
+        ],
+        "min": [
+          1219.2,
+          1219.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        1828.8000000000002,
+        1228.2,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 57015.98553600001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p10-arka-sag",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 44198438.400000006
+    },
+    {
+      "area_mm2": 608952.0,
+      "bbox": {
+        "max": [
+          1228.2,
+          381.0,
+          800.0
+        ],
+        "min": [
+          1210.2,
+          18.0,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        199.50000000000003,
+        409.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 6591.368520000001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p11-raf-alt-destek",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 5109588.0
+    },
+    {
+      "area_mm2": 1843696.8,
+      "bbox": {
+        "max": [
+          2420.4,
+          381.0,
+          818.0
+        ],
+        "min": [
+          18.0,
+          18.0,
+          800.0
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        199.5,
+        809.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 20249.493264,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p12-raf-alt",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 15697281.600000001
+    },
+    {
+      "area_mm2": 150228.0,
+      "bbox": {
+        "max": [
+          1228.2,
+          381.0,
+          998.0
+        ],
+        "min": [
+          1210.2,
+          18.0,
+          818.0
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        199.50000000000003,
+        908.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 1517.1948,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p13-raf-ara-destek",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1176120.0
+    },
+    {
+      "area_mm2": 1843696.8,
+      "bbox": {
+        "max": [
+          2420.4,
+          381.0,
+          1016.0
+        ],
+        "min": [
+          18.0,
+          18.0,
+          998.0
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        199.5,
+        1007.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 20249.493264,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p14-banko-ic",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 15697281.600000001
+    },
+    {
+      "area_mm2": 542018.5200000001,
+      "bbox": {
+        "max": [
+          2419.35,
+          18.0,
+          1016.0
+        ],
+        "min": [
+          19.05000000000004,
+          -76.2,
+          998.0
+        ]
+      },
+      "center_of_mass": [
+        1219.1999999999998,
+        -29.09999999999992,
+        1007.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 5250.2337972,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p15-banko-burun",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 4069948.6799999997
+    },
+    {
+      "area_mm2": 260528.39999999997,
+      "bbox": {
+        "max": [
+          2419.35,
+          -58.2,
+          998.0
+        ],
+        "min": [
+          19.05000000000004,
+          -76.2,
+          962.0
+        ]
+      },
+      "center_of_mass": [
+        1219.1999999999998,
+        -67.2,
+        980.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2006.458776,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p16-banko-kayit",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1555394.4
+    },
+    {
+      "area_mm2": 351739.2,
+      "bbox": {
+        "max": [
+          171.45000000000005,
+          18.0,
+          2032.0
+        ],
+        "min": [
+          19.05000000000004,
+          0.0,
+          1016.0
+        ]
+      },
+      "center_of_mass": [
+        95.25000000000004,
+        9.0,
+        1524.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3595.3476480000004,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p17-dikme-sol",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2787091.2
+    },
+    {
+      "area_mm2": 351739.2000000002,
+      "bbox": {
+        "max": [
+          2419.35,
+          18.0,
+          2032.0
+        ],
+        "min": [
+          2266.95,
+          0.0,
+          1016.0
+        ]
+      },
+      "center_of_mass": [
+        2343.1499999999996,
+        9.0,
+        1524.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3595.347648000002,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p18-dikme-sag",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2787091.2000000016
+    },
+    {
+      "area_mm2": 222696.0,
+      "bbox": {
+        "max": [
+          171.45000000000005,
+          108.0,
+          2032.0
+        ],
+        "min": [
+          153.45000000000005,
+          18.0,
+          1016.0
+        ]
+      },
+      "center_of_mass": [
+        162.45000000000005,
+        63.00000000000001,
+        1524.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2123.2368,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p19-donus-sol",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1645920.0
+    },
+    {
+      "area_mm2": 222696.0,
+      "bbox": {
+        "max": [
+          2284.95,
+          108.0,
+          2032.0
+        ],
+        "min": [
+          2266.95,
+          18.0,
+          1016.0
+        ]
+      },
+      "center_of_mass": [
+        2275.95,
+        63.00000000000001,
+        1524.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2123.2368,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p20-donus-sag",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1645920.0
+    },
+    {
+      "area_mm2": 305523.00000000035,
+      "bbox": {
+        "max": [
+          36.0,
+          1276.3500000000001,
+          2032.0
+        ],
+        "min": [
+          0.0,
+          1237.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        18.0,
+        1256.775,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3661.705764000009,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p21-arka-dikme-1",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2838531.6000000066
+    },
+    {
+      "area_mm2": 305523.00000000035,
+      "bbox": {
+        "max": [
+          636.6,
+          1276.3500000000001,
+          2032.0
+        ],
+        "min": [
+          600.6,
+          1237.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        618.6,
+        1256.775,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3661.705764000009,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p22-arka-dikme-2",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2838531.6000000066
+    },
+    {
+      "area_mm2": 305523.00000000035,
+      "bbox": {
+        "max": [
+          1237.2,
+          1276.3500000000001,
+          2032.0
+        ],
+        "min": [
+          1201.2,
+          1237.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        1256.775,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3661.705764000009,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p23-arka-dikme-3",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2838531.6000000066
+    },
+    {
+      "area_mm2": 305523.00000000035,
+      "bbox": {
+        "max": [
+          1837.8000000000002,
+          1276.3500000000001,
+          2032.0
+        ],
+        "min": [
+          1801.8000000000002,
+          1237.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        1819.8000000000002,
+        1256.775,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3661.705764000009,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p24-arka-dikme-4",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2838531.6000000066
+    },
+    {
+      "area_mm2": 305523.00000000035,
+      "bbox": {
+        "max": [
+          2438.4,
+          1276.3500000000001,
+          2032.0
+        ],
+        "min": [
+          2402.4,
+          1237.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        2420.4,
+        1256.775,
+        1025.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3661.705764000009,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p25-arka-dikme-5",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2838531.6000000066
+    },
+    {
+      "area_mm2": 152883.18000000014,
+      "bbox": {
+        "max": [
+          600.6,
+          1276.3500000000001,
+          108.0
+        ],
+        "min": [
+          36.0,
+          1237.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        318.3,
+        1256.775,
+        63.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.284849000006,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p26-arka-alt-1",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000047
+    },
+    {
+      "area_mm2": 152883.18000000014,
+      "bbox": {
+        "max": [
+          1201.2,
+          1276.3500000000001,
+          108.0
+        ],
+        "min": [
+          636.6,
+          1237.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        918.9,
+        1256.775,
+        63.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.284849000006,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p27-arka-alt-2",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000047
+    },
+    {
+      "area_mm2": 152883.18000000017,
+      "bbox": {
+        "max": [
+          1801.8000000000002,
+          1276.3500000000001,
+          108.0
+        ],
+        "min": [
+          1237.2,
+          1237.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        1519.5,
+        1256.775,
+        63.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.284849000007,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p28-arka-alt-3",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000052
+    },
+    {
+      "area_mm2": 152883.1800000001,
+      "bbox": {
+        "max": [
+          2402.4,
+          1276.3500000000001,
+          108.0
+        ],
+        "min": [
+          1837.8000000000002,
+          1237.2,
+          18.0
+        ]
+      },
+      "center_of_mass": [
+        2120.1000000000004,
+        1256.775,
+        63.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.2848490000056,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p29-arka-alt-4",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000043
+    },
+    {
+      "area_mm2": 152883.18000000014,
+      "bbox": {
+        "max": [
+          600.6,
+          1276.3500000000001,
+          807.0
+        ],
+        "min": [
+          36.0,
+          1237.2,
+          717.0
+        ]
+      },
+      "center_of_mass": [
+        318.3,
+        1256.775,
+        762.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.284849000006,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p30-arka-orta-1",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000047
+    },
+    {
+      "area_mm2": 152883.18000000014,
+      "bbox": {
+        "max": [
+          1201.2,
+          1276.3500000000001,
+          807.0
+        ],
+        "min": [
+          636.6,
+          1237.2,
+          717.0
+        ]
+      },
+      "center_of_mass": [
+        918.9,
+        1256.775,
+        762.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.284849000006,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p31-arka-orta-2",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000047
+    },
+    {
+      "area_mm2": 152883.18000000017,
+      "bbox": {
+        "max": [
+          1801.8000000000002,
+          1276.3500000000001,
+          807.0
+        ],
+        "min": [
+          1237.2,
+          1237.2,
+          717.0
+        ]
+      },
+      "center_of_mass": [
+        1519.5,
+        1256.775,
+        762.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.284849000007,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p32-arka-orta-3",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000052
+    },
+    {
+      "area_mm2": 152883.1800000001,
+      "bbox": {
+        "max": [
+          2402.4,
+          1276.3500000000001,
+          807.0
+        ],
+        "min": [
+          1837.8000000000002,
+          1237.2,
+          717.0
+        ]
+      },
+      "center_of_mass": [
+        2120.1000000000004,
+        1256.775,
+        762.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.2848490000056,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p33-arka-orta-4",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000043
+    },
+    {
+      "area_mm2": 152883.18000000014,
+      "bbox": {
+        "max": [
+          600.6,
+          1276.3500000000001,
+          1569.0
+        ],
+        "min": [
+          36.0,
+          1237.2,
+          1479.0
+        ]
+      },
+      "center_of_mass": [
+        318.3,
+        1256.775,
+        1524.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.284849000006,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p34-arka-ust-1",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000047
+    },
+    {
+      "area_mm2": 152883.18000000014,
+      "bbox": {
+        "max": [
+          1201.2,
+          1276.3500000000001,
+          1569.0
+        ],
+        "min": [
+          636.6,
+          1237.2,
+          1479.0
+        ]
+      },
+      "center_of_mass": [
+        918.9,
+        1256.775,
+        1524.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.284849000006,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p35-arka-ust-2",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000047
+    },
+    {
+      "area_mm2": 152883.18000000017,
+      "bbox": {
+        "max": [
+          1801.8000000000002,
+          1276.3500000000001,
+          1569.0
+        ],
+        "min": [
+          1237.2,
+          1237.2,
+          1479.0
+        ]
+      },
+      "center_of_mass": [
+        1519.5,
+        1256.775,
+        1524.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.284849000007,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p36-arka-ust-3",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000052
+    },
+    {
+      "area_mm2": 152883.1800000001,
+      "bbox": {
+        "max": [
+          2402.4,
+          1276.3500000000001,
+          1569.0
+        ],
+        "min": [
+          1837.8000000000002,
+          1237.2,
+          1479.0
+        ]
+      },
+      "center_of_mass": [
+        2120.1000000000004,
+        1256.775,
+        1524.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2566.2848490000056,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p37-arka-ust-4",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1989368.1000000043
+    },
+    {
+      "area_mm2": 3164754.2400000007,
+      "bbox": {
+        "max": [
+          1219.2,
+          1259.4,
+          2050.0
+        ],
+        "min": [
+          36.0,
+          -40.19999999999993,
+          2032.0
+        ]
+      },
+      "center_of_mass": [
+        627.6,
+        609.6000000000001,
+        2041.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 35705.0856384,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p38-tavan-sol",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 27678360.960000005
+    },
+    {
+      "area_mm2": 3164754.24,
+      "bbox": {
+        "max": [
+          2402.4,
+          1259.4,
+          2050.0
+        ],
+        "min": [
+          1219.2,
+          -40.19999999999993,
+          2032.0
+        ]
+      },
+      "center_of_mass": [
+        1810.8000000000002,
+        609.6000000000001,
+        2041.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 35705.0856384,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p39-tavan-sag",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 27678360.96
+    },
+    {
+      "area_mm2": 2053787.5200000003,
+      "bbox": {
+        "max": [
+          2420.4,
+          -40.19999999999993,
+          2438.4
+        ],
+        "min": [
+          18.0,
+          -58.19999999999993,
+          2032.0
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        -49.19999999999993,
+        2235.2
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 22670.50705920001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p40-alinlik-on",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 17574036.480000004
+    },
+    {
+      "area_mm2": 2053787.5200000003,
+      "bbox": {
+        "max": [
+          2420.4,
+          1277.4,
+          2438.4
+        ],
+        "min": [
+          18.0,
+          1259.4,
+          2032.0
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        1268.4,
+        2235.2
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 22670.50705920001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p41-alinlik-arka",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 17574036.480000004
+    },
+    {
+      "area_mm2": 1117730.8800000001,
+      "bbox": {
+        "max": [
+          36.0,
+          1259.4,
+          2438.4
+        ],
+        "min": [
+          18.0,
+          -40.19999999999993,
+          2032.0
+        ]
+      },
+      "center_of_mass": [
+        26.999999999999996,
+        609.6000000000001,
+        2235.2
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 12263.815756800006,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p42-alinlik-sol",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 9506833.920000004
+    },
+    {
+      "area_mm2": 1117730.8800000001,
+      "bbox": {
+        "max": [
+          2420.4,
+          1259.4,
+          2438.4
+        ],
+        "min": [
+          2402.4,
+          -40.19999999999993,
+          2032.0
+        ]
+      },
+      "center_of_mass": [
+        2411.4,
+        609.6000000000001,
+        2235.2
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 12263.815756800006,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p43-alinlik-sag",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 9506833.920000004
+    },
+    {
+      "area_mm2": 353073.60000000003,
+      "bbox": {
+        "max": [
+          2438.4,
+          -58.19999999999993,
+          2086.0
+        ],
+        "min": [
+          0.0,
+          -76.19999999999993,
+          2032.0
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        -67.19999999999993,
+        2059.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3057.4609920000007,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p44-kusak-alt-on",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2370124.8000000003
+    },
+    {
+      "area_mm2": 353073.60000000003,
+      "bbox": {
+        "max": [
+          2438.4,
+          1295.4,
+          2086.0
+        ],
+        "min": [
+          0.0,
+          1277.4,
+          2032.0
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        1286.4,
+        2059.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3057.4609920000007,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p45-kusak-alt-arka",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2370124.8000000003
+    },
+    {
+      "area_mm2": 194270.39999999997,
+      "bbox": {
+        "max": [
+          18.0,
+          1277.4,
+          2086.0
+        ],
+        "min": [
+          0.0,
+          -58.19999999999993,
+          2032.0
+        ]
+      },
+      "center_of_mass": [
+        8.999999999999984,
+        609.6000000000001,
+        2059.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 1674.6821280000001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p46-kusak-alt-sol",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1298203.2000000002
+    },
+    {
+      "area_mm2": 194270.39999999997,
+      "bbox": {
+        "max": [
+          2438.4,
+          1277.4,
+          2086.0
+        ],
+        "min": [
+          2420.4,
+          -58.19999999999993,
+          2032.0
+        ]
+      },
+      "center_of_mass": [
+        2429.4,
+        609.6000000000001,
+        2059.0
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 1674.6821280000001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p47-kusak-alt-sag",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1298203.2000000002
+    },
+    {
+      "area_mm2": 353073.60000000003,
+      "bbox": {
+        "max": [
+          2438.4,
+          -58.19999999999993,
+          2438.4
+        ],
+        "min": [
+          0.0,
+          -76.19999999999993,
+          2384.4
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        -67.19999999999993,
+        2411.4
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3057.4609920000007,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p48-kusak-ust-on",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2370124.8000000003
+    },
+    {
+      "area_mm2": 353073.60000000003,
+      "bbox": {
+        "max": [
+          2438.4,
+          1295.4,
+          2438.4
+        ],
+        "min": [
+          0.0,
+          1277.4,
+          2384.4
+        ]
+      },
+      "center_of_mass": [
+        1219.2,
+        1286.4,
+        2411.4
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 3057.4609920000007,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p49-kusak-ust-arka",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2370124.8000000003
+    },
+    {
+      "area_mm2": 194270.39999999997,
+      "bbox": {
+        "max": [
+          18.0,
+          1277.4,
+          2438.4
+        ],
+        "min": [
+          0.0,
+          -58.19999999999993,
+          2384.4
+        ]
+      },
+      "center_of_mass": [
+        9.0,
+        609.6000000000001,
+        2411.4
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 1674.6821280000001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p50-kusak-ust-sol",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1298203.2000000002
+    },
+    {
+      "area_mm2": 194270.39999999997,
+      "bbox": {
+        "max": [
+          2438.4,
+          1277.4,
+          2438.4
+        ],
+        "min": [
+          2420.4,
+          -58.19999999999993,
+          2384.4
+        ]
+      },
+      "center_of_mass": [
+        2429.4,
+        609.6000000000001,
+        2411.4
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 1674.6821280000001,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p51-kusak-ust-sag",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 1298203.2000000002
+    },
+    {
+      "area_mm2": 283953.6,
+      "bbox": {
+        "max": [
+          821.8000000000001,
+          1259.4,
+          2438.4
+        ],
+        "min": [
+          803.8000000000001,
+          -40.19999999999993,
+          2348.4
+        ]
+      },
+      "center_of_mass": [
+        812.8000000000001,
+        609.6000000000001,
+        2393.4
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2715.9040800000007,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p52-ust-enine-1",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2105352.0000000005
+    },
+    {
+      "area_mm2": 283953.6,
+      "bbox": {
+        "max": [
+          1634.6000000000001,
+          1259.4,
+          2438.4
+        ],
+        "min": [
+          1616.6000000000001,
+          -40.19999999999993,
+          2348.4
+        ]
+      },
+      "center_of_mass": [
+        1625.6000000000001,
+        609.6000000000001,
+        2393.4
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 12,
+      "face_types": {
+        "plane": 6
+      },
+      "faces": 6,
+      "kernel": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "vertices": 8
+      },
+      "mass_g": 2715.9040800000007,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "p53-ust-enine-2",
+      "notes": [],
+      "vertices": 8,
+      "volume_mm3": 2105352.0000000005
+    }
+  ],
+  "body_count": 53,
+  "params": [
+    {
+      "comment": "Ön genişlik",
+      "error": null,
+      "expression": "2438.4 mm",
+      "model": false,
+      "name": "width",
+      "unit": "mm",
+      "value": 2438.4
+    },
+    {
+      "comment": "Gövde derinliği, arka panel iç yüzüne kadar",
+      "error": null,
+      "expression": "1219.2 mm",
+      "model": false,
+      "name": "depth",
+      "unit": "mm",
+      "value": 1219.2
+    },
+    {
+      "comment": "Toplam yükseklik",
+      "error": null,
+      "expression": "2438.4 mm",
+      "model": false,
+      "name": "height",
+      "unit": "mm",
+      "value": 2438.4
+    },
+    {
+      "comment": "Alınlık dış derinliği",
+      "error": null,
+      "expression": "1371.6 mm",
+      "model": false,
+      "name": "crown_depth",
+      "unit": "mm",
+      "value": 1371.6
+    },
+    {
+      "comment": "Banko üst yüzü",
+      "error": null,
+      "expression": "1016 mm",
+      "model": false,
+      "name": "desk_top",
+      "unit": "mm",
+      "value": 1016.0
+    },
+    {
+      "comment": "Servis penceresi net yüksekliği",
+      "error": null,
+      "expression": "1016 mm",
+      "model": false,
+      "name": "window_h",
+      "unit": "mm",
+      "value": 1016.0
+    },
+    {
+      "comment": "Servis penceresi net genişliği",
+      "error": null,
+      "expression": "2095.5 mm",
+      "model": false,
+      "name": "window_w",
+      "unit": "mm",
+      "value": 2095.5
+    },
+    {
+      "comment": "Ön dikme genişliği",
+      "error": null,
+      "expression": "152.4 mm",
+      "model": false,
+      "name": "post_w",
+      "unit": "mm",
+      "value": 152.4
+    },
+    {
+      "comment": "Giriş tarafı dolu bölüm, önden ölçülür",
+      "error": null,
+      "expression": "381 mm",
+      "model": false,
+      "name": "wing",
+      "unit": "mm",
+      "value": 381.0
+    },
+    {
+      "comment": "Banko ön çıkması",
+      "error": null,
+      "expression": "76.2 mm",
+      "model": false,
+      "name": "projection",
+      "unit": "mm",
+      "value": 76.2
+    },
+    {
+      "comment": "Arka panel ve takviyelerin toplam derinliği",
+      "error": null,
+      "expression": "57.15 mm",
+      "model": false,
+      "name": "rear_depth",
+      "unit": "mm",
+      "value": 57.15
+    },
+    {
+      "comment": "Düz panel nominal kalınlığı",
+      "error": null,
+      "expression": "18 mm",
+      "model": false,
+      "name": "panel",
+      "unit": "mm",
+      "value": 18.0
+    },
+    {
+      "comment": "Giriş yönü, önden bakışta 0 sol veya 1 sağ",
+      "error": null,
+      "expression": "0",
+      "model": false,
+      "name": "entry_right",
+      "unit": "",
+      "value": 0.0
+    },
+    {
+      "comment": "Alt rafın banko arka kenarından geri çekilmesi",
+      "error": null,
+      "expression": "0 mm",
+      "model": false,
+      "name": "shelf_recess",
+      "unit": "mm",
+      "value": 0.0
+    },
+    {
+      "comment": "Rafın üzerinde kalan net yükseklik",
+      "error": null,
+      "expression": "180 mm",
+      "model": false,
+      "name": "shelf_gap",
+      "unit": "mm",
+      "value": 180.0
+    },
+    {
+      "comment": "Dikme arkasında kalan dönüşün derinliği",
+      "error": null,
+      "expression": "90 mm",
+      "model": false,
+      "name": "return_depth",
+      "unit": "mm",
+      "value": 90.0
+    },
+    {
+      "comment": "Banko ön kaydı yüksekliği",
+      "error": null,
+      "expression": "36 mm",
+      "model": false,
+      "name": "lip_h",
+      "unit": "mm",
+      "value": 36.0
+    },
+    {
+      "comment": "Arka dikme genişliği",
+      "error": null,
+      "expression": "36 mm",
+      "model": false,
+      "name": "rear_stud",
+      "unit": "mm",
+      "value": 36.0
+    },
+    {
+      "comment": "Arka yatay kayıt yüksekliği",
+      "error": null,
+      "expression": "90 mm",
+      "model": false,
+      "name": "rail_h",
+      "unit": "mm",
+      "value": 90.0
+    },
+    {
+      "comment": "Arka ara kayıtlar için düşey eksen aralığı",
+      "error": null,
+      "expression": "762 mm",
+      "model": false,
+      "name": "rail_step",
+      "unit": "mm",
+      "value": 762.0
+    },
+    {
+      "comment": "Alınlık çevre kuşaklarının yüksekliği",
+      "error": null,
+      "expression": "54 mm",
+      "model": false,
+      "name": "trim_h",
+      "unit": "mm",
+      "value": 54.0
+    },
+    {
+      "comment": "Üst enine kayıt yüksekliği",
+      "error": null,
+      "expression": "90 mm",
+      "model": false,
+      "name": "cross_h",
+      "unit": "mm",
+      "value": 90.0
+    },
+    {
+      "comment": "Kalan ön genişliğin her iki bitişe eşit payı",
+      "error": null,
+      "expression": "(width-window_w-2*post_w)/2",
+      "model": false,
+      "name": "finish",
+      "unit": "mm",
+      "value": 19.05000000000004
+    },
+    {
+      "comment": "Alınlık alt kotu",
+      "error": null,
+      "expression": "desk_top+window_h",
+      "model": false,
+      "name": "head",
+      "unit": "mm",
+      "value": 2032.0
+    },
+    {
+      "comment": "Alınlıkta ön ve arka taşma",
+      "error": null,
+      "expression": "(crown_depth-depth)/2",
+      "model": false,
+      "name": "overhang",
+      "unit": "mm",
+      "value": 76.19999999999993
+    },
+    {
+      "comment": "Taban arka ucu",
+      "error": null,
+      "expression": "depth+rear_depth",
+      "model": false,
+      "name": "rear_end",
+      "unit": "mm",
+      "value": 1276.3500000000001
+    },
+    {
+      "comment": "Orta birleşim ekseni",
+      "error": null,
+      "expression": "width/2",
+      "model": false,
+      "name": "half_w",
+      "unit": "mm",
+      "value": 1219.2
+    },
+    {
+      "comment": "Alt raf arka ucu",
+      "error": null,
+      "expression": "wing-shelf_recess",
+      "model": false,
+      "name": "shelf_end",
+      "unit": "mm",
+      "value": 381.0
+    },
+    {
+      "comment": "Alt raf üst yüzü",
+      "error": null,
+      "expression": "desk_top-panel-shelf_gap",
+      "model": false,
+      "name": "shelf_top",
+      "unit": "mm",
+      "value": 818.0
+    },
+    {
+      "comment": "Arka dikme eksen aralığı, dört göz",
+      "error": null,
+      "expression": "(width-rear_stud)/4",
+      "model": false,
+      "name": "rear_pitch",
+      "unit": "mm",
+      "value": 600.6
+    },
+    {
+      "comment": "Giriş tarafındaki panelin en küçük X değeri",
+      "error": null,
+      "expression": "entry_right*(width-panel)",
+      "model": false,
+      "name": "entry_x",
+      "unit": "mm",
+      "value": 0.0
+    },
+    {
+      "comment": "Kapalı yan panelin en küçük X değeri",
+      "error": null,
+      "expression": "(1-entry_right)*(width-panel)",
+      "model": false,
+      "name": "closed_x",
+      "unit": "mm",
+      "value": 2420.4
+    }
+  ],
+  "sketches": [],
+  "timeline": [
+    {
+      "error": null,
+      "id": 1,
+      "ms": 5.6026,
+      "name": "p01-taban-sol",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 2,
+      "ms": 3.6746,
+      "name": "p02-taban-sag",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 4,
+      "ms": 6.0861,
+      "name": "p03-bitis-sol",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 5,
+      "ms": 2.3041,
+      "name": "p04-bitis-sag",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 6,
+      "ms": 4.1796999999999995,
+      "name": "p05-yan-giris",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 7,
+      "ms": 3.5858,
+      "name": "p06-yan-kapali",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 9,
+      "ms": 4.9182999999999995,
+      "name": "p07-on-sol",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 10,
+      "ms": 2.5696,
+      "name": "p08-on-sag",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 11,
+      "ms": 3.64,
+      "name": "p09-arka-sol",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 12,
+      "ms": 3.6838,
+      "name": "p10-arka-sag",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 14,
+      "ms": 7.127,
+      "name": "p11-raf-alt-destek",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 15,
+      "ms": 4.8343,
+      "name": "p12-raf-alt",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 16,
+      "ms": 3.5450999999999997,
+      "name": "p13-raf-ara-destek",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 17,
+      "ms": 7.9573,
+      "name": "p14-banko-ic",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 18,
+      "ms": 4.9297,
+      "name": "p15-banko-burun",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 19,
+      "ms": 7.186299999999999,
+      "name": "p16-banko-kayit",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 21,
+      "ms": 4.8176,
+      "name": "p17-dikme-sol",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 22,
+      "ms": 4.3431,
+      "name": "p18-dikme-sag",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 23,
+      "ms": 4.5475,
+      "name": "p19-donus-sol",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 24,
+      "ms": 5.608499999999999,
+      "name": "p20-donus-sag",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 26,
+      "ms": 9.056099999999999,
+      "name": "p21-arka-dikme-1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 27,
+      "ms": 4.3709999999999996,
+      "name": "p22-arka-dikme-2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 28,
+      "ms": 15.258199999999999,
+      "name": "p23-arka-dikme-3",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 29,
+      "ms": 9.0742,
+      "name": "p24-arka-dikme-4",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 30,
+      "ms": 4.313,
+      "name": "p25-arka-dikme-5",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 32,
+      "ms": 9.288499999999999,
+      "name": "p26-arka-alt-1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 33,
+      "ms": 4.4914000000000005,
+      "name": "p27-arka-alt-2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 34,
+      "ms": 4.1476999999999995,
+      "name": "p28-arka-alt-3",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 35,
+      "ms": 5.5163,
+      "name": "p29-arka-alt-4",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 37,
+      "ms": 7.3447000000000005,
+      "name": "p30-arka-orta-1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 38,
+      "ms": 4.5521,
+      "name": "p31-arka-orta-2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 39,
+      "ms": 3.7714,
+      "name": "p32-arka-orta-3",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 40,
+      "ms": 3.4244000000000003,
+      "name": "p33-arka-orta-4",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 42,
+      "ms": 11.2753,
+      "name": "p34-arka-ust-1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 43,
+      "ms": 11.149600000000001,
+      "name": "p35-arka-ust-2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 44,
+      "ms": 11.6092,
+      "name": "p36-arka-ust-3",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 45,
+      "ms": 8.0724,
+      "name": "p37-arka-ust-4",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 47,
+      "ms": 7.2328,
+      "name": "p38-tavan-sol",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 48,
+      "ms": 6.253299999999999,
+      "name": "p39-tavan-sag",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 49,
+      "ms": 5.215199999999999,
+      "name": "p40-alinlik-on",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 50,
+      "ms": 6.6532,
+      "name": "p41-alinlik-arka",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 51,
+      "ms": 6.9815,
+      "name": "p42-alinlik-sol",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 52,
+      "ms": 5.812399999999999,
+      "name": "p43-alinlik-sag",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 54,
+      "ms": 6.2378,
+      "name": "p44-kusak-alt-on",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 55,
+      "ms": 4.7725,
+      "name": "p45-kusak-alt-arka",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 56,
+      "ms": 4.2276,
+      "name": "p46-kusak-alt-sol",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 57,
+      "ms": 4.8248,
+      "name": "p47-kusak-alt-sag",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 59,
+      "ms": 9.801300000000001,
+      "name": "p48-kusak-ust-on",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 60,
+      "ms": 9.7187,
+      "name": "p49-kusak-ust-arka",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 61,
+      "ms": 5.287,
+      "name": "p50-kusak-ust-sol",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 62,
+      "ms": 6.8614,
+      "name": "p51-kusak-ust-sag",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 64,
+      "ms": 7.678100000000001,
+      "name": "p52-ust-enine-1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 65,
+      "ms": 3.6281999999999996,
+      "name": "p53-ust-enine-2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    }
+  ],
+  "total": {
+    "area_mm2": 53312203.44000003,
+    "edges": 636,
+    "faces": 318,
+    "mass_g": 597894.9690347996,
+    "open_bodies_skipped": 0,
+    "vertices": 424,
+    "volume_mm3": 463484472.1200004
+  }
+}

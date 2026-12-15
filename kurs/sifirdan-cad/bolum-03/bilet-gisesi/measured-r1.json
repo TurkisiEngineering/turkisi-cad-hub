@@ -1,0 +1,1308 @@
+{
+  "V0": {
+    "value": 53,
+    "how": "SolidCraft inspect.measure · kapalı, tek kabuklu ve pozitif hacimli gövdeler"
+  },
+  "V5": {
+    "value": 1,
+    "how": "each_feature + timeline.compute_all ve gövde başına tek kapalı kabuk, hacim, altı eksenel yüz · D35 ile kıyas"
+  },
+  "V1": {
+    "value": 463484472.1200001,
+    "how": "SMLib inspect.measure · her gövdenin volume_mm3 değerleri math.fsum ile toplandı"
+  },
+  "V2": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "inspect.measure · tüm gövdelerde X minimumu ve maksimumu"
+  },
+  "V3": {
+    "value": [
+      -76.2,
+      1295.4
+    ],
+    "how": "inspect.measure · tüm gövdelerde Y minimumu ve maksimumu"
+  },
+  "V4": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "inspect.measure · tüm gövdelerde Z minimumu ve maksimumu"
+  },
+  "D1": {
+    "value": 2438.4,
+    "how": "inspect.measure bbox · P02.xmax − P01.xmin"
+  },
+  "D2": {
+    "value": 1219.2,
+    "how": "inspect.measure bbox · P06.ymax − P03.ymin"
+  },
+  "D3": {
+    "value": 2438.4,
+    "how": "inspect.measure bbox · P48.zmax − P01.zmin"
+  },
+  "D4": {
+    "value": 1371.6,
+    "how": "inspect.measure bbox · P45.ymax − P44.ymin"
+  },
+  "D5": {
+    "value": 76.19999999999993,
+    "how": "inspect.measure bbox · P03.ymin − P44.ymin"
+  },
+  "D6": {
+    "value": 76.20000000000005,
+    "how": "inspect.measure bbox · P45.ymax − P06.ymax"
+  },
+  "D7": {
+    "value": 76.2,
+    "how": "inspect.measure bbox · P03.ymin − P15.ymin"
+  },
+  "D8": {
+    "value": 57.15000000000009,
+    "how": "inspect.measure bbox · P21.ymax − P09.ymin"
+  },
+  "D9": {
+    "value": 1276.3500000000001,
+    "how": "inspect.measure bbox · P01.ymax − P01.ymin"
+  },
+  "D10": {
+    "value": 381.0,
+    "how": "inspect.measure bbox · P05.ymax − P03.ymin"
+  },
+  "D11": {
+    "value": 838.2,
+    "how": "inspect.measure bbox · P09.ymin − P05.ymax"
+  },
+  "D12": {
+    "value": 2014.0,
+    "how": "inspect.measure bbox · P46.zmin − P01.zmax"
+  },
+  "D13": {
+    "value": 2095.5,
+    "how": "inspect.measure bbox · P18.xmin − P17.xmax"
+  },
+  "D14": {
+    "value": 1016.0,
+    "how": "inspect.measure bbox · P38.zmin − P15.zmax"
+  },
+  "D15": {
+    "value": 1016.0,
+    "how": "inspect.measure bbox · P15.zmax"
+  },
+  "D16": {
+    "value": 2032.0,
+    "how": "inspect.measure bbox · P38.zmin"
+  },
+  "D17": {
+    "value": 406.4000000000001,
+    "how": "inspect.measure bbox · P40.zmax − P40.zmin"
+  },
+  "D18": {
+    "value": 19.05000000000004,
+    "how": "inspect.measure bbox · P03.xmax − P03.xmin"
+  },
+  "D19": {
+    "value": 19.050000000000182,
+    "how": "inspect.measure bbox · P04.xmax − P04.xmin"
+  },
+  "D20": {
+    "value": 152.4,
+    "how": "inspect.measure bbox · P17.xmax − P17.xmin"
+  },
+  "D21": {
+    "value": 152.4000000000001,
+    "how": "inspect.measure bbox · P18.xmax − P18.xmin"
+  },
+  "D22": {
+    "value": 18.0,
+    "how": "inspect.measure bbox · P01.zmax − P01.zmin"
+  },
+  "D23": {
+    "value": 363.0,
+    "how": "inspect.measure bbox · P12.ymax − P12.ymin"
+  },
+  "D24": {
+    "value": 818.0,
+    "how": "inspect.measure bbox · P12.zmax"
+  },
+  "D25": {
+    "value": 180.0,
+    "how": "inspect.measure bbox · P14.zmin − P12.zmax"
+  },
+  "D26": {
+    "value": 457.2,
+    "how": "inspect.measure bbox · P14.ymax − P15.ymin"
+  },
+  "D27": {
+    "value": 19.049999999999955,
+    "how": "inspect.measure bbox · P45.ymax − P21.ymax"
+  },
+  "D28": {
+    "value": 1.0500000000000398,
+    "how": "inspect.measure bbox · P15.xmin − P14.xmin"
+  },
+  "D29": {
+    "value": 1.050000000000182,
+    "how": "inspect.measure bbox · P14.xmax − P15.xmax"
+  },
+  "D30": {
+    "value": 5,
+    "how": "P09 arka yüzünde başlayan ve P09 ile aynı Z aralığında kalan tam boy gövdeler"
+  },
+  "D31": {
+    "value": 4,
+    "how": "X sırasındaki tam boy arka dikmelerin arasında kalan pozitif aralıklar"
+  },
+  "D32": {
+    "value": 12,
+    "how": "Arka dikmelerle aynı Y aralığında her gözü enine dolduran gövdeler · Z sıraları [4, 4, 4]"
+  },
+  "D33": {
+    "value": 8,
+    "how": "Alınlıkta toplam X sınırlarına erişen yatay dış kuşaklar · Z sıraları [4, 4]"
+  },
+  "D34": {
+    "value": 2,
+    "how": "Üst kota erişen, tavanı Y boyunca geçen ve yan alınlıklar arasında kalan iç kayıtlar"
+  },
+  "D35": {
+    "value": 53,
+    "how": "each_feature ile gövde başına çekirdek kontrolü, timeline ve inspect.measure kabukları, model.faces normalleri"
+  },
+  "D36": {
+    "value": 0,
+    "how": "1378 çiftte XYZ ortak boyları ve inspect.interference, skip_within=null"
+  },
+  "D37": {
+    "value": 0,
+    "how": "P05–P06, P05–P09 ve P01–P46 ile sınırlanan geçiş prizmasında tüm katıların XYZ kesişimleri"
+  },
+  "D38": {
+    "value": 0,
+    "how": "P17–P18, P15–P09 ve P15–P38 ile sınırlanan servis prizmasında tüm katıların XYZ kesişimleri"
+  },
+  "D39": {
+    "value": 1,
+    "how": "171 pozitif alanlı karşılıklı yüz çiftinde inspect.measure ile sıfır mesafe ve bağlı bileşen taraması"
+  },
+  "D40": {
+    "value": 2,
+    "how": "P03 ile aynı Y aralığında ve pencerenin tam yüksekliğindeki cephe dikmeleri"
+  },
+  "D41": {
+    "value": [
+      0.0,
+      1219.2
+    ],
+    "how": "inspect.measure · P01 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D42": {
+    "value": [
+      0.0,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P01 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D43": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P01 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D44": {
+    "value": [
+      1219.2,
+      2438.4
+    ],
+    "how": "inspect.measure · P02 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D45": {
+    "value": [
+      0.0,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P02 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D46": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P02 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D47": {
+    "value": [
+      0.0,
+      19.05000000000004
+    ],
+    "how": "inspect.measure · P03 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D48": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P03 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D49": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P03 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D50": {
+    "value": [
+      2419.35,
+      2438.4
+    ],
+    "how": "inspect.measure · P04 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D51": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P04 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D52": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P04 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D53": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P05 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D54": {
+    "value": [
+      18.0,
+      381.0
+    ],
+    "how": "inspect.measure · P05 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D55": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P05 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D56": {
+    "value": [
+      2420.4,
+      2438.4
+    ],
+    "how": "inspect.measure · P06 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D57": {
+    "value": [
+      18.0,
+      1219.2
+    ],
+    "how": "inspect.measure · P06 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D58": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P06 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D59": {
+    "value": [
+      19.049999999999955,
+      1219.2
+    ],
+    "how": "inspect.measure · P07 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D60": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P07 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D61": {
+    "value": [
+      18.0,
+      998.0
+    ],
+    "how": "inspect.measure · P07 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D62": {
+    "value": [
+      1219.2,
+      2419.35
+    ],
+    "how": "inspect.measure · P08 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D63": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P08 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D64": {
+    "value": [
+      18.0,
+      998.0
+    ],
+    "how": "inspect.measure · P08 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D65": {
+    "value": [
+      0.0,
+      1219.2
+    ],
+    "how": "inspect.measure · P09 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D66": {
+    "value": [
+      1219.2,
+      1237.2
+    ],
+    "how": "inspect.measure · P09 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D67": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P09 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D68": {
+    "value": [
+      1219.2,
+      2438.4
+    ],
+    "how": "inspect.measure · P10 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D69": {
+    "value": [
+      1219.2,
+      1237.2
+    ],
+    "how": "inspect.measure · P10 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D70": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P10 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D71": {
+    "value": [
+      1210.2,
+      1228.2
+    ],
+    "how": "inspect.measure · P11 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D72": {
+    "value": [
+      18.0,
+      381.0
+    ],
+    "how": "inspect.measure · P11 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D73": {
+    "value": [
+      18.0,
+      800.0
+    ],
+    "how": "inspect.measure · P11 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D74": {
+    "value": [
+      18.0,
+      2420.4
+    ],
+    "how": "inspect.measure · P12 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D75": {
+    "value": [
+      18.0,
+      381.0
+    ],
+    "how": "inspect.measure · P12 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D76": {
+    "value": [
+      800.0,
+      818.0
+    ],
+    "how": "inspect.measure · P12 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D77": {
+    "value": [
+      1210.2,
+      1228.2
+    ],
+    "how": "inspect.measure · P13 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D78": {
+    "value": [
+      18.0,
+      381.0
+    ],
+    "how": "inspect.measure · P13 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D79": {
+    "value": [
+      818.0,
+      998.0
+    ],
+    "how": "inspect.measure · P13 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D80": {
+    "value": [
+      18.0,
+      2420.4
+    ],
+    "how": "inspect.measure · P14 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D81": {
+    "value": [
+      18.0,
+      381.0
+    ],
+    "how": "inspect.measure · P14 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D82": {
+    "value": [
+      998.0,
+      1016.0
+    ],
+    "how": "inspect.measure · P14 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D83": {
+    "value": [
+      19.05000000000004,
+      2419.35
+    ],
+    "how": "inspect.measure · P15 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D84": {
+    "value": [
+      -76.2,
+      18.0
+    ],
+    "how": "inspect.measure · P15 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D85": {
+    "value": [
+      998.0,
+      1016.0
+    ],
+    "how": "inspect.measure · P15 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D86": {
+    "value": [
+      19.05000000000004,
+      2419.35
+    ],
+    "how": "inspect.measure · P16 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D87": {
+    "value": [
+      -76.2,
+      -58.2
+    ],
+    "how": "inspect.measure · P16 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D88": {
+    "value": [
+      962.0,
+      998.0
+    ],
+    "how": "inspect.measure · P16 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D89": {
+    "value": [
+      19.05000000000004,
+      171.45000000000005
+    ],
+    "how": "inspect.measure · P17 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D90": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P17 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D91": {
+    "value": [
+      1016.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P17 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D92": {
+    "value": [
+      2266.95,
+      2419.35
+    ],
+    "how": "inspect.measure · P18 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D93": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P18 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D94": {
+    "value": [
+      1016.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P18 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D95": {
+    "value": [
+      153.45000000000005,
+      171.45000000000005
+    ],
+    "how": "inspect.measure · P19 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D96": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "inspect.measure · P19 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D97": {
+    "value": [
+      1016.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P19 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D98": {
+    "value": [
+      2266.95,
+      2284.95
+    ],
+    "how": "inspect.measure · P20 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D99": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "inspect.measure · P20 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D100": {
+    "value": [
+      1016.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P20 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D101": {
+    "value": [
+      0.0,
+      36.0
+    ],
+    "how": "inspect.measure · P21 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D102": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P21 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D103": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P21 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D104": {
+    "value": [
+      600.6,
+      636.6
+    ],
+    "how": "inspect.measure · P22 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D105": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P22 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D106": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P22 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D107": {
+    "value": [
+      1201.2,
+      1237.2
+    ],
+    "how": "inspect.measure · P23 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D108": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P23 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D109": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P23 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D110": {
+    "value": [
+      1801.8000000000002,
+      1837.8000000000002
+    ],
+    "how": "inspect.measure · P24 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D111": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P24 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D112": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P24 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D113": {
+    "value": [
+      2402.4,
+      2438.4
+    ],
+    "how": "inspect.measure · P25 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D114": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P25 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D115": {
+    "value": [
+      18.0,
+      2032.0
+    ],
+    "how": "inspect.measure · P25 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D116": {
+    "value": [
+      36.0,
+      600.6
+    ],
+    "how": "inspect.measure · P26 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D117": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P26 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D118": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "inspect.measure · P26 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D119": {
+    "value": [
+      636.6,
+      1201.2
+    ],
+    "how": "inspect.measure · P27 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D120": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P27 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D121": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "inspect.measure · P27 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D122": {
+    "value": [
+      1237.2,
+      1801.8000000000002
+    ],
+    "how": "inspect.measure · P28 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D123": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P28 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D124": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "inspect.measure · P28 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D125": {
+    "value": [
+      1837.8000000000002,
+      2402.4
+    ],
+    "how": "inspect.measure · P29 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D126": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P29 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D127": {
+    "value": [
+      18.0,
+      108.0
+    ],
+    "how": "inspect.measure · P29 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D128": {
+    "value": [
+      36.0,
+      600.6
+    ],
+    "how": "inspect.measure · P30 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D129": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P30 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D130": {
+    "value": [
+      717.0,
+      807.0
+    ],
+    "how": "inspect.measure · P30 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D131": {
+    "value": [
+      636.6,
+      1201.2
+    ],
+    "how": "inspect.measure · P31 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D132": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P31 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D133": {
+    "value": [
+      717.0,
+      807.0
+    ],
+    "how": "inspect.measure · P31 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D134": {
+    "value": [
+      1237.2,
+      1801.8000000000002
+    ],
+    "how": "inspect.measure · P32 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D135": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P32 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D136": {
+    "value": [
+      717.0,
+      807.0
+    ],
+    "how": "inspect.measure · P32 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D137": {
+    "value": [
+      1837.8000000000002,
+      2402.4
+    ],
+    "how": "inspect.measure · P33 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D138": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P33 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D139": {
+    "value": [
+      717.0,
+      807.0
+    ],
+    "how": "inspect.measure · P33 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D140": {
+    "value": [
+      36.0,
+      600.6
+    ],
+    "how": "inspect.measure · P34 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D141": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P34 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D142": {
+    "value": [
+      1479.0,
+      1569.0
+    ],
+    "how": "inspect.measure · P34 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D143": {
+    "value": [
+      636.6,
+      1201.2
+    ],
+    "how": "inspect.measure · P35 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D144": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P35 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D145": {
+    "value": [
+      1479.0,
+      1569.0
+    ],
+    "how": "inspect.measure · P35 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D146": {
+    "value": [
+      1237.2,
+      1801.8000000000002
+    ],
+    "how": "inspect.measure · P36 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D147": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P36 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D148": {
+    "value": [
+      1479.0,
+      1569.0
+    ],
+    "how": "inspect.measure · P36 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D149": {
+    "value": [
+      1837.8000000000002,
+      2402.4
+    ],
+    "how": "inspect.measure · P37 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D150": {
+    "value": [
+      1237.2,
+      1276.3500000000001
+    ],
+    "how": "inspect.measure · P37 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D151": {
+    "value": [
+      1479.0,
+      1569.0
+    ],
+    "how": "inspect.measure · P37 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D152": {
+    "value": [
+      36.0,
+      1219.2
+    ],
+    "how": "inspect.measure · P38 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D153": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "inspect.measure · P38 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D154": {
+    "value": [
+      2032.0,
+      2050.0
+    ],
+    "how": "inspect.measure · P38 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D155": {
+    "value": [
+      1219.2,
+      2402.4
+    ],
+    "how": "inspect.measure · P39 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D156": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "inspect.measure · P39 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D157": {
+    "value": [
+      2032.0,
+      2050.0
+    ],
+    "how": "inspect.measure · P39 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D158": {
+    "value": [
+      18.0,
+      2420.4
+    ],
+    "how": "inspect.measure · P40 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D159": {
+    "value": [
+      -58.19999999999993,
+      -40.19999999999993
+    ],
+    "how": "inspect.measure · P40 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D160": {
+    "value": [
+      2032.0,
+      2438.4
+    ],
+    "how": "inspect.measure · P40 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D161": {
+    "value": [
+      18.0,
+      2420.4
+    ],
+    "how": "inspect.measure · P41 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D162": {
+    "value": [
+      1259.4,
+      1277.4
+    ],
+    "how": "inspect.measure · P41 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D163": {
+    "value": [
+      2032.0,
+      2438.4
+    ],
+    "how": "inspect.measure · P41 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D164": {
+    "value": [
+      18.0,
+      36.0
+    ],
+    "how": "inspect.measure · P42 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D165": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "inspect.measure · P42 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D166": {
+    "value": [
+      2032.0,
+      2438.4
+    ],
+    "how": "inspect.measure · P42 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D167": {
+    "value": [
+      2402.4,
+      2420.4
+    ],
+    "how": "inspect.measure · P43 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D168": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "inspect.measure · P43 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D169": {
+    "value": [
+      2032.0,
+      2438.4
+    ],
+    "how": "inspect.measure · P43 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D170": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "inspect.measure · P44 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D171": {
+    "value": [
+      -76.19999999999993,
+      -58.19999999999993
+    ],
+    "how": "inspect.measure · P44 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D172": {
+    "value": [
+      2032.0,
+      2086.0
+    ],
+    "how": "inspect.measure · P44 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D173": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "inspect.measure · P45 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D174": {
+    "value": [
+      1277.4,
+      1295.4
+    ],
+    "how": "inspect.measure · P45 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D175": {
+    "value": [
+      2032.0,
+      2086.0
+    ],
+    "how": "inspect.measure · P45 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D176": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P46 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D177": {
+    "value": [
+      -58.19999999999993,
+      1277.4
+    ],
+    "how": "inspect.measure · P46 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D178": {
+    "value": [
+      2032.0,
+      2086.0
+    ],
+    "how": "inspect.measure · P46 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D179": {
+    "value": [
+      2420.4,
+      2438.4
+    ],
+    "how": "inspect.measure · P47 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D180": {
+    "value": [
+      -58.19999999999993,
+      1277.4
+    ],
+    "how": "inspect.measure · P47 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D181": {
+    "value": [
+      2032.0,
+      2086.0
+    ],
+    "how": "inspect.measure · P47 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D182": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "inspect.measure · P48 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D183": {
+    "value": [
+      -76.19999999999993,
+      -58.19999999999993
+    ],
+    "how": "inspect.measure · P48 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D184": {
+    "value": [
+      2384.4,
+      2438.4
+    ],
+    "how": "inspect.measure · P48 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D185": {
+    "value": [
+      0.0,
+      2438.4
+    ],
+    "how": "inspect.measure · P49 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D186": {
+    "value": [
+      1277.4,
+      1295.4
+    ],
+    "how": "inspect.measure · P49 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D187": {
+    "value": [
+      2384.4,
+      2438.4
+    ],
+    "how": "inspect.measure · P49 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D188": {
+    "value": [
+      0.0,
+      18.0
+    ],
+    "how": "inspect.measure · P50 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D189": {
+    "value": [
+      -58.19999999999993,
+      1277.4
+    ],
+    "how": "inspect.measure · P50 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D190": {
+    "value": [
+      2384.4,
+      2438.4
+    ],
+    "how": "inspect.measure · P50 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D191": {
+    "value": [
+      2420.4,
+      2438.4
+    ],
+    "how": "inspect.measure · P51 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D192": {
+    "value": [
+      -58.19999999999993,
+      1277.4
+    ],
+    "how": "inspect.measure · P51 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D193": {
+    "value": [
+      2384.4,
+      2438.4
+    ],
+    "how": "inspect.measure · P51 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D194": {
+    "value": [
+      803.8000000000001,
+      821.8000000000001
+    ],
+    "how": "inspect.measure · P52 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D195": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "inspect.measure · P52 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D196": {
+    "value": [
+      2348.4,
+      2438.4
+    ],
+    "how": "inspect.measure · P52 bbox Z min..max, model.faces düzlem kontrolü"
+  },
+  "D197": {
+    "value": [
+      1616.6000000000001,
+      1634.6000000000001
+    ],
+    "how": "inspect.measure · P53 bbox X min..max, model.faces düzlem kontrolü"
+  },
+  "D198": {
+    "value": [
+      -40.19999999999993,
+      1259.4
+    ],
+    "how": "inspect.measure · P53 bbox Y min..max, model.faces düzlem kontrolü"
+  },
+  "D199": {
+    "value": [
+      2348.4,
+      2438.4
+    ],
+    "how": "inspect.measure · P53 bbox Z min..max, model.faces düzlem kontrolü"
+  }
+}
