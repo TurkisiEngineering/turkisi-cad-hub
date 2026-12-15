@@ -1,0 +1,6 @@
+# Ölçüm raporlarının SHA-256 özetleri özgün satır sonlarına bağlıdır.
+*.zip binary
+*.pdf binary
+/*.md text eol=lf
+/atolye.py text eol=lf
+seramik-karo/** -text whitespace=cr-at-eol

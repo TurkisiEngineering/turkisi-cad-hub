@@ -1,0 +1,191 @@
+{
+  "V0": {
+    "value": 1,
+    "how": "part.solids() ile gövde sayımı"
+  },
+  "V5": {
+    "value": 1,
+    "how": "is_valid, is_manifold, kapalı kabuk ve her kenarda iki ayrı komşu yüz"
+  },
+  "V1": {
+    "value": 234706.99999769227,
+    "how": "part.volume ile BRep katı hacmi"
+  },
+  "V2": {
+    "value": [
+      0.0,
+      150.0
+    ],
+    "how": "bounding_box(optimal=True) X alt ve üst uçları"
+  },
+  "V3": {
+    "value": [
+      0.0,
+      150.0
+    ],
+    "how": "bounding_box(optimal=True) Y alt ve üst uçları"
+  },
+  "V4": {
+    "value": [
+      0.0,
+      12.0
+    ],
+    "how": "bounding_box(optimal=True) Z alt ve üst uçları"
+  },
+  "D1": {
+    "value": 150.0,
+    "how": "X doğrultusunda en dış yan düzlemler arası"
+  },
+  "D2": {
+    "value": 150.0,
+    "how": "Y doğrultusunda en dış yan düzlemler arası"
+  },
+  "D3": {
+    "value": 31.0,
+    "how": "G üst sınır uçları ΔX"
+  },
+  "D4": {
+    "value": 119.0,
+    "how": "E üst sınır uçları ΔX"
+  },
+  "D5": {
+    "value": 31.0,
+    "how": "G alt sınır uçları ΔX"
+  },
+  "D6": {
+    "value": 68.999,
+    "how": "H alt sınır uçları ΔX"
+  },
+  "D7": {
+    "value": 50.0,
+    "how": "C alt sınır uçları ΔX"
+  },
+  "D8": {
+    "value": 47.0,
+    "how": "C sağ sınır uçları ΔY"
+  },
+  "D9": {
+    "value": 37.0,
+    "how": "H sağ sınır uçları ΔY"
+  },
+  "D10": {
+    "value": 39.0,
+    "how": "D sağ sınır uçları ΔY"
+  },
+  "D11": {
+    "value": 27.0,
+    "how": "E sağ sınır uçları ΔY"
+  },
+  "D13": {
+    "value": 50.0,
+    "how": "F sol sınır uçları ΔY"
+  },
+  "D15": {
+    "value": 21.0,
+    "how": "A üst sınır uçları ΔX"
+  },
+  "D16": {
+    "value": 48.0,
+    "how": "F alt sınır uçları ΔX"
+  },
+  "D17": {
+    "value": 43.0,
+    "how": "B üst sınır uçları ΔX"
+  },
+  "D26": {
+    "value": 28.0,
+    "how": "H üst sınır uçları ΔX"
+  },
+  "D12": {
+    "value": 55.0,
+    "how": "F alt sınırı ile arka yüzün en küçük Y değeri arası"
+  },
+  "D14": {
+    "value": 18.0,
+    "how": "E alt sınırı ile F üst sınırı arası ΔY"
+  },
+  "D18": {
+    "value": 7.0,
+    "how": "A içinde (40, 114) noktasındaki düşey doğru ile katının tek kesişim parçası ΔZ"
+  },
+  "D19": {
+    "value": 7.0,
+    "how": "B içinde (45, 35) noktasındaki düşey doğru ile katının tek kesişim parçası ΔZ"
+  },
+  "D20": {
+    "value": 7.0,
+    "how": "C içinde (140, 15) noktasındaki düşey doğru ile katının tek kesişim parçası ΔZ"
+  },
+  "D21": {
+    "value": 9.0,
+    "how": "D içinde (110, 100) noktasındaki düşey doğru ile katının tek kesişim parçası ΔZ"
+  },
+  "D22": {
+    "value": 11.0,
+    "how": "E içinde (90, 135) noktasındaki düşey doğru ile katının tek kesişim parçası ΔZ"
+  },
+  "D23": {
+    "value": 11.0,
+    "how": "F içinde (50, 75) noktasındaki düşey doğru ile katının tek kesişim parçası ΔZ"
+  },
+  "D24": {
+    "value": 12.0,
+    "how": "G içinde (15, 75) noktasındaki düşey doğru ile katının tek kesişim parçası ΔZ"
+  },
+  "D25": {
+    "value": 12.0,
+    "how": "H içinde (100, 40) noktasındaki düşey doğru ile katının tek kesişim parçası ΔZ"
+  },
+  "D27": {
+    "value": 52.0,
+    "how": "A sağ sınır köşelerinin X değeri"
+  },
+  "D28": {
+    "value": 79.0,
+    "how": "F sağ sınır köşelerinin X değeri"
+  },
+  "D29": {
+    "value": 122.0,
+    "how": "H sol eğik kenar üst ucu X"
+  },
+  "D30": {
+    "value": 100.0,
+    "how": "H sağ eğik kenar alt ucu X"
+  },
+  "D31": {
+    "value": 84.0,
+    "how": "H sol eğik kenar üst ucu Y"
+  },
+  "D32": {
+    "value": 105.0,
+    "how": "F üst sınır köşelerinin Y değeri"
+  },
+  "D33": {
+    "value": 123.0,
+    "how": "E alt sınır köşelerinin Y değeri"
+  },
+  "D34": {
+    "value": 31.001,
+    "how": "H sol eğik kenar alt ucu X"
+  },
+  "D35": {
+    "value": 0.0009230769230769232,
+    "how": "H sol eğik kenar alt ucu Y"
+  },
+  "D36": {
+    "value": 0.0,
+    "how": "C ve A yatay yüz köşelerinden düzlem Z farkı"
+  },
+  "D37": {
+    "value": 2.0,
+    "how": "D ve A yatay yüz köşelerinden düzlem Z farkı"
+  },
+  "D38": {
+    "value": 4.0,
+    "how": "F ve A yatay yüz köşelerinden düzlem Z farkı"
+  },
+  "D39": {
+    "value": 5.0,
+    "how": "H ve A yatay yüz köşelerinden düzlem Z farkı"
+  }
+}
