@@ -1,0 +1,5 @@
+# R1 sağlama değerleri ve ders arşivi için dosya baytlarını koru.
+** -text
+*.pdf binary
+*.zip binary
+*.jpg binary

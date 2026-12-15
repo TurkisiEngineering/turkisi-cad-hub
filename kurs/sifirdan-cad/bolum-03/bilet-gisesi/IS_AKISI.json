@@ -1,0 +1,111 @@
+{
+  "aciklama": "Arşiv özeti. Özel oturum kimlikleri çıkarıldı. SHA-256 değerleri yerel R1 dosyalarına aittir. Yayın kopyasının sağlama değerleri için SHA256.txt dosyasına bakın.",
+  "kayit": {
+    "version": 1,
+    "task": "model",
+    "program": "solidcraft",
+    "outputs": [
+      "step",
+      "views",
+      "drawing"
+    ],
+    "model": "bilet-gisesi-r1.sc",
+    "revision": 1,
+    "round": 1,
+    "history": [],
+    "records": {
+      "spec": {
+        "verdict": "OK",
+        "hashes": {
+          "DESIGN_SPEC.md": "c842e2533a0dcce6b8ea09cd50a477c36b9a4bf48a037dfbc07b1c3cc4d92593"
+        }
+      },
+      "model": {
+        "verdict": "OK",
+        "hashes": {
+          "bilet-gisesi-r1.sc": "3b295ce3c5c7896d3bb477b27cd8dd08a22498595a631e8c5f73e65bc8bb86c4",
+          "MODEL_LOG.md": "b64cb287af1ac5992ff13a51d6e7748ae12262f303c0bbbc900a7b89b1ea94de"
+        }
+      },
+      "verify": {
+        "verdict": "OK",
+        "hashes": {
+          "measured-r1.json": "e56eb3e07ad2001a1df6c390f136f45ab2c870b070676baa0d5aff758074bbca",
+          "VERIFY_R1.md": "9f6588137defa67b0bc9b9e3df22d3a3d0eadcc8a59f50da74198f220beec402"
+        }
+      },
+      "review": {
+        "verdict": "OK",
+        "hashes": {
+          "rechecked-r1.json": "3d9d09e2cb8f60c5cf95df0085401c41b78a8a2db3b2649a7d2c8040058add83",
+          "REVIEW_R1.md": "613eaa195b351bb8c7fa4e632722e15db8f4b110b4071b18346a06e80aeb3c32",
+          "views/bilet-gisesi-r1-izo.png": "57ba1009eee1670cc46374b7316ec2d986f9c0632628689ac359ebd87e092ab0",
+          "views/bilet-gisesi-r1-kesit-x1218.png": "849f2feb015332f4b6c6629ac672433adee8cdf1405bc1c5fe385bf8f4e623ff",
+          "views/bilet-gisesi-r1-kesit-y70.png": "95761478fd355c7f3fa6d0f52a7624d72d691837f301bc10c455b05dcf4413b1",
+          "views/bilet-gisesi-r1-kesit-z1524.png": "6a1fee93d1b0463c6b009f4ef49c3b8471ea532642e162432cc8ac04258a75df"
+        }
+      },
+      "step": {
+        "verdict": "OK",
+        "hashes": {
+          "bilet-gisesi-r1.step": "f46fa70896efdfcfa7cb847ce1dba86ebf6c0b5f71757737c8c43405cdf3e845",
+          "EXCHANGE_R1.md": "4fcca6634c4817239bdee5b2d3c2e299ce56a38947e7f8530929a1d9f94258e1"
+        }
+      },
+      "drawing": {
+        "verdict": "OK",
+        "hashes": {
+          "bilet-gisesi-r1-drawing.pdf": "df3f55186c5135f4e5e150848f7fadbb76e40117e742adb415626f9ec2e2293f",
+          "DRAWING_CHECK.md": "51f984630795f1df007ef3ba11c9dd7bcd11f18d8e4dcad8aa96fdd57aedf3da"
+        }
+      },
+      "views": {
+        "verdict": "OK",
+        "hashes": {
+          "views/bilet-gisesi-r1-arka.png": "dadc48dcb02e5e18c675962502dcac8fa187b5ce2ae70bf66c05cfdbf8c94941",
+          "views/bilet-gisesi-r1-giris-perde.png": "32db54746f89dc38e21819c8442fc44a80e405f787b89d0c4bb173120f0c5d97",
+          "views/bilet-gisesi-r1-giris.png": "713176196864dc34d187b43fa50c8ea33ee174b8a28e18b98b7f506800d94a24",
+          "views/bilet-gisesi-r1-izo.png": "57ba1009eee1670cc46374b7316ec2d986f9c0632628689ac359ebd87e092ab0",
+          "views/bilet-gisesi-r1-kesit-x1218.png": "849f2feb015332f4b6c6629ac672433adee8cdf1405bc1c5fe385bf8f4e623ff",
+          "views/bilet-gisesi-r1-kesit-y70.png": "95761478fd355c7f3fa6d0f52a7624d72d691837f301bc10c455b05dcf4413b1",
+          "views/bilet-gisesi-r1-kesit-z1524.png": "6a1fee93d1b0463c6b009f4ef49c3b8471ea532642e162432cc8ac04258a75df",
+          "views/bilet-gisesi-r1-on.png": "ad1d747f2fbffcddbc7fb06eb70ff36fcd5f01078d8f3deabfdc67248115e66f",
+          "views/bilet-gisesi-r1-sag-afis.png": "12947080eacfddbe3dfd1779a48479b080dfddc8f9901f322ee17fb72fb1f6ac",
+          "views/bilet-gisesi-r1-sag.png": "d075566964888ca3b46ec33cf7b8b8b8cf046c69ccbab699964886a96db6749f",
+          "views/bilet-gisesi-r1-sunum.png": "5638069185317f8dee500a01fac7ce7c835adf97e6cfea6487ca443665f1bb5e",
+          "views/bilet-gisesi-r1-ust.png": "dfff343aff881663a426571d1c8ef0613cde2bd6321db2f2f26f64983b1d95d0",
+          "views/bilet-gisesi-r1-yonler.png": "6f81df78acbaaec408c844b98b3d198a413cb2eb2ea6da02600ced5a2f5933ea",
+          "VIEWS.md": "46f770cba991fb104f6a4b7b844418bd7c27f4b28906242c5c77f9358e6a6131"
+        }
+      },
+      "output-review": {
+        "verdict": "OK",
+        "hashes": {
+          "OUTPUT_REVIEW_R1.md": "cf6ea7ca17c4fc7c229e6035516aced8dec80ed424e05e15992a182a8804cfa4"
+        }
+      }
+    },
+    "inputs": {
+      "task": "model",
+      "program": "solidcraft",
+      "outputs": [
+        "step",
+        "views",
+        "drawing"
+      ],
+      "model": "bilet-gisesi-r1.sc",
+      "files": {
+        "girdi/01-ilan/ilan.md": "15f645d57b6e558d78be0c1fbdbab0d486b2ac81852d8c641b26034f5d4f5122",
+        "girdi/02-sartname/01-konsept.pdf": "e0ca708976fc97c7210e2bfd146065abe45f4892a192674496044e00fca1e226",
+        "girdi/02-sartname/02-teslim-ornegi.pdf": "a488d29dd7df16415f0d8fd71d2a9b92c833c0704cb62d42c7a1464c1fd23bcb",
+        "girdi/03-referans/01-on.jpg": "f33a8099380bd4a357bd6d1b3e343b3f4ee69e1c4290cd414b5385296ef98e20",
+        "girdi/03-referans/02-yan.jpg": "9b9872151f5375d1eb1148aa8fab718474685c3434f3e089eceaaaac99f9bc93",
+        "girdi/03-referans/03-perspektif.jpg": "910e79abdf69a40713c3530562f6d3331b009533a5eebfe955a1b11608d8ae4b",
+        "girdi/03-referans/04-giris.jpg": "7aa8944b2b07de4ceb61813c845232b43d0e0d29e8b9dcdcdb2695d1475bff90",
+        "girdi/03-referans/05-arka.jpg": "30b99c1c132cadc0d1ce12f95d3af35cb9559413be920b18ab09d8c553365e47",
+        "girdi/04-ders/kapsam.md": "645227c31a8486859c4c6addf89e5e9a30c4368236acd71028c9ada748aca985",
+        "REQUEST.md": "5a1bd12d0a2313b39465503bdbbdb71f275dab2ba071643d47fecb36397c8567"
+      }
+    }
+  }
+}
