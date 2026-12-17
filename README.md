@@ -24,13 +24,14 @@
 
 ## Bölüm 4 · Şartnameden hareketli mengeneye
 
-<p align="center">
-  <a href="kurs/sifirdan-cad/bolum-04/"><img src="kurs/sifirdan-cad/bolum-04/hareket/mengene-sade.gif" width="780" alt="Pnömatik mengenenin mavi baskı kolu, piston mili geri çekildikçe açılıyor ve ardından kapanıyor"></a>
-</p>
+| SolidCraft | SolidWorks |
+|:---:|:---:|
+| <a href="kurs/sifirdan-cad/bolum-04/"><img src="kurs/sifirdan-cad/bolum-04/hareket/mengene-sade.gif" width="390" alt="Pnömatik mengenenin mavi baskı kolu, piston mili geri çekildikçe açılıyor ve ardından kapanıyor"></a> | <a href="kurs/sifirdan-cad/bolum-04/havali-mengene/"><img src="kurs/sifirdan-cad/bolum-04/havali-mengene/views/havali-mengene-hareket.gif" width="390" alt="SolidWorks'te kurulan havalı mengene: yan bağlantı sürülünce kol 96 dereceye açılıp kapanıyor"></a> |
+| 13 gövde, 14 montaj ilişkisi | 13 gövde, 21 mate |
 
-**Katalogda 95° yazıyor. Pistonun stroku bu açıya yetiyor mu?** SolidCraft’ta 13 gövdeyi 14 montaj ilişkisiyle bağladık. Yukarıdaki animasyon 95° hareketi gösteriyor. Modelde mil yaklaşık 53,27°’de yuva dibine ulaşıyor.
+**Katalogda 95° yazıyor. Pistonun stroku bu açıya yetiyor mu?** Aynı şartnameyi iki ayrı CAD aracına verdik: SolidCraft’ta 13 gövdeyi 14 montaj ilişkisiyle, SolidWorks’te 21 mate ile bağladık. İki animasyon da 95° civarındaki açılmayı gösteriyor. İki modelde de mil yaklaşık 52–53°’de yuva dibine ulaşıyor.
 
-[**Bölüm 4’ü incele →**](kurs/sifirdan-cad/bolum-04/) · [Hareketli SolidCraft dosyasını indir](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/kurs/sifirdan-cad/bolum-04/hareket/hareket-r1.sc) · [Yayını izle](https://youtu.be/Uyi-0OIiNaU)
+[**Bölüm 4’ü incele →**](kurs/sifirdan-cad/bolum-04/) · [Hareketli SolidCraft dosyasını indir](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/kurs/sifirdan-cad/bolum-04/hareket/hareket-r1.sc) · [SolidWorks projesi](kurs/sifirdan-cad/bolum-04/havali-mengene/) · [Yayını izle](https://youtu.be/Uyi-0OIiNaU)
 
 ---
 
