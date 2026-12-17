@@ -85,13 +85,13 @@ Araçlar: Görsel, Metin, PDF, Çok ajan
 
 ### Bölüm 4: design-spec.md: kaliteli girdi nasıl hazırlanır
 
-17 Aralık 2026 Perşembe, 21:00 · [yayın](https://youtu.be/Uyi-0OIiNaU) · [dosyalar](bolum-04/)
+17 Aralık 2026 Perşembe, 21:00 · [yayın](https://youtu.be/Uyi-0OIiNaU) · [Pnömatik mengene · SolidCraft ve GIF](bolum-04/)
 
-design-spec.md oluşturmak: kaliteli girdi nasıl hazırlanır; görsel, metin ve PDF'lerle desteklenerek komple ürün tasarımı.
+Bir pnömatik mengenenin ölçülerini şartnameye dönüştür, [15 aşamada montajı izle](bolum-04/model/Adimlar/ADIMLAR.md) ve [95° ile 53° çevrimlerini karşılaştır](bolum-04/).
 
 [<img src="bolum-04/havali-mengene/views/havali-mengene-hareket.gif" width="480" alt="Tek bir design-spec.md'den kurulan havalı mengene açılıp kapanıyor">](bolum-04/havali-mengene/)
 
-**Bölümün projesi:** [havalı mafsallı mengene](bolum-04/havali-mengene/). Yalnızca bir şartnameden 13 gövdelik montaj, mate'ler ve hareket.
+**İkinci yol · SolidWorks:** aynı şartnameden [SolidWorks API ile kurulan havalı mengene](bolum-04/havali-mengene/). 13 gövde, 21 mate ve hareket; SolidWorks dosyaları, STEP ve `.sc` ile.
 
 - design-spec.md nedir, nasıl yazılır
 - Kaliteli girdi hazırlamak

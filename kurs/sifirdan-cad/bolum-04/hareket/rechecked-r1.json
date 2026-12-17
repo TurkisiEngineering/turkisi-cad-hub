@@ -1,0 +1,87 @@
+{
+  "V0": {
+    "value": 13,
+    "how": "measure kapalı konum gövdeleri"
+  },
+  "V1": {
+    "value": 394528.3032331812,
+    "how": "measure gövde hacimleri toplamı"
+  },
+  "V2": {
+    "value": [
+      -40.675560000000004,
+      40.67556
+    ],
+    "how": "measure min ve maks X"
+  },
+  "V3": {
+    "value": [
+      -8.88178419700153e-16,
+      107.32770000704299
+    ],
+    "how": "measure min ve maks Y"
+  },
+  "V4": {
+    "value": [
+      -206.51198200529524,
+      94.23400000068932
+    ],
+    "how": "measure min ve maks Z"
+  },
+  "V5": {
+    "value": 1,
+    "how": "measure kapalı tek kabuk ve inspect_design hatasız tarihçe"
+  },
+  "D1": {
+    "value": 94.99999999775332,
+    "how": "motion.export 70. adım, P02 ve P03 delik merkezlerinin AB yön açısı"
+  },
+  "D2": {
+    "value": 8.451367896085837e-10,
+    "how": "motion.export 140. adım, P02 ve P03 delik merkezlerinin AB yön açısı"
+  },
+  "D3": {
+    "value": 3.1962380717290238e-09,
+    "how": "body_topology kayıtlı P03 ve P02 silindir merkezleri AB açısı"
+  },
+  "D4": {
+    "value": 6,
+    "how": "joint.list etkin revolute ve component.list taşıyıcı eşleşmesi"
+  },
+  "D5": {
+    "value": 1,
+    "how": "joint.list etkin slider ve component.list taşıyıcı eşleşmesi"
+  },
+  "D9": {
+    "value": 7,
+    "how": "joint.list etkin rigid ve component.list taşıyıcı eşleşmesi"
+  },
+  "D6": {
+    "value": 1,
+    "how": "motion.list tek J1 sürücüsü ve 141 çözülen poz"
+  },
+  "D7": {
+    "value": 0,
+    "how": "motion.play sonrası joint.list floating, 141 adımda en büyük adet"
+  },
+  "D8": {
+    "value": 0,
+    "how": "motion.play sonrası joint.list conflicts, 141 adımda en büyük adet"
+  },
+  "D10": {
+    "value": 1,
+    "how": "component.list grounded ve P01 ile P02 sabit bağlantısı"
+  },
+  "D11": {
+    "value": 54.648995812795164,
+    "how": "P05 üst ve P02 alt mafsalları DC yön açısı, adım 70"
+  },
+  "D12": {
+    "value": -55.31822008997015,
+    "how": "P06 pim ve P07 muylu merkezleri arası uzunluk farkı, adım 70 ve 0"
+  },
+  "D13": {
+    "value": 7.815970093361102e-13,
+    "how": "P06 pim ve P07 muylu merkezleri arası uzunluk farkı, adım 140 ve 0"
+  }
+}

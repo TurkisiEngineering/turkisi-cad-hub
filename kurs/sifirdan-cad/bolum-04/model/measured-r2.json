@@ -1,0 +1,544 @@
+{
+  "V0": {
+    "value": 13,
+    "how": "measure, kapalı ve pozitif hacimli bağımsız gövdeler"
+  },
+  "V5": {
+    "value": 1,
+    "how": "measure closed ve pozitif hacim, inspect_design çizelge hata ve uyarı taraması"
+  },
+  "V1": {
+    "value": 394528.3032331812,
+    "how": "measure volume_mm3, temasları çıkarmadan toplam"
+  },
+  "V2": {
+    "value": [
+      -40.675560000000004,
+      40.67556
+    ],
+    "how": "measure, bütün gövdelerin X alt ve üst sınırları"
+  },
+  "V3": {
+    "value": [
+      -8.88178419700153e-16,
+      107.32770000000002
+    ],
+    "how": "measure, bütün gövdelerin Y alt ve üst sınırları"
+  },
+  "V4": {
+    "value": [
+      -206.51198200529524,
+      94.234
+    ],
+    "how": "measure, bütün gövdelerin Z alt ve üst sınırları"
+  },
+  "D1": {
+    "value": 50098.50303760874,
+    "how": "measure P01 volume_mm3"
+  },
+  "D2": {
+    "value": -7.484209825667721e-14,
+    "how": "measure P01 center_of_mass X"
+  },
+  "D3": {
+    "value": 16.58957939371723,
+    "how": "measure P01 center_of_mass Y"
+  },
+  "D4": {
+    "value": -63.26234882499568,
+    "how": "measure P01 center_of_mass Z"
+  },
+  "D5": {
+    "value": [
+      -36.372800000000005,
+      36.37280000000006
+    ],
+    "how": "measure P01 bbox X min ve maks"
+  },
+  "D6": {
+    "value": [
+      -8.88178419700153e-16,
+      72.3900000026525
+    ],
+    "how": "measure P01 bbox Y min ve maks"
+  },
+  "D7": {
+    "value": [
+      -107.1880000026524,
+      2.817702404757819e-07
+    ],
+    "how": "measure P01 bbox Z min ve maks"
+  },
+  "D8": {
+    "value": 20667.833420345396,
+    "how": "measure P02 volume_mm3"
+  },
+  "D9": {
+    "value": 0.019065506568198397,
+    "how": "measure P02 center_of_mass X"
+  },
+  "D10": {
+    "value": 21.744283273071463,
+    "how": "measure P02 center_of_mass Y"
+  },
+  "D11": {
+    "value": -27.872757197746747,
+    "how": "measure P02 center_of_mass Z"
+  },
+  "D12": {
+    "value": [
+      -32.1945,
+      32.1945
+    ],
+    "how": "measure P02 bbox X min ve maks"
+  },
+  "D13": {
+    "value": [
+      3.0987999999999993,
+      64.05882357670902
+    ],
+    "how": "measure P02 bbox Y min ve maks"
+  },
+  "D14": {
+    "value": [
+      -49.78400007349761,
+      1.0165320619660967
+    ],
+    "how": "measure P02 bbox Z min ve maks"
+  },
+  "D15": {
+    "value": 21749.935086100926,
+    "how": "measure P03 volume_mm3"
+  },
+  "D16": {
+    "value": -0.0028325801329488224,
+    "how": "measure P03 center_of_mass X"
+  },
+  "D17": {
+    "value": 55.422799999999995,
+    "how": "measure P03 center_of_mass Y"
+  },
+  "D18": {
+    "value": 23.892757334895744,
+    "how": "measure P03 center_of_mass Z"
+  },
+  "D19": {
+    "value": [
+      -9.105902609865128,
+      9.105902609865128
+    ],
+    "how": "measure P03 bbox X min ve maks"
+  },
+  "D20": {
+    "value": [
+      42.723449208847015,
+      68.12215079115298
+    ],
+    "how": "measure P03 bbox Y min ve maks"
+  },
+  "D21": {
+    "value": [
+      -49.8602,
+      90.58148000000016
+    ],
+    "how": "measure P03 bbox Z min ve maks"
+  },
+  "D22": {
+    "value": 5148.003419470789,
+    "how": "measure P04 volume_mm3"
+  },
+  "D23": {
+    "value": 6.132605053038319e-15,
+    "how": "measure P04 center_of_mass X"
+  },
+  "D24": {
+    "value": 72.65508600153953,
+    "how": "measure P04 center_of_mass Y"
+  },
+  "D25": {
+    "value": -6.306736206010922,
+    "how": "measure P04 center_of_mass Z"
+  },
+  "D26": {
+    "value": [
+      -7.277100000000001,
+      7.277100000000002
+    ],
+    "how": "measure P04 bbox X min ve maks"
+  },
+  "D27": {
+    "value": [
+      47.54879999999997,
+      96.31680003181017
+    ],
+    "how": "measure P04 bbox Y min ve maks"
+  },
+  "D28": {
+    "value": [
+      -17.272000000000002,
+      6.400800000000002
+    ],
+    "how": "measure P04 bbox Z min ve maks"
+  },
+  "D29": {
+    "value": 9456.424097499774,
+    "how": "measure P05 volume_mm3"
+  },
+  "D30": {
+    "value": 1.267079367335901e-14,
+    "how": "measure P05 center_of_mass X"
+  },
+  "D31": {
+    "value": 57.75550766876373,
+    "how": "measure P05 center_of_mass Y"
+  },
+  "D32": {
+    "value": -9.398,
+    "how": "measure P05 center_of_mass Z"
+  },
+  "D33": {
+    "value": [
+      -13.462000164982195,
+      13.462000164982486
+    ],
+    "how": "measure P05 bbox X min ve maks"
+  },
+  "D34": {
+    "value": [
+      15.798799999999996,
+      95.04680000000006
+    ],
+    "how": "measure P05 bbox Y min ve maks"
+  },
+  "D35": {
+    "value": [
+      -17.272000000000002,
+      -1.5239999999999985
+    ],
+    "how": "measure P05 bbox Z min ve maks"
+  },
+  "D36": {
+    "value": 22422.335032427764,
+    "how": "measure P06 volume_mm3"
+  },
+  "D37": {
+    "value": -2.381221979888243e-15,
+    "how": "measure P06 center_of_mass X"
+  },
+  "D38": {
+    "value": 69.67230712148675,
+    "how": "measure P06 center_of_mass Y"
+  },
+  "D39": {
+    "value": -70.08519304645719,
+    "how": "measure P06 center_of_mass Z"
+  },
+  "D40": {
+    "value": [
+      -7.9999840000000075,
+      7.9999840000000075
+    ],
+    "how": "measure P06 bbox X min ve maks"
+  },
+  "D41": {
+    "value": [
+      46.215063449588484,
+      94.81155794540766
+    ],
+    "how": "measure P06 bbox Y min ve maks"
+  },
+  "D42": {
+    "value": [
+      -136.78281614208976,
+      -1.4170996409250234
+    ],
+    "how": "measure P06 bbox Z min ve maks"
+  },
+  "D43": {
+    "value": 255921.70701903428,
+    "how": "measure P07 volume_mm3"
+  },
+  "D44": {
+    "value": 0.28036329396724446,
+    "how": "measure P07 center_of_mass X"
+  },
+  "D45": {
+    "value": 50.26590667390151,
+    "how": "measure P07 center_of_mass Y"
+  },
+  "D46": {
+    "value": -137.23365014743266,
+    "how": "measure P07 center_of_mass Z"
+  },
+  "D47": {
+    "value": [
+      -40.675560000000004,
+      40.67556
+    ],
+    "how": "measure P07 bbox X min ve maks"
+  },
+  "D48": {
+    "value": [
+      13.591793590331264,
+      91.3177740109252
+    ],
+    "how": "measure P07 bbox Y min ve maks"
+  },
+  "D49": {
+    "value": [
+      -206.51198200529524,
+      -75.9790129530251
+    ],
+    "how": "measure P07 bbox Z min ve maks"
+  },
+  "D50": {
+    "value": 5091.699651288724,
+    "how": "measure H1 volume_mm3"
+  },
+  "D51": {
+    "value": 64.02406926459423,
+    "how": "measure H1 center_of_mass Y"
+  },
+  "D52": {
+    "value": 81.53505663403459,
+    "how": "measure H1 center_of_mass Z"
+  },
+  "D53": {
+    "value": [
+      -7.112,
+      7.112
+    ],
+    "how": "measure H1 bbox X min ve maks"
+  },
+  "D54": {
+    "value": [
+      31.1277,
+      107.32770000000002
+    ],
+    "how": "measure H1 bbox Y min ve maks"
+  },
+  "D55": {
+    "value": [
+      73.321769771,
+      89.746230229
+    ],
+    "how": "measure H1 bbox Z min ve maks"
+  },
+  "D56": {
+    "value": 1053.0829310402,
+    "how": "measure H2-a volume_mm3"
+  },
+  "D57": {
+    "value": 4.292046895478094e-13,
+    "how": "measure H2-a center_of_mass X"
+  },
+  "D58": {
+    "value": 66.34308710302089,
+    "how": "measure H2-a center_of_mass Y"
+  },
+  "D59": {
+    "value": 81.53400000000002,
+    "how": "measure H2-a center_of_mass Z"
+  },
+  "D60": {
+    "value": [
+      -11.90752,
+      11.90752
+    ],
+    "how": "measure H2-a bbox X min ve maks"
+  },
+  "D61": {
+    "value": [
+      63.004699999999325,
+      67.77990000000015
+    ],
+    "how": "measure H2-a bbox Y min ve maks"
+  },
+  "D62": {
+    "value": [
+      68.834,
+      94.234
+    ],
+    "how": "measure H2-a bbox Z min ve maks"
+  },
+  "D63": {
+    "value": 1053.0829310402003,
+    "how": "measure H2-b volume_mm3"
+  },
+  "D64": {
+    "value": 1.137167174790012e-13,
+    "how": "measure H2-b center_of_mass X"
+  },
+  "D65": {
+    "value": 44.5025128969791,
+    "how": "measure H2-b center_of_mass Y"
+  },
+  "D66": {
+    "value": 81.534,
+    "how": "measure H2-b center_of_mass Z"
+  },
+  "D67": {
+    "value": [
+      -11.907520000000005,
+      11.90752
+    ],
+    "how": "measure H2-b bbox X min ve maks"
+  },
+  "D68": {
+    "value": [
+      43.06569999999999,
+      47.8409
+    ],
+    "how": "measure H2-b bbox Y min ve maks"
+  },
+  "D69": {
+    "value": [
+      68.834,
+      94.234
+    ],
+    "how": "measure H2-b bbox Z min ve maks"
+  },
+  "D70": {
+    "value": 689.4840538521464,
+    "how": "measure H3-a volume_mm3"
+  },
+  "D71": {
+    "value": -1.2504060505129553e-15,
+    "how": "measure H3-a center_of_mass X"
+  },
+  "D72": {
+    "value": 70.5739,
+    "how": "measure H3-a center_of_mass Y"
+  },
+  "D73": {
+    "value": 81.534,
+    "how": "measure H3-a center_of_mass Z"
+  },
+  "D74": {
+    "value": [
+      -7.112,
+      7.112000000000004
+    ],
+    "how": "measure H3-a bbox X min ve maks"
+  },
+  "D75": {
+    "value": [
+      67.77989999999998,
+      73.36789999999999
+    ],
+    "how": "measure H3-a bbox Y min ve maks"
+  },
+  "D76": {
+    "value": [
+      73.321769771,
+      89.746230229
+    ],
+    "how": "measure H3-a bbox Z min ve maks"
+  },
+  "D77": {
+    "value": 689.4840538521479,
+    "how": "measure H3-b volume_mm3"
+  },
+  "D78": {
+    "value": 5.602955726943431e-17,
+    "how": "measure H3-b center_of_mass X"
+  },
+  "D79": {
+    "value": 40.2717,
+    "how": "measure H3-b center_of_mass Y"
+  },
+  "D80": {
+    "value": 81.534,
+    "how": "measure H3-b center_of_mass Z"
+  },
+  "D81": {
+    "value": [
+      -7.112,
+      7.112
+    ],
+    "how": "measure H3-b bbox X min ve maks"
+  },
+  "D82": {
+    "value": [
+      37.477699999999984,
+      43.065700000000014
+    ],
+    "how": "measure H3-b bbox Y min ve maks"
+  },
+  "D83": {
+    "value": [
+      73.321769771,
+      89.746230229
+    ],
+    "how": "measure H3-b bbox Z min ve maks"
+  },
+  "D84": {
+    "value": 486.7284996201133,
+    "how": "measure H4 volume_mm3"
+  },
+  "D85": {
+    "value": 9.948572121229755e-15,
+    "how": "measure H4 center_of_mass X"
+  },
+  "D86": {
+    "value": 84.3691282843792,
+    "how": "measure H4 center_of_mass Y"
+  },
+  "D87": {
+    "value": -101.15111685297731,
+    "how": "measure H4 center_of_mass Z"
+  },
+  "D88": {
+    "value": [
+      -5.21462,
+      5.21462
+    ],
+    "how": "measure H4 bbox X min ve maks"
+  },
+  "D89": {
+    "value": [
+      79.74687651180852,
+      89.4372564163444
+    ],
+    "how": "measure H4 bbox Y min ve maks"
+  },
+  "D90": {
+    "value": [
+      -107.2064115513733,
+      -95.48114642400989
+    ],
+    "how": "measure H4 bbox Z min ve maks"
+  },
+  "D91": {
+    "value": 4,
+    "how": "body_topology P01, iki taban yüzünde ikişer yay ve ikişer doğru ile kapanan çevrimler"
+  },
+  "D92": {
+    "value": 4,
+    "how": "body_topology P02, Y silindirlerinde flanşın iki yüzündeki kapalı daire çifti"
+  },
+  "D93": {
+    "value": 2,
+    "how": "body_topology P03, X silindiri iki yan düzlemde halka oluşturuyor"
+  },
+  "D94": {
+    "value": 2,
+    "how": "body_topology P03, her X silindiri bir yan yüz ve ayrı dip diskiyle sınırlı"
+  },
+  "D95": {
+    "value": 2,
+    "how": "body_topology P07, X eksenine paralel iki yandaki ayrı dış silindirik yüzler"
+  },
+  "D96": {
+    "value": 3,
+    "how": "body_topology P07, ön baş düzlemi ile altı düz oyuk duvarı arasındaki kenar grupları"
+  },
+  "D97": {
+    "value": 2,
+    "how": "body_topology P07, arka düzlemlerde havşa konisine komşu port ağızları"
+  },
+  "D98": {
+    "value": 7,
+    "how": "body_topology H4, +X yarı kesitinde dairesel kenarların eksen sıralı yarıçaplarında yerel tepeler"
+  }
+}
