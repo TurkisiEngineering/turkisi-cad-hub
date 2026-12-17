@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "task": "edit",
+  "program": "solidcraft",
+  "outputs": [],
+  "model": "hareket-r1.sc",
+  "revision": 1,
+  "round": 1,
+  "history": [],
+  "records": {
+    "spec": {
+      "actor": "spec",
+      "verdict": "OK",
+      "hashes": {
+        "DESIGN_SPEC.md": "fd0c0df7715ad6647e0a0bf8e8472c10e6bee108a50a9e8daf2b6fd136e5adb4"
+      }
+    },
+    "model": {
+      "actor": "model",
+      "verdict": "OK",
+      "hashes": {
+        "hareket-r1.sc": "da56010e23899e0be1b240e09f8be2440af8de42a0fb25e4b5449e4eac7caf1d",
+        "MODEL_LOG.md": "2a5ae2242e01fb119b471a76fb886782139eb1f96c19cf81bab45a3e5e0e85c6"
+      }
+    },
+    "verify": {
+      "actor": "verify",
+      "verdict": "OK",
+      "hashes": {
+        "measured-r1.json": "76c9862b1693322204b7b851a9998aa781afe5787fcf3bb51914a2981302b9e0",
+        "VERIFY_R1.md": "b56f25910a86364dd928866c714273825d838c5307872e2228ec307d459855a4"
+      }
+    },
+    "review": {
+      "actor": "review",
+      "verdict": "OK",
+      "hashes": {
+        "rechecked-r1.json": "5a78469b10ab265f1a8159a349ce43d8220bcc99a8d28dc409cff415b4354261",
+        "REVIEW_R1.md": "86dffa656812d230f79181ee603de9f2b4bc2de3127291eb02628be2b1360535",
+        "views/hareket-r1-izo.png": "893bef875396e8b594117567ff23f2315caca967ed4e54a4e1ebf1657308a990",
+        "views/hareket-r1-kesit-x0.png": "5f895c4a189af9cc5b7abed14731fcadcb17cb58a56faf5042c3344026c555ed",
+        "views/hareket-r1-kesit-y55.4228.png": "1b4406bc46e8fd99647454a62c93b2ec5938d24c2ea4b1e0172ad6da31e1b750",
+        "views/hareket-r1-kesit-z-9.398.png": "001c97703b4dacedb752093353b7cefeb20296633b5bc54b543e67b5986ec91d"
+      }
+    }
+  },
+  "inputs": {
+    "task": "edit",
+    "program": "solidcraft",
+    "outputs": [],
+    "model": "hareket-r1.sc",
+    "files": {
+      "girdi/mengene-r2.sc": "beb8055f2a110931b7194ff3f33c9ec3b9dc75db4e05827aa02eca6aee75885e",
+      "girdi/spec.md": "7da0b0e59b2671a70758c24a952bff31d65045e7508874fbfc18e4d66b5c3fa6",
+      "REQUEST.md": "0910048a530d6abdd4a0da8ea54f323a865e536f4cefc45917112cd879705567"
+    }
+  }
+}

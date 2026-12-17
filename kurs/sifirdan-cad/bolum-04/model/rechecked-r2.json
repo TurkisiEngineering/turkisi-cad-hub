@@ -1,0 +1,544 @@
+{
+  "V0": {
+    "value": 13,
+    "how": "measure gövde sayısı"
+  },
+  "V1": {
+    "value": 394528.3032331812,
+    "how": "measure hacimlerinin toplamı"
+  },
+  "V2": {
+    "value": [
+      -40.675560000000004,
+      40.67556
+    ],
+    "how": "measure uçlarının zarfı X"
+  },
+  "V3": {
+    "value": [
+      -8.88178419700153e-16,
+      107.32770000000002
+    ],
+    "how": "measure uçlarının zarfı Y"
+  },
+  "V4": {
+    "value": [
+      -206.51198200529524,
+      94.234
+    ],
+    "how": "measure uçlarının zarfı Z"
+  },
+  "V5": {
+    "value": 1,
+    "how": "measure kapalı, tek kabuklu pozitif hacimler ve hatasız zaman çizelgesi"
+  },
+  "D1": {
+    "value": 50098.50303760874,
+    "how": "P01 measure hacmi"
+  },
+  "D2": {
+    "value": -7.484209825667721e-14,
+    "how": "P01 measure merkez X"
+  },
+  "D3": {
+    "value": 16.58957939371723,
+    "how": "P01 measure merkez Y"
+  },
+  "D4": {
+    "value": -63.26234882499568,
+    "how": "P01 measure merkez Z"
+  },
+  "D5": {
+    "value": [
+      -36.372800000000005,
+      36.37280000000006
+    ],
+    "how": "P01 measure sınırları X"
+  },
+  "D6": {
+    "value": [
+      -8.88178419700153e-16,
+      72.3900000026525
+    ],
+    "how": "P01 measure sınırları Y"
+  },
+  "D7": {
+    "value": [
+      -107.1880000026524,
+      2.817702404757819e-07
+    ],
+    "how": "P01 measure sınırları Z"
+  },
+  "D8": {
+    "value": 20667.833420345396,
+    "how": "P02 measure hacmi"
+  },
+  "D9": {
+    "value": 0.019065506568198397,
+    "how": "P02 measure merkez X"
+  },
+  "D10": {
+    "value": 21.744283273071463,
+    "how": "P02 measure merkez Y"
+  },
+  "D11": {
+    "value": -27.872757197746747,
+    "how": "P02 measure merkez Z"
+  },
+  "D12": {
+    "value": [
+      -32.1945,
+      32.1945
+    ],
+    "how": "P02 measure sınırları X"
+  },
+  "D13": {
+    "value": [
+      3.0987999999999993,
+      64.05882357670902
+    ],
+    "how": "P02 measure sınırları Y"
+  },
+  "D14": {
+    "value": [
+      -49.78400007349761,
+      1.0165320619660967
+    ],
+    "how": "P02 measure sınırları Z"
+  },
+  "D15": {
+    "value": 21749.935086100926,
+    "how": "P03 measure hacmi"
+  },
+  "D16": {
+    "value": -0.0028325801329488224,
+    "how": "P03 measure merkez X"
+  },
+  "D17": {
+    "value": 55.422799999999995,
+    "how": "P03 measure merkez Y"
+  },
+  "D18": {
+    "value": 23.892757334895744,
+    "how": "P03 measure merkez Z"
+  },
+  "D19": {
+    "value": [
+      -9.105902609865128,
+      9.105902609865128
+    ],
+    "how": "P03 measure sınırları X"
+  },
+  "D20": {
+    "value": [
+      42.723449208847015,
+      68.12215079115298
+    ],
+    "how": "P03 measure sınırları Y"
+  },
+  "D21": {
+    "value": [
+      -49.8602,
+      90.58148000000016
+    ],
+    "how": "P03 measure sınırları Z"
+  },
+  "D22": {
+    "value": 5148.003419470789,
+    "how": "P04 measure hacmi"
+  },
+  "D23": {
+    "value": 6.132605053038319e-15,
+    "how": "P04 measure merkez X"
+  },
+  "D24": {
+    "value": 72.65508600153953,
+    "how": "P04 measure merkez Y"
+  },
+  "D25": {
+    "value": -6.306736206010922,
+    "how": "P04 measure merkez Z"
+  },
+  "D26": {
+    "value": [
+      -7.277100000000001,
+      7.277100000000002
+    ],
+    "how": "P04 measure sınırları X"
+  },
+  "D27": {
+    "value": [
+      47.54879999999997,
+      96.31680003181017
+    ],
+    "how": "P04 measure sınırları Y"
+  },
+  "D28": {
+    "value": [
+      -17.272000000000002,
+      6.400800000000002
+    ],
+    "how": "P04 measure sınırları Z"
+  },
+  "D29": {
+    "value": 9456.424097499774,
+    "how": "P05 measure hacmi"
+  },
+  "D30": {
+    "value": 1.267079367335901e-14,
+    "how": "P05 measure merkez X"
+  },
+  "D31": {
+    "value": 57.75550766876373,
+    "how": "P05 measure merkez Y"
+  },
+  "D32": {
+    "value": -9.398,
+    "how": "P05 measure merkez Z"
+  },
+  "D33": {
+    "value": [
+      -13.462000164982195,
+      13.462000164982486
+    ],
+    "how": "P05 measure sınırları X"
+  },
+  "D34": {
+    "value": [
+      15.798799999999996,
+      95.04680000000006
+    ],
+    "how": "P05 measure sınırları Y"
+  },
+  "D35": {
+    "value": [
+      -17.272000000000002,
+      -1.5239999999999985
+    ],
+    "how": "P05 measure sınırları Z"
+  },
+  "D36": {
+    "value": 22422.335032427764,
+    "how": "P06 measure hacmi"
+  },
+  "D37": {
+    "value": -2.381221979888243e-15,
+    "how": "P06 measure merkez X"
+  },
+  "D38": {
+    "value": 69.67230712148675,
+    "how": "P06 measure merkez Y"
+  },
+  "D39": {
+    "value": -70.08519304645719,
+    "how": "P06 measure merkez Z"
+  },
+  "D40": {
+    "value": [
+      -7.9999840000000075,
+      7.9999840000000075
+    ],
+    "how": "P06 measure sınırları X"
+  },
+  "D41": {
+    "value": [
+      46.215063449588484,
+      94.81155794540766
+    ],
+    "how": "P06 measure sınırları Y"
+  },
+  "D42": {
+    "value": [
+      -136.78281614208976,
+      -1.4170996409250234
+    ],
+    "how": "P06 measure sınırları Z"
+  },
+  "D43": {
+    "value": 255921.70701903428,
+    "how": "P07 measure hacmi"
+  },
+  "D44": {
+    "value": 0.28036329396724446,
+    "how": "P07 measure merkez X"
+  },
+  "D45": {
+    "value": 50.26590667390151,
+    "how": "P07 measure merkez Y"
+  },
+  "D46": {
+    "value": -137.23365014743266,
+    "how": "P07 measure merkez Z"
+  },
+  "D47": {
+    "value": [
+      -40.675560000000004,
+      40.67556
+    ],
+    "how": "P07 measure sınırları X"
+  },
+  "D48": {
+    "value": [
+      13.591793590331264,
+      91.3177740109252
+    ],
+    "how": "P07 measure sınırları Y"
+  },
+  "D49": {
+    "value": [
+      -206.51198200529524,
+      -75.9790129530251
+    ],
+    "how": "P07 measure sınırları Z"
+  },
+  "D50": {
+    "value": 5091.699651288724,
+    "how": "H1 measure hacmi"
+  },
+  "D51": {
+    "value": 64.02406926459423,
+    "how": "H1 measure merkez Y"
+  },
+  "D52": {
+    "value": 81.53505663403459,
+    "how": "H1 measure merkez Z"
+  },
+  "D53": {
+    "value": [
+      -7.112,
+      7.112
+    ],
+    "how": "H1 measure sınırları X"
+  },
+  "D54": {
+    "value": [
+      31.1277,
+      107.32770000000002
+    ],
+    "how": "H1 measure sınırları Y"
+  },
+  "D55": {
+    "value": [
+      73.321769771,
+      89.746230229
+    ],
+    "how": "H1 measure sınırları Z"
+  },
+  "D56": {
+    "value": 1053.0829310402,
+    "how": "H2-a measure hacmi"
+  },
+  "D57": {
+    "value": 4.292046895478094e-13,
+    "how": "H2-a measure merkez X"
+  },
+  "D58": {
+    "value": 66.34308710302089,
+    "how": "H2-a measure merkez Y"
+  },
+  "D59": {
+    "value": 81.53400000000002,
+    "how": "H2-a measure merkez Z"
+  },
+  "D60": {
+    "value": [
+      -11.90752,
+      11.90752
+    ],
+    "how": "H2-a measure sınırları X"
+  },
+  "D61": {
+    "value": [
+      63.004699999999325,
+      67.77990000000015
+    ],
+    "how": "H2-a measure sınırları Y"
+  },
+  "D62": {
+    "value": [
+      68.834,
+      94.234
+    ],
+    "how": "H2-a measure sınırları Z"
+  },
+  "D63": {
+    "value": 1053.0829310402003,
+    "how": "H2-b measure hacmi"
+  },
+  "D64": {
+    "value": 1.137167174790012e-13,
+    "how": "H2-b measure merkez X"
+  },
+  "D65": {
+    "value": 44.5025128969791,
+    "how": "H2-b measure merkez Y"
+  },
+  "D66": {
+    "value": 81.534,
+    "how": "H2-b measure merkez Z"
+  },
+  "D67": {
+    "value": [
+      -11.907520000000005,
+      11.90752
+    ],
+    "how": "H2-b measure sınırları X"
+  },
+  "D68": {
+    "value": [
+      43.06569999999999,
+      47.8409
+    ],
+    "how": "H2-b measure sınırları Y"
+  },
+  "D69": {
+    "value": [
+      68.834,
+      94.234
+    ],
+    "how": "H2-b measure sınırları Z"
+  },
+  "D70": {
+    "value": 689.4840538521464,
+    "how": "H3-a measure hacmi"
+  },
+  "D71": {
+    "value": -1.2504060505129553e-15,
+    "how": "H3-a measure merkez X"
+  },
+  "D72": {
+    "value": 70.5739,
+    "how": "H3-a measure merkez Y"
+  },
+  "D73": {
+    "value": 81.534,
+    "how": "H3-a measure merkez Z"
+  },
+  "D74": {
+    "value": [
+      -7.112,
+      7.112000000000004
+    ],
+    "how": "H3-a measure sınırları X"
+  },
+  "D75": {
+    "value": [
+      67.77989999999998,
+      73.36789999999999
+    ],
+    "how": "H3-a measure sınırları Y"
+  },
+  "D76": {
+    "value": [
+      73.321769771,
+      89.746230229
+    ],
+    "how": "H3-a measure sınırları Z"
+  },
+  "D77": {
+    "value": 689.4840538521479,
+    "how": "H3-b measure hacmi"
+  },
+  "D78": {
+    "value": 5.602955726943431e-17,
+    "how": "H3-b measure merkez X"
+  },
+  "D79": {
+    "value": 40.2717,
+    "how": "H3-b measure merkez Y"
+  },
+  "D80": {
+    "value": 81.534,
+    "how": "H3-b measure merkez Z"
+  },
+  "D81": {
+    "value": [
+      -7.112,
+      7.112
+    ],
+    "how": "H3-b measure sınırları X"
+  },
+  "D82": {
+    "value": [
+      37.477699999999984,
+      43.065700000000014
+    ],
+    "how": "H3-b measure sınırları Y"
+  },
+  "D83": {
+    "value": [
+      73.321769771,
+      89.746230229
+    ],
+    "how": "H3-b measure sınırları Z"
+  },
+  "D84": {
+    "value": 486.7284996201133,
+    "how": "H4 measure hacmi"
+  },
+  "D85": {
+    "value": 9.948572121229755e-15,
+    "how": "H4 measure merkez X"
+  },
+  "D86": {
+    "value": 84.3691282843792,
+    "how": "H4 measure merkez Y"
+  },
+  "D87": {
+    "value": -101.15111685297731,
+    "how": "H4 measure merkez Z"
+  },
+  "D88": {
+    "value": [
+      -5.21462,
+      5.21462
+    ],
+    "how": "H4 measure sınırları X"
+  },
+  "D89": {
+    "value": [
+      79.74687651180852,
+      89.4372564163444
+    ],
+    "how": "H4 measure sınırları Y"
+  },
+  "D90": {
+    "value": [
+      -107.2064115513733,
+      -95.48114642400989
+    ],
+    "how": "H4 measure sınırları Z"
+  },
+  "D91": {
+    "value": 4,
+    "how": "P01 body_topology R4.318 yarım silindir çiftleri, alanla tam geçiş denetimi"
+  },
+  "D92": {
+    "value": 4,
+    "how": "P02 body_topology R4.318 tam silindir alanından boy kontrolü"
+  },
+  "D93": {
+    "value": 2,
+    "how": "P03 body_topology R4.8006 tam silindir alanından boy kontrolü"
+  },
+  "D94": {
+    "value": 2,
+    "how": "P03 body_topology ortak YZ noktasındaki farklı düz dipler"
+  },
+  "D95": {
+    "value": 2,
+    "how": "P07 body_topology R3.937 muylu silindirleri"
+  },
+  "D96": {
+    "value": 3,
+    "how": "P07 body_topology R3.50012 gömme baş silindirleri"
+  },
+  "D97": {
+    "value": 2,
+    "how": "P07 body_topology R3.32232 arka delik silindirleri"
+  },
+  "D98": {
+    "value": 7,
+    "how": "H4 body_topology +X yarı kesitte ardışık çevrim tepe noktaları"
+  }
+}

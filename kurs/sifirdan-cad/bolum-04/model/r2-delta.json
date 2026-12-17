@@ -1,0 +1,671 @@
+{
+ "commands": [
+  {
+   "command": "timeline.delete",
+   "params": {
+    "features": [
+     "H1 shank",
+     "H1-unc-3-8-16",
+     "P07 rear-port-90 profil",
+     "P07 countersink-90 profil",
+     "P07 rear-port-135 profil",
+     "P07 countersink-135 profil",
+     "P07-npt-90",
+     "P07-npt-135"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H1 shank profil",
+    "plane": {
+     "origin": [
+      0.0,
+      31.1277,
+      81.534
+     ],
+     "x_dir": [
+      0,
+      1,
+      0
+     ],
+     "y_dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      6.35,
+      0.0
+     ],
+     [
+      6.35,
+      4.7625
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      6.35,
+      4.7625
+     ],
+     [
+      75.00874,
+      4.7625
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      75.00874,
+      4.7625
+     ],
+     [
+      76.2,
+      3.57124
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      76.2,
+      3.57124
+     ],
+     [
+      76.2,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      76.2,
+      0.0
+     ],
+     [
+      6.35,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "H1 shank profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "H1 shank",
+    "operation": "new",
+    "body_name": "Vida"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H1 unc-cut profil",
+    "plane": "XY",
+    "offset": 81.534
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      3.73126,
+      36.09070125
+     ],
+     [
+      4.8387,
+      35.4513204679
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.8387,
+      35.4513204679
+     ],
+     [
+      4.8387,
+      36.9285195321
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.8387,
+      36.9285195321
+     ],
+     [
+      3.73126,
+      36.28913875
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      3.73126,
+      36.28913875
+     ],
+     [
+      3.73126,
+      36.09070125
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.coil",
+   "params": {
+    "name": "H1-thread",
+    "operation": "cut",
+    "targets": [
+     "Vida"
+    ],
+    "sketch": "H1 unc-cut profil",
+    "axis": "Y",
+    "base": [
+     0.0,
+     36.18992,
+     81.534
+    ],
+    "pitch": 1.5875,
+    "turns": 46
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "H1 tam profil",
+    "target": "H1",
+    "tools": [
+     "Vida"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     0.0,
+     18.29816
+    ],
+    "axis": "Z",
+    "radius": 7.112,
+    "height": 6.70306,
+    "name": "Neg90 sleeve",
+    "operation": "new",
+    "body_name": "Neg90"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     0.0,
+     17.78
+    ],
+    "axis": "Z",
+    "radius": 4.3053,
+    "height": 8.128,
+    "name": "Neg90 pilot",
+    "operation": "cut",
+    "targets": [
+     "Neg90"
+    ]
+   }
+  },
+  {
+   "command": "solid.thread",
+   "params": {
+    "name": "Neg90 thread",
+    "faces": [
+     {
+      "body": "Neg90",
+      "point": [
+       4.3053,
+       0.0,
+       23.876
+      ]
+     }
+    ],
+    "form": "npt",
+    "designation": "1/8-27 NPT",
+    "modeled": true,
+    "from": [
+     0.0,
+     0.0,
+     25.00122
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     0.0,
+     18.29816
+    ],
+    "axis": "Z",
+    "radius": 5.842,
+    "height": 6.70306,
+    "name": "N90 material",
+    "operation": "new",
+    "body_name": "N90"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "N90",
+    "tools": [
+     "Neg90"
+    ],
+    "name": "N90 male",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.scale",
+   "params": {
+    "name": "N90 profile",
+    "bodies": [
+     "N90"
+    ],
+    "factors": [
+     1.04625,
+     1.04625,
+     1
+    ],
+    "origin": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "N90 crest profil",
+    "plane": {
+     "origin": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_dir": [
+      0,
+      0,
+      1
+     ],
+     "y_dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      11.08202,
+      0.0
+     ],
+     [
+      12.99972,
+      3.32232
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      12.99972,
+      3.32232
+     ],
+     [
+      18.29816,
+      3.32232
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.29816,
+      3.32232
+     ],
+     [
+      18.29816,
+      4.5207936
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.29816,
+      4.5207936
+     ],
+     [
+      24.096726,
+      4.701286
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      24.096726,
+      4.701286
+     ],
+     [
+      26.162,
+      6.76656
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      26.162,
+      6.76656
+     ],
+     [
+      26.162,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      26.162,
+      0.0
+     ],
+     [
+      11.08202,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "N90 crest profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "N90 crest",
+    "operation": "join",
+    "targets": [
+     "N90"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "N90"
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "angle": -35.4,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "name": "N90 phase"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "N90"
+    ],
+    "copy": true,
+    "matrix": [
+     [
+      1.0,
+      0,
+      6.123233995736766e-17,
+      0.0
+     ],
+     [
+      0.0,
+      -0.2770813090204828,
+      0.9608464748290935,
+      34.4065704596
+     ],
+     [
+      -0.0,
+      -0.9608464748290935,
+      -0.2770813090204828,
+      -192.3776669545
+     ]
+    ],
+    "name": "NPT 90 tasima"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "P07",
+    "tools": [
+     "N90 (2)"
+    ],
+    "operation": "cut",
+    "name": "P07 konik 90"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "N90"
+    ],
+    "copy": false,
+    "matrix": [
+     [
+      0.7071067811865476,
+      0,
+      -0.7071067811865475,
+      0.0
+     ],
+     [
+      0.6794210580308414,
+      -0.2770813090204828,
+      0.6794210580308414,
+      34.4065704596
+     ],
+     [
+      -0.1959260725484287,
+      -0.9608464748290935,
+      -0.1959260725484287,
+      -192.3776669545
+     ]
+    ],
+    "name": "NPT 135 tasima"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "P07",
+    "tools": [
+     "N90"
+    ],
+    "operation": "cut",
+    "name": "P07 konik 135"
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+*.gif binary
+*.zip binary
+*.csv -text
+*.json -text
+*.jsonl -text
+model/** -text
+hareket/** -text

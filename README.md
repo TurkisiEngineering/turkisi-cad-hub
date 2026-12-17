@@ -22,6 +22,18 @@
 
 ---
 
+## Bölüm 4 · Şartnameden hareketli mengeneye
+
+<p align="center">
+  <a href="kurs/sifirdan-cad/bolum-04/"><img src="kurs/sifirdan-cad/bolum-04/hareket/mengene-sade.gif" width="780" alt="Pnömatik mengenenin mavi baskı kolu, piston mili geri çekildikçe açılıyor ve ardından kapanıyor"></a>
+</p>
+
+**Katalogda 95° yazıyor. Pistonun stroku bu açıya yetiyor mu?** SolidCraft’ta 13 gövdeyi 14 montaj ilişkisiyle bağladık. Yukarıdaki animasyon 95° hareketi gösteriyor. Modelde mil yaklaşık 53,27°’de yuva dibine ulaşıyor.
+
+[**Bölüm 4’ü incele →**](kurs/sifirdan-cad/bolum-04/) · [Hareketli SolidCraft dosyasını indir](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/kurs/sifirdan-cad/bolum-04/hareket/hareket-r1.sc) · [Yayını izle](https://youtu.be/Uyi-0OIiNaU)
+
+---
+
 ## Bu hub ne?
 
 Türkişi Engineering YouTube kanalının agentic CAD topluluğu burada yaşıyor. Kod yazmayan izleyici de, kendi harness'ını kuran mühendis de aynı yerde konuşuyor:
@@ -31,7 +43,7 @@ Türkişi Engineering YouTube kanalının agentic CAD topluluğu burada yaşıyo
 - Scan / STL → parametrik CAD, tersine mühendislik
 - Agentic CAD benchmark'ları ve **Türkişi Agentic CAD Ligi**
 
-Bu repoda kod yok. Her şey **[Discussions](https://github.com/TurkisiEngineering/turkisi-cad-hub/discussions)** sekmesinde.
+[Kurs dosyalarına göz at](kurs/sifirdan-cad/) veya **[Discussions](https://github.com/TurkisiEngineering/turkisi-cad-hub/discussions)** sekmesinde topluluğa katıl.
 
 ## Nasıl katılırım?
 
