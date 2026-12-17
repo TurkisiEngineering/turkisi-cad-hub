@@ -89,6 +89,10 @@ Araçlar: Görsel, Metin, PDF, Çok ajan
 
 design-spec.md oluşturmak: kaliteli girdi nasıl hazırlanır; görsel, metin ve PDF'lerle desteklenerek komple ürün tasarımı.
 
+[<img src="bolum-04/havali-mengene/views/havali-mengene-hareket.gif" width="480" alt="Tek bir design-spec.md'den kurulan havalı mengene açılıp kapanıyor">](bolum-04/havali-mengene/)
+
+**Bölümün projesi:** [havalı mafsallı mengene](bolum-04/havali-mengene/). Yalnızca bir şartnameden 13 gövdelik montaj, mate'ler ve hareket.
+
 - design-spec.md nedir, nasıl yazılır
 - Kaliteli girdi hazırlamak
 - Görsel, metin ve PDF ile desteklemek
