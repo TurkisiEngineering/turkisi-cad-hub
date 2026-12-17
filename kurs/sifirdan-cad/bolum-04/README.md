@@ -51,3 +51,21 @@ SolidCraft’ta **Hareket** görünümünü seç. Her iki çalışmada da 0. ad�
 53° çalışması milin yuva dibine çarpmasını önlüyor. Kaynakta P04 ve P05 arasında bulunan kesişim ise korunuyor. Bu nedenle iki çalışma da üretim veya çarpışmasız çalışma onayı sağlamıyor.
 
 [Hareket rehberi](hareket/HAREKET.md) · [Kinematik şartname](hareket/DESIGN_SPEC.md) · [Bağımsız inceleme](hareket/REVIEW_R1.md) · [GIF kontrolü](hareket/GIF_KONTROL.md)
+
+## 4 · Aynı şartname, ikinci yol: SolidWorks
+
+[![SolidWorks mengenesi: yan bağlantı sürülünce kol 96°'ye açılıp kapanıyor](havali-mengene/views/havali-mengene-hareket.gif)](havali-mengene/)
+
+Aynı [ölçü tarifini](havali-mengene/DESIGN_SPEC.md) bu kez SolidWorks'e verdik. Claude, SolidWorks API üzerinden 11 parçayı, 13 gövdelik montajı ve helisel dişleri kurdu, şartnamedeki kabul tablosuyla gövde gövde karşılaştırdı, ardından 21 mate ile tek serbestlikli mekanizmayı bağladı.
+
+| | SolidCraft (yukarıda) | SolidWorks (bu bölüm) |
+|---|---|---|
+| Gövde / ilişki | 13 gövde, 14 montaj ilişkisi | 13 gövde, 21 mate |
+| Montaj hacmi | [Ölçüm raporu](model/VERIFY_R2.md) | 24,0755 in³ (şartname 24,0734) |
+| Kabul tablosu | [104 kontrol](model/VERIFY_R2.md) | 12/13 gövde tolerans içinde ([notlar](havali-mengene/NOTLAR.md)) |
+| Mil yuva dibine varır | ≈ 53,27° | ≈ 52° (tutarlı) |
+| Dosyalar | `.sc`, ZIP paketleri | SLDPRT/SLDASM, STEP, `.sc`, betikler |
+
+**Fark eden nokta:** sıkılı konumda alt pim, kol-lam mafsalı ve üst pim aynı doğruda; mafsallı kilidin ölü noktası tam bu. Kolu doğrudan döndürmek çözücüyü kilitler, mekanizmayı silindir tarafından sürmek gerekir.
+
+[**SolidWorks projesine git →**](havali-mengene/) · [STEP](havali-mengene/havali-mengene.step) · [SolidCraft dosyası](havali-mengene/havali-mengene.sc)

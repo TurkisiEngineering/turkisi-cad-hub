@@ -103,6 +103,10 @@ Araçlar: Görsel, Metin, PDF, Çok ajan
 
 Bir pnömatik mengenenin ölçülerini şartnameye dönüştür, [15 aşamada montajı izle](bolum-04/model/Adimlar/ADIMLAR.md) ve [95° ile 53° çevrimlerini karşılaştır](bolum-04/).
 
+[<img src="bolum-04/havali-mengene/views/havali-mengene-hareket.gif" width="480" alt="Tek bir design-spec.md'den kurulan havalı mengene açılıp kapanıyor">](bolum-04/havali-mengene/)
+
+**İkinci yol · SolidWorks:** aynı şartnameden [SolidWorks API ile kurulan havalı mengene](bolum-04/havali-mengene/). 13 gövde, 21 mate ve hareket; SolidWorks dosyaları, STEP ve `.sc` ile.
+
 - design-spec.md nedir, nasıl yazılır
 - Kaliteli girdi hazırlamak
 - Görsel, metin ve PDF ile desteklemek

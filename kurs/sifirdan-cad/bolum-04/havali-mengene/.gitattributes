@@ -1,0 +1,7 @@
+# CAD ve görseller birebir saklanır
+*.SLDPRT binary
+*.SLDASM binary
+*.gif binary
+*.png binary
+*.sc binary
+*.step -text diff
