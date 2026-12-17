@@ -1,0 +1,87 @@
+{
+  "V0": {
+    "value": 13,
+    "how": "SolidCraft measure kapalı ve pozitif hacimli gövde sayısı"
+  },
+  "V5": {
+    "value": 1,
+    "how": "SolidCraft measure closed ve pozitif hacim, inspect_design hata taraması"
+  },
+  "V1": {
+    "value": 394528.3032331812,
+    "how": "SolidCraft measure volume_mm3 toplamı, kesişimler çıkarılmadı"
+  },
+  "V2": {
+    "value": [
+      -40.675560000000004,
+      40.67556
+    ],
+    "how": "SolidCraft measure kapalı konum bbox X uçları"
+  },
+  "V3": {
+    "value": [
+      -8.88178419700153e-16,
+      107.32770000704299
+    ],
+    "how": "SolidCraft measure kapalı konum bbox Y uçları"
+  },
+  "V4": {
+    "value": [
+      -206.51198200529524,
+      94.23400000068932
+    ],
+    "how": "SolidCraft measure kapalı konum bbox Z uçları"
+  },
+  "D1": {
+    "value": 95.00000000094954,
+    "how": "SolidCraft motion.play, çözülen AB yönünde en büyük atan2(ΔY, ΔZ)"
+  },
+  "D2": {
+    "value": 4.0413235717629045e-09,
+    "how": "SolidCraft motion.play, dönüşün son adımında AB doğrultusundan atan2(ΔY, ΔZ)"
+  },
+  "D3": {
+    "value": 6.392424853883347e-09,
+    "how": "SolidCraft component.list, kayıtlı dönüşümlerde A ve B merkezlerinden atan2(ΔY, ΔZ)"
+  },
+  "D4": {
+    "value": 6,
+    "how": "SolidCraft joint.list, etkin revolute çiftleri A, B, C1, C2, D, T"
+  },
+  "D5": {
+    "value": 1,
+    "how": "SolidCraft joint.list, P07–P06 arasında etkin slider"
+  },
+  "D6": {
+    "value": 1,
+    "how": "SolidCraft motion.play, tüm adımlarda anahtarlanan tekil sürücüler ve çözülen hareket"
+  },
+  "D7": {
+    "value": 0,
+    "how": "SolidCraft joint.list, her motion.play sonrası en yüksek floating sayısı"
+  },
+  "D8": {
+    "value": 0,
+    "how": "SolidCraft motion.play ve joint.list, tüm adımlarda en yüksek conflicts sayısı"
+  },
+  "D9": {
+    "value": 7,
+    "how": "SolidCraft joint.list rigid ikincil gövdeleri, motion.play boyunca taşıyıcıya göre dönüşüm farkı denetimi"
+  },
+  "D10": {
+    "value": 1,
+    "how": "SolidCraft component.list grounded, joint.list fixed ve P01–P02 grubunun hareketsizliği"
+  },
+  "D11": {
+    "value": 54.64899581279516,
+    "how": "SolidCraft motion.play, P03 en açıkken DC doğrultusundan atan2(−ΔZ, ΔY)"
+  },
+  "D12": {
+    "value": -55.318220089970815,
+    "how": "SolidCraft motion.play, açık TC merkez mesafesi eksi kayıtlı TC"
+  },
+  "D13": {
+    "value": 0.0,
+    "how": "SolidCraft motion.play, son TC merkez mesafesi eksi kayıtlı TC"
+  }
+}

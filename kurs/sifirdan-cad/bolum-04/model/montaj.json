@@ -1,0 +1,11417 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "YatakR",
+    "expression": "0.157 in"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MontajR",
+    "expression": "0.17 in"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P01 Taban profil",
+    "plane": "XY",
+    "offset": -107.188
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -33.3248,
+      0.0
+     ],
+     [
+      33.3248,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     33.3248,
+     0.0
+    ],
+    "through": [
+     35.4800614691,
+     0.8927385309
+    ],
+    "end": [
+     36.3728,
+     3.048
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      36.3728,
+      3.048
+     ],
+     [
+      36.3728,
+      81.28
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      36.3728,
+      81.28
+     ],
+     [
+      33.274,
+      81.28
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      33.274,
+      81.28
+     ],
+     [
+      33.274,
+      4.6228
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     33.274,
+     4.6228
+    ],
+    "through": [
+     32.8276307345,
+     3.5451692655
+    ],
+    "end": [
+     31.75,
+     3.0988
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      31.75,
+      3.0988
+     ],
+     [
+      -31.75,
+      3.0988
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -31.75,
+     3.0988
+    ],
+    "through": [
+     -32.8276307345,
+     3.5451692655
+    ],
+    "end": [
+     -33.274,
+     4.6228
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -33.274,
+      4.6228
+     ],
+     [
+      -33.274,
+      81.28
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -33.274,
+      81.28
+     ],
+     [
+      -36.3728,
+      81.28
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -36.3728,
+      81.28
+     ],
+     [
+      -36.3728,
+      3.048
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -36.3728,
+     3.048
+    ],
+    "through": [
+     -35.4800614691,
+     0.8927385309
+    ],
+    "end": [
+     -33.3248,
+     0.0
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "l3",
+     "l4",
+     "a2",
+     "l5",
+     "a3",
+     "l6",
+     "l7",
+     "l8",
+     "a4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P01 Taban profil",
+    "distance": 107.188,
+    "name": "P01 Taban",
+    "operation": "new",
+    "body_name": "P01"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P01 Yan kontur profil",
+    "plane": "YZ",
+    "offset": -50.8
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      88.9,
+      2.54
+     ],
+     [
+      3.0988,
+      2.54
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      3.0988,
+      2.54
+     ],
+     [
+      3.0988,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     3.0988,
+     0.0
+    ],
+    "through": [
+     4.4829636707,
+     -0.3324958718
+    ],
+    "end": [
+     5.56514,
+     -1.2573
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.56514,
+      -1.2573
+     ],
+     [
+      70.40626,
+      -90.66022
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     70.40626,
+     -90.66022
+    ],
+    "through": [
+     72.39,
+     -96.774
+    ],
+    "end": [
+     61.976,
+     -107.188
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      61.976,
+      -107.188
+     ],
+     [
+      61.976,
+      -109.728
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      61.976,
+      -109.728
+     ],
+     [
+      88.9,
+      -109.728
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      88.9,
+      -109.728
+     ],
+     [
+      88.9,
+      2.54
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "a1",
+     "l3",
+     "a2",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P01 Yan kontur profil",
+    "distance": 101.6,
+    "name": "P01 Yan kontur",
+    "operation": "cut",
+    "targets": [
+     "P01"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     32.9438,
+     61.976,
+     -96.774
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "radius": 5.6769,
+    "height": 0.3302,
+    "name": "P01 BoyunR",
+    "operation": "join",
+    "targets": [
+     "P01"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     29.5148,
+     61.976,
+     -96.774
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "radius": 7.874,
+    "height": 3.429,
+    "name": "P01 YatakR",
+    "operation": "join",
+    "targets": [
+     "P01"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -32.9438,
+     61.976,
+     -96.774
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "radius": 5.6769,
+    "height": 0.3302,
+    "name": "P01 BoyunL",
+    "operation": "join",
+    "targets": [
+     "P01"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -29.5148,
+     61.976,
+     -96.774
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "radius": 7.874,
+    "height": 3.429,
+    "name": "P01 YatakL",
+    "operation": "join",
+    "targets": [
+     "P01"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -50.8,
+     61.976,
+     -96.774
+    ],
+    "axis": "X",
+    "radius": "YatakR",
+    "height": 101.6,
+    "name": "P01 Muylu delikleri",
+    "operation": "cut",
+    "targets": [
+     "P01"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P01 Oval 1 -0.38 profil",
+    "plane": "XZ",
+    "offset": -2.54
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      22.606,
+      13.97
+     ],
+     [
+      22.6822,
+      13.97
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     22.6822,
+     13.97
+    ],
+    "through": [
+     27.0002,
+     9.652
+    ],
+    "end": [
+     22.6822,
+     5.334
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      22.6822,
+      5.334
+     ],
+     [
+      22.606,
+      5.334
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     22.606,
+     5.334
+    ],
+    "through": [
+     18.288,
+     9.652
+    ],
+    "end": [
+     22.606,
+     13.97
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "a2"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P01 Oval 1 -0.38 profil",
+    "distance": 8.89,
+    "name": "P01 Oval 1 -0.38",
+    "operation": "cut",
+    "targets": [
+     "P01"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P01 Oval 1 -1.63 profil",
+    "plane": "XZ",
+    "offset": -2.54
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      22.606,
+      45.72
+     ],
+     [
+      22.6822,
+      45.72
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     22.6822,
+     45.72
+    ],
+    "through": [
+     27.0002,
+     41.402
+    ],
+    "end": [
+     22.6822,
+     37.084
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      22.6822,
+      37.084
+     ],
+     [
+      22.606,
+      37.084
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     22.606,
+     37.084
+    ],
+    "through": [
+     18.288,
+     41.402
+    ],
+    "end": [
+     22.606,
+     45.72
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "a2"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P01 Oval 1 -1.63 profil",
+    "distance": 8.89,
+    "name": "P01 Oval 1 -1.63",
+    "operation": "cut",
+    "targets": [
+     "P01"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P01 Oval -1 -0.38 profil",
+    "plane": "XZ",
+    "offset": -2.54
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -22.6822,
+      13.97
+     ],
+     [
+      -22.606,
+      13.97
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -22.606,
+     13.97
+    ],
+    "through": [
+     -18.288,
+     9.652
+    ],
+    "end": [
+     -22.606,
+     5.334
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -22.606,
+      5.334
+     ],
+     [
+      -22.6822,
+      5.334
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -22.6822,
+     5.334
+    ],
+    "through": [
+     -27.0002,
+     9.652
+    ],
+    "end": [
+     -22.6822,
+     13.97
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "a2"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P01 Oval -1 -0.38 profil",
+    "distance": 8.89,
+    "name": "P01 Oval -1 -0.38",
+    "operation": "cut",
+    "targets": [
+     "P01"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P01 Oval -1 -1.63 profil",
+    "plane": "XZ",
+    "offset": -2.54
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -22.6822,
+      45.72
+     ],
+     [
+      -22.606,
+      45.72
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -22.606,
+     45.72
+    ],
+    "through": [
+     -18.288,
+     41.402
+    ],
+    "end": [
+     -22.606,
+     37.084
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -22.606,
+      37.084
+     ],
+     [
+      -22.6822,
+      37.084
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -22.6822,
+     37.084
+    ],
+    "through": [
+     -27.0002,
+     41.402
+    ],
+    "end": [
+     -22.6822,
+     45.72
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "a2"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P01 Oval -1 -1.63 profil",
+    "distance": 8.89,
+    "name": "P01 Oval -1 -1.63",
+    "operation": "cut",
+    "targets": [
+     "P01"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P02 Kosebent profil",
+    "plane": "XY",
+    "offset": -49.784
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -4.0005,
+      66.04
+     ],
+     [
+      -4.0005,
+      9.1948
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -4.0005,
+     9.1948
+    ],
+    "through": [
+     -5.7859770619,
+     4.8842770619
+    ],
+    "end": [
+     -10.0965,
+     3.0988
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -10.0965,
+      3.0988
+     ],
+     [
+      -32.1945,
+      3.0988
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -32.1945,
+      3.0988
+     ],
+     [
+      -32.1945,
+      6.1976
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -32.1945,
+      6.1976
+     ],
+     [
+      -10.1473,
+      6.1976
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -10.1473,
+     6.1976
+    ],
+    "through": [
+     -7.9920385309,
+     7.0903385309
+    ],
+    "end": [
+     -7.0993,
+     9.2456
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.0993,
+      9.2456
+     ],
+     [
+      -7.0993,
+      66.04
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.0993,
+      66.04
+     ],
+     [
+      -4.0005,
+      66.04
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "l3",
+     "l4",
+     "a2",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P02 Kosebent profil",
+    "distance": 53.34,
+    "name": "P02 Kosebent",
+    "operation": "new",
+    "body_name": "P02"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P02 Yanak profil",
+    "plane": "YZ",
+    "offset": -40.64
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     55.4228,
+     -49.784
+    ],
+    "through": [
+     63.3349,
+     -44.61002
+    ],
+    "end": [
+     61.76518,
+     -35.28822
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      61.76518,
+      -35.28822
+     ],
+     [
+      31.32328,
+      -2.33172
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     31.32328,
+     -2.33172
+    ],
+    "through": [
+     24.3713,
+     0.99314
+    ],
+    "end": [
+     17.03832,
+     -1.3716
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.03832,
+      -1.3716
+     ],
+     [
+      0.0,
+      -1.3716
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      -1.3716
+     ],
+     [
+      0.0,
+      7.62
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      7.62
+     ],
+     [
+      71.12,
+      7.62
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      71.12,
+      7.62
+     ],
+     [
+      71.12,
+      -55.88
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      71.12,
+      -55.88
+     ],
+     [
+      55.4228,
+      -55.88
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      55.4228,
+      -55.88
+     ],
+     [
+      55.4228,
+      -49.784
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "a1",
+     "l1",
+     "a2",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P02 Yanak profil",
+    "distance": 81.28,
+    "name": "P02 Yanak",
+    "operation": "cut",
+    "targets": [
+     "P02"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P02 Kose0 profil",
+    "plane": "XZ",
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -25.8572,
+     1.3716
+    ],
+    "through": [
+     -30.2005157003,
+     3.0889808406
+    ],
+    "end": [
+     -32.1945,
+     7.31266
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -32.1945,
+      7.31266
+     ],
+     [
+      -35.56,
+      7.31266
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -35.56,
+      7.31266
+     ],
+     [
+      -35.56,
+      -1.1684
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -35.56,
+      -1.1684
+     ],
+     [
+      -25.8572,
+      -1.1684
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -25.8572,
+      -1.1684
+     ],
+     [
+      -25.8572,
+      1.3716
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "a1",
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P02 Kose0 profil",
+    "distance": 10.16,
+    "name": "P02 Kose0",
+    "operation": "cut",
+    "targets": [
+     "P02"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P02 Kose1 profil",
+    "plane": "XZ",
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -25.8572,
+     49.784
+    ],
+    "through": [
+     -30.2005157003,
+     48.0666191594
+    ],
+    "end": [
+     -32.1945,
+     43.84294
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -32.1945,
+      43.84294
+     ],
+     [
+      -35.56,
+      43.84294
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -35.56,
+      43.84294
+     ],
+     [
+      -35.56,
+      52.324
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -35.56,
+      52.324
+     ],
+     [
+      -25.8572,
+      52.324
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -25.8572,
+      52.324
+     ],
+     [
+      -25.8572,
+      49.784
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "a1",
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P02 Kose1 profil",
+    "distance": 10.16,
+    "name": "P02 Kose1",
+    "operation": "cut",
+    "targets": [
+     "P02"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -22.6822,
+     0.0,
+     -9.652
+    ],
+    "axis": "Y",
+    "radius": "MontajR",
+    "height": 10.16,
+    "name": "P02 Delik -0.38",
+    "operation": "cut",
+    "targets": [
+     "P02"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -22.6822,
+     0.0,
+     -41.402
+    ],
+    "axis": "Y",
+    "radius": "MontajR",
+    "height": 10.16,
+    "name": "P02 Delik -1.63",
+    "operation": "cut",
+    "targets": [
+     "P02"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.16,
+     23.6728,
+     -9.398
+    ],
+    "axis": "X",
+    "radius": 3.175,
+    "height": 20.32,
+    "name": "P02 Eksen 0.932",
+    "operation": "cut",
+    "targets": [
+     "P02"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.16,
+     41.1226,
+     -37.5158
+    ],
+    "axis": "X",
+    "radius": 2.4003,
+    "height": 20.32,
+    "name": "P02 Eksen 1.619",
+    "operation": "cut",
+    "targets": [
+     "P02"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P02R Kosebent profil",
+    "plane": "XY",
+    "offset": -49.784
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.0005,
+      66.04
+     ],
+     [
+      4.0005,
+      9.2456
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     4.0005,
+     9.2456
+    ],
+    "through": [
+     5.8008560374,
+     4.8991560374
+    ],
+    "end": [
+     10.1473,
+     3.0988
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      10.1473,
+      3.0988
+     ],
+     [
+      32.1945,
+      3.0988
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      32.1945,
+      3.0988
+     ],
+     [
+      32.1945,
+      6.1976
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      32.1945,
+      6.1976
+     ],
+     [
+      10.1473,
+      6.1976
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     10.1473,
+     6.1976
+    ],
+    "through": [
+     7.9920385309,
+     7.0903385309
+    ],
+    "end": [
+     7.0993,
+     9.2456
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.0993,
+      9.2456
+     ],
+     [
+      7.0993,
+      66.04
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.0993,
+      66.04
+     ],
+     [
+      4.0005,
+      66.04
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "l3",
+     "l4",
+     "a2",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P02R Kosebent profil",
+    "distance": 53.34,
+    "name": "P02R Kosebent",
+    "operation": "new",
+    "body_name": "P02R"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P02R Yanak profil",
+    "plane": "YZ",
+    "offset": -40.64
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     55.4228,
+     -49.784
+    ],
+    "through": [
+     63.3349,
+     -44.61002
+    ],
+    "end": [
+     61.76518,
+     -35.28822
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      61.76518,
+      -35.28822
+     ],
+     [
+      31.32328,
+      -2.33172
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     31.32328,
+     -2.33172
+    ],
+    "through": [
+     24.3713,
+     0.99314
+    ],
+    "end": [
+     17.03832,
+     -1.3716
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.03832,
+      -1.3716
+     ],
+     [
+      0.0,
+      -1.3716
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      -1.3716
+     ],
+     [
+      0.0,
+      7.62
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      7.62
+     ],
+     [
+      71.12,
+      7.62
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      71.12,
+      7.62
+     ],
+     [
+      71.12,
+      -55.88
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      71.12,
+      -55.88
+     ],
+     [
+      55.4228,
+      -55.88
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      55.4228,
+      -55.88
+     ],
+     [
+      55.4228,
+      -49.784
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "a1",
+     "l1",
+     "a2",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P02R Yanak profil",
+    "distance": 81.28,
+    "name": "P02R Yanak",
+    "operation": "cut",
+    "targets": [
+     "P02R"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P02R Kose0 profil",
+    "plane": "XZ",
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     25.8572,
+     1.3716
+    ],
+    "through": [
+     30.2005157003,
+     3.0889808406
+    ],
+    "end": [
+     32.1945,
+     7.31266
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      32.1945,
+      7.31266
+     ],
+     [
+      35.56,
+      7.31266
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      35.56,
+      7.31266
+     ],
+     [
+      35.56,
+      -1.1684
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      35.56,
+      -1.1684
+     ],
+     [
+      25.8572,
+      -1.1684
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.8572,
+      -1.1684
+     ],
+     [
+      25.8572,
+      1.3716
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "a1",
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P02R Kose0 profil",
+    "distance": 10.16,
+    "name": "P02R Kose0",
+    "operation": "cut",
+    "targets": [
+     "P02R"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P02R Kose1 profil",
+    "plane": "XZ",
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     25.8572,
+     49.784
+    ],
+    "through": [
+     30.2005157003,
+     48.0666191594
+    ],
+    "end": [
+     32.1945,
+     43.84294
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      32.1945,
+      43.84294
+     ],
+     [
+      35.56,
+      43.84294
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      35.56,
+      43.84294
+     ],
+     [
+      35.56,
+      52.324
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      35.56,
+      52.324
+     ],
+     [
+      25.8572,
+      52.324
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.8572,
+      52.324
+     ],
+     [
+      25.8572,
+      49.784
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "a1",
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P02R Kose1 profil",
+    "distance": 10.16,
+    "name": "P02R Kose1",
+    "operation": "cut",
+    "targets": [
+     "P02R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     22.6822,
+     0.0,
+     -9.652
+    ],
+    "axis": "Y",
+    "radius": "MontajR",
+    "height": 10.16,
+    "name": "P02R Delik -0.38",
+    "operation": "cut",
+    "targets": [
+     "P02R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     22.6822,
+     0.0,
+     -41.402
+    ],
+    "axis": "Y",
+    "radius": "MontajR",
+    "height": 10.16,
+    "name": "P02R Delik -1.63",
+    "operation": "cut",
+    "targets": [
+     "P02R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.16,
+     23.6728,
+     -9.398
+    ],
+    "axis": "X",
+    "radius": 3.175,
+    "height": 20.32,
+    "name": "P02R Eksen 0.932",
+    "operation": "cut",
+    "targets": [
+     "P02R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.16,
+     41.1226,
+     -37.5158
+    ],
+    "axis": "X",
+    "radius": 2.4003,
+    "height": 20.32,
+    "name": "P02R Eksen 1.619",
+    "operation": "cut",
+    "targets": [
+     "P02R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.254,
+     22.44598,
+     -31.496
+    ],
+    "axis": "X",
+    "radius": 4.826,
+    "height": 10.16,
+    "name": "P02R Zimba",
+    "operation": "cut",
+    "targets": [
+     "P02R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     6.9699657916,
+     22.8286018078,
+     -30.9053309491
+    ],
+    "axis": [
+     0.8578,
+     -0.4084,
+     -0.3122
+    ],
+    "radius": 4.826,
+    "height": 2.8294464849,
+    "name": "P02R Disk",
+    "operation": "join",
+    "targets": [
+     "P02R"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -7.0993,
+     55.4228,
+     -41.148
+    ],
+    "axis": "X",
+    "radius": 3.2131,
+    "height": 14.1986,
+    "name": "P02 Pim 2.182",
+    "operation": "join",
+    "targets": [
+     "P02"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P02 Bas 2.182 1 profil",
+    "plane": {
+     "origin": [
+      7.0993,
+      55.4228,
+      -41.148
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      4.213098
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     0.0,
+     4.213098
+    ],
+    "through": [
+     0.707105367,
+     3.920205367
+    ],
+    "end": [
+     0.999998,
+     3.2131
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.999998,
+      3.2131
+     ],
+     [
+      0.999998,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.999998,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P02 Bas 2.182 1 profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P02 Bas 2.182 1",
+    "operation": "join",
+    "targets": [
+     "P02"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P02 Bas 2.182 -1 profil",
+    "plane": {
+     "origin": [
+      -7.0993,
+      55.4228,
+      -41.148
+     ],
+     "x_dir": [
+      -1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      4.213098
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     0.0,
+     4.213098
+    ],
+    "through": [
+     0.707105367,
+     3.920205367
+    ],
+    "end": [
+     0.999998,
+     3.2131
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.999998,
+      3.2131
+     ],
+     [
+      0.999998,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.999998,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P02 Bas 2.182 -1 profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P02 Bas 2.182 -1",
+    "operation": "join",
+    "targets": [
+     "P02"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "P02 Birlesim",
+    "target": "P02",
+    "tools": [
+     "P02R"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P03 Catal profil",
+    "plane": "XZ",
+    "offset": 45.4279
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      3.9878,
+      7.62
+     ],
+     [
+      3.9878,
+      -10.0584
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     3.9878,
+     -10.0584
+    ],
+    "through": [
+     4.05638,
+     -10.57402
+    ],
+    "end": [
+     4.2545,
+     -11.05408
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.2545,
+      -11.05408
+     ],
+     [
+      7.74446,
+      -17.12214
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     7.74446,
+     -17.12214
+    ],
+    "through": [
+     8.76046,
+     -19.57832
+    ],
+    "end": [
+     9.1059,
+     -22.21484
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      9.1059,
+      -22.21484
+     ],
+     [
+      9.1059,
+      -81.6102
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     9.1059,
+     -81.6102
+    ],
+    "through": [
+     6.96468,
+     -87.47506
+    ],
+    "end": [
+     1.55194,
+     -90.58148
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      1.55194,
+      -90.58148
+     ],
+     [
+      0.508,
+      -86.6902
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     0.508,
+     -86.6902
+    ],
+    "through": [
+     3.7846,
+     -85.03666
+    ],
+    "end": [
+     5.1054,
+     -81.6102
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.1054,
+      -81.6102
+     ],
+     [
+      5.1054,
+      -21.8948
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     5.1054,
+     -21.8948
+    ],
+    "through": [
+     4.93268,
+     -20.57654
+    ],
+    "end": [
+     4.42468,
+     -19.34972
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.42468,
+      -19.34972
+     ],
+     [
+      0.53086,
+      -12.58062
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     0.53086,
+     -12.58062
+    ],
+    "through": [
+     0.13462,
+     -11.6205
+    ],
+    "end": [
+     0.0,
+     -10.5918
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     0.0,
+     -10.5918
+    ],
+    "through": [
+     -0.13462,
+     -11.6205
+    ],
+    "end": [
+     -0.53086,
+     -12.58062
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.53086,
+      -12.58062
+     ],
+     [
+      -4.42468,
+      -19.34972
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -4.42468,
+     -19.34972
+    ],
+    "through": [
+     -4.93268,
+     -20.57654
+    ],
+    "end": [
+     -5.1054,
+     -21.8948
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -5.1054,
+      -21.8948
+     ],
+     [
+      -5.1054,
+      -81.6102
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -5.1054,
+     -81.6102
+    ],
+    "through": [
+     -3.7846,
+     -85.03666
+    ],
+    "end": [
+     -0.508,
+     -86.6902
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.508,
+      -86.6902
+     ],
+     [
+      -1.55194,
+      -90.58148
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -1.55194,
+     -90.58148
+    ],
+    "through": [
+     -6.96468,
+     -87.47506
+    ],
+    "end": [
+     -9.1059,
+     -81.6102
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -9.1059,
+      -81.6102
+     ],
+     [
+      -9.1059,
+      -22.21484
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -9.1059,
+     -22.21484
+    ],
+    "through": [
+     -8.76046,
+     -19.57832
+    ],
+    "end": [
+     -7.74446,
+     -17.12214
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.74446,
+      -17.12214
+     ],
+     [
+      -4.2545,
+      -11.05408
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -4.2545,
+     -11.05408
+    ],
+    "through": [
+     -4.05638,
+     -10.57402
+    ],
+    "end": [
+     -3.9878,
+     -10.0584
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -3.9878,
+      -10.0584
+     ],
+     [
+      -3.9878,
+      7.62
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -3.9878,
+      7.62
+     ],
+     [
+      3.9878,
+      7.62
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "a2",
+     "l3",
+     "a3",
+     "l4",
+     "a4",
+     "l5",
+     "a5",
+     "l6",
+     "a6",
+     "a7",
+     "l7",
+     "a8",
+     "l8",
+     "a9",
+     "l9",
+     "a10",
+     "l10",
+     "a11",
+     "l11",
+     "a12",
+     "l12",
+     "l13"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P03 Catal profil",
+    "distance": 19.9898,
+    "name": "P03 Catal",
+    "operation": "new",
+    "body_name": "P03"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P03 Mafsal basi profil",
+    "plane": "YZ",
+    "offset": -3.9878
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      45.4279,
+      0.0
+     ],
+     [
+      45.4279,
+      -0.08128
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     45.4279,
+     -0.08128
+    ],
+    "through": [
+     45.24248,
+     -1.39192
+    ],
+    "end": [
+     44.69638,
+     -2.59588
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     44.69638,
+     -2.59588
+    ],
+    "through": [
+     43.0276,
+     -6.63194
+    ],
+    "end": [
+     42.8244,
+     -10.99312
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      42.8244,
+      -10.99312
+     ],
+     [
+      46.77918,
+      -42.24274
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     46.77918,
+     -42.24274
+    ],
+    "through": [
+     49.66208,
+     -47.68342
+    ],
+    "end": [
+     55.4228,
+     -49.8602
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     55.4228,
+     -49.8602
+    ],
+    "through": [
+     61.18352,
+     -47.68342
+    ],
+    "end": [
+     64.06642,
+     -42.24274
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      64.06642,
+      -42.24274
+     ],
+     [
+      68.0212,
+      -10.99312
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     68.0212,
+     -10.99312
+    ],
+    "through": [
+     67.818,
+     -6.63194
+    ],
+    "end": [
+     66.14922,
+     -2.59588
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     66.14922,
+     -2.59588
+    ],
+    "through": [
+     65.60312,
+     -1.39192
+    ],
+    "end": [
+     65.4177,
+     -0.08128
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      65.4177,
+      -0.08128
+     ],
+     [
+      65.4177,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      65.4177,
+      0.0
+     ],
+     [
+      45.4279,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "a2",
+     "l2",
+     "a3",
+     "a4",
+     "l3",
+     "a5",
+     "a6",
+     "l4",
+     "l5"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P03 Mafsal basi profil",
+    "distance": 7.9756,
+    "name": "P03 Mafsal basi",
+    "operation": "join",
+    "targets": [
+     "P03"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.16,
+     55.4228,
+     -41.148
+    ],
+    "axis": "X",
+    "radius": 4.8006,
+    "height": 20.32,
+    "name": "P03 Mafsal -1.62",
+    "operation": "cut",
+    "targets": [
+     "P03"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.16,
+     55.4228,
+     -9.398
+    ],
+    "axis": "X",
+    "radius": 4.8006,
+    "height": 20.32,
+    "name": "P03 Mafsal -0.37",
+    "operation": "cut",
+    "targets": [
+     "P03"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -1.59512,
+     55.4228,
+     3.2004
+    ],
+    "axis": "X",
+    "radius": 2.2479,
+    "height": 7.62,
+    "name": "P03 Sag kor",
+    "operation": "cut",
+    "targets": [
+     "P03"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -3.19024,
+     55.4228,
+     3.2004
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "radius": 2.2225,
+    "height": 5.08,
+    "name": "P03 Sol kor",
+    "operation": "cut",
+    "targets": [
+     "P03"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P04 Kanal profil",
+    "plane": "XZ",
+    "offset": 45.72
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.2771,
+      17.272
+     ],
+     [
+      7.2771,
+      -3.3528
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     7.2771,
+     -3.3528
+    ],
+    "through": [
+     6.3843614691,
+     -5.5080614691
+    ],
+    "end": [
+     4.2291,
+     -6.4008
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.2291,
+      -6.4008
+     ],
+     [
+      -4.2291,
+      -6.4008
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -4.2291,
+     -6.4008
+    ],
+    "through": [
+     -6.3843614691,
+     -5.5080614691
+    ],
+    "end": [
+     -7.2771,
+     -3.3528
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.2771,
+      -3.3528
+     ],
+     [
+      -7.2771,
+      17.272
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.2771,
+      17.272
+     ],
+     [
+      -4.1783,
+      17.272
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -4.1783,
+      17.272
+     ],
+     [
+      -4.1783,
+      -2.54
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -4.1783,
+     -2.54
+    ],
+    "through": [
+     -3.9551153673,
+     -3.0788153673
+    ],
+    "end": [
+     -3.4163,
+     -3.302
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -3.4163,
+      -3.302
+     ],
+     [
+      3.4163,
+      -3.302
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     3.4163,
+     -3.302
+    ],
+    "through": [
+     3.9551153673,
+     -3.0788153673
+    ],
+    "end": [
+     4.1783,
+     -2.54
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.1783,
+      -2.54
+     ],
+     [
+      4.1783,
+      17.272
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.1783,
+      17.272
+     ],
+     [
+      7.2771,
+      17.272
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "a2",
+     "l3",
+     "l4",
+     "l5",
+     "a3",
+     "l6",
+     "a4",
+     "l7",
+     "l8"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P04 Kanal profil",
+    "distance": 53.34,
+    "name": "P04 Kanal",
+    "operation": "new",
+    "body_name": "P04"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P04 Yan kesit profil",
+    "plane": "YZ",
+    "offset": -12.7
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      55.4228,
+      -1.524
+     ],
+     [
+      63.881,
+      -1.524
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     63.881,
+     -1.524
+    ],
+    "through": [
+     66.0362614691,
+     -0.6312614691
+    ],
+    "end": [
+     66.929,
+     1.524
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      66.929,
+      1.524
+     ],
+     [
+      66.929,
+      10.16
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      66.929,
+      10.16
+     ],
+     [
+      89.027,
+      10.16
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      89.027,
+      10.16
+     ],
+     [
+      89.027,
+      1.50114
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     89.027,
+     1.50114
+    ],
+    "through": [
+     94.21368,
+     -0.99314
+    ],
+    "end": [
+     96.3168,
+     -6.35
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      96.3168,
+      -6.35
+     ],
+     [
+      96.3168,
+      -9.398
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     96.3168,
+     -9.398
+    ],
+    "through": [
+     94.01048,
+     -14.96568
+    ],
+    "end": [
+     88.4428,
+     -17.272
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      88.4428,
+      -17.272
+     ],
+     [
+      55.4228,
+      -17.272
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     55.4228,
+     -17.272
+    ],
+    "through": [
+     47.5488,
+     -9.398
+    ],
+    "end": [
+     55.4228,
+     -1.524
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "l3",
+     "l4",
+     "a2",
+     "l5",
+     "a3",
+     "l6",
+     "a4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P04 Yan kesit profil",
+    "distance": 25.4,
+    "name": "P04 Yan kesit",
+    "operation": "intersect",
+    "targets": [
+     "P04"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P04 Alt dudak profil",
+    "plane": "XY",
+    "offset": 3.302
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -3.937,
+     66.929
+    ],
+    "through": [
+     -3.3981846327,
+     66.7058153673
+    ],
+    "end": [
+     -3.175,
+     66.167
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -3.175,
+      66.167
+     ],
+     [
+      3.175,
+      66.167
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     3.175,
+     66.167
+    ],
+    "through": [
+     3.3981846327,
+     66.7058153673
+    ],
+    "end": [
+     3.937,
+     66.929
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      3.937,
+      66.929
+     ],
+     [
+      -3.937,
+      66.929
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "a1",
+     "l1",
+     "a2",
+     "l2"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P04 Alt dudak profil",
+    "distance": 3.0988,
+    "name": "P04 Alt dudak",
+    "operation": "join",
+    "targets": [
+     "P04"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     88.265,
+     1.50114
+    ],
+    "axis": "Z",
+    "radius": 7.874,
+    "height": 10.16,
+    "name": "P04 Ust oyuk",
+    "operation": "cut",
+    "targets": [
+     "P04"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.16,
+     55.4228,
+     -9.398
+    ],
+    "axis": "X",
+    "radius": 3.2131,
+    "height": 20.32,
+    "name": "P04 Pim 2.182",
+    "operation": "cut",
+    "targets": [
+     "P04"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.16,
+     87.1728,
+     -9.398
+    ],
+    "axis": "X",
+    "radius": 4.7752,
+    "height": 20.32,
+    "name": "P04 Pim 3.432",
+    "operation": "cut",
+    "targets": [
+     "P04"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P05 Yan kol profil",
+    "plane": "XY",
+    "offset": -17.272
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.2644,
+      12.7
+     ],
+     [
+      7.2644,
+      43.36542
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     7.2644,
+     43.36542
+    ],
+    "through": [
+     7.3828971561,
+     43.9581193644
+    ],
+    "end": [
+     7.71906,
+     44.46016
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.71906,
+      44.46016
+     ],
+     [
+      9.90854,
+      46.65218
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     9.90854,
+     46.65218
+    ],
+    "through": [
+     10.2447028439,
+     47.1542206356
+    ],
+    "end": [
+     10.3632,
+     47.74692
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      10.3632,
+      47.74692
+     ],
+     [
+      10.3632,
+      69.44868
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     10.3632,
+     69.44868
+    ],
+    "through": [
+     10.2447028439,
+     70.0413793644
+    ],
+    "end": [
+     9.90854,
+     70.54342
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      9.90854,
+      70.54342
+     ],
+     [
+      7.71906,
+      72.73544
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     7.71906,
+     72.73544
+    ],
+    "through": [
+     7.3828971561,
+     73.2374806356
+    ],
+    "end": [
+     7.2644,
+     73.83018
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.2644,
+      73.83018
+     ],
+     [
+      7.2644,
+      99.06
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.2644,
+      99.06
+     ],
+     [
+      10.3632,
+      99.06
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      10.3632,
+      99.06
+     ],
+     [
+      10.3632,
+      75.11542
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     10.3632,
+     75.11542
+    ],
+    "through": [
+     10.481210842,
+     74.5215473677
+    ],
+    "end": [
+     10.81786,
+     74.01814
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      10.81786,
+      74.01814
+     ],
+     [
+      13.00734,
+      71.82866
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     13.00734,
+     71.82866
+    ],
+    "through": [
+     13.343989158,
+     71.3252526323
+    ],
+    "end": [
+     13.462,
+     70.73138
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      13.462,
+      70.73138
+     ],
+     [
+      13.462,
+      46.46422
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     13.462,
+     46.46422
+    ],
+    "through": [
+     13.343989158,
+     45.8703473677
+    ],
+    "end": [
+     13.00734,
+     45.36694
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      13.00734,
+      45.36694
+     ],
+     [
+      10.81786,
+      43.17746
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     10.81786,
+     43.17746
+    ],
+    "through": [
+     10.481210842,
+     42.6740526323
+    ],
+    "end": [
+     10.3632,
+     42.08018
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      10.3632,
+      42.08018
+     ],
+     [
+      10.3632,
+      12.7
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      10.3632,
+      12.7
+     ],
+     [
+      7.2644,
+      12.7
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "a2",
+     "l3",
+     "a3",
+     "l4",
+     "a4",
+     "l5",
+     "l6",
+     "l7",
+     "a5",
+     "l8",
+     "a6",
+     "l9",
+     "a7",
+     "l10",
+     "a8",
+     "l11",
+     "l12"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P05 Yan kol profil",
+    "distance": 15.748,
+    "name": "P05 Yan kol",
+    "operation": "new",
+    "body_name": "P05"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P05 Uclar profil",
+    "plane": "YZ",
+    "offset": -17.78
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     23.6728,
+     -17.272
+    ],
+    "through": [
+     15.7988,
+     -9.398
+    ],
+    "end": [
+     23.6728,
+     -1.524
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      23.6728,
+      -1.524
+     ],
+     [
+      87.1728,
+      -1.524
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     87.1728,
+     -1.524
+    ],
+    "through": [
+     95.0468,
+     -9.398
+    ],
+    "end": [
+     87.1728,
+     -17.272
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      87.1728,
+      -17.272
+     ],
+     [
+      23.6728,
+      -17.272
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "a1",
+     "l1",
+     "a2",
+     "l2"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P05 Uclar profil",
+    "distance": 35.56,
+    "name": "P05 Uclar",
+    "operation": "intersect",
+    "targets": [
+     "P05"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P05L Yan kol profil",
+    "plane": "XY",
+    "offset": -17.272
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.2644,
+      12.7
+     ],
+     [
+      -7.2644,
+      43.36542
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -7.2644,
+     43.36542
+    ],
+    "through": [
+     -7.3828971561,
+     43.9581193644
+    ],
+    "end": [
+     -7.71906,
+     44.46016
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.71906,
+      44.46016
+     ],
+     [
+      -9.90854,
+      46.65218
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -9.90854,
+     46.65218
+    ],
+    "through": [
+     -10.2447028439,
+     47.1542206356
+    ],
+    "end": [
+     -10.3632,
+     47.74692
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -10.3632,
+      47.74692
+     ],
+     [
+      -10.3632,
+      69.44868
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -10.3632,
+     69.44868
+    ],
+    "through": [
+     -10.2447028439,
+     70.0413793644
+    ],
+    "end": [
+     -9.90854,
+     70.54342
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -9.90854,
+      70.54342
+     ],
+     [
+      -7.71906,
+      72.73544
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -7.71906,
+     72.73544
+    ],
+    "through": [
+     -7.3828971561,
+     73.2374806356
+    ],
+    "end": [
+     -7.2644,
+     73.83018
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.2644,
+      73.83018
+     ],
+     [
+      -7.2644,
+      99.06
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.2644,
+      99.06
+     ],
+     [
+      -10.3632,
+      99.06
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -10.3632,
+      99.06
+     ],
+     [
+      -10.3632,
+      75.11542
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -10.3632,
+     75.11542
+    ],
+    "through": [
+     -10.481210842,
+     74.5215473677
+    ],
+    "end": [
+     -10.81786,
+     74.01814
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -10.81786,
+      74.01814
+     ],
+     [
+      -13.00734,
+      71.82866
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -13.00734,
+     71.82866
+    ],
+    "through": [
+     -13.343989158,
+     71.3252526323
+    ],
+    "end": [
+     -13.462,
+     70.73138
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -13.462,
+      70.73138
+     ],
+     [
+      -13.462,
+      46.46422
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -13.462,
+     46.46422
+    ],
+    "through": [
+     -13.343989158,
+     45.8703473677
+    ],
+    "end": [
+     -13.00734,
+     45.36694
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -13.00734,
+      45.36694
+     ],
+     [
+      -10.81786,
+      43.17746
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -10.81786,
+     43.17746
+    ],
+    "through": [
+     -10.481210842,
+     42.6740526323
+    ],
+    "end": [
+     -10.3632,
+     42.08018
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -10.3632,
+      42.08018
+     ],
+     [
+      -10.3632,
+      12.7
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -10.3632,
+      12.7
+     ],
+     [
+      -7.2644,
+      12.7
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "a2",
+     "l3",
+     "a3",
+     "l4",
+     "a4",
+     "l5",
+     "l6",
+     "l7",
+     "a5",
+     "l8",
+     "a6",
+     "l9",
+     "a7",
+     "l10",
+     "a8",
+     "l11",
+     "l12"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P05L Yan kol profil",
+    "distance": 15.748,
+    "name": "P05L Yan kol",
+    "operation": "new",
+    "body_name": "P05L"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P05L Uclar profil",
+    "plane": "YZ",
+    "offset": -17.78
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     23.6728,
+     -17.272
+    ],
+    "through": [
+     15.7988,
+     -9.398
+    ],
+    "end": [
+     23.6728,
+     -1.524
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      23.6728,
+      -1.524
+     ],
+     [
+      87.1728,
+      -1.524
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     87.1728,
+     -1.524
+    ],
+    "through": [
+     95.0468,
+     -9.398
+    ],
+    "end": [
+     87.1728,
+     -17.272
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      87.1728,
+      -17.272
+     ],
+     [
+      23.6728,
+      -17.272
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "a1",
+     "l1",
+     "a2",
+     "l2"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P05L Uclar profil",
+    "distance": 35.56,
+    "name": "P05L Uclar",
+    "operation": "intersect",
+    "targets": [
+     "P05L"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.3632,
+     87.1728,
+     -9.398
+    ],
+    "axis": "X",
+    "radius": 4.7752,
+    "height": 20.7264,
+    "name": "P05 Pim 3.432",
+    "operation": "join",
+    "targets": [
+     "P05"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P05 Bas 3.432 1 profil",
+    "plane": {
+     "origin": [
+      10.3632,
+      87.1728,
+      -9.398
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      5.775198
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     0.0,
+     5.775198
+    ],
+    "through": [
+     0.707105367,
+     5.482305367
+    ],
+    "end": [
+     0.999998,
+     4.7752
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.999998,
+      4.7752
+     ],
+     [
+      0.999998,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.999998,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P05 Bas 3.432 1 profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P05 Bas 3.432 1",
+    "operation": "join",
+    "targets": [
+     "P05"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P05 Bas 3.432 -1 profil",
+    "plane": {
+     "origin": [
+      -10.3632,
+      87.1728,
+      -9.398
+     ],
+     "x_dir": [
+      -1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      5.775198
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     0.0,
+     5.775198
+    ],
+    "through": [
+     0.707105367,
+     5.482305367
+    ],
+    "end": [
+     0.999998,
+     4.7752
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.999998,
+      4.7752
+     ],
+     [
+      0.999998,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.999998,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P05 Bas 3.432 -1 profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P05 Bas 3.432 -1",
+    "operation": "join",
+    "targets": [
+     "P05"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.3632,
+     23.6728,
+     -9.398
+    ],
+    "axis": "X",
+    "radius": 3.175,
+    "height": 20.7264,
+    "name": "P05 Pim 0.932",
+    "operation": "join",
+    "targets": [
+     "P05"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P05 Bas 0.932 1 profil",
+    "plane": {
+     "origin": [
+      10.3632,
+      23.6728,
+      -9.398
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      4.17576
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      4.17576
+     ],
+     [
+      0.59944,
+      4.17576
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.59944,
+      4.17576
+     ],
+     [
+      1.00076,
+      3.77444
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      1.00076,
+      3.77444
+     ],
+     [
+      1.00076,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      1.00076,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P05 Bas 0.932 1 profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P05 Bas 0.932 1",
+    "operation": "join",
+    "targets": [
+     "P05"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P05 Bas 0.932 -1 profil",
+    "plane": {
+     "origin": [
+      -10.3632,
+      23.6728,
+      -9.398
+     ],
+     "x_dir": [
+      -1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      4.17576
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      4.17576
+     ],
+     [
+      0.59944,
+      4.17576
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.59944,
+      4.17576
+     ],
+     [
+      1.00076,
+      3.77444
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      1.00076,
+      3.77444
+     ],
+     [
+      1.00076,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      1.00076,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P05 Bas 0.932 -1 profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P05 Bas 0.932 -1",
+    "operation": "join",
+    "targets": [
+     "P05"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "name": "P05 Birlesim",
+    "target": "P05",
+    "tools": [
+     "P05L"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P06 rod-and-ball profil",
+    "plane": {
+     "origin": [
+      0.0,
+      87.1728,
+      -9.398
+     ],
+     "x_dir": [
+      0,
+      0.2770813090204828,
+      0.9608464748290935
+     ],
+     "y_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -131.39928,
+      0.0
+     ],
+     [
+      -131.39928,
+      4.07924
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -131.39928,
+      4.07924
+     ],
+     [
+      -130.4798,
+      4.99999
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -130.4798,
+      4.99999
+     ],
+     [
+      -110.89894,
+      4.99999
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -110.89894,
+      4.99999
+     ],
+     [
+      -110.89894,
+      7.999984
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -110.89894,
+      7.999984
+     ],
+     [
+      -17.37106,
+      7.999984
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -17.37106,
+      7.999984
+     ],
+     [
+      -16.49984,
+      7.500112
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -16.49984,
+      7.500112
+     ],
+     [
+      0.50038,
+      7.500112
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     0.50038,
+     7.500112
+    ],
+    "through": [
+     5.8037600549,
+     5.3033800549
+    ],
+    "end": [
+     8.000492,
+     0.0
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      8.000492,
+      0.0
+     ],
+     [
+      -131.39928,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "a1",
+     "l8"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P06 rod-and-ball profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P06 rod-and-ball",
+    "operation": "new",
+    "body_name": "P06"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P06 clevis-right profil",
+    "plane": {
+     "origin": [
+      0.0,
+      87.1728,
+      -9.398
+     ],
+     "x_dir": [
+      0,
+      0.2770813090204828,
+      0.9608464748290935
+     ],
+     "y_dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "offset": -12.7
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -16.41348,
+      7.500112
+     ],
+     [
+      -12.06246,
+      3.1496
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -12.06246,
+      3.1496
+     ],
+     [
+      12.7,
+      3.1496
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      12.7,
+      3.1496
+     ],
+     [
+      12.7,
+      11.43
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      12.7,
+      11.43
+     ],
+     [
+      -16.41348,
+      11.43
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -16.41348,
+      11.43
+     ],
+     [
+      -16.41348,
+      7.500112
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P06 clevis-right profil",
+    "distance": 25.4,
+    "name": "P06 clevis-right",
+    "operation": "cut",
+    "targets": [
+     "P06"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P06 clevis-left profil",
+    "plane": {
+     "origin": [
+      0.0,
+      87.1728,
+      -9.398
+     ],
+     "x_dir": [
+      0,
+      0.2770813090204828,
+      0.9608464748290935
+     ],
+     "y_dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "offset": -12.7
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -16.41348,
+      -7.500112
+     ],
+     [
+      -12.06246,
+      -3.1496
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -12.06246,
+      -3.1496
+     ],
+     [
+      12.7,
+      -3.1496
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      12.7,
+      -3.1496
+     ],
+     [
+      12.7,
+      -11.43
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      12.7,
+      -11.43
+     ],
+     [
+      -16.41348,
+      -11.43
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -16.41348,
+      -11.43
+     ],
+     [
+      -16.41348,
+      -7.500112
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P06 clevis-left profil",
+    "distance": 25.4,
+    "name": "P06 clevis-left",
+    "operation": "cut",
+    "targets": [
+     "P06"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -10.16,
+     87.1728,
+     -9.398
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "radius": 4.7752,
+    "height": 20.32,
+    "name": "P06 clevis-pin",
+    "operation": "cut",
+    "targets": [
+     "P06"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     32.3282888516,
+     -199.5846112406
+    ],
+    "axis": [
+     0,
+     0.2770813090204828,
+     0.9608464748290935
+    ],
+    "radius": 26.500074,
+    "height": 97.00006,
+    "name": "P07 barrel",
+    "operation": "new",
+    "body_name": "P07"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 groove-167 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      -0.9743700647852351,
+      0.2161434275753907,
+      -0.06232973260313593
+     ],
+     "y_dir": [
+      -0.22495105434386525,
+      -0.9362200419278885,
+      0.26997973302106554
+     ]
+    },
+    "offset": -109.54004
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      21.80336,
+      -3.2512
+     ],
+     [
+      25.0317,
+      -3.2512
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.0317,
+      -3.2512
+     ],
+     [
+      25.0317,
+      -2.60096
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.0317,
+      -2.60096
+     ],
+     [
+      30.48,
+      -2.60096
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      30.48,
+      -2.60096
+     ],
+     [
+      30.48,
+      2.60096
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      30.48,
+      2.60096
+     ],
+     [
+      25.0317,
+      2.60096
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.0317,
+      2.60096
+     ],
+     [
+      25.0317,
+      3.2512
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.0317,
+      3.2512
+     ],
+     [
+      21.80336,
+      3.2512
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      21.80336,
+      3.2512
+     ],
+     [
+      21.80336,
+      -3.2512
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 groove-167 profil",
+    "distance": 102.08006,
+    "name": "P07 groove-167",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 groove-193 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      -0.9743700647852352,
+      -0.21614342757539048,
+      0.062329732603135866
+     ],
+     "y_dir": [
+      0.22495105434386492,
+      -0.9362200419278887,
+      0.2699797330210656
+     ]
+    },
+    "offset": -109.54004
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      21.80336,
+      -3.2512
+     ],
+     [
+      25.0317,
+      -3.2512
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.0317,
+      -3.2512
+     ],
+     [
+      25.0317,
+      -2.60096
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.0317,
+      -2.60096
+     ],
+     [
+      30.48,
+      -2.60096
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      30.48,
+      -2.60096
+     ],
+     [
+      30.48,
+      2.60096
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      30.48,
+      2.60096
+     ],
+     [
+      25.0317,
+      2.60096
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.0317,
+      2.60096
+     ],
+     [
+      25.0317,
+      3.2512
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.0317,
+      3.2512
+     ],
+     [
+      21.80336,
+      3.2512
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      21.80336,
+      3.2512
+     ],
+     [
+      21.80336,
+      -3.2512
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 groove-193 profil",
+    "distance": 102.08006,
+    "name": "P07 groove-193",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 groove-10 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      0.984807753012208,
+      0.16684923937176613,
+      -0.04811466437697442
+     ],
+     "y_dir": [
+      -0.1736481776669303,
+      0.9462490578661407,
+      -0.2728718213381429
+     ]
+    },
+    "offset": -109.54004
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      30.48,
+      -1.524
+     ],
+     [
+      30.48,
+      1.524
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      30.48,
+      1.524
+     ],
+     [
+      25.451174925,
+      1.524
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     25.451174925,
+     1.524
+    ],
+    "through": [
+     21.90496,
+     0.0
+    ],
+    "end": [
+     25.451174925,
+     -1.524
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.451174925,
+      -1.524
+     ],
+     [
+      30.48,
+      -1.524
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "a1",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 groove-10 profil",
+    "distance": 102.08006,
+    "name": "P07 groove-10",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 groove-350 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      0.984807753012208,
+      -0.16684923937176613,
+      0.04811466437697442
+     ],
+     "y_dir": [
+      0.17364817766693041,
+      0.9462490578661407,
+      -0.2728718213381429
+     ]
+    },
+    "offset": -109.54004
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      30.48,
+      -1.524
+     ],
+     [
+      30.48,
+      1.524
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      30.48,
+      1.524
+     ],
+     [
+      25.451174925,
+      1.524
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     25.451174925,
+     1.524
+    ],
+    "through": [
+     21.90496,
+     0.0
+    ],
+    "end": [
+     25.451174925,
+     -1.524
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.451174925,
+      -1.524
+     ],
+     [
+      30.48,
+      -1.524
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "a1",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 groove-350 profil",
+    "distance": 102.08006,
+    "name": "P07 groove-350",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 head-block profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ]
+    },
+    "offset": -9.99998
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     23.50008,
+     -26.500074
+    ],
+    "through": [
+     27.7423529916,
+     -24.7428669916
+    ],
+    "end": [
+     29.49956,
+     -20.500594
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      29.49956,
+      -20.500594
+     ],
+     [
+      29.49956,
+      20.500594
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     29.49956,
+     20.500594
+    ],
+    "through": [
+     27.7423529916,
+     24.7428669916
+    ],
+    "end": [
+     23.50008,
+     26.500074
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      23.50008,
+      26.500074
+     ],
+     [
+      -23.50008,
+      26.500074
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -23.50008,
+     26.500074
+    ],
+    "through": [
+     -27.7423529916,
+     24.7428669916
+    ],
+    "end": [
+     -29.49956,
+     20.500594
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -29.49956,
+      20.500594
+     ],
+     [
+      -29.49956,
+      -20.500594
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -29.49956,
+     -20.500594
+    ],
+    "through": [
+     -27.7423529916,
+     -24.7428669916
+    ],
+    "end": [
+     -23.50008,
+     -26.500074
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -23.50008,
+      -26.500074
+     ],
+     [
+      23.50008,
+      -26.500074
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "a1",
+     "l1",
+     "a2",
+     "l2",
+     "a3",
+     "l3",
+     "a4",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 head-block profil",
+    "distance": 24.00046,
+    "name": "P07 head-block",
+    "operation": "join",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 flat-90 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      6.123233995736766e-17,
+      0.9608464748290935,
+      -0.2770813090204828
+     ],
+     "y_dir": [
+      -1.0,
+      1.1766975598714673e-16,
+      -3.393267381954929e-17
+     ]
+    },
+    "offset": -109.54004
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.00122,
+      -15.24
+     ],
+     [
+      33.02,
+      -15.24
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      33.02,
+      -15.24
+     ],
+     [
+      33.02,
+      15.24
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      33.02,
+      15.24
+     ],
+     [
+      25.00122,
+      15.24
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.00122,
+      15.24
+     ],
+     [
+      25.00122,
+      -15.24
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 flat-90 profil",
+    "distance": 18.53946,
+    "name": "P07 flat-90",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 flat-135 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      -0.7071067811865475,
+      0.6794210580308414,
+      -0.1959260725484287
+     ],
+     "y_dir": [
+      -0.7071067811865477,
+      -0.6794210580308413,
+      0.19592607254842867
+     ]
+    },
+    "offset": -109.54004
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.00122,
+      -15.24
+     ],
+     [
+      33.02,
+      -15.24
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      33.02,
+      -15.24
+     ],
+     [
+      33.02,
+      15.24
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      33.02,
+      15.24
+     ],
+     [
+      25.00122,
+      15.24
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.00122,
+      15.24
+     ],
+     [
+      25.00122,
+      -15.24
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 flat-135 profil",
+    "distance": 18.53946,
+    "name": "P07 flat-135",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 underside profil",
+    "plane": {
+     "origin": [
+      0.0,
+      13.591794,
+      -194.181476
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      -0.007746,
+      -0.99997
+     ]
+    },
+    "offset": -50.8
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -38.1,
+      -152.4
+     ],
+     [
+      38.1,
+      -152.4
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      38.1,
+      -152.4
+     ],
+     [
+      38.1,
+      50.8
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      38.1,
+      50.8
+     ],
+     [
+      -38.1,
+      50.8
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -38.1,
+      50.8
+     ],
+     [
+      -38.1,
+      -152.4
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 underside profil",
+    "distance": 50.8,
+    "name": "P07 underside",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     38.1471958395,
+     -179.4061434597
+    ],
+    "axis": [
+     0,
+     0.2770813090204828,
+     0.9608464748290935
+    ],
+    "radius": 7.999984,
+    "height": 104.14,
+    "name": "P07 rod-bore",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 trunnion-right profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      29.49956,
+      0.0
+     ],
+     [
+      29.49956,
+      3.937
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      29.49956,
+      3.937
+     ],
+     [
+      40.3225,
+      3.937
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      40.3225,
+      3.937
+     ],
+     [
+      40.67556,
+      3.58394
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      40.67556,
+      3.58394
+     ],
+     [
+      40.67556,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      40.67556,
+      0.0
+     ],
+     [
+      29.49956,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P07 trunnion-right profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P07 trunnion-right",
+    "operation": "join",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 socket-right profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ],
+     "y_dir": [
+      0,
+      0.2770813090204828,
+      0.9608464748290935
+     ]
+    },
+    "offset": 36.61156
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.0447,
+      1.1805080954
+     ],
+     [
+      0.0,
+      2.3610161908
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      2.3610161908
+     ],
+     [
+      -2.0447,
+      1.1805080954
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.0447,
+      1.1805080954
+     ],
+     [
+      -2.0447,
+      -1.1805080954
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.0447,
+      -1.1805080954
+     ],
+     [
+      -0.0,
+      -2.3610161908
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.0,
+      -2.3610161908
+     ],
+     [
+      2.0447,
+      -1.1805080954
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.0447,
+      -1.1805080954
+     ],
+     [
+      2.0447,
+      1.1805080954
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 socket-right profil",
+    "distance": 6.56844,
+    "name": "P07 socket-right",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 trunnion-left profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      -1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      29.49956,
+      0.0
+     ],
+     [
+      29.49956,
+      3.937
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      29.49956,
+      3.937
+     ],
+     [
+      40.3225,
+      3.937
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      40.3225,
+      3.937
+     ],
+     [
+      40.67556,
+      3.58394
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      40.67556,
+      3.58394
+     ],
+     [
+      40.67556,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      40.67556,
+      0.0
+     ],
+     [
+      29.49956,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P07 trunnion-left profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P07 trunnion-left",
+    "operation": "join",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 socket-left profil",
+    "plane": {
+     "origin": [
+      0.0,
+      61.976,
+      -96.774
+     ],
+     "x_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ],
+     "y_dir": [
+      0,
+      0.2770813090204828,
+      0.9608464748290935
+     ]
+    },
+    "offset": -43.18
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.0447,
+      1.1805080954
+     ],
+     [
+      0.0,
+      2.3610161908
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      2.3610161908
+     ],
+     [
+      -2.0447,
+      1.1805080954
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.0447,
+      1.1805080954
+     ],
+     [
+      -2.0447,
+      -1.1805080954
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.0447,
+      -1.1805080954
+     ],
+     [
+      -0.0,
+      -2.3610161908
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.0,
+      -2.3610161908
+     ],
+     [
+      2.0447,
+      -1.1805080954
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.0447,
+      -1.1805080954
+     ],
+     [
+      2.0447,
+      1.1805080954
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 socket-left profil",
+    "distance": 6.56844,
+    "name": "P07 socket-left",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     42.3703349906,
+     -81.7543442037
+    ],
+    "axis": [
+     0,
+     0.2770813090204828,
+     0.9608464748290935
+    ],
+    "radius": 4.0005,
+    "height": 6.35,
+    "name": "P07 counterbore-1",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     42.3703349906,
+     -81.7543442037
+    ],
+    "axis": [
+     0,
+     0.2770813090204828,
+     0.9608464748290935
+    ],
+    "radius": 3.50012,
+    "height": 4.40182,
+    "name": "P07 screw-1",
+    "operation": "join",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 socket-1 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      39.8768193329,
+      -90.4012130169
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ]
+    },
+    "offset": 11.50112
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.00025,
+      1.1548448759
+     ],
+     [
+      0.0,
+      2.3096897519
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      2.3096897519
+     ],
+     [
+      -2.00025,
+      1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.00025,
+      1.1548448759
+     ],
+     [
+      -2.00025,
+      -1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.00025,
+      -1.1548448759
+     ],
+     [
+      -0.0,
+      -2.3096897519
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.0,
+      -2.3096897519
+     ],
+     [
+      2.00025,
+      -1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.00025,
+      -1.1548448759
+     ],
+     [
+      2.00025,
+      1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 socket-1 profil",
+    "distance": 3.73888,
+    "name": "P07 socket-1",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     16.26362,
+     80.0963576027,
+     -92.6334763058
+    ],
+    "axis": [
+     0,
+     0.2770813090204828,
+     0.9608464748290935
+    ],
+    "radius": 4.0005,
+    "height": 6.35,
+    "name": "P07 counterbore-2",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     16.26362,
+     80.0963576027,
+     -92.6334763058
+    ],
+    "axis": [
+     0,
+     0.2770813090204828,
+     0.9608464748290935
+    ],
+    "radius": 3.50012,
+    "height": 4.40182,
+    "name": "P07 screw-2",
+    "operation": "join",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 socket-2 profil",
+    "plane": {
+     "origin": [
+      16.26362,
+      77.602841945,
+      -101.280345119
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ]
+    },
+    "offset": 11.50112
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.00025,
+      1.1548448759
+     ],
+     [
+      0.0,
+      2.3096897519
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      2.3096897519
+     ],
+     [
+      -2.00025,
+      1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.00025,
+      1.1548448759
+     ],
+     [
+      -2.00025,
+      -1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.00025,
+      -1.1548448759
+     ],
+     [
+      -0.0,
+      -2.3096897519
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.0,
+      -2.3096897519
+     ],
+     [
+      2.00025,
+      -1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.00025,
+      -1.1548448759
+     ],
+     [
+      2.00025,
+      1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 socket-2 profil",
+    "distance": 3.73888,
+    "name": "P07 socket-2",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -16.26362,
+     80.0963576027,
+     -92.6334763058
+    ],
+    "axis": [
+     0,
+     0.2770813090204828,
+     0.9608464748290935
+    ],
+    "radius": 4.0005,
+    "height": 6.35,
+    "name": "P07 counterbore-3",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     -16.26362,
+     80.0963576027,
+     -92.6334763058
+    ],
+    "axis": [
+     0,
+     0.2770813090204828,
+     0.9608464748290935
+    ],
+    "radius": 3.50012,
+    "height": 4.40182,
+    "name": "P07 screw-3",
+    "operation": "join",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 socket-3 profil",
+    "plane": {
+     "origin": [
+      -16.26362,
+      77.602841945,
+      -101.280345119
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ]
+    },
+    "offset": 11.50112
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.00025,
+      1.1548448759
+     ],
+     [
+      0.0,
+      2.3096897519
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      2.3096897519
+     ],
+     [
+      -2.00025,
+      1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.00025,
+      1.1548448759
+     ],
+     [
+      -2.00025,
+      -1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.00025,
+      -1.1548448759
+     ],
+     [
+      -0.0,
+      -2.3096897519
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.0,
+      -2.3096897519
+     ],
+     [
+      2.00025,
+      -1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.00025,
+      -1.1548448759
+     ],
+     [
+      2.00025,
+      1.1548448759
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "P07 socket-3 profil",
+    "distance": 3.73888,
+    "name": "P07 socket-3",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 plug-port profil",
+    "plane": {
+     "origin": [
+      0.0,
+      62.5298799951,
+      -94.8532871137
+     ],
+     "x_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ],
+     "y_dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      14.22908,
+      0.0
+     ],
+     [
+      16.7005,
+      4.27736
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      16.7005,
+      4.27736
+     ],
+     [
+      18.49882,
+      4.27736
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.49882,
+      4.27736
+     ],
+     [
+      25.86482,
+      4.5085
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.86482,
+      4.5085
+     ],
+     [
+      26.500074,
+      5.1435
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      26.500074,
+      5.1435
+     ],
+     [
+      29.21,
+      5.1435
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      29.21,
+      5.1435
+     ],
+     [
+      29.21,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      29.21,
+      0.0
+     ],
+     [
+      14.22908,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P07 plug-port profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P07 plug-port",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H1 hex-head profil",
+    "plane": "XZ",
+    "offset": 31.1277
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      -89.746230229
+     ],
+     [
+      -7.112,
+      -85.6401151145
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.112,
+      -85.6401151145
+     ],
+     [
+      -7.112,
+      -77.4278848855
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.112,
+      -77.4278848855
+     ],
+     [
+      0.0,
+      -73.321769771
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      -73.321769771
+     ],
+     [
+      7.112,
+      -77.4278848855
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.112,
+      -77.4278848855
+     ],
+     [
+      7.112,
+      -85.6401151145
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.112,
+      -85.6401151145
+     ],
+     [
+      0.0,
+      -89.746230229
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "H1 hex-head profil",
+    "distance": 6.35,
+    "name": "H1 hex-head",
+    "operation": "new",
+    "body_name": "H1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     37.4777,
+     81.534
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "radius": 4.7625,
+    "height": 69.85,
+    "name": "H1 shank",
+    "operation": "join",
+    "targets": [
+     "H1"
+    ]
+   }
+  },
+  {
+   "command": "solid.thread",
+   "params": {
+    "name": "H1-unc-3-8-16",
+    "designation": "3/8-16 UNC",
+    "hand": "right",
+    "face": [
+     4.762499999999999,
+     101.6,
+     81.53399999999999
+    ],
+    "modeled": true,
+    "tip": "start",
+    "chamfer_depth": 1.1912599999999998,
+    "from": [
+     0,
+     107.32770000000001,
+     81.53399999999999
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H2-b saddle-lips profil",
+    "plane": "XY",
+    "offset": 66.294
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -9.525,
+      45.4279
+     ],
+     [
+      9.525,
+      45.4279
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     9.525,
+     45.4279
+    ],
+    "through": [
+     10.2303118501,
+     47.1140397285
+    ],
+    "end": [
+     11.90752,
+     47.8409
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      11.90752,
+      47.8409
+     ],
+     [
+      11.90752,
+      45.4787
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     11.90752,
+     45.4787
+    ],
+    "through": [
+     11.1410128757,
+     43.8525126798
+    ],
+    "end": [
+     9.525,
+     43.0657
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      9.525,
+      43.0657
+     ],
+     [
+      -9.525,
+      43.0657
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -9.525,
+     43.0657
+    ],
+    "through": [
+     -11.1410128757,
+     43.8525126798
+    ],
+    "end": [
+     -11.90752,
+     45.4787
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -11.90752,
+      45.4787
+     ],
+     [
+      -11.90752,
+      47.8409
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -11.90752,
+     47.8409
+    ],
+    "through": [
+     -10.2303118501,
+     47.1140397285
+    ],
+    "end": [
+     -9.525,
+     45.4279
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "a2",
+     "l3",
+     "a3",
+     "l4",
+     "a4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "H2-b saddle-lips profil",
+    "distance": 30.48,
+    "name": "H2-b saddle-lips",
+    "operation": "new",
+    "body_name": "H2-b"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     41.6179,
+     81.534
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "radius": 12.7,
+    "height": 7.62,
+    "name": "H2-b trim",
+    "operation": "intersect",
+    "targets": [
+     "H2-b"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     41.6179,
+     81.534
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "radius": 5.2197,
+    "height": 7.62,
+    "name": "H2-b bore",
+    "operation": "cut",
+    "targets": [
+     "H2-b"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H2-a saddle-lips profil",
+    "plane": "XY",
+    "offset": 66.294
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -9.525,
+      65.4177
+     ],
+     [
+      9.525,
+      65.4177
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     9.525,
+     65.4177
+    ],
+    "through": [
+     10.2303118501,
+     63.7315602715
+    ],
+    "end": [
+     11.90752,
+     63.0047
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      11.90752,
+      63.0047
+     ],
+     [
+      11.90752,
+      65.3669
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     11.90752,
+     65.3669
+    ],
+    "through": [
+     11.1410128757,
+     66.9930873202
+    ],
+    "end": [
+     9.525,
+     67.7799
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      9.525,
+      67.7799
+     ],
+     [
+      -9.525,
+      67.7799
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -9.525,
+     67.7799
+    ],
+    "through": [
+     -11.1410128757,
+     66.9930873202
+    ],
+    "end": [
+     -11.90752,
+     65.3669
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -11.90752,
+      65.3669
+     ],
+     [
+      -11.90752,
+      63.0047
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.arc.three_point",
+   "params": {
+    "start": [
+     -11.90752,
+     63.0047
+    ],
+    "through": [
+     -10.2303118501,
+     63.7315602715
+    ],
+    "end": [
+     -9.525,
+     65.4177
+    ],
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "a1",
+     "l2",
+     "a2",
+     "l3",
+     "a3",
+     "l4",
+     "a4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "H2-a saddle-lips profil",
+    "distance": 30.48,
+    "name": "H2-a saddle-lips",
+    "operation": "new",
+    "body_name": "H2-a"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     61.6077,
+     81.534
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "radius": 12.7,
+    "height": 7.62,
+    "name": "H2-a trim",
+    "operation": "intersect",
+    "targets": [
+     "H2-a"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     0.0,
+     61.6077,
+     81.534
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "radius": 5.2197,
+    "height": 7.62,
+    "name": "H2-a bore",
+    "operation": "cut",
+    "targets": [
+     "H2-a"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H3-b hex-body profil",
+    "plane": "XZ",
+    "offset": 37.4777
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      -89.746230229
+     ],
+     [
+      -7.112,
+      -85.6401151145
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.112,
+      -85.6401151145
+     ],
+     [
+      -7.112,
+      -77.4278848855
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.112,
+      -77.4278848855
+     ],
+     [
+      0.0,
+      -73.321769771
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      -73.321769771
+     ],
+     [
+      7.112,
+      -77.4278848855
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.112,
+      -77.4278848855
+     ],
+     [
+      7.112,
+      -85.6401151145
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.112,
+      -85.6401151145
+     ],
+     [
+      0.0,
+      -89.746230229
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "H3-b hex-body profil",
+    "distance": 5.588,
+    "name": "H3-b hex-body",
+    "operation": "new",
+    "body_name": "H3-b"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H3-b chamfers-and-bore profil",
+    "plane": {
+     "origin": [
+      0.0,
+      37.4777,
+      81.534
+     ],
+     "x_dir": [
+      0,
+      1,
+      0
+     ],
+     "y_dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      4.7625
+     ],
+     [
+      0.0,
+      7.112
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      7.112
+     ],
+     [
+      0.4083545693,
+      8.636
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.4083545693,
+      8.636
+     ],
+     [
+      5.1796454307,
+      8.636
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.1796454307,
+      8.636
+     ],
+     [
+      5.588,
+      7.112
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.588,
+      7.112
+     ],
+     [
+      5.588,
+      4.7625
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.588,
+      4.7625
+     ],
+     [
+      4.72694,
+      3.90144
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.72694,
+      3.90144
+     ],
+     [
+      0.86106,
+      3.90144
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.86106,
+      3.90144
+     ],
+     [
+      0.0,
+      4.7625
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "H3-b chamfers-and-bore profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "H3-b chamfers-and-bore",
+    "operation": "intersect",
+    "targets": [
+     "H3-b"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H3-a hex-body profil",
+    "plane": "XZ",
+    "offset": 67.7799
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      -89.746230229
+     ],
+     [
+      -7.112,
+      -85.6401151145
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.112,
+      -85.6401151145
+     ],
+     [
+      -7.112,
+      -77.4278848855
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.112,
+      -77.4278848855
+     ],
+     [
+      0.0,
+      -73.321769771
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      -73.321769771
+     ],
+     [
+      7.112,
+      -77.4278848855
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.112,
+      -77.4278848855
+     ],
+     [
+      7.112,
+      -85.6401151145
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.112,
+      -85.6401151145
+     ],
+     [
+      0.0,
+      -89.746230229
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "H3-a hex-body profil",
+    "distance": 5.588,
+    "name": "H3-a hex-body",
+    "operation": "new",
+    "body_name": "H3-a"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H3-a chamfers-and-bore profil",
+    "plane": {
+     "origin": [
+      0.0,
+      67.7799,
+      81.534
+     ],
+     "x_dir": [
+      0,
+      1,
+      0
+     ],
+     "y_dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      4.7625
+     ],
+     [
+      0.0,
+      7.112
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      7.112
+     ],
+     [
+      0.4083545693,
+      8.636
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.4083545693,
+      8.636
+     ],
+     [
+      5.1796454307,
+      8.636
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.1796454307,
+      8.636
+     ],
+     [
+      5.588,
+      7.112
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.588,
+      7.112
+     ],
+     [
+      5.588,
+      4.7625
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.588,
+      4.7625
+     ],
+     [
+      4.72694,
+      3.90144
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.72694,
+      3.90144
+     ],
+     [
+      0.86106,
+      3.90144
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.86106,
+      3.90144
+     ],
+     [
+      0.0,
+      4.7625
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "H3-a chamfers-and-bore profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "H3-a chamfers-and-bore",
+    "operation": "intersect",
+    "targets": [
+     "H3-a"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H4 seven-ridges profil",
+    "plane": {
+     "origin": [
+      0.0,
+      87.9923826807,
+      -102.1959623068
+     ],
+     "x_dir": [
+      0,
+      0.9608464748290935,
+      -0.2770813090204828
+     ],
+     "y_dir": [
+      1,
+      0,
+      0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      5.21462
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      5.21462
+     ],
+     [
+      -0.6604,
+      5.1943
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.6604,
+      5.1943
+     ],
+     [
+      -0.6604,
+      4.42976
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.6604,
+      4.42976
+     ],
+     [
+      -1.1303,
+      5.17906
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -1.1303,
+      5.17906
+     ],
+     [
+      -1.61036,
+      4.38404
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -1.61036,
+      4.38404
+     ],
+     [
+      -2.09042,
+      5.14858
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.09042,
+      5.14858
+     ],
+     [
+      -2.57048,
+      4.35356
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.57048,
+      4.35356
+     ],
+     [
+      -3.05054,
+      5.12064
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -3.05054,
+      5.12064
+     ],
+     [
+      -3.5306,
+      4.32562
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -3.5306,
+      4.32562
+     ],
+     [
+      -4.01066,
+      5.09016
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -4.01066,
+      5.09016
+     ],
+     [
+      -4.49072,
+      4.29514
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -4.49072,
+      4.29514
+     ],
+     [
+      -4.97078,
+      5.05968
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -4.97078,
+      5.05968
+     ],
+     [
+      -5.45084,
+      4.26466
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -5.45084,
+      4.26466
+     ],
+     [
+      -5.9309,
+      5.0292
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -5.9309,
+      5.0292
+     ],
+     [
+      -6.41096,
+      4.23418
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -6.41096,
+      4.23418
+     ],
+     [
+      -6.89102,
+      5.00126
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -6.89102,
+      5.00126
+     ],
+     [
+      -7.36854,
+      4.20624
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.36854,
+      4.20624
+     ],
+     [
+      -7.36854,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.36854,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10",
+     "l11",
+     "l12",
+     "l13",
+     "l14",
+     "l15",
+     "l16",
+     "l17",
+     "l18",
+     "l19"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "H4 seven-ridges profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "H4 seven-ridges",
+    "operation": "new",
+    "body_name": "H4"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "H4 socket profil",
+    "plane": {
+     "origin": [
+      0.0,
+      87.9923826807,
+      -102.1959623068
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      -0.2770813090204828,
+      -0.9608464748290935
+     ]
+    },
+    "offset": -1.8415
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      2.749630657
+     ],
+     [
+      -2.38125,
+      1.3748153285
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.38125,
+      1.3748153285
+     ],
+     [
+      -2.38125,
+      -1.3748153285
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.38125,
+      -1.3748153285
+     ],
+     [
+      0.0,
+      -2.749630657
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      -2.749630657
+     ],
+     [
+      2.38125,
+      -1.3748153285
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.38125,
+      -1.3748153285
+     ],
+     [
+      2.38125,
+      1.3748153285
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.38125,
+      1.3748153285
+     ],
+     [
+      0.0,
+      2.749630657
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "H4 socket profil",
+    "distance": 2.0955,
+    "name": "H4 socket",
+    "operation": "cut",
+    "targets": [
+     "H4"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 rear-port-90 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      34.4065704596,
+      -192.3776669545
+     ],
+     "x_dir": [
+      6.123233995736766e-17,
+      0.9608464748290935,
+      -0.2770813090204828
+     ],
+     "y_dir": [
+      1.0,
+      0.0,
+      -0.0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      11.08202,
+      0.0
+     ],
+     [
+      12.99972,
+      3.32232
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      12.99972,
+      3.32232
+     ],
+     [
+      18.29816,
+      3.32232
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.29816,
+      3.32232
+     ],
+     [
+      18.29816,
+      4.4704
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.29816,
+      4.4704
+     ],
+     [
+      27.94,
+      4.4704
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      27.94,
+      4.4704
+     ],
+     [
+      27.94,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      27.94,
+      0.0
+     ],
+     [
+      11.08202,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P07 rear-port-90 profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P07 rear-port-90",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "solid.thread",
+   "params": {
+    "name": "P07-npt-90",
+    "faces": [
+     {
+      "body": "P07",
+      "point": [
+       4.470400000000001,
+       57.34774089264063,
+       -198.99326028871243
+      ]
+     }
+    ],
+    "form": "npt",
+    "designation": "1/8-27 NPT",
+    "modeled": true,
+    "from": [
+     1.5308832023889394e-15,
+     58.428904563047816,
+     -199.30503771924847
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 countersink-90 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      34.4065704596,
+      -192.3776669545
+     ],
+     "x_dir": [
+      6.123233995736766e-17,
+      0.9608464748290935,
+      -0.2770813090204828
+     ],
+     "y_dir": [
+      1.0,
+      0.0,
+      -0.0
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      19.39544,
+      0.0
+     ],
+     [
+      25.908,
+      6.51256
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.908,
+      6.51256
+     ],
+     [
+      25.908,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.908,
+      0.0
+     ],
+     [
+      19.39544,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P07 countersink-90 profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P07 countersink-90",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 rear-port-135 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      34.4065704596,
+      -192.3776669545
+     ],
+     "x_dir": [
+      -0.7071067811865475,
+      0.6794210580308414,
+      -0.1959260725484287
+     ],
+     "y_dir": [
+      0.7071067811865476,
+      0.6794210580308414,
+      -0.1959260725484287
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      11.08202,
+      0.0
+     ],
+     [
+      12.99972,
+      3.32232
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      12.99972,
+      3.32232
+     ],
+     [
+      18.29816,
+      3.32232
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.29816,
+      3.32232
+     ],
+     [
+      18.29816,
+      4.4704
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.29816,
+      4.4704
+     ],
+     [
+      27.94,
+      4.4704
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      27.94,
+      4.4704
+     ],
+     [
+      27.94,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      27.94,
+      0.0
+     ],
+     [
+      11.08202,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P07 rear-port-135 profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P07 rear-port-135",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  },
+  {
+   "command": "solid.thread",
+   "params": {
+    "name": "P07-npt-135",
+    "faces": [
+     {
+      "body": "P07",
+      "point": [
+       -13.721831352993663,
+       53.66571153898663,
+       -197.93146577742618
+      ]
+     }
+    ],
+    "form": "npt",
+    "designation": "1/8-27 NPT",
+    "modeled": true,
+    "from": [
+     -17.678532199936733,
+     51.39292580408301,
+     -197.27605779805862
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "P07 countersink-135 profil",
+    "plane": {
+     "origin": [
+      0.0,
+      34.4065704596,
+      -192.3776669545
+     ],
+     "x_dir": [
+      -0.7071067811865475,
+      0.6794210580308414,
+      -0.1959260725484287
+     ],
+     "y_dir": [
+      0.7071067811865476,
+      0.6794210580308414,
+      -0.1959260725484287
+     ]
+    },
+    "offset": 0.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      19.39544,
+      0.0
+     ],
+     [
+      25.908,
+      6.51256
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.908,
+      6.51256
+     ],
+     [
+      25.908,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.908,
+      0.0
+     ],
+     [
+      19.39544,
+      0.0
+     ]
+    ],
+    "infer": false,
+    "connect": false
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "P07 countersink-135 profil",
+    "axis": "x",
+    "angle": "360 deg",
+    "name": "P07 countersink-135",
+    "operation": "cut",
+    "targets": [
+     "P07"
+    ]
+   }
+  }
+ ]
+}
