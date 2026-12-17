@@ -7,6 +7,20 @@ Türkişi Engineering'in canlı yayın serisi. Yapay zekâ araçlarıyla (Claude
 - **İlk bölüm:** 8 Aralık 2026 Salı · **Final:** 7 Ocak 2027 Perşembe
 - **Oynatma listesi:** [YouTube'da seri](https://www.youtube.com/playlist?list=PLRKbOqLnVLfQ)
 
+## Bölüm 4 · Pnömatik mengene nasıl çalışır?
+
+<p align="center">
+  <a href="bolum-04/"><img src="bolum-04/hareket/mengene-sade.gif" width="660" alt="Piston mili geri çekilirken turuncu bağlantı kolları mavi baskı kolunu kaldırıyor. Mil uzadığında mengene kapanıyor."></a>
+</p>
+
+| İzometrik görünüş | Üst görünüş | Silindirin boyuna kesiti |
+|:---:|:---:|:---:|
+| [![Kapalı mengenenin gövdesi ve baskı vidası](bolum-04/hareket/views/hareket-r1-izo.png)](bolum-04/hareket/views/hareket-r1-izo.png) | [![Çatallı kol ve yan bağlantılar üstten](bolum-04/hareket/views/hareket-r1-ust.png)](bolum-04/hareket/views/hareket-r1-ust.png) | [![Piston mili ile kör yuvanın dibi arasındaki boşluk](bolum-04/hareket/views/hareket-r1-kesit-x0.png)](bolum-04/hareket/views/hareket-r1-kesit-x0.png) |
+
+**Kol 95° açılabilir mi?** Animasyon katalogdaki 95° hareketi gösteriyor. SolidCraft modelinde ise mil yaklaşık 53,27°’de yuva dibine ulaşıyor. Kesite tıklayıp milin ne kadar geri çekilebildiğini inceleyebilirsin.
+
+[**Bölüm 4 ve SolidCraft dosyaları →**](bolum-04/) · [53° çevrimini izle](bolum-04/hareket/mengene-53.gif) · [Yayını aç](https://youtu.be/Uyi-0OIiNaU) · [Kurs takvimi](#takvim)
+
 ## Kimin için?
 
 Yapay zekâ ile CAD yapmak isteyen herkes için: CAD bilen ama yapay zekâ araçlarını hiç kurmamış mühendis de, kod yazmayan izleyici de ilk bölümden başlayıp seriyi takip edebilir. Sorular yayın sohbetinde ve [Discussions](https://github.com/TurkisiEngineering/turkisi-cad-hub/discussions)'ta cevaplanır.
