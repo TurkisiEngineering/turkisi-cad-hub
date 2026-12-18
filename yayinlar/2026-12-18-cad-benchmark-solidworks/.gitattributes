@@ -1,0 +1,4 @@
+# CAD dosyalarý birebir saklanýr
+*.SLDPRT binary
+*.SLDASM binary
+*.STEP -text -diff

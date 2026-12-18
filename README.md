@@ -97,6 +97,8 @@ Kendi reponu bu listeye eklemek istiyorsan **Projelerimiz** kategorisinde payla�
 
 Canlı yayınlarda kullandığımız girdiler ve ajanların sonuçları (STEP, STL, NX dosyaları, renderlar): [yayinlar/](yayinlar/).
 
+**Yeni:** [CAD benchmark P00–P20](yayinlar/2026-12-18-cad-benchmark-solidworks/). Yalnız yazılı şartnameden SolidWorks'te kurulan 20 model; STEP ve SolidWorks dosyaları, ölçüm tablosuyla.
+
 ## Kurallar
 
 Kısaca: saygılı ol, gizli/NDA'lı müşteri dosyası paylaşma, reklam yapma, soruna log ve ekran görüntüsü ekle. Tamamı: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
