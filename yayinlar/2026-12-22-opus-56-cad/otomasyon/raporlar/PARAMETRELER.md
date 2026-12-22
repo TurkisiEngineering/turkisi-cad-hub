@@ -1,15 +1,15 @@
 # ANA PARAMETRELER
 
-`parameters.list`, son `.sc` dosyası: 89 kullanıcı parametresi. Çapı değiştirme denemesi: `PARAMETRE_TESTI.md`.
+`parameters.list`, son `.sc` dosyası: 91 kullanıcı parametresi. Çapı değiştirme denemesi: `PARAMETRE_TESTI.md`.
 
 | ad | ifade | değer | birim | kaç yerde kullanılıyor |
 |---|---|---|---|---|
-| `workpiece_diameter` | `40 mm` | 40 | mm | 21 |
+| `workpiece_diameter` | `40 mm` | 40 | mm | 25 |
 | `workpiece_height` | `20 mm` | 20 | mm | 7 |
-| `workpiece_bore` | `20 mm` | 20 | mm | 6 |
-| `bush_id` | `14 mm` | 14 | mm | 2 |
+| `workpiece_bore` | `20 mm` | 20 | mm | 8 |
+| `bush_id` | `14 mm` | 14 | mm | 3 |
 | `bush_length` | `20 mm` | 20 | mm | 2 |
-| `station_count` | `6` | 6 |  | 5 |
+| `station_count` | `6` | 6 |  | 7 |
 | `table_pitch_diameter` | `200 mm` | 200 | mm | 2 |
 | `main_shaft_rpm` | `30` | 30 |  | 0 |
 | `geneva_center_distance` | `100 mm` | 100 | mm | 3 |
@@ -37,19 +37,19 @@
 | `platen_stroke` | `32 mm` | 32 | mm | 5 |
 | `eject_lift` | `39.5 mm` | 39,5 | mm | 8 |
 | `eject_push` | `62 mm` | 62 | mm | 2 |
-| `bush_stroke` | `45 mm` | 45 | mm | 4 |
-| `mag_stroke` | `65 mm` | 65 | mm | 7 |
+| `bush_stroke` | `45 mm` | 45 | mm | 5 |
+| `mag_stroke` | `65 mm` | 65 | mm | 8 |
 | `z_part` | `380 mm` | 380 | mm | 13 |
 | `z_deck` | `300 mm` | 300 | mm | 7 |
 | `helical_d` | `45.2548 mm` | 45,2548 | mm | 1 |
 | `faz` | `0.137 deg` | 0,137 | deg | 2 |
-| `Rp` | `table_pitch_diameter/2` | 100 | mm | 17 |
-| `robot_R` | `transfer_distance/2/sin(transfer_angle/2)` | 113,1371 | mm | 34 |
-| `robot_x` | `Rp+robot_R` | 213,1371 | mm | 81 |
-| `dik_y` | `cam_y-helical_d` | 54,7452 | mm | 10 |
-| `dik_x` | `sqrt(geneva_center_distance^2-dik_y^2)` | 83,6837 | mm | 9 |
+| `Rp` | `table_pitch_diameter/2` | 100 | mm | 22 |
+| `robot_R` | `transfer_distance/2/sin(transfer_angle/2)` | 113,1371 | mm | 35 |
+| `robot_x` | `Rp+robot_R` | 213,1371 | mm | 82 |
+| `dik_y` | `cam_y-helical_d` | 54,7452 | mm | 9 |
+| `dik_x` | `sqrt(geneva_center_distance^2-dik_y^2)` | 83,6837 | mm | 8 |
 | `dik_aci` | `atan2(dik_y,dik_x)` | 33,1924 | deg | 2 |
-| `pim_R` | `geneva_center_distance*sin(30 deg)` | 50 | mm | 2 |
+| `pim_R` | `geneva_center_distance*sin(180 deg/station_count)` | 50 | mm | 2 |
 | `z_top` | `z_part+workpiece_height` | 400 | mm | 0 |
 | `rf` | `follower_diameter/2` | 12 | mm | 10 |
 | `R0` | `cam_base_radius+rf` | 68 | mm | 11 |
@@ -59,7 +59,7 @@
 | `qd` | `sqrt(cqy^2+cqzu^2)` | 97,0824 | mm | 3 |
 | `chi_u` | `180 deg+atan2(cqzu,cqy)-acos((qd^2+follower_arm^2-R0^2)/(2*qd*follower_arm))` | 170,6558 | deg | 15 |
 | `chi_l` | `180 deg+atan2(cqzl,cqy)+acos((qd^2+follower_arm^2-R0^2)/(2*qd*follower_arm))` | 189,3442 | deg | 3 |
-| `cark_R` | `geneva_center_distance*cos(30 deg)` | 86,6025 | mm | 3 |
+| `cark_R` | `geneva_center_distance*cos(180 deg/station_count)` | 86,6025 | mm | 3 |
 | `kilit_R` | `pim_R-geneva_roller/2-4.1 mm` | 37,9 | mm | 2 |
 | `yarik_w` | `geneva_roller+mechanical_clearance` | 16,1 | mm | 2 |
 | `pim_aci` | `dik_aci+240 deg+faz` | 273,3294 | deg | 0 |
@@ -87,11 +87,17 @@
 | `u_z` | `586.011228 mm` | 586,0112 | mm | 5 |
 | `h_y` | `263.674152 mm` | 263,6742 | mm | 6 |
 | `h_z` | `510.543679 mm` | 510,5437 | mm | 7 |
-| `p1_y` | `264.069353 mm` | 264,0694 | mm | 8 |
+| `p1_y` | `264.069353 mm` | 264,0694 | mm | 14 |
 | `p1_z` | `217.543679 mm` | 217,5437 | mm | 7 |
 | `can_y` | `205 mm` | 205 | mm | 4 |
 | `can_z` | `498 mm` | 498 | mm | 4 |
 | `amp_mg` | `2*asin(mag_stroke/2/(294.5 mm))` | 12,6717 | deg | 8 |
 | `amp_ep` | `2*asin(eject_push/2/(326 mm))` | 10,9132 | deg | 7 |
+| `bush_pilot_length` | `5 mm` | 5 | mm | 3 |
+| `roller_pin_d` | `12 mm` | 12 | mm | 22 |
 
-`main_shaft_rpm`, `z_top` ve `pim_aci` modelde hiçbir ifadeye bağlı değildir. Devir sayısı yalnız hesaplarda geçer; motor devri ve hız CAD'de çözülmez.
+## Sınırlar
+
+- Yalnız `workpiece_diameter` değiştirilerek denendi (40 → 45 → 40). Öbür parametreler okunup listelendi, değişince modelin bozulmayacağı denenmedi.
+- Pres kollarının sekiz konum değeri `hesap/kinematik.py` dosyasından gelen sayılardır. `press_stroke` ya da kol boyu değişirse bu dosya yeniden çalıştırılıp değerler elle girilmelidir.
+- Kam profilleri denklem eğrisidir (`sketch.equation_curve`). Strok, kol boyu, makara ve temel daire yarıçapı ifadeyle bağlıdır. Olayların başlangıç ve bitiş açıları ile pres genliği `amp_pr` ise sayı olarak yazılıdır; zamanlama parametreden değişmez. Strok parametreleri değiştirilerek denenmedi.

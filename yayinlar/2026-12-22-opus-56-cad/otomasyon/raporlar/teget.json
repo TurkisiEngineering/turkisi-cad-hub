@@ -1,0 +1,279 @@
+[
+{
+"teta": 14.0,
+"a": "Itici_cubugu_makarasi",
+"b": "Kam_tahliye_itici",
+"bosluk": {
+"unchecked": [
+{
+"a": "Itici_cubugu_makarasi",
+"b": "Kam_tahliye_itici",
+"distance_mm": 0.0012138620813518216,
+"reason": "the operation failed: SMLib boolean: operation: solidcore: SmApiBoolean: boolean::api_brep::boolean: stage_failed: classifying the operands into the result failed: the result of two solids keeps faces that bound no material: every region of it is void, so its volume is 0 though faces are left"
+}
+]
+},
+"komsu": [
+[
+0
+],
+[
+0
+]
+]
+},
+{
+"teta": 52.0,
+"a": "Itici_cubugu_makarasi",
+"b": "Kam_tahliye_itici",
+"bosluk": {
+"unchecked": [
+{
+"a": "Itici_cubugu_makarasi",
+"b": "Kam_tahliye_itici",
+"distance_mm": 0.005033543909690152,
+"reason": "the operation failed: SMLib boolean: SMLib's check refuses the result: 2 failed tests:\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\n"
+}
+]
+},
+"komsu": [
+[
+0
+],
+[
+0
+]
+]
+},
+{
+"teta": 132.0,
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"bosluk": {
+"unchecked": [
+{
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"distance_mm": 0.006586937746500511,
+"reason": "the operation failed: SMLib boolean: operation: solidcore: SmApiBoolean: boolean::api_brep::boolean: stage_failed: classifying the operands into the result failed: the result of two solids keeps faces that bound no material: every region of it is void, so its volume is 0 though faces are left"
+}
+]
+},
+"komsu": [
+[
+0
+],
+[
+0
+]
+]
+},
+{
+"teta": 136.0,
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"bosluk": {
+"unchecked": [
+{
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"distance_mm": 0.0020960979901903966,
+"reason": "the operation failed: SMLib boolean: SMLib's check refuses the result: 2 failed tests:\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\n"
+}
+]
+},
+"komsu": [
+[
+0
+],
+[
+0
+]
+]
+},
+{
+"teta": 236.0,
+"a": "Pres_kolu_makarasi",
+"b": "Kam_pres",
+"bosluk": {
+"unchecked": [
+{
+"a": "Pres_kolu_makarasi",
+"b": "Kam_pres",
+"distance_mm": 0.0011935037172108112,
+"reason": "the operation failed: SMLib boolean: SMLib's check refuses the result: 2 failed tests:\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\n"
+}
+]
+},
+"komsu": [
+[
+0
+],
+[
+0
+]
+]
+},
+{
+"teta": 326.0,
+"a": "Itici_cubugu_makarasi",
+"b": "Kam_tahliye_itici",
+"bosluk": {
+"unchecked": [
+{
+"a": "Itici_cubugu_makarasi",
+"b": "Kam_tahliye_itici",
+"distance_mm": 0.0053838327819376456,
+"reason": "the operation failed: SMLib boolean: SMLib's check refuses the result: 2 failed tests:\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\n"
+}
+]
+},
+"komsu": [
+[
+8.728652666900952e-05,
+0
+],
+[
+0
+]
+]
+},
+{
+"teta": 545.5,
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"bosluk": {
+"unchecked": [
+{
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"distance_mm": 0.0052412876146065105,
+"reason": "the operation failed: SMLib boolean: SMLib's check refuses the result: 2 failed tests:\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\n"
+}
+]
+},
+"komsu": [
+[
+1
+],
+[
+0
+]
+]
+},
+{
+"teta": 905.5,
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"bosluk": {
+"unchecked": [
+{
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"distance_mm": 0.005241291072976287,
+"reason": "the operation failed: SMLib boolean: SMLib's check refuses the result: 2 failed tests:\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\n"
+}
+]
+},
+"komsu": [
+[
+1
+],
+[
+0
+]
+]
+},
+{
+"teta": 970.0,
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"bosluk": {
+"unchecked": [
+{
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"distance_mm": 0.005013912018660811,
+"reason": "not checked: the shared part reaches outside where the two bodies' boxes overlap; the boolean misread this pair"
+}
+]
+},
+"komsu": [
+[
+0
+],
+[
+0
+]
+]
+},
+{
+"teta": 1265.5,
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"bosluk": {
+"unchecked": [
+{
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"distance_mm": 0.0052412892628814255,
+"reason": "the operation failed: SMLib boolean: SMLib's check refuses the result: 2 failed tests:\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\n"
+}
+]
+},
+"komsu": [
+[
+1
+],
+[
+0
+]
+]
+},
+{
+"teta": 1625.5,
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"bosluk": {
+"unchecked": [
+{
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"distance_mm": 0.005241287277172276,
+"reason": "the operation failed: SMLib boolean: SMLib's check refuses the result: 2 failed tests:\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\n"
+}
+]
+},
+"komsu": [
+[
+1
+],
+[
+0
+]
+]
+},
+{
+"teta": 1985.5,
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"bosluk": {
+"unchecked": [
+{
+"a": "Magazin_itme_cubugu_makarasi",
+"b": "Kam_magazin",
+"distance_mm": 0.005241292119950187,
+"reason": "the operation failed: SMLib boolean: SMLib's check refuses the result: 2 failed tests:\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\nSmFace::Test #33 Face has Coincident Edges: Face has Coincident Edges. [owner SmFace]\n"
+}
+]
+},
+"komsu": [
+[
+1
+],
+[
+0
+]
+]
+}
+]

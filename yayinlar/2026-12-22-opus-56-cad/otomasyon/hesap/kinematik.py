@@ -52,7 +52,7 @@ def denk(x):
 e0,e1,Lr=fsolve(denk,[8,-8,293]); G_pr=e0-e1
 def pres(psi):
     """psi: manivelanın makara yönünde dönüşü (0..G_pr) -> koç ucu z, diz, çan kolu, açı"""
-    P1=kolr(e0-psi);
+    P1=kolr(e0-psi); 
     # P1 merkez Lr, B merkez Bh
     k=cember(B,Bh,P1,Lr,1); hh=np.degrees(np.arctan2(k[1]-B[1],k[0]-B[0])); g=hh+(g0+g1_)/2
     U=B+Bv*np.array([cs(g),sn(g)])

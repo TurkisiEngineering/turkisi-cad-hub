@@ -22,6 +22,31 @@
 
 ---
 
+## Tek motor, altı istasyon · Burç montaj makinesi
+
+<p align="center">
+  <a href="yayinlar/2026-12-22-opus-56-cad/otomasyon/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-22-opus-56-cad/otomasyon/render/istasyonlar.jpg">
+      <img src="yayinlar/2026-12-22-opus-56-cad/otomasyon/render/calisma.gif" width="100%" alt="Altı istasyonlu makine: döner tabla, parça taşıyan robot, burcu basan pres ve bitmiş parçayı oluğa iten bıçak.">
+    </picture>
+  </a>
+</p>
+
+**Tek motor altı istasyonu nasıl aynı anda çalıştırır?** Dokuz kam ve bir Cenevre mekanizması aynı ana mile bağlı. Milin her turunda tabla 60° ilerliyor, robot parçayı yüklüyor, pres burcu basıyor. Makineyi, canlı yayında başlayan testte yapay zekâ modeli Claude Opus 5.6 SolidCraft ile sıfırdan tasarladı.
+
+<p align="center">
+  <a href="yayinlar/2026-12-22-opus-56-cad/otomasyon/render/patlatilmis.jpg">
+    <img src="yayinlar/2026-12-22-opus-56-cad/otomasyon/render/patlatilmis.jpg" width="100%" alt="Makinenin patlatılmış görünüşü: üstte şeffaf muhafaza, ortada pres, döner tabla, robot ve magazinler, altta kam mili, kayış tahriki ve mavi motor.">
+  </a>
+</p>
+
+[**Projeyi incele →**](yayinlar/2026-12-22-opus-56-cad/otomasyon/) · [SolidCraft dosyasını indir](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/otomasyon/opus56-mechanical-automation-r6.sc) · [STEP indir](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/otomasyon/opus56-mechanical-automation-r6.step) · [Makineyi tasarlayan ajanlar](https://github.com/TurkisiEngineering/turkisi-cad-agent/tree/main/examples/opus56-mechanical-automation) · [Yayını izle](https://www.youtube.com/watch?v=BYmoY9qsriU)
+
+İkinci revizyonda 28 ölçünün hepsi doğruydu, ama bağımsız inceleme beş istasyon işlevini eksik buldu. Altıncı revizyon 48 ölçüyle onaylandı. Sonuçlar CAD ölçümü ve hesaptır, prototip yapılmadı.
+
+---
+
 ## Dragonfly X4 · Dört kanatlı mikro robot
 
 <p align="center">

@@ -1,0 +1,203 @@
+{
+ "D1": {
+  "value": 100.00000000000001,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Tabla_mili ve Dik_mil silindir eksenleri arası XY uzaklığı, θ=0"
+ },
+ "D2": {
+  "value": 49.999999999999986,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Cenevre_makarasi ekseni ile Dik_mil ekseni arası XY uzaklığı, θ=0"
+ },
+ "D3": {
+  "value": 15.999999999999988,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Cenevre_makarasi dış silindir çapı"
+ },
+ "D4": {
+  "value": 16.100000000000023,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Cenevre_carki karşılıklı yarık yüzleri arası normal uzaklık; altı yarığın hepsi 16.10"
+ },
+ "D5": {
+  "value": 59.99999999999999,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Doner_tabla_plakasi içindeki aynı yuva deliğinin ekseninin azimutu, θ=0 ve θ=360 farkı"
+ },
+ "D6": {
+  "value": 0.00014677217231451323,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; component.list dönüşüm matrisinden tabla açısı; θ=121..359 arası 143 konumda en büyük eksi en küçük"
+ },
+ "D7": {
+  "value": 200.0,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Doner_tabla_plakasi karşılıklı yuva deliklerinin eksenleri arası uzaklık"
+ },
+ "D8": {
+  "value": 6,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.measure gövde listesinde Yuva gövdelerinin sayısı"
+ },
+ "D9": {
+  "value": 49.999581034566575,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Kolon üst yüzünün Z farkı, θ=0 ve θ=75"
+ },
+ "D10": {
+  "value": 90.00025328526722,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Kolon düz yüz normalinin düşey eksen etrafında dönmesi, θ=0 ve θ=130 (yön eksi Z)"
+ },
+ "D11": {
+  "value": 159.99972246795562,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces robotun taşıdığı parçanın ekseni, θ=0 ve θ=152 arası XY uzaklığı"
+ },
+ "D12": {
+  "value": 4.999969527276139,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces iki çenenin aynı yüzünün yatay yer değişimi, θ=140 ve θ=176; iki değer 5.0000 ve 5.0007, küçüğü yazıldı"
+ },
+ "D13": {
+  "value": 35.00001994716064,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Koc_ucu alt yüzünün Z farkı, θ=0 ve θ=255"
+ },
+ "D14": {
+  "value": 399.99998020018,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Koc_ucu alt yüzünün Z konumu, θ=255"
+ },
+ "D15": {
+  "value": 54.99999999999983,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Ust_toggle_kolu mafsal delik eksenleri arası uzaklık, θ=255; Alt_toggle_kolu ayrıca ölçüldü, 55.0000"
+ },
+ "D16": {
+  "value": 2.999802936915488,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Alt_toggle_kolu mafsal eksenlerini birleştiren doğrunun düşeyle açısı, θ=255"
+ },
+ "D17": {
+  "value": 8,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; component.list içinde kuledeki parça örneklerinin sayısı (kule_p0..kule_p7); x=213 kesit görüntüsünde de sayıldı"
+ },
+ "D18": {
+  "value": 65.00051143230127,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Parca_surgusu ön yüzünün Y farkı, θ=0 ve θ=162"
+ },
+ "D19": {
+  "value": 39.50058634871749,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Kaldirici_basi üst yüzünün Z farkı, θ=0 ve θ=184"
+ },
+ "D20": {
+  "value": 61.999778099603304,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Tahliye_bicagi ön yüzünün Y farkı, θ=0 ve θ=250"
+ },
+ "D21": {
+  "value": 22.379432522059897,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.clearance robotun taşıdığı parça ile altı Yuva ve tabla plakası arası, θ=98..120 arası 2° adım; en küçüğü θ=120 (θ=98: 40.00)"
+ },
+ "D22": {
+  "value": 0.0004964783713603538,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; component.list tabla açısı ile kendi yazdığım Cenevre bağıntısı arasındaki en büyük mutlak fark; 353 konum, θ=0..2160°"
+ },
+ "D23": {
+  "value": 1.0,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Yuva pah konisi: yükseklik 1.0000 (iç silindir alanından), yarıçap farkı 1.0000 (üst yüz alanından), yarım açı 45.00°"
+ },
+ "D24": {
+  "value": 0.4412410515198166,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces yüzleri ve θ=133 dönüşümleriyle kendi iki boyutlu serbest dönme hesabım: +0.0667° / -0.2528°; büyük yönün R100 karşılığı (öbür yön 0.116 mm); D23 + 0.05 = 1.05 mm altında"
+ },
+ "D25": {
+  "value": 0.002396799256082669,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.clearance Mandal_pimi_oturmus ile Doner_tabla_plakasi arası; θ=140 0.00239, θ=200 0.00240, büyüğü yazıldı"
+ },
+ "D26": {
+  "value": 399.0003610939365,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Bastirma_halkasi:1 (serbest kopya) alt yüzünün Z konumu, θ=265"
+ },
+ "D27": {
+  "value": 0.0,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.clearance Bastirma_halkasi:2 ile S2'deki parça arası, θ=265; yüzler de Z 400.00'de karşılaşır"
+ },
+ "D28": {
+  "value": 0.019999999999999574,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Merkezleme_pilotu Ø19.960 ile IP_is_parcasi deliği Ø20.000 yarıçap farkı"
+ },
+ "D29": {
+  "value": 398.0003610939339,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Olcu_probu:1 (serbest kopya) uç yüzünün Z konumu, θ=265"
+ },
+ "D30": {
+  "value": 1.999638906063467,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Gosterge_ibresi:2 ve :1 muylu eksenlerinin Z farkı, θ=265"
+ },
+ "D31": {
+  "value": 414.99999999999994,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces θ=230'da S3 yuvasındaki düşmüş burcun (Burc_parcasi:11) üst yüzünün Z konumu"
+ },
+ "D32": {
+  "value": 0.00036109393386141164,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.clearance Burc_zimbasi ile S3'teki burç arası, θ=265; omuz yüzü Z 415.000"
+ },
+ "D33": {
+  "value": 0.099999999999973,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Burc_parcasi kılavuzu Ø19.800 ile IP_is_parcasi deliği Ø20.000 yarıçap farkı; kılavuz boyu 5.00, uçta 1.00 mm pah"
+ },
+ "D34": {
+  "value": 7.209497507715184,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces x=50'de oluk ağzı Y -111.393 (R122.10 yayı), kaldırıcı kenarı Y -98.603, parça yarıçapı 20.00; ağırlık merkezi kaldırıcı kenarındayken binme"
+ },
+ "D35": {
+  "value": 0.07999999999958618,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.clearance S4'teki Yuva:3 ile Ors arası, θ=200"
+ },
+ "D36": {
+  "value": 0.07998020017959107,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; D14 - 400.00 + D35, ikisi de bu dosyadaki kendi ölçümüm; ayrıca parça üstü Z 400.00 ve yuva oturma yüzü Z 380.00 okundu"
+ },
+ "D37": {
+  "value": 11.999999999999941,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces 7 adet kolu_makara_pimi silindir çapı, en küçüğü (hepsi 12.000..12.000)"
+ },
+ "D38": {
+  "value": 0.0,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.clearance Gosterge_ibresi ile Olcu_probu arası, θ=0"
+ },
+ "D39": {
+  "value": 0.0005079413943801221,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.clearance Tahliye_olugu ile Oluk_ayagi_1 ve Oluk_ayagi_2 arası, büyüğü"
+ },
+ "D40": {
+  "value": 0.0,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.clearance Burc_kanali ile Burc_ayagi_on ve Burc_ayagi_arka arası, büyüğü"
+ },
+ "D41": {
+  "value": 13.999999999747644,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces Ø10 uç yüzünden çatal gövde yüzüne: alt 14.0000, üst 14.0000; her iki çatalda Ø10 delik uçtan 2.00 mm öteye geçer"
+ },
+ "D42": {
+  "value": 8.0,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; model.faces dört yarığın +Y ucu ile M8 vida gövdesi arası: 8.00, 8.00, 11.00, 11.00; en küçüğü; redüktör ayağı ile motor bu yönde vida başlarına 8 mm içinde değmez"
+ },
+ "V0": {
+  "value": 1,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.measure, IP_is_parcasi bileşenindeki katı sayısı"
+ },
+ "V1": {
+  "value": 18849.55592153876,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.measure, IP_is_parcasi tek örnek hacmi"
+ },
+ "V2": {
+  "value": [
+   -300.0000000000002,
+   330.0000000000003
+  ],
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.measure gövde sınır kutularının birleşimi, θ=0..360 arası 15° adımla 25 konum"
+ },
+ "V3": {
+  "value": [
+   -290.0000000000003,
+   290.0000000000002
+  ],
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.measure gövde sınır kutularının birleşimi, θ=0..360 arası 15° adımla 25 konum"
+ },
+ "V4": {
+  "value": [
+   0.0,
+   690.0000000000003
+  ],
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.measure gövde sınır kutularının birleşimi, θ=0..360 arası 15° adımla 25 konum"
+ },
+ "V5": {
+  "value": 1,
+  "how": "solidcraft-cli 0.59.0, r6 modelinin inceleyici kopyası; inspect.measure 711 gövdenin 711'i kapalı; joint.list 0 hata, 0 çelişki; zaman çizgisinde 1860 özellik, 0 hata, 1 uyarı (Dikme_ic kapalı boşluk)"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "D1": {
+  "value": 100.00000000000001,
+  "how": "model.faces: Tabla_mili ve Dik_mil silindir eksenlerinin XY uzaklığı, θ=0"
+ },
+ "D2": {
+  "value": 49.999999999999986,
+  "how": "model.faces: Cenevre_makarasi ve Dik_mil silindir eksenlerinin XY uzaklığı, θ=0"
+ },
+ "D3": {
+  "value": 15.999999999999988,
+  "how": "model.faces: Cenevre_makarasi dış silindir yarıçapı x 2"
+ },
+ "D4": {
+  "value": 16.100000000000023,
+  "how": "model.faces: Cenevre_carki karşılıklı yarık yan düzlemlerinin normal boyunca uzaklığı; 6 yarık, zıt yarık yüzleri dahil 12 düzlem çifti 16.100000..16.100000"
+ },
+ "D5": {
+  "value": 59.999999999999986,
+  "how": "Yuva ağırlık merkezinin tabla ekseni çevresindeki açısı, θ=360 eksi θ=0; altı turun her birinde 60.000000..60.000000"
+ },
+ "D6": {
+  "value": 0.00026704358090512414,
+  "how": "Yuva merkez açısının en büyük eksi en küçük değeri, θ=121..359 arası 140 konum; 60°'den en büyük sapma 0.000505°"
+ },
+ "D7": {
+  "value": 199.99999999999997,
+  "how": "model.faces: karşılıklı yuva deliği (R20.05) eksenleri arası uzaklık, θ=0..360 yürüyüşünün sonunda; 3 çift 200.000000..200.000000"
+ },
+ "D8": {
+  "value": 6,
+  "how": "inspect.measure: Yuva gövdeleri sayıldı; merkezleri 60° aralıklı"
+ },
+ "D9": {
+  "value": 49.9995810345668,
+  "how": "inspect.measure: Kolon ağırlık merkezi Z, θ=75 eksi θ=0"
+ },
+ "D10": {
+  "value": 90.00025328445071,
+  "how": "Robot_kolu ağırlık merkezinin kolon ekseni çevresindeki açısı, θ=0 ve θ=130 farkının büyüklüğü (yön: saat yönü)"
+ },
+ "D11": {
+  "value": 159.99991903401673,
+  "how": "inspect.measure: alma istasyonundaki parça merkezi ile robotun taşıdığı parçanın θ=162 (çene açılmadan önce) merkezi arası XY uzaklığı"
+ },
+ "D12": {
+  "value": 5.000351412242974,
+  "how": "çene ağırlık merkezinin kol eksen takımındaki yanal yer değişimi, θ=140 ile θ=176; çene 1 5.000351, çene 2 5.000351"
+ },
+ "D13": {
+  "value": 35.0000199471703,
+  "how": "inspect.measure: Koc ağırlık merkezi Z, θ=0 eksi θ=255"
+ },
+ "D14": {
+  "value": 399.99998020017034,
+  "how": "inspect.measure: Koc_ucu sınır kutusu zmin (alt yüz düzlem), θ=255"
+ },
+ "D15": {
+  "value": 54.99999999999986,
+  "how": "model.faces: Ust_toggle_kolu delik eksenleri arası; Alt_toggle_kolu 55.000000"
+ },
+ "D16": {
+  "value": 2.999802936806915,
+  "how": "model.faces: θ=255'te Ust_toggle_kolu delik eksenlerini birleştiren doğrunun düşeyle açısı; alt kol 2.999803°"
+ },
+ "D17": {
+  "value": 8,
+  "how": "θ=0'da kule ekseninde (213.137, -177.137) duran ve gorunen(0) içinde olan IP_is_parcasi gövdeleri sayıldı; merkez Z 390..530, adım 20"
+ },
+ "D18": {
+  "value": 65.00653700702475,
+  "how": "inspect.measure: Parca_surgusu ağırlık merkezi Y, 1 turda 217 konumun en büyük eksi en küçük değeri"
+ },
+ "D19": {
+  "value": 39.50697649944283,
+  "how": "inspect.measure: Kaldirici_mili ağırlık merkezi Z, 1 turda 217 konumun en büyük eksi en küçük değeri"
+ },
+ "D20": {
+  "value": 62.009528889046976,
+  "how": "inspect.measure: Itici_arabasi ağırlık merkezi Y, 1 turda 217 konumun en büyük eksi en küçük değeri"
+ },
+ "D21": {
+  "value": 22.354799041439378,
+  "how": "taşınan parça zmin eksi Yuva zmax; θ=98..120 arası 1° adımla 23 konumun en küçüğü, θ=120"
+ },
+ "D22": {
+  "value": 0.0005288251144719425,
+  "how": "ölçülen Yuva açısı ile dış Cenevre kuramı (C=100, r=50, faz 0.137°) arasındaki en büyük mutlak fark; 1. turda 217 konum (74 tanesi indekslemede), 0..2160° yürüyüşünde 156 konum"
+ },
+ "D23": {
+  "value": 1.0000000000000568,
+  "how": "model.edges: Yuva pah konisinin iki daire kenarı; Z 389.0000 ve 390.0000, yarıçap 20.0500 ve 21.0500; yarıçap farkı 1.0000, koni yarım açısı 45.0°"
+ },
+ "D24": {
+  "value": 0.44053797699203556,
+  "how": "model.faces'ten iki boyutlu hesap: disk R37.900 (boşaltma R87.4025), çark R86.6025, kilit yayı R38.000, yarık 16.100, pim Ø16.000; θ=133'te disk ve pim sabitken çark iki yönde değene kadar döndürüldü: +0.0670° ve -0.2524°; büyük yön x R100; sınır D23 + 0.05 = 1.050 mm"
+ },
+ "D25": {
+  "value": 0.002396799256082669,
+  "how": "inspect.clearance: Mandal_pimi_oturmus ile Doner_tabla_plakasi; θ=140 0.002388, θ=200 0.002397, büyüğü yazıldı; ek olarak θ=0, 124, 255, 265, 300, 355'te 0.002363..0.003014; örtüşme yok"
+ },
+ "D26": {
+  "value": 399.00036109393653,
+  "how": "inspect.measure: Bastirma_halkasi:1 sınır kutusu zmin (alt yüz düzlem), θ=265"
+ },
+ "D27": {
+  "value": 0.0,
+  "how": "inspect.clearance: Bastirma_halkasi:2 ile S2 yuvasındaki IP_is_parcasi, θ=265; halka altı Z 400.000000, parça üstü Z 400.000000"
+ },
+ "D28": {
+  "value": 0.019999999999999574,
+  "how": "model.faces: IP_is_parcasi delik yarıçapı 10.0000 eksi Merkezleme_pilotu yarıçapı 9.9800"
+ },
+ "D29": {
+  "value": 398.0003610939338,
+  "how": "inspect.measure: Olcu_probu:1 sınır kutusu zmin (uç yüzü düzlem), θ=265"
+ },
+ "D30": {
+  "value": 1.99963890606341,
+  "how": "inspect.measure: Gosterge_ibresi:2 ile Gosterge_ibresi:1 ağırlık merkezi Z farkı, θ=265"
+ },
+ "D31": {
+  "value": 415.0,
+  "how": "inspect.measure: S3'teki yuvada duran Burc_parcasi sınır kutusu zmax, θ=230; parça üstü Z 400.000000"
+ },
+ "D32": {
+  "value": 0.00036109393386141164,
+  "how": "inspect.clearance: Burc_zimbasi ile S3'teki Burc_parcasi, θ=265; en yakın yer zımba omzu ile burç üstü (Z 415)"
+ },
+ "D33": {
+  "value": 0.099999999999973,
+  "how": "model.faces: IP_is_parcasi delik yarıçapı 10.0000 eksi Burc_parcasi kılavuz yarıçapı 9.9000; model.edges: kılavuz boyu 5.000, uç pahı 1.000 x 1.000"
+ },
+ "D34": {
+  "value": 7.209497507715184,
+  "how": "model.faces, θ=200, x=50 kesiti: kaldırıcı başının ön kenarı y=-98.6025, parça yarıçapı 20.000, oluk ağzı (R122.100 yayı) y=-111.3930; ağız eksi (kaldırıcı kenarı - parça yarıçapı)"
+ },
+ "D35": {
+  "value": 0.07999999999958618,
+  "how": "inspect.clearance: Ors ile S4'teki Yuva, θ=200; Ors üstü Z 356.9200, Yuva altı Z 357.0000"
+ },
+ "D36": {
+  "value": 0.07998020016992768,
+  "how": "hesap: ölçülen D14 (399.999980) - 400.00 + ölçülen D35 (0.080000)"
+ },
+ "D37": {
+  "value": 11.999999999999941,
+  "how": "model.faces: yedi pimin gövde silindiri yarıçapı x 2; Kaldirma 12.0000, Kavrama 12.0000, Salinim 12.0000, Pres 12.0000, Platform 12.0000, Burc 12.0000, Kaldirici 12.0000; en küçüğü yazıldı"
+ },
+ "D38": {
+  "value": 0.0,
+  "how": "inspect.clearance: Gosterge_ibresi ile Olcu_probu (serbest kopyalar), θ=0; temas kopyalarında 0.000000; model.faces: ibre muylusu Ø2.800, mildeki delik Ø2.800"
+ },
+ "D39": {
+  "value": 0.0005079413943801221,
+  "how": "inspect.clearance, θ=0: Tahliye_olugu ile Oluk_ayagi_1 0.000508, Oluk_ayagi_2 0.000279; büyüğü yazıldı"
+ },
+ "D40": {
+  "value": 0.0,
+  "how": "inspect.clearance, θ=0: Burc_kanali ile Burc_ayagi_on 0.000000, Burc_ayagi_arka 0.000000; büyüğü yazıldı"
+ },
+ "D41": {
+  "value": 13.99999999974753,
+  "how": "model.faces, θ=0: Alt_cubuk Ø10.000 ucu Z 233.5437..247.5437, Alt_catal gövdesi Z 231.5437..247.5437, ortak boy 14.0000; Ust_cubuk ucu Z 480.5437..494.5437, Ust_catal gövdesi Z 480.5437..496.5437, ortak boy 14.0000; eksenler çakışık; küçüğü yazıldı"
+ },
+ "D42": {
+  "value": 8.0,
+  "how": "hesap, model.faces θ=0: her M8 gövdesinin arka kenarı ile yarığın Y+ ucu arası (-140, -208) 11.000, (-215, -95) 8.000, (35, -208) 11.000, (35, -95) 8.000; redüktör ve motor ayağının Y- yönünde önünde vida başı yok (redüktör ayağı ile (-140, -208) vidasının başı X yönünde 3.50 mm ayrık); küçüğü yazıldı"
+ },
+ "V0": {
+  "value": 1,
+  "how": "component.list: IP_is_parcasi bileşeninde 1 gövde; inspect.measure kernel shells=1, closed=true"
+ },
+ "V1": {
+  "value": 18849.55592153876,
+  "how": "inspect.measure volume_mm3, tek örnek; 20 kopyanın hepsi aynı"
+ },
+ "V2": {
+  "value": [
+   -300.0000000000002,
+   330.0000000000003
+  ],
+  "how": "inspect.measure: 711 gövdenin sınır kutusu, 1 turda 217 konumun birleşimi; uçlar PC_sol ve PC_sag"
+ },
+ "V3": {
+  "value": [
+   -290.0000000000003,
+   290.0000000000002
+  ],
+  "how": "inspect.measure: 711 gövdenin sınır kutusu, 1 turda 217 konumun birleşimi; uçlar PC_on_sag ve PC_arka"
+ },
+ "V4": {
+  "value": [
+   0.0,
+   690.0000000000003
+  ],
+  "how": "inspect.measure: 711 gövdenin sınır kutusu, 1 turda 217 konumun birleşimi; uçlar Ayak ve PC_ust"
+ },
+ "V5": {
+  "value": 1,
+  "how": "inspect.measure: 711 gövdenin hepsi closed=true (217 konum); document.inspect: 1860 özellikte hata 0, uyarı 1 (Dikme_ic); joint.list: 54 eklemde errors, conflicts, floating boş"
+ }
+}

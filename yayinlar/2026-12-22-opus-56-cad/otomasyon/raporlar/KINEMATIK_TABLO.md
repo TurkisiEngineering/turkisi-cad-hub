@@ -2,23 +2,21 @@
 
 Tek sürücü `J_ana`. 72 konum (θ = 0°..355°). CAD değerleri kayıtlı `.sc` dosyasında `joint.drive` + `joint.list` ile okundu; kuram `hesap/kinematik.py`.
 
-[Bağımsız incelemede](../VERIFY_R1.md) belirlenen eklem sınıflandırma hatası bu kopyada düzeltildi. Ölçüm değerleri değişmedi.
-
 ## Kuram ile CAD farkı
 
 | çıkış | CAD eklemi | CAD bunu nasıl hesaplıyor | en büyük fark | açı θ | sınır | sonuç |
 |---|---|---|---|---|---|---|
-| tabla (°) | `J_tasiyici + J_tabla` | Cenevre yasası | 0,0005 | 35° | ±0,10° | GEÇTİ |
+| tabla (°) | `J_tasiyici + J_tabla` | Cenevre hareket yasası (pim teması çözülmez) | 0,0005 | 35° | ±0,10° | GEÇTİ |
 | robot kaldırma (mm) | `J_kaldirma_kovani` | kam teması (joint.cam) | 0,0020 | 150° | ±0,10 mm | GEÇTİ |
-| robot dönüş (°) | `J_robot_donme` | kam teması + kremayer-pinyon | 0,0030 | 40° | ±0,10° | GEÇTİ |
-| çene 1 (mm) | `J_cene_1` | kam teması + eğik yarık bağlantısı | 0,0023 | 55° | ±0,10 mm | GEÇTİ |
-| çene 2 (mm) | `J_cene_2` | kam teması + eğik yarık bağlantısı | 0,0023 | 55° | ±0,10 mm | GEÇTİ |
-| üst platform (mm) | `J_platform` | kam teması + kol | 0,0021 | 195° | ±0,10 mm | GEÇTİ |
-| pres koçu (mm) | `J_koc` | kam teması + toggle zinciri | 0,0024 | 140° | ±0,10 mm | GEÇTİ |
-| burç itici (mm) | `J_burc_itici` | kam teması + kol | 0,0031 | 125° | ±0,10 mm | GEÇTİ |
-| parça sürgüsü (mm) | `J_parca_surgusu` | kam teması + kol | 0,0262 | 210° | ±0,10 mm | GEÇTİ |
-| kaldırıcı (mm) | `J_kaldirici` | kam teması + kol | 0,0031 | 125° | ±0,10 mm | GEÇTİ |
-| tahliye itici (mm) | `J_itici_arabasi` | kam teması + kol | 0,0182 | 285° | ±0,10 mm | GEÇTİ |
+| robot dönüş (°) | `J_robot_donme` | kam teması + kremayer-pinyon oranı | 0,0030 | 40° | ±0,10° | GEÇTİ |
+| çene 1 (mm) | `J_cene_1` | kam teması + pim-yarık çevrimi | 0,0023 | 55° | ±0,10 mm | GEÇTİ |
+| çene 2 (mm) | `J_cene_2` | kam teması + pim-yarık çevrimi | 0,0023 | 55° | ±0,10 mm | GEÇTİ |
+| üst platform (mm) | `J_platform` | kam teması + pim-yarık çevrimi | 0,0021 | 195° | ±0,10 mm | GEÇTİ |
+| pres koçu (mm) | `J_koc` | kam teması + toggle çevrimi | 0,0024 | 140° | ±0,10 mm | GEÇTİ |
+| burç itici (mm) | `J_burc_itici` | kam teması + pim-yarık çevrimi | 0,0031 | 125° | ±0,10 mm | GEÇTİ |
+| parça sürgüsü (mm) | `J_parca_surgusu` | kam teması + pim-yarık çevrimi | 0,0262 | 210° | ±0,10 mm | GEÇTİ |
+| kaldırıcı (mm) | `J_kaldirici` | kam teması + pim-yarık çevrimi | 0,0031 | 125° | ±0,10 mm | GEÇTİ |
+| tahliye itici (mm) | `J_itici_arabasi` | kam teması + pim-yarık çevrimi | 0,0182 | 285° | ±0,10 mm | GEÇTİ |
 
 ## Kuramsal hız ve ivme (30 dev/dk, analitik)
 
@@ -41,17 +39,18 @@ Tek sürücü `J_ana`. 72 konum (θ = 0°..355°). CAD değerleri kayıtlı `.sc
 
 | hareket | sınıf | açıklama |
 |---|---|---|
-| ana milden kamlara | çözülen | `joint.gear` ve dönel eklemler |
-| kam → makara → kol (dokuz kam) | çözülen | `joint.cam`: makara kam profiline değecek şekilde çözülür |
-| kol → kızak, toggle, eğik yarıklı çene | çözülen | `pin_slot` ve `revolute` eklemlerle kapanan zincirler |
-| kremayer-pinyon | bağlantı oranıyla | kremayer ile pinyonun hareket bağı |
-| Cenevre tablası | bağlantı yasasıyla | açık hal ve duruş Cenevre denklemiyle verilir; pim-yarık teması çakışma ölçümüyle denetlendi |
+| kam → makara → kol ya da çubuk (dokuz kam) | çözülen | `joint.cam`: makara, kam profiline değecek konumda çözülür |
+| kol → kızak, eğik yarıklı kavrayıcı çeneleri | çözülen | dönel, kızak ve pim-yarık (`pin_slot`) eklemlerinden oluşan kapalı çevrimler; oran ya da ifade verilmedi |
+| toggle pres (çan kolu, çekme çubuğu, iki kol, koç) | çözülen | dönel ve kızak eklemlerinden kapalı çevrim |
+| kayış, düz dişli 20:60, helis dişli 1:1, kremayer-pinyon | oranla | `joint.gear`, `joint.motion_link`, `joint.rack_pinion`; diş teması çözülmez |
+| Cenevre tablası | hareket yasasıyla | dik milden tablaya, Cenevre denklemini taşıyan `cenevre_kanunu` eğrisi ve 1:6 taşıyıcı oranı; **pim-yarık teması çözülmez**, konumlar çakışma ölçümüyle denetlendi |
 | iş parçası ve burcun el değiştirmesi | hesaplanan gösterim | her taşıyıcıda ayrı kopya; görünürlük yalnız θ'dan hesaplanır |
-| yaylar, mandal bilyası | hareketsiz gösterim | şekil değiştirmez |
+| yaylar | hareketsiz gösterim | şekil değiştirmez |
+| mandal pimi, S2 bastırma halkası, S5 probu | iki konumlu gösterim | serbest ve temas konumu ayrı örneklerdir; hangisinin göründüğü θ'dan hesaplanır, yay teması çözülmez |
 
 ## Altı çevrim, tek girdi
 
-Canlı pencerede 0..2160° kesintisiz sürüldü: 271 kare, 262 s, adım 8°. Tam turlarda eklem değerleri okundu.
+Canlı pencerede 0..2160° kesintisiz sürüldü: 271 kare, 147 s, adım 8°. Tam turlarda eklem değerleri okundu.
 
 | θ | tur | J_ana | tabla açısı | beklenen | fark |
 |---|---|---|---|---|---|
@@ -67,7 +66,7 @@ Canlı pencerede 0..2160° kesintisiz sürüldü: 271 kare, 262 s, adım 8°. Ta
 
 | θ | tabla (°) | robot kaldırma (mm) | robot dönüş (°) | çene 1 (mm) | çene 2 (mm) | üst platform (mm) | pres koçu (mm) | burç itici (mm) | parça sürgüsü (mm) | kaldırıcı (mm) | tahliye itici (mm) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0° | 0,000 | -0,000 | 0,000 | -0,000 | 0,000 | 0,000 | -0,000 | 0,000 | 0,000 | 0,000 | 0,000 |
+| 0° | 0,000 | 0,000 | -0,000 | 0,000 | -0,000 | 0,000 | 0,000 | -0,000 | 0,000 | -0,000 | -0,000 |
 | 15° | 1,299 | 5,014 | -0,000 | -0,001 | 0,001 | 0,000 | -0,000 | -0,000 | 0,001 | 0,000 | 0,000 |
 | 30° | 6,141 | 28,358 | -0,000 | -0,001 | 0,001 | 0,000 | -0,000 | -0,000 | 0,000 | 0,000 | -0,000 |
 | 45° | 15,836 | 47,963 | -0,364 | -0,001 | 0,001 | 0,000 | -0,000 | -0,000 | 0,000 | -0,000 | 0,000 |

@@ -1,5 +1,7 @@
 # ZAMANLAMA · opus56-mechanical-automation
 
+> **Not:** Bu rapor ilk tasarım turunda yazıldı. Zamanlama değerleri geçerlidir. Çakışma sonuçları için `CAKISMA_RAPORU.md`, model değişiklikleri için `YAPILAN_DEGISIKLIKLER.md` esastır. "Kilitli" ifadesi ideal kilittir; gerçek oynama `GUNCEL_HESAP.md` 7. bölümdedir. Parça dayaması `Magazin_yatagi` üzerinde modellendi, kurs aşımı denenmedi. **r3 ile değişenler:** S5 probu burada varsayılan ölçüye getirildi: üstte 430, alt konumda serbest 398. S2'ye yaylı bastırma halkası eklendi. S3'te zımba burcu taşımaz; burç θ = 185–199° arasında parçaya düşer, zımba yalnız oturmasını sağlar. Zımba burnu 445,0, yeni burcun üstü 443,0 mm: n satırındaki boşluk 2,00 mm'dir. Zımba–itici aralığı (e2) en az 2,43 mm ölçüldü (r2, 28 konum).
+
 Kaynak: `hesap/zamanlama.py` (girdi yalnız ana mil açısı θ, kinematik kaynağı `hesap/kinematik.py`). Örnekleme 0,01° ve bütün olay sınırları; en küçük değerler iki ondalığa yuvarlanmıştır.
 
 Etiketsiz bütün sayılar **analitik hesap** sınıfındadır. Tahmin ve varsayımlar ayrıca işaretlidir. Bu raporda **CAD ölçümü yoktur**; CAD taraması ayrıca yapılmalıdır.
@@ -143,7 +145,7 @@ En dar üç pay kavrayıcıdadır: iniş sonu ile çene hareketi ve açılma son
 
 - Katılar arası gerçek boşluk (en çok 2° adımlı çakışma taraması, R13) yapılmadı.
 - Çene ucu ile yuva bileziği (Z=390), robot kolu ile platform kolları, itici tabanı ile kaldırıcı arası denetlenmedi: ölçüleri henüz yok.
-- Alma noktasındaki yuva ya da dayama henüz tasarlanmadı; bu rapor yalnız gerekli olduğunu gösterir. Serbest parçanın kurs aşımı tahmini `KAM_RAPORU.md` B7 maddesindedir.
+- Alma noktasındaki dayama bu rapordan sonra `Magazin_yatagi` üzerinde modellendi. Serbest parçanın kurs aşımı tahmini `KAM_RAPORU.md` B7 maddesindedir.
 - Parça tahliye sırasında kaldırıcıdan oluğa geçerken desteksiz kalma ihtimali hesaplanmadı.
 
 `durum_tablosu.csv`: 0..360° için 1° adımla bütün durumlar (virgül ayraçlı, ondalık nokta, UTF-8). `_dY_mm` sütunları dünya Y yer değiştirmesidir.
