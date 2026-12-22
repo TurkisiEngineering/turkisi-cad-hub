@@ -1,0 +1,30 @@
+partdown 2
+part "Set screw" {
+  material "1018 steel"
+  color "#6f747b"
+  bought
+  designation "Set screw, 0.125 in diameter x 0.245 in, 1/16 in hexagon socket, flat point"
+
+  param screw_d: length = 3.175 in 2.54..3.175 "Diameter"
+  param socket_af: length = 1.5875 in 1.27..2.032 "Socket across flats"
+  param socket_depth: length = 1.5875 in 1.016..2.54 "Socket depth"
+  let ax = -0.8128
+  let inner_z = -3.1623
+  let outer_z = -9.391777
+  let r = screw_d / 2
+  let bevel = 0.15875
+
+  // Plain cylinder with both ends chamfered.
+  // why: the source shows no thread on this screw or in its hole.
+  sketch screw_section on xz(-24.13) { half = polygon([[ax, inner_z], [ax + r - bevel, inner_z], [ax + r, inner_z - bevel], [ax + r, outer_z + bevel], [ax + r - bevel, outer_z], [ax, outer_z]]) }
+  screw = revolve(screw_section, axis: y, at: ax)
+
+  // Hexagon socket for the key, flats facing up and down.
+  let s = socket_af / 2
+  sketch socket_outline on xy(outer_z + socket_depth) { socket = move(polygon([[2 * s / sqrt(3), 0], [s / sqrt(3), s], [-s / sqrt(3), s], [-2 * s / sqrt(3), 0], [-s / sqrt(3), -s], [s / sqrt(3), -s]]), by: [ax, 24.13]) }
+  socket = cut(socket_outline, depth: socket_depth + 0.254)
+  // Countersunk mouth, 120 degrees.
+  sketch mouth_section on xz(-24.13) { half = polygon([[ax, outer_z - 0.0508], [ax + 2 * s / sqrt(3) + 0.0508 * tan(60 deg), outer_z - 0.0508], [ax, outer_z + 2 * s / 3]]) }
+  mouth = cut(mouth_section, axis: y, at: ax)
+  frame seat = place(origin: [ax, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}
