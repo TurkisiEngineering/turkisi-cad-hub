@@ -20,4 +20,6 @@ Sol elle görünüş değiştirmek, kesit almak ve yakınlaştırmak için üç 
 
 [Yayın çözümü](yayin-cozumu/) · SolidCraft ile yapılmış ikinci çözüm, 98 × 57 × 32 mm. [Tam montaj](yayin-cozumu/Kumanda.step) · [Düzenlenebilir model](yayin-cozumu/Kumanda.sc)
 
+[SolidWorks çözümü](solidworks-cozumu/) · SolidWorks 2024 ile yapılmış çözüm, 100 × 58 × 31,7 mm. [Tam montaj](solidworks-cozumu/Kumanda.step) · [Düzenlenebilir model](solidworks-cozumu/solidworks/)
+
 [Adafruit ve KiSwitch kaynakları, lisanslar](KAYNAKLAR.md) · [Ders sayfası](../)
