@@ -18,4 +18,6 @@ Sol elle görünüş değiştirmek, kesit almak ve yakınlaştırmak için üç 
 
 Örnek tasarımın dış ölçüleri 100 × 58 × 32 mm. Üretim öncesinde kablo yolunu, parça toleranslarını ve montaj sırasını kendi donanımınla kontrol et.
 
+[Yayın çözümü](yayin-cozumu/) · SolidCraft ile yapılmış ikinci çözüm, 98 × 57 × 32 mm. [Tam montaj](yayin-cozumu/Kumanda.step) · [Düzenlenebilir model](yayin-cozumu/Kumanda.sc)
+
 [Adafruit ve KiSwitch kaynakları, lisanslar](KAYNAKLAR.md) · [Ders sayfası](../)
