@@ -1,0 +1,20 @@
+﻿no,parça,adet,malzeme,yöntem,dosya veya standart
+1,Alt gövde,1,"PETG veya ASA, antrasit",FDM,parcalar/alt-govde
+2,Üst plaka,1,"PETG veya ASA, grafit",FDM,parcalar/ust-plaka
+3,Tuş kapağı izometrik,1,"reçine, antrasit",SLA,parcalar/tus-izometrik
+4,Tuş kapağı kesit,1,"reçine, turuncu",SLA,parcalar/tus-kesit
+5,Tuş kapağı ekrana sığdır,1,"reçine, antrasit",SLA,parcalar/tus-ekrana-sigdir
+6,Kadran,1,"reçine, PETG veya alüminyum, metalik","SLA, FDM veya CNC",parcalar/kadran
+7,Vurgu halkası,1,"PETG, turuncu",FDM,parcalar/vurgu-halkasi
+8,"Yazı, işaret, şerit ve simge dolguları",1,akrilik boya veya ikinci renk,boya dolgusu,Govde.step içinde
+9,Adafruit QT Py RP2040,1,hazır,satın alma,../kaynak/QT-Py-RP2040.step
+10,Adafruit 5880 I2C enkoder kartı,1,hazır,satın alma,../kaynak/Enkoder-5880.step
+11,"Cherry MX anahtar, plaka montaj",3,hazır,satın alma,../kaynak/Cherry-MX-Plate.step
+12,"STEMMA QT kablo, 4 telli",1,"hazır, 50 mm",satın alma,modelde yok
+13,Anahtar bağlantı teli,4,"30 AWG silikon, yaklaşık 100 mm",lehim,modelde yok
+14,Silindir başlı vida M3x8,4,çelik,satın alma,ISO 4762
+15,Silindir başlı vida M2x5,4,çelik,satın alma,ISO 4762
+16,Setskur M3x5,1,çelik,satın alma,ISO 4026
+17,"Isıl insert M3x5.7, dış çap 4.6",4,pirinç,satın alma,modelde delik çapında gösterildi
+18,Yapışkanlı kaymaz ayak Ø10x1.6,4,silikon veya PU,satın alma,modelde var
+19,Çift taraflı ince bant,1,vurgu halkası için,satın alma,modelde yok
