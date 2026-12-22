@@ -1,0 +1,14 @@
+﻿No;Ad;Adet;Tür;Not
+1;Alt_govde;1;Tasarım;98 × 57 × 12,7 mm. Kart kızağı, 4 enkoder direği, 2 kablo kılavuzu
+2;Ust_plaka;1;Tasarım;4,5 mm. Tuş havuzunda 1,5 mm; 3 adet 14,05 mm kare kesim
+3;Tus_basligi;3;Tasarım;18 × 18 × 7,2 mm. Cherry MX artı yuva
+4;Kadran;1;Tasarım;Ø28 × 13 mm. D yuva, 24 tırtıl, setskur deliği
+5;QT_Py_RP2040;1;Özgün STEP;Adafruit 4900
+6;Enkoder_5880;1;Özgün STEP;Adafruit 5880
+7;Cherry_MX;3;Özgün STEP;Plakaya geçmeli tip
+8;Vida_M2x6;4;Hazır eleman;Enkoder kartı. Baş Ø4 × 1,6 (sadeleştirilmiş)
+9;Vida_M2x10;4;Hazır eleman;Üst plaka, alttan (sadeleştirilmiş)
+10;Setskur_M3x8;1;Hazır eleman;Kadran (sadeleştirilmiş)
+11;Kaymaz_ayak;4;Hazır eleman;Ø10 × 1,6 mm yapışkanlı
+12;STEMMA QT kablosu 50 mm;1;Hazır eleman;Montaja dahil değil. Yolu zarflar klasöründe
+13;Tuş kabloları;6;Hazır eleman;Montaja dahil değil. Modellenmedi
