@@ -1,0 +1,74 @@
+partdown 2
+part "Titanyum göğüs çerçevesi" {
+  material "Ti-6Al-4V"
+  color "#aeb3b9"
+  made by machine
+  or made by print(process: "SLM"), material "Ti-6Al-4V"
+
+  param yan_genislik: length = 7.7 in 7.4..8 "Çerçeve genişliği"
+  param krank_y: length = 1.8 in 1.6..2 "Krank merkezi, y"
+  param krank_z: length = -4.6 in -5..-4.4 "Krank merkezi, z"
+  let yan = yan_genislik / 2
+
+  // Dört perde: önde ve arkada uç perdeler, arada krank yataklarını taşıyan iki perde.
+  let dis_hat = formula(is: polygon([[-yan, 2.3], [yan, 2.3], [yan, -5.2], [2.3, -7.4], [-2.3, -7.4], [-yan, -5.2]], corner: 0.9))
+  let uc_hat = formula(alt, is: polygon([[-3.75, 2.3], [3.75, 2.3], [3.5, -4.6], [2.2, alt], [-2.2, alt], [-3.5, -4.6]], corner: 1))
+  let krank_perdesi = formula(is: dis_hat() - move(rect(5.6, 2.9, corner: 0.7), by: [0, 0.35]) - repeat(circle(d: 1.2), at: [[krank_y, krank_z], [-krank_y, krank_z]]) - circle(d: 1, center: [0, -6.3]))
+  let uc_perdesi = formula(alt, is: uc_hat(alt) - offset(uc_hat(alt), -0.7))
+  sketch on_perde_cizimi on yz(6.5) { perde = krank_perdesi() }
+  on_krank_perdesi = extrude(on_perde_cizimi, 0.7)
+  sketch arka_perde_cizimi on yz(-2) { perde = krank_perdesi() }
+  arka_krank_perdesi = extrude(arka_perde_cizimi, 0.7)
+  sketch burun_perde_cizimi on yz(10.6) { perde = uc_perdesi(-6.5) }
+  burun_perdesi = extrude(burun_perde_cizimi, 0.6)
+  sketch kuyruk_perde_cizimi on yz(-10.6) { perde = uc_perdesi(-7.4) }
+  kuyruk_perdesi = extrude(kuyruk_perde_cizimi, 0.6)
+
+  // Perdeleri birleştiren iki üst kiriş; devre kartı ve kemerler bunlara oturur.
+  sketch kiris_cizimi on yz(-10.6) { kiris = rect(0.6, 0.4, center: [3.45, 2.1]) + rect(0.6, 0.4, center: [-3.45, 2.1]) }
+  ust_kirisler = extrude(kiris_cizimi, 21.8)
+  // Alttaki iki boru kiriş; menteşe çatalları bunlara bağlanır.
+  alt_kiris_sol = tube(along: [[-10.5, 2.45, -7.02], [9.6, 2.45, -7.02], [10.9, 2.2, -6.1]], d: 0.72, bend: 0.8)
+  alt_kiris_sag = tube(along: [[-10.5, -2.45, -7.02], [9.6, -2.45, -7.02], [10.9, -2.2, -6.1]], d: 0.72, bend: 0.8)
+  // Motorların iki yanındaki çapraz kafes çubukları.
+  capraz_1 = tube(along: [[-1.6, 3.69, -5], [6.8, 3.69, 1.7]], d: 0.3)
+  capraz_2 = tube(along: [[-1.6, 3.69, 1.7], [6.8, 3.69, -5]], d: 0.3)
+  capraz_3 = tube(along: [[-1.6, -3.69, -5], [6.8, -3.69, 1.7]], d: 0.3)
+  capraz_4 = tube(along: [[-1.6, -3.69, 1.7], [6.8, -3.69, -5]], d: 0.3)
+
+  // Kanat menteşesi çatalları: pim, kanat kökünden geçen X ekseni üzerindedir.
+  // why: çatal kanadın ön yanında durur; kök kirişi menteşe ekseninin üzerinde olduğundan arkada yer yok.
+  let kulak = formula(is: stroke([[6, 0], [6, -2], [3.72, -4.3], [3.66, -5.3], [2.5, -7]], width: 0.5) + circle(r: 0.52, center: [6, 0]))
+  let kulak_cifti = formula(is: kulak() + mirror(kulak(), across: y) - repeat(circle(d: 0.5), at: [[6, 0], [-6, 0]]))
+  sketch kulak_1_cizimi on yz(8.3) { kulak = kulak_cifti() }
+  kulak_1 = extrude(kulak_1_cizimi, 0.4)
+  sketch kulak_2_cizimi on yz(9.5) { kulak = kulak_cifti() }
+  kulak_2 = extrude(kulak_2_cizimi, 0.4)
+  sketch kulak_3_cizimi on yz(-4.45) { kulak = kulak_cifti() }
+  kulak_3 = extrude(kulak_3_cizimi, 0.25)
+  sketch kulak_4_cizimi on yz(-3.4) { kulak = kulak_cifti() }
+  kulak_4 = extrude(kulak_4_cizimi, 0.4)
+
+  // Devre kartını tutan dört dişli delik, krank perdelerinin üst kenarında.
+  kart_delikleri = hole(on_krank_perdesi.top, at: [[6.85, 2.3], [6.85, -2.3], [-1.65, 2.3], [-1.65, -2.3]], d: 0.34, depth: 0.5)
+
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame krank_on_sol = place(origin: [7.45, krank_y, krank_z], z: [1, 0, 0], x: [0, 1, 0])
+  frame krank_on_sag = place(origin: [7.45, -krank_y, krank_z], z: [1, 0, 0], x: [0, -1, 0])
+  frame krank_arka_sol = place(origin: [-2.2, krank_y, krank_z], z: [1, 0, 0], x: [0, 1, 0])
+  frame krank_arka_sag = place(origin: [-2.2, -krank_y, krank_z], z: [1, 0, 0], x: [0, -1, 0])
+  frame kok_on_sol = place(origin: [7, 6, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame kok_on_sag = place(origin: [7, -6, 0], z: [1, 0, 0], x: [0, -1, 0])
+  frame kok_arka_sol = place(origin: [-7, 6, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame kok_arka_sag = place(origin: [-7, -6, 0], z: [1, 0, 0], x: [0, -1, 0])
+  frame motor_on = place(origin: [6.36, krank_y, krank_z], z: [1, 0, 0], x: [0, 1, 0])
+  frame motor_arka = place(origin: [-1.16, -krank_y, krank_z], z: [-1, 0, 0], x: [0, 1, 0])
+  frame yatak_1 = place(origin: [7.2, krank_y, krank_z], z: [1, 0, 0], x: [0, 1, 0])
+  frame yatak_2 = place(origin: [7.2, -krank_y, krank_z], z: [1, 0, 0], x: [0, 1, 0])
+  frame yatak_3 = place(origin: [-2, krank_y, krank_z], z: [-1, 0, 0], x: [0, 1, 0])
+  frame yatak_4 = place(origin: [-2, -krank_y, krank_z], z: [-1, 0, 0], x: [0, 1, 0])
+  frame pim_1 = place(origin: [9.1, 6, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame pim_2 = place(origin: [9.1, -6, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame pim_3 = place(origin: [-3.68, 6, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame pim_4 = place(origin: [-3.68, -6, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

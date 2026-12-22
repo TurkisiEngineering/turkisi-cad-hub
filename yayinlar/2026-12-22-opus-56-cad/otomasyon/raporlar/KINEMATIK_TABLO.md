@@ -2,6 +2,8 @@
 
 Tek sürücü `J_ana`. 72 konum (θ = 0°..355°). CAD değerleri kayıtlı `.sc` dosyasında `joint.drive` + `joint.list` ile okundu; kuram `hesap/kinematik.py`.
 
+[Bağımsız incelemede](../VERIFY_R1.md) belirlenen eklem sınıflandırma hatası bu kopyada düzeltildi. Ölçüm değerleri değişmedi.
+
 ## Kuram ile CAD farkı
 
 | çıkış | CAD eklemi | CAD bunu nasıl hesaplıyor | en büyük fark | açı θ | sınır | sonuç |
@@ -41,7 +43,8 @@ Tek sürücü `J_ana`. 72 konum (θ = 0°..355°). CAD değerleri kayıtlı `.sc
 |---|---|---|
 | ana milden kamlara | çözülen | `joint.gear` ve dönel eklemler |
 | kam → makara → kol (dokuz kam) | çözülen | `joint.cam`: makara kam profiline değecek şekilde çözülür |
-| kol → kızak, toggle, kremayer-pinyon, eğik yarıklı çene | bağlantı oranıyla | `joint.motion_link` / `joint.gear`; ilişki geometriden hesaplanıp ifadeyle verildi |
+| kol → kızak, toggle, eğik yarıklı çene | çözülen | `pin_slot` ve `revolute` eklemlerle kapanan zincirler |
+| kremayer-pinyon | bağlantı oranıyla | kremayer ile pinyonun hareket bağı |
 | Cenevre tablası | bağlantı yasasıyla | açık hal ve duruş Cenevre denklemiyle verilir; pim-yarık teması çakışma ölçümüyle denetlendi |
 | iş parçası ve burcun el değiştirmesi | hesaplanan gösterim | her taşıyıcıda ayrı kopya; görünürlük yalnız θ'dan hesaplanır |
 | yaylar, mandal bilyası | hareketsiz gösterim | şekil değiştirmez |

@@ -1,0 +1,37 @@
+partdown 2
+part "Külbütör ve hatve yatağı (kavramsal)" {
+  material "Ti-6Al-4V"
+  color "#c4c9ce"
+  made by machine
+  or made by print(process: "SLM"), material "Ti-6Al-4V"
+
+  param arka: count = 0 in 0..1 "0 ön, 1 arka istasyon"
+  param yan: count = 1 in -1..1 "1 sol, -1 sağ"
+  param kol_boyu: length = 2.4 in 2.2..2.6 "Külbütör kolu"
+  let kol_x = [8.8, -4.1][arka]
+  let kok_x = [7, -7][arka]
+
+  // Kol: dışta menteşe pimi, içte biyel pimi.
+  sketch kol_cizimi on yz(kol_x) {
+    kol = slot(from: [6, 0], to: [6 - kol_boyu, 0], width: 0.92, end_width: 0.84) - circle(d: 0.52, center: [6, 0])
+  }
+  kol = extrude(kol_cizimi, 0.6)
+  sketch biyel_pimi_cizimi on yz([8.2, -3.6][arka]) { pim = circle(d: 0.5, center: [6 - kol_boyu, 0]) }
+  biyel_pimi = extrude(biyel_pimi_cizimi, [0.7, 0.65][arka])
+
+  // Köprü: kolu, kanat kökünün iç yanındaki hatve yatağına bağlar.
+  sketch kopru_cizimi on yz(kok_x) { kopru = rect(0.62, 0.62, center: [4.68, 0], corner: 0.12) }
+  kopru = extrude(kopru_cizimi, [2, 3.1][arka])
+
+  // Hatve yatağı: kanat bunun içinde Y ekseni çevresinde döner. Yarıklar esnek mafsal (flexure) esinlidir.
+  sketch yatak_cizimi on xz(-5.78) { yatak = circle(d: 1.36, center: [kok_x, 0]) }
+  yatak = extrude(yatak_cizimi, 1.4)
+  sketch yatak_delik_cizimi on xz(-4) { delik = circle(d: 0.74, center: [kok_x, 0]) }
+  yatak_deligi = cut(yatak_delik_cizimi, both: true, depth: 8)
+  sketch yarik_cizimi on xy(1) { yariklar = rect(0.9, 0.12, center: [kok_x, 5.5]) + rect(0.9, 0.12, center: [kok_x, 5.2]) }
+  esnek_yariklar = cut(yarik_cizimi, depth: 0.95)
+
+  frame mentese = place(origin: [kok_x, 6, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame biyel = place(origin: [[8.45, -3.2][arka], 6 - kol_boyu, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame hatve = place(origin: [kok_x, 6, 0], z: [0, -yan, 0], x: [1, 0, 0])
+}

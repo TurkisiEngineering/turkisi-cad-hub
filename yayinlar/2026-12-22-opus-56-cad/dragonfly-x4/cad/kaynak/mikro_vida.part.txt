@@ -1,0 +1,19 @@
+partdown 2
+part "Mikro vida" {
+  material "304 stainless"
+  color "#d9dcdf"
+  bought
+  designation "Silindir başlı mikro vida, çap {cap} x {boy} mm"
+
+  param cap: length = 0.33 in 0.25..0.6 "Vida çapı"
+  param boy: length = 0.7 in 0.4..2 "Vida boyu"
+  param bas_capi: length = 0.7 in 0.45..1.1 "Baş çapı"
+  // Silindir baş ve düz gövde; diş gösterilmez.
+  sketch bas_cizimi on xy { bas = circle(d: bas_capi) }
+  bas = extrude(bas_cizimi, bas_capi * 0.36)
+  sketch govde_cizimi on xy { govde = circle(d: cap) }
+  govde = extrude(govde_cizimi, boy, down: true)
+  sketch yuva_cizimi on bas.top { yuva = ngon(6, across: bas_capi * 0.46) }
+  yuva = cut(yuva_cizimi, depth: bas_capi * 0.2)
+  frame oturma = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

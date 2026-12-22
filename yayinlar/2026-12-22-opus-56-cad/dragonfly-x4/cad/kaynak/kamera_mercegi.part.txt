@@ -1,0 +1,13 @@
+partdown 2
+part "Ön kamera merceği (kavramsal)" {
+  material "Optik cam" (density: 0.0025 g/mm3)
+  color "#4f7ba3"
+  bought
+  designation "Mikro kamera modülü, çap 1,4 mm (kavramsal)"
+
+  param cap: length = 1.38 in 1..1.4 "Mercek çapı"
+  // Burnun ucundaki bombeli mercek.
+  sketch mercek_cizimi on xz { yari = path([14.85, -1.6], line([14.85, -1.6 + cap / 2]), line([15.8, -1.6 + cap / 2]), arc([16, -1.6], radius: 1.29, way: cw)) }
+  mercek = revolve(mercek_cizimi, axis: x, at: -1.6)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

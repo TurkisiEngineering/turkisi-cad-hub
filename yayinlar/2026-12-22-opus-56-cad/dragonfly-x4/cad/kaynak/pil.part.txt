@@ -1,0 +1,14 @@
+partdown 2
+part "Lityum polimer pil (kavramsal)" {
+  material "LiPo hücre" (density: 0.0021 g/mm3)
+  color "#9fb6c8"
+  bought
+  designation "1S LiPo, 4,9 x 5,3 x 3,6 mm (kavramsal)"
+
+  // rough: kapasite ve ticari hücre seçilmedi; yalnızca yer tutan hacim.
+  param boy: length = 4.9 in 4..4.9 "Boy"
+  sketch pil_cizimi on xy(-6.64) { pil = rect(boy, 5.3, center: [-7.45, 0], corner: 0.6) }
+  pil = extrude(pil_cizimi, 3.6)
+  kenarlar = fillet(edges(pil.top, pil.sides), 0.4)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

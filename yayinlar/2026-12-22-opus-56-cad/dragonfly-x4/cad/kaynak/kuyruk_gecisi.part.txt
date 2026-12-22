@@ -1,0 +1,17 @@
+partdown 2
+part "Kuyruk geçişi" {
+  material "Karbon fiber" (density: 0.0016 g/mm3, modulus: 60000 MPa, ultimate: 600 MPa)
+  color "#5b6067"
+  made by layup
+
+  param et: length = 0.3 in 0.2..0.5 "Et kalınlığı"
+  // Göğsün arka perdesinden yuvarlak kuyruğa daralan kabuk.
+  sketch buyuk_cizimi on yz(-10.6) { kesit = polygon([[-3.3, 1.8], [3.3, 1.8], [3.3, -4.6], [2.2, -6.6], [-2.2, -6.6], [-3.3, -4.6]], corner: 1.4) }
+  sketch orta_cizimi on yz(-12.2) { kesit = polygon([[-2.5, 0.75], [2.5, 0.75], [2.5, -3.2], [1.5, -4.5], [-1.5, -4.5], [-2.5, -3.2]], corner: 1.2) }
+  sketch kucuk_cizimi on yz(-14) { kesit = polygon([[-1.9, 0.3], [1.9, 0.3], [1.9, -2.6], [1.1, -3.5], [-1.1, -3.5], [-1.9, -2.6]], corner: 1.05) }
+  kabuk = loft([buyuk_cizimi, orta_cizimi, kucuk_cizimi])
+  bosluk = shell(open: kabuk.start, wall: et)
+  sketch mil_cizimi on yz(-14) { delik = circle(d: 1.1, center: [0, -1.6]) }
+  mil_deligi = cut(mil_cizimi, both: true, depth: 1)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

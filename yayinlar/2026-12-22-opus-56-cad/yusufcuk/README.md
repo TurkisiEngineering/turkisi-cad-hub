@@ -6,6 +6,8 @@
 
 ![Ön ve arka kanatların çeyrek çevrim faz farkıyla hareketi](cad/r1/yusufcuk-hareket.gif)
 
+Claude 3D Builds ile hazırlanan [Dragonfly X4](../dragonfly-x4/) aynı yayın için geliştirilen ayrı bir tasarım. X4 klasöründe etkileşimli tarayıcı uygulaması ve motorlu krank modeli bulunuyor.
+
 ## Modeli incelemek
 
 SolidCraft'ta `model.sc` dosyasını açıp aşağıdaki çalışmalardan birini oynatın. STEP dosyaları nötr konumu taşır. Hareket kayıtları her kanadın kökünü, yönelim matrisini ve uç konumunu içerir. Çırpma ve kök dönüşü açıları eklem komutlarıdır. CAD'de ölçülmeyen açısal hız sütunları boş bırakıldı.

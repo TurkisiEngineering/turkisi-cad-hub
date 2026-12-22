@@ -1,0 +1,16 @@
+partdown 2
+part "Bronz krank yatağı (kavramsal)" {
+  material "Bronz" (density: 0.0088 g/mm3)
+  color "#b9803f"
+  bought
+  designation "Flanşlı bronz burç, iç çap 0,82 mm"
+
+  param ic_cap: length = 0.86 in 0.82..0.9 "İç çap"
+  // Perdeye oturan flanşlı burç.
+  sketch burc_cizimi on xy { govde = circle(d: 1.2) }
+  govde = extrude(burc_cizimi, 0.7, down: true)
+  sketch flans_cizimi on xy { flans = circle(d: 1.65) }
+  flans = extrude(flans_cizimi, 0.13)
+  delik = hole(flans.top, at: [0, 0], d: ic_cap)
+  frame oturma = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

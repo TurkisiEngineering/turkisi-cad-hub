@@ -1,0 +1,17 @@
+partdown 2
+part "Arka kanat zarı" {
+  material "Polimer film (PET)" (density: 0.00139 g/mm3)
+  color "#cfe9f7"
+  made by "film kaplama" then laser
+
+
+  param zar_kalinligi: length = 0.01 in 0.008..0.05 "Zar kalınlığı"
+
+
+  // Kapalı kanat yüzeyi: hücum ve firar kenarları şartnamedeki kübik Bézier noktalarından gelir.
+  let hucum = [[2.87, 3.486], [3.436, 6.972], [3.837, 10.457], [4.073, 13.943], [4.144, 17.429], [4.05, 20.915], [3.79, 24.401], [3.364, 27.887], [2.772, 31.372], [2.014, 34.858], [1.09, 38.344], [0, 41.83]]
+  let firar = [[-3.271, 38.344], [-6.043, 34.858], [-8.317, 31.372], [-10.092, 27.887], [-11.369, 24.401], [-12.149, 20.915], [-12.432, 17.429], [-12.219, 13.943], [-11.511, 10.457], [-10.307, 6.972], [-8.61, 3.486], [-6.418, 0]]
+  sketch kanat_cizimi on xy { zar = path([2.139, 0], spline(hucum), spline(firar)) }
+  zar = extrude(kanat_cizimi, zar_kalinligi, both: true)
+  frame kok = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -18,6 +18,10 @@
 
 492 gövdenin hepsi iki dosyada da kapalı. Eşleştirilen gövdelerde en büyük hacim farkı 0,01 mm³ yuvarlama içinde 0, sınır kutusu farkı en çok 0,01 mm (iki ondalığa yuvarlanmış değerlerle).
 
+## FreeCAD ile ek kontrol
+
+Aynı STEP dosyasını FreeCAD 26.3’te açtığımızda 492 katının tümü kapalıydı. FreeCAD’de tüm montajın hacmi 36.950.051,62 mm³, katıların ayrı ayrı hesaplanan hacimlerinin toplamı 36.954.561,64 mm³ çıktı. SolidCraft toplamına göre farklar sırasıyla %0,0143 ve %0,0021 düzeyinde. Yukarıdaki 1 mm³ sınırı SolidCraft içindeki aktarım karşılaştırmasına ait. Farklı yazılımlardaki hacim değerleri bu sınır içinde uyuşmadı.
+
 ## STEP ile taşınmayanlar
 
 Parametreler, eklemler, hareket çalışması, patlatılmış görünüm ve malzemeler STEP dosyasında yok. STEP açılınca okunan kütle bu yüzden yanlıştır (varsayılan yoğunluk); kütle için `PARCA_LISTESI.md` kullanılmalı.

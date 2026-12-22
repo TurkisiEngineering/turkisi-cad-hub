@@ -1,0 +1,9 @@
+*.glb   binary
+*.woff2 binary
+*.jpg   binary
+*.STEP  -text -diff
+*.step  -text -diff
+*.obj   -text -diff
+*.csv   -text -diff
+uygulama/vendor/** -diff
+dragonfly-x4-tek-dosya.html -diff

@@ -1,0 +1,17 @@
+partdown 2
+part "Optik akış sensörü (kavramsal)" {
+  material "Epoksi yonga kılıfı" (density: 0.0019 g/mm3)
+  color "#5a5f66"
+  bought
+  designation "Aşağı bakan optik akış modülü (kavramsal)"
+
+  param en: length = 2.6 in 2..3 "Modül eni"
+  // Yere bakan modül, taban levhasının altında.
+  sketch govde_cizimi on xy(-7.7) { govde = rect(en, en, center: [3.8, 0], corner: 0.3) }
+  govde = extrude(govde_cizimi, 0.45, down: true)
+  sketch kovan_cizimi on xy(-8.15) { kovan = circle(d: 1.7, center: [3.8, 0]) }
+  kovan = extrude(kovan_cizimi, 0.45, down: true)
+  sketch aciklik__cizimi on xy(-8.7) { aciklik = circle(d: 1.05, center: [3.8, 0]) }
+  aciklik = cut(aciklik__cizimi, both: true, depth: 0.9)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

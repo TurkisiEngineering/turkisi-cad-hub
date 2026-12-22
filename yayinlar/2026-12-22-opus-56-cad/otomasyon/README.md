@@ -20,6 +20,8 @@ SolidCraft 0.59.0 kaynağında `Tum_makine` hareket etüdünü oynatın. Tek gir
 
 ## Kontroller
 
+[Bağımsız ölçüm raporunda](VERIFY_R1.md) 28 özelliğin tamamı tolerans içinde kaldı. [Ölçüm verileri](measured-r1.json) her değerin nasıl okunduğunu gösterir. Son mandal değişikliğinden sonra r1 üzerinde 16 açıda ek çakışma kontrolü yapıldı. Tam tarama önceki sürüme ait.
+
 - Modelde 511 gövde vardır. Başlangıç konumunda gizli 19 taşıma kopyası çıkarılarak 492 katı STEP’e aktarıldı. FreeCAD 26.3’te ana montaj ve 13 alt montaj ayrı ayrı açıldı. Ana montajda 492 kapalı katı sayıldı. Alt montajların toplamı da 492.
 - [SolidCraft aktarım raporu](EXCHANGE_R1.md) boyutları ve hacimleri karşılaştırır. Toplam zarf 630 × 580 × 690 mm. Hareket, eklemler ve parametreler için kaynak dosyayı kullanın.
 - [Çakışma raporu](raporlar/CAKISMA_RAPORU.md) ilk turda 2° aralıklarla 180 konumu, sonraki beş turda 55 kritik konumu kapsar. Hesaplanamayan 12 teğet temas kaydı ve son modeldeki mandal değişikliği raporda belirtilmiştir. Örnekler arasındaki konumlar ve gerçek parça teması doğrulanmadı.
