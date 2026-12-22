@@ -1,0 +1,46 @@
+﻿No;Bileşen;Katı;Geçerli;X mm;Y mm;Z mm;Merkez X;Merkez Y;Merkez Z;Montaj
+1;GT2 16T;3;True;15.5;13.9;13.9;59.75856;-40.15288;143.05227;Z Belt Drive A / Z Motor Unit
+2;NEMA17 Stepper;2;True;70.84814;42.608;42.2;31.38263;-40.35688;143.05227;Z Belt Drive A / Z Motor Unit
+3;Z Motor Mount;1;True;30.7;42.0;51.00001;58.30856;-40.15288;138.55227;Z Belt Drive A / Z Motor Unit
+4;M3x8 SHCS (3);1;True;11.0;5.5;5.5;44.45856;-55.65288;158.55227;Z Belt Drive A / Z Motor Unit
+5;M3x8 SHCS (5);1;True;11.0;5.5;5.5;44.45856;-24.65288;127.55227;Z Belt Drive A / Z Motor Unit
+6;M3x8 SHCS (6);1;True;11.0;5.5;5.5;44.45856;-55.65288;127.55227;Z Belt Drive A / Z Motor Unit
+7;Belt Tensioner;1;True;20.0;35.70001;8.80001;63.65856;-32.80289;118.45227;Z Belt Drive A
+8;M3x8 SHCS (94);1;True;5.5;5.5;11.0;67.85856;22.8466;174.55228;Z Belt Drive A / Base Plate
+9;M3x8 SHCS (106);1;True;5.5;5.5;11.0;43.55856;22.8466;174.55228;Z Belt Drive A / Base Plate
+10;M3x8 SHCS (107);1;True;5.5;5.5;11.0;67.85856;-10.35288;174.55228;Z Belt Drive A / Base Plate
+11;M5 Hex Nut (13);1;True;8.0;9.2376;4.4;48.15855;4.14658;175.65228;Z Belt Drive A / Base Plate
+12;M5x16 BHCS (14);1;True;9.5;9.5;18.75;48.15855;4.14658;184.42728;Z Belt Drive A / Base Plate
+13;SOLID;1;True;44.0;43.0;10.0;50.65855;6.14658;178.05228;Z Belt Drive A / Base Plate
+14;5x60 Shaft - With Flat (1);1;True;60.0;4.30001;4.99;38.85856;0.50213;144.05227;Z Belt Drive A / Belt Drive Shaft Assembly
+15;625 2RS (1);1;True;5.0;16.0;16.0;67.15856;0.84712;144.05227;Z Belt Drive A / Belt Drive Shaft Assembly
+16;GT2 20T 9mm (2);3;True;20.0;16.0;16.0;25.65856;0.84712;144.05227;Z Belt Drive A / Belt Drive Shaft Assembly
+17;M5 1mm Shim (26);1;True;1.0;10.0;10.0;43.15856;0.84712;144.05227;Z Belt Drive A / Belt Drive Shaft Assembly
+18;GT2 80T Pulley Powge;1;True;18.0;55.0;55.0;53.65856;0.84712;144.05227;Z Belt Drive A / Belt Drive Shaft Assembly
+19;625 2RS;1;True;5.0;16.0;16.0;11.15856;0.84712;144.05227;Z Belt Drive A / Belt Drive Shaft Assembly
+20;M5 1mm Shim (27);1;True;1.0;10.0;10.0;36.15856;0.84712;144.05227;Z Belt Drive A / Belt Drive Shaft Assembly
+21;625 2RS (2);1;True;5.0;16.0;16.0;40.15856;0.84712;144.05227;Z Belt Drive A / Belt Drive Shaft Assembly
+22;M5 1mm Shim (28);1;True;1.0;10.0;10.0;37.15856;0.84712;144.05227;Z Belt Drive A / Belt Drive Shaft Assembly
+23;M5 1mm Shim (29);1;True;1.0;10.0;10.0;44.15856;0.84712;144.05227;Z Belt Drive A / Belt Drive Shaft Assembly
+24;GT2 188mm Belt Loop;1;True;6.0;72.06175;51.438;57.15856;-9.46475;144.05227;Z Belt Drive A
+25;M3x40 SHCS (2);1;True;5.5;43.0;5.5;11.15856;6.1476;154.70227;Z Belt Drive A
+26;M3 Threaded Insert (16);1;True;5.00002;5.00003;3.85;67.85857;-10.35289;171.12727;Z Belt Drive A
+27;M3x40 SHCS (3);1;True;5.5;43.0;5.5;67.15856;6.1476;133.40227;Z Belt Drive A
+28;M3 Threaded Insert (26);1;True;5.00002;3.85;5.00004;40.15857;-13.42788;154.70226;Z Belt Drive A
+29;M3x40 SHCS (6);1;True;5.5;43.0;5.5;67.15856;6.1476;154.70227;Z Belt Drive A
+30;M3 Threaded Insert (27);1;True;5.00002;3.85;5.00004;11.15857;-13.42788;154.70226;Z Belt Drive A
+31;M3 Threaded Insert (28);1;True;5.00002;3.85;5.00004;11.15857;-13.42788;133.40226;Z Belt Drive A
+32;M3x40 SHCS (7);1;True;5.5;43.0;5.5;40.15856;6.1476;154.70227;Z Belt Drive A
+33;M3x40 SHCS (8);1;True;5.5;43.0;5.5;40.15856;6.1476;133.40227;Z Belt Drive A
+34;M3 Threaded Insert (29);1;True;5.00002;3.85;5.00004;67.15857;-13.42788;133.40226;Z Belt Drive A
+35;M3 Threaded Insert (30);1;True;5.00002;3.85;5.00004;40.15857;-13.42788;133.40226;Z Belt Drive A
+36;M3x40 SHCS (9);1;True;5.5;43.0;5.5;11.15856;6.1476;133.40227;Z Belt Drive A
+37;M3 Threaded Insert (35);1;True;5.00002;5.00004;3.85;67.85857;22.84659;171.12727;Z Belt Drive A
+38;M3 Threaded Insert (36);1;True;5.00002;3.85;5.00004;67.15857;-13.42788;154.70226;Z Belt Drive A
+39;M3 Threaded Insert (37);1;True;5.00002;5.00004;3.85;43.55857;22.84659;171.12727;Z Belt Drive A
+40;M5x10 BHCS (17);1;True;9.5;9.5;12.75;63.65856;-27.65288;116.02726;Z Belt Drive A
+41;M5x10 BHCS (18);1;True;9.5;9.5;12.75;63.65856;-52.65288;116.02726;Z Belt Drive A
+42;M5x40 SHCS (14);1;True;8.5;8.5;45.0;17.35856;17.6476;131.55228;Z Belt Drive A
+43;M5x40 SHCS (15);1;True;8.5;8.5;45.0;33.95856;17.6476;131.55228;Z Belt Drive A
+44;Rubber Foot (3);1;True;39.0;39.0;19.0;48.15855;4.14658;189.55228;Z Belt Drive A
+45;COMPOUND;2;True;66.7;43.00047;60.0;40.30855;6.14737;143.05227;Z Belt Drive A

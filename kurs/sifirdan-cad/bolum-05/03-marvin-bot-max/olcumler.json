@@ -1,0 +1,8461 @@
+{
+  "n_components": 420,
+  "n_solids": 434,
+  "n_faces": 78981,
+  "bounds_mm": [
+    [
+      -168.801489,
+      -267.722122,
+      -0.0
+    ],
+    [
+      150.000006,
+      267.711056,
+      1429.827051
+    ]
+  ],
+  "dimensions_mm": [
+    318.8015,
+    535.43318,
+    1429.82705
+  ],
+  "sum_volume_mm3": 16682958.74681,
+  "modules": 28,
+  "components": [
+    {
+      "solids": 1,
+      "bounds": [
+        15.0,
+        19.9,
+        1254.999999,
+        32.5,
+        22.9,
+        1364.999999
+      ],
+      "volume_mm3": 5769.20575,
+      "faces": 10,
+      "name": "head_frame_side_horn",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_frame_side_horn"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        15.0,
+        -22.9,
+        1254.999999,
+        32.5,
+        -19.9,
+        1364.999999
+      ],
+      "volume_mm3": 5769.20575,
+      "faces": 10,
+      "name": "head_frame_side_idler",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_frame_side_idler"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        28.5,
+        -19.9,
+        1331.199999,
+        32.5,
+        19.9,
+        1360.999999
+      ],
+      "volume_mm3": 4736.434334,
+      "faces": 10,
+      "name": "head_frame_bridge",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_frame_bridge"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        28.5,
+        -8.0,
+        1331.199999,
+        102.2,
+        8.0,
+        1337.199999
+      ],
+      "volume_mm3": 7063.611501,
+      "faces": 10,
+      "name": "head_frame",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_frame"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        15.0,
+        -19.9,
+        1360.999999,
+        32.5,
+        19.9,
+        1364.999999
+      ],
+      "volume_mm3": 2778.274334,
+      "faces": 10,
+      "name": "head_frame_top",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_frame_top"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        64.000001,
+        -87.97014,
+        1292.86451,
+        108.852626,
+        87.624949,
+        1421.904067
+      ],
+      "volume_mm3": 40515.959116,
+      "faces": 1000,
+      "name": "head_shell_face",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_shell_face"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -55.970613,
+        -95.999445,
+        1281.091366,
+        69.0,
+        89.945113,
+        1429.827051
+      ],
+      "volume_mm3": -30710.661943,
+      "faces": 1188,
+      "name": "head_shell_back",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_shell_back"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        89.199999,
+        -71.397504,
+        1328.000002,
+        110.000001,
+        70.097424,
+        1405.999997
+      ],
+      "volume_mm3": 11418.364665,
+      "faces": 999,
+      "name": "head_face_panel",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_face_panel"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        98.258281,
+        -45.000002,
+        1380.999998,
+        102.950872,
+        45.000002,
+        1393.0
+      ],
+      "volume_mm3": 2189.336268,
+      "faces": 844,
+      "name": "head_light_bar",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_light_bar"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        87.700003,
+        -46.500001,
+        1379.499995,
+        90.699995,
+        46.500001,
+        1394.499996
+      ],
+      "volume_mm3": 3668.600434,
+      "faces": 816,
+      "name": "head_light_back",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_light_back"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -6.00973,
+        85.150418,
+        1330.001363,
+        48.009189,
+        95.997993,
+        1384.011206
+      ],
+      "volume_mm3": 4818.587099,
+      "faces": 1000,
+      "name": "head_ear_pod_l",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_ear_pod_l"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -5.999999,
+        -96.00352,
+        1329.990818,
+        47.99978,
+        -85.150418,
+        1383.999997
+      ],
+      "volume_mm3": 4794.470089,
+      "faces": 1000,
+      "name": "head_ear_pod_r",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_ear_pod_r"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        82.999998,
+        -61.999999,
+        1337.499999,
+        110.000001,
+        61.999999,
+        1366.499998
+      ],
+      "volume_mm3": 92190.407222,
+      "faces": 260,
+      "name": "head_camera",
+      "module": "head_link",
+      "path": [
+        "marvin_bot_max",
+        "head_link",
+        "head_camera"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -22.0,
+        73.7,
+        44.999999,
+        22.0,
+        126.3,
+        74.999999
+      ],
+      "volume_mm3": 17394.651332,
+      "faces": 34,
+      "name": "left_ankle_cross",
+      "module": "left_ankle_link",
+      "path": [
+        "marvin_bot_max",
+        "left_ankle_link",
+        "left_ankle_cross"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -89.999966,
+        45.000004,
+        -0.0,
+        150.000006,
+        154.999996,
+        2.999999
+      ],
+      "volume_mm3": 68389.794875,
+      "faces": 280,
+      "name": "left_foot_sole",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_foot_sole"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -84.999975,
+        50.0,
+        3.499999,
+        145.0,
+        150.0,
+        7.499999
+      ],
+      "volume_mm3": 34476.231735,
+      "faces": 353,
+      "name": "left_foot_base",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_foot_base"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -55.0,
+        122.0,
+        7.499999,
+        95.0,
+        126.0,
+        23.499999
+      ],
+      "volume_mm3": 9592.274334,
+      "faces": 10,
+      "name": "left_foot_rib_a",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_foot_rib_a"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -55.0,
+        74.0,
+        7.499999,
+        95.0,
+        78.0,
+        23.499999
+      ],
+      "volume_mm3": 9592.274334,
+      "faces": 10,
+      "name": "left_foot_rib_b",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_foot_rib_b"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        40.0,
+        92.0,
+        7.499999,
+        142.0,
+        96.0,
+        27.499999
+      ],
+      "volume_mm3": 8152.274334,
+      "faces": 10,
+      "name": "left_foot_rib_c",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_foot_rib_c"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        134.0,
+        7.499999,
+        -52.0,
+        150.0,
+        49.999999
+      ],
+      "volume_mm3": 10727.7756,
+      "faces": 12,
+      "name": "left_foot_post_a",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_foot_post_a"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        50.0,
+        7.499999,
+        -52.0,
+        66.0,
+        49.999999
+      ],
+      "volume_mm3": 10727.780844,
+      "faces": 12,
+      "name": "left_foot_post_b",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_foot_post_b"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        28.0,
+        82.0,
+        7.499999,
+        36.0,
+        118.0,
+        72.999999
+      ],
+      "volume_mm3": 15230.627892,
+      "faces": 11,
+      "name": "left_foot_lug_front",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_foot_lug_front"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -36.0,
+        82.0,
+        7.499999,
+        -28.0,
+        118.0,
+        72.999999
+      ],
+      "volume_mm3": 15230.627892,
+      "faces": 11,
+      "name": "left_foot_lug_back",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_foot_lug_back"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -90.40387,
+        51.489687,
+        3.5,
+        -78.167842,
+        148.74904,
+        54.000063
+      ],
+      "volume_mm3": 10723.787596,
+      "faces": 10,
+      "name": "left_shoe_cover",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_shoe_cover"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -65.699995,
+        45.999999,
+        11.999998,
+        -55.7,
+        49.000001,
+        22.0
+      ],
+      "volume_mm3": 235.241271,
+      "faces": 252,
+      "name": "left_shoe_cover_magnets",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_shoe_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -66.699997,
+        49.6,
+        11.0,
+        -54.700002,
+        50.599998,
+        22.999998
+      ],
+      "volume_mm3": 112.915563,
+      "faces": 252,
+      "name": "left_shoe_cover_discs",
+      "module": "left_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "left_foot_link",
+        "left_shoe_cover_discs"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -20.0,
+        177.0,
+        904.999999,
+        0.0,
+        237.0,
+        954.999999
+      ],
+      "volume_mm3": 60000.0,
+      "faces": 6,
+      "name": "left_forearm_link_box_0",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_forearm_link_box_0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        7.9,
+        232.3,
+        922.899999,
+        42.1,
+        236.3,
+        957.099999
+      ],
+      "volume_mm3": 2840.439582,
+      "faces": 10,
+      "name": "left_forearm_hub",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_forearm_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -10.999507,
+        236.3,
+        844.199999,
+        60.991091,
+        241.3,
+        975.993418
+      ],
+      "volume_mm3": 25764.347098,
+      "faces": 267,
+      "name": "left_forearm_frame",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_forearm_frame"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -6.5,
+        175.5,
+        840.699999,
+        56.5,
+        241.3,
+        844.199999
+      ],
+      "volume_mm3": 10525.551404,
+      "faces": 16,
+      "name": "left_wrist_bracket",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_wrist_bracket"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        6.5,
+        160.700002,
+        921.499998,
+        43.5,
+        167.700002,
+        958.499999
+      ],
+      "volume_mm3": 4083.785739,
+      "faces": 512,
+      "name": "left_elbow_idler",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_elbow_idler"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -9.0,
+        159.7,
+        876.999999,
+        49.5,
+        236.3,
+        964.499999
+      ],
+      "volume_mm3": 25098.859573,
+      "faces": 60,
+      "name": "left_forearm_yoke",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_forearm_yoke"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        27.910341,
+        245.3,
+        896.899999,
+        34.700948,
+        246.262623,
+        903.700948
+      ],
+      "volume_mm3": 17.783663,
+      "faces": 90,
+      "name": "left_elbow_cap_outer",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_elbow_cap_outer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -7.013651,
+        152.030675,
+        907.999997,
+        57.012181,
+        159.0,
+        972.01365
+      ],
+      "volume_mm3": 7084.153155,
+      "faces": 1000,
+      "name": "left_elbow_cap_inner",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_elbow_cap_inner"
+      ]
+    },
+    {
+      "solids": 0,
+      "bounds": [
+        -14.818704,
+        154.699972,
+        791.281387,
+        60.692161,
+        246.299998,
+        903.62011
+      ],
+      "volume_mm3": 0.0,
+      "faces": 1062,
+      "name": "left_forearm_cover",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_forearm_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        28.3,
+        242.299998,
+        897.299999,
+        34.3,
+        244.299998,
+        903.3
+      ],
+      "volume_mm3": 56.457885,
+      "faces": 252,
+      "name": "left_elbow_cap_outer_magnets",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_elbow_cap_outer_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        27.3,
+        240.7,
+        896.299997,
+        35.3,
+        241.700003,
+        904.299998
+      ],
+      "volume_mm3": 50.184868,
+      "faces": 252,
+      "name": "left_elbow_cap_outer_discs",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_elbow_cap_outer_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        26.4,
+        156.700002,
+        910.999999,
+        32.4,
+        158.700002,
+        916.999999
+      ],
+      "volume_mm3": 56.457883,
+      "faces": 252,
+      "name": "left_elbow_cap_inner_magnets",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_elbow_cap_inner_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        25.4,
+        159.300001,
+        909.999999,
+        33.4,
+        160.299999,
+        917.999999
+      ],
+      "volume_mm3": 50.184689,
+      "faces": 252,
+      "name": "left_elbow_cap_inner_discs",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_elbow_cap_inner_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -5.8,
+        242.299998,
+        873.899997,
+        4.2,
+        245.3,
+        883.899999
+      ],
+      "volume_mm3": 235.241286,
+      "faces": 252,
+      "name": "left_forearm_cover_magnets",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_forearm_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -6.799998,
+        240.7,
+        872.900003,
+        5.2,
+        241.700003,
+        884.900001
+      ],
+      "volume_mm3": 112.915963,
+      "faces": 252,
+      "name": "left_forearm_cover_discs",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_forearm_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        7.016876,
+        185.197267,
+        860.727636,
+        7.47567,
+        185.715333,
+        861.256573
+      ],
+      "volume_mm3": 0.0,
+      "faces": 2,
+      "name": "left_arm_cable_left_forearm_link",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_arm_cable_left_forearm_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -3.5,
+        178.5,
+        789.299999,
+        53.5,
+        235.5,
+        840.699999
+      ],
+      "volume_mm3": 131160.39373,
+      "faces": 3,
+      "name": "left_forearm_link_cylinder_16",
+      "module": "left_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_forearm_link",
+        "left_forearm_link_cylinder_16"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -40.0,
+        43.15,
+        659.999999,
+        40.0,
+        47.15,
+        739.999999
+      ],
+      "volume_mm3": 15744.876982,
+      "faces": 14,
+      "name": "left_hip_pitch_flange",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_pitch_flange"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -33.0,
+        67.0,
+        558.299999,
+        33.0,
+        133.0,
+        567.299999
+      ],
+      "volume_mm3": 13634.119417,
+      "faces": 14,
+      "name": "left_hip_yaw_hub",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_yaw_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -40.0,
+        39.15,
+        570.299999,
+        40.0,
+        43.15,
+        739.999999
+      ],
+      "volume_mm3": 30040.59921,
+      "faces": 185,
+      "name": "left_hip_pitch_inner",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_pitch_inner"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -38.0,
+        111.85,
+        570.299999,
+        38.0,
+        119.85,
+        737.999999
+      ],
+      "volume_mm3": 46000.033341,
+      "faces": 318,
+      "name": "left_hip_pitch_outer",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_pitch_outer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -5.264695,
+        109.849998,
+        727.966284,
+        4.814527,
+        121.85,
+        740.032222
+      ],
+      "volume_mm3": 639.999857,
+      "faces": 36,
+      "name": "left_hip_pitch_outer_clip",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_pitch_outer_clip"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -25.999999,
+        109.849998,
+        580.304454,
+        -13.999995,
+        121.85,
+        590.30446
+      ],
+      "volume_mm3": 640.000535,
+      "faces": 36,
+      "name": "left_hip_yaw_clip",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_yaw_clip"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -48.0,
+        39.15,
+        567.299999,
+        48.0,
+        148.0,
+        570.299999
+      ],
+      "volume_mm3": 18607.443019,
+      "faces": 147,
+      "name": "left_hip_pitch_top",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_pitch_top"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        21.0,
+        43.15,
+        570.299999,
+        24.0,
+        111.85,
+        638.00909
+      ],
+      "volume_mm3": 9624.687658,
+      "faces": 250,
+      "name": "left_hip_pitch_front",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_pitch_front"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -24.0,
+        43.15,
+        570.299999,
+        -21.0,
+        111.85,
+        638.00909
+      ],
+      "volume_mm3": 9725.668869,
+      "faces": 246,
+      "name": "left_hip_pitch_back",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_pitch_back"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -21.0,
+        112.349999,
+        678.999999,
+        21.0,
+        119.349998,
+        720.999998
+      ],
+      "volume_mm3": 4742.460622,
+      "faces": 512,
+      "name": "left_hip_pitch_bearing",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_pitch_bearing"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        10.855898,
+        124.800001,
+        658.88845,
+        22.817871,
+        126.94874,
+        670.801645
+      ],
+      "volume_mm3": 135.058996,
+      "faces": 72,
+      "name": "left_hip_cap",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_cap"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        28.000001,
+        70.5,
+        573.199998,
+        61.126996,
+        77.3,
+        580.000001
+      ],
+      "volume_mm3": 1128.729981,
+      "faces": 252,
+      "name": "left_upper_thigh_cover",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_upper_thigh_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        11.899999,
+        120.8,
+        659.900002,
+        21.9,
+        123.799999,
+        669.899998
+      ],
+      "volume_mm3": 235.241027,
+      "faces": 252,
+      "name": "left_hip_cap_magnets",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_cap_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        10.899999,
+        119.199999,
+        658.9,
+        22.9,
+        120.200001,
+        670.899998
+      ],
+      "volume_mm3": 112.915979,
+      "faces": 252,
+      "name": "left_hip_cap_discs",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_hip_cap_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        25.0,
+        70.9,
+        573.59999,
+        27.000001,
+        76.9,
+        579.599995
+      ],
+      "volume_mm3": 56.457866,
+      "faces": 252,
+      "name": "left_upper_thigh_cover_magnets",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_upper_thigh_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        23.399999,
+        69.9,
+        572.600003,
+        24.4,
+        77.9,
+        580.599997
+      ],
+      "volume_mm3": 50.184779,
+      "faces": 252,
+      "name": "left_upper_thigh_cover_discs",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_upper_thigh_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -71.204924,
+        28.724454,
+        479.457241,
+        2.754747,
+        143.760565,
+        750.463072
+      ],
+      "volume_mm3": 54186.20496,
+      "faces": 1000,
+      "name": "left_leg_cable_left_hip_pitch_link",
+      "module": "left_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_pitch_link",
+        "left_leg_cable_left_hip_pitch_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -80.15,
+        67.0,
+        666.999999,
+        -71.15,
+        133.0,
+        732.999999
+      ],
+      "volume_mm3": 13278.923098,
+      "faces": 17,
+      "name": "left_hip_roll_hub",
+      "module": "left_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_roll_link",
+        "left_hip_roll_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -66.15,
+        103.85,
+        637.999999,
+        62.0,
+        109.85,
+        791.999999
+      ],
+      "volume_mm3": 67268.262562,
+      "faces": 454,
+      "name": "left_hip_roll_web",
+      "module": "left_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_roll_link",
+        "left_hip_roll_web"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -60.0,
+        89.65,
+        639.999999,
+        60.0,
+        103.85,
+        759.999999
+      ],
+      "volume_mm3": 24097.40396,
+      "faces": 53,
+      "name": "left_hip_pitch_mount",
+      "module": "left_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_roll_link",
+        "left_hip_pitch_mount"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -15.0,
+        109.85,
+        684.999999,
+        15.0,
+        121.85,
+        714.999999
+      ],
+      "volume_mm3": 7801.359957,
+      "faces": 4,
+      "name": "left_hip_pitch_stub",
+      "module": "left_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_roll_link",
+        "left_hip_pitch_stub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -71.15,
+        51.0,
+        650.999999,
+        -66.15,
+        149.0,
+        791.999999
+      ],
+      "volume_mm3": 37691.747203,
+      "faces": 77,
+      "name": "left_hip_roll_front",
+      "module": "left_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_roll_link",
+        "left_hip_roll_front"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -56.900002,
+        89.6,
+        641.899999,
+        4.9,
+        145.599997,
+        749.999999
+      ],
+      "volume_mm3": 16644.53974,
+      "faces": 1000,
+      "name": "left_leg_cable_left_hip_roll_link",
+      "module": "left_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_roll_link",
+        "left_leg_cable_left_hip_roll_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -60.0,
+        47.14978,
+        639.999921,
+        60.0,
+        89.65022,
+        760.000077
+      ],
+      "volume_mm3": 480663.675999,
+      "faces": 3,
+      "name": "left_hip_roll_link_cylinder_6",
+      "module": "left_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_roll_link",
+        "left_hip_roll_link_cylinder_6"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -47.0,
+        89.649827,
+        652.999974,
+        47.0,
+        102.850173,
+        747.000023
+      ],
+      "volume_mm3": 91605.071867,
+      "faces": 3,
+      "name": "left_hip_roll_link_cylinder_7",
+      "module": "left_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_hip_roll_link",
+        "left_hip_roll_link_cylinder_7"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        14.0,
+        215.8,
+        733.999999,
+        36.0,
+        218.8,
+        762.999999
+      ],
+      "volume_mm3": 1757.889555,
+      "faces": 11,
+      "name": "left_hand_arm_horn",
+      "module": "left_palm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_palm_link",
+        "left_hand_arm_horn"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        14.0,
+        165.0,
+        733.999999,
+        36.0,
+        168.0,
+        759.999999
+      ],
+      "volume_mm3": 1179.80053,
+      "faces": 15,
+      "name": "left_hand_arm_idler",
+      "module": "left_palm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_palm_link",
+        "left_hand_arm_idler"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -1.5,
+        165.0,
+        729.999999,
+        51.5,
+        233.5,
+        733.999999
+      ],
+      "volume_mm3": 12696.795973,
+      "faces": 20,
+      "name": "left_hand_mount",
+      "module": "left_palm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_palm_link",
+        "left_hand_mount"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        4.989314,
+        222.892807,
+        635.764441,
+        21.290112,
+        248.321775,
+        661.197831
+      ],
+      "volume_mm3": 0.0,
+      "faces": 2,
+      "name": "left_hand",
+      "module": "left_palm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_palm_link",
+        "left_hand"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        30.0,
+        60.0,
+        314.999999,
+        50.0,
+        140.0,
+        374.999999
+      ],
+      "volume_mm3": 96000.0,
+      "faces": 6,
+      "name": "left_shin_link_box_0",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_link_box_0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -42.0,
+        67.2,
+        37.999999,
+        98.0,
+        71.2,
+        416.999999
+      ],
+      "volume_mm3": 70574.073611,
+      "faces": 820,
+      "name": "left_shin_inner",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_inner"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        128.8,
+        37.999999,
+        92.0,
+        133.8,
+        347.999999
+      ],
+      "volume_mm3": 66272.937415,
+      "faces": 571,
+      "name": "left_shin_outer",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_outer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -38.0,
+        135.85,
+        312.999999,
+        83.0,
+        143.85,
+        412.999999
+      ],
+      "volume_mm3": 36173.306532,
+      "faces": 107,
+      "name": "left_shin_knee_outer",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_knee_outer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        58.0,
+        71.2,
+        313.999999,
+        82.0,
+        128.8,
+        337.999999
+      ],
+      "volume_mm3": 14515.2,
+      "faces": 18,
+      "name": "left_shin_bridge",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_bridge"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        58.0,
+        133.8,
+        313.999999,
+        82.0,
+        135.85,
+        337.999999
+      ],
+      "volume_mm3": 516.6,
+      "faces": 18,
+      "name": "left_shin_bridge_spacer",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_bridge_spacer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -21.0,
+        136.349997,
+        353.999999,
+        21.0,
+        143.35,
+        395.999998
+      ],
+      "volume_mm3": 4742.463146,
+      "faces": 512,
+      "name": "left_knee_bearing",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_knee_bearing"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        47.0,
+        71.2,
+        166.999999,
+        63.0,
+        128.8,
+        182.999999
+      ],
+      "volume_mm3": 8312.654161,
+      "faces": 4,
+      "name": "left_shin_spacer_0",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_spacer_0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -53.0,
+        71.2,
+        76.999999,
+        -37.0,
+        128.8,
+        92.999999
+      ],
+      "volume_mm3": 8312.654161,
+      "faces": 4,
+      "name": "left_shin_spacer_1",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_spacer_1"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -78.0,
+        131.3,
+        121.999999,
+        8.0,
+        144.75,
+        157.999999
+      ],
+      "volume_mm3": 15623.171556,
+      "faces": 21,
+      "name": "left_ankle_crank_a",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_ankle_crank_a"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -75.000003,
+        137.0,
+        49.499987,
+        -55.0,
+        148.0,
+        140.499993
+      ],
+      "volume_mm3": 7236.145531,
+      "faces": 384,
+      "name": "left_ankle_rod_a",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_ankle_rod_a"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -28.0,
+        55.25,
+        221.999999,
+        58.0,
+        68.7,
+        257.999999
+      ],
+      "volume_mm3": 15623.171556,
+      "faces": 26,
+      "name": "left_ankle_crank_b",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_ankle_crank_b"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -64.999998,
+        52.0,
+        49.499987,
+        -15.0,
+        63.0,
+        240.500002
+      ],
+      "volume_mm3": 15377.02385,
+      "faces": 384,
+      "name": "left_ankle_rod_b",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_ankle_rod_b"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        65.6,
+        138.799997,
+        283.699995,
+        77.399999,
+        153.364843,
+        295.500001
+      ],
+      "volume_mm3": 1533.878314,
+      "faces": 252,
+      "name": "left_shin_cover",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -54.510765,
+        144.549998,
+        320.999997,
+        53.9994,
+        154.036166,
+        428.926135
+      ],
+      "volume_mm3": 19393.979992,
+      "faces": 894,
+      "name": "left_knee_cap_outer",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_knee_cap_outer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        32.024439,
+        62.809948,
+        340.945108,
+        36.541155,
+        63.199999,
+        347.289601
+      ],
+      "volume_mm3": 1.755321,
+      "faces": 20,
+      "name": "left_knee_cap_inner",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_knee_cap_inner"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        66.500001,
+        134.8,
+        284.599996,
+        76.499999,
+        137.799999,
+        294.599994
+      ],
+      "volume_mm3": 235.219869,
+      "faces": 244,
+      "name": "left_shin_cover_magnets",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        65.498324,
+        133.199999,
+        283.599994,
+        77.500001,
+        134.200002,
+        295.599996
+      ],
+      "volume_mm3": 112.452539,
+      "faces": 244,
+      "name": "left_shin_cover_discs",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        27.000001,
+        144.799998,
+        340.699999,
+        37.0,
+        147.800001,
+        350.699999
+      ],
+      "volume_mm3": 235.241252,
+      "faces": 252,
+      "name": "left_knee_cap_outer_magnets",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_knee_cap_outer_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        26.000001,
+        143.200001,
+        339.700001,
+        37.999999,
+        144.199999,
+        351.699999
+      ],
+      "volume_mm3": 112.915557,
+      "faces": 252,
+      "name": "left_knee_cap_outer_discs",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_knee_cap_outer_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        30.7,
+        64.200001,
+        340.899999,
+        36.699999,
+        66.200002,
+        346.899998
+      ],
+      "volume_mm3": 56.457895,
+      "faces": 252,
+      "name": "left_knee_cap_inner_magnets",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_knee_cap_inner_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        29.7,
+        66.800001,
+        339.900001,
+        37.700001,
+        67.799999,
+        347.899998
+      ],
+      "volume_mm3": 50.184688,
+      "faces": 252,
+      "name": "left_knee_cap_inner_discs",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_knee_cap_inner_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        40.295236,
+        56.276501,
+        308.002288,
+        42.271727,
+        59.839736,
+        310.440179
+      ],
+      "volume_mm3": -0.0,
+      "faces": 2,
+      "name": "left_leg_cable_left_shin_link",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_leg_cable_left_shin_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -60.0,
+        87.199816,
+        89.999918,
+        40.0,
+        131.300184,
+        190.00008
+      ],
+      "volume_mm3": 346360.590058,
+      "faces": 3,
+      "name": "left_shin_link_cylinder_23",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_link_cylinder_23"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -49.0,
+        74.699857,
+        100.999976,
+        29.0,
+        87.200143,
+        179.000022
+      ],
+      "volume_mm3": 59729.530326,
+      "faces": 3,
+      "name": "left_shin_link_cylinder_24",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_link_cylinder_24"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -10.0,
+        68.699816,
+        189.999918,
+        90.0,
+        112.800184,
+        290.00008
+      ],
+      "volume_mm3": 346360.590058,
+      "faces": 3,
+      "name": "left_shin_link_cylinder_25",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_link_cylinder_25"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        1.0,
+        112.799857,
+        200.999976,
+        79.0,
+        125.300143,
+        279.000022
+      ],
+      "volume_mm3": 59729.530326,
+      "faces": 3,
+      "name": "left_shin_link_cylinder_26",
+      "module": "left_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shin_link",
+        "left_shin_link_cylinder_26"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -10.0,
+        153.3,
+        1129.999999,
+        60.0,
+        156.3,
+        1199.999999
+      ],
+      "volume_mm3": 10919.783365,
+      "faces": 10,
+      "name": "left_shoulder_hub",
+      "module": "left_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_pitch_link",
+        "left_shoulder_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -21.0,
+        156.3,
+        1109.999999,
+        71.0,
+        162.3,
+        1210.999999
+      ],
+      "volume_mm3": 38193.256813,
+      "faces": 185,
+      "name": "left_shoulder_flange",
+      "module": "left_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_pitch_link",
+        "left_shoulder_flange"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -9.8,
+        162.3,
+        1103.499999,
+        -3.8,
+        243.5,
+        1176.499999
+      ],
+      "volume_mm3": 20026.492152,
+      "faces": 38,
+      "name": "left_shoulder_roll_ring",
+      "module": "left_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_pitch_link",
+        "left_shoulder_roll_ring"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        55.3,
+        182.0,
+        1114.999999,
+        66.3,
+        232.0,
+        1164.999999
+      ],
+      "volume_mm3": 8184.854172,
+      "faces": 12,
+      "name": "left_shoulder_roll_idler_stub",
+      "module": "left_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_pitch_link",
+        "left_shoulder_roll_idler_stub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -14.021469,
+        165.361776,
+        1195.395373,
+        56.571056,
+        169.042429,
+        1206.61419
+      ],
+      "volume_mm3": 95.434169,
+      "faces": 14,
+      "name": "left_shoulder_cover",
+      "module": "left_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_pitch_link",
+        "left_shoulder_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        47.0,
+        196.81518,
+        1168.623108,
+        53.000001,
+        203.121325,
+        1172.021051
+      ],
+      "volume_mm3": 56.45787,
+      "faces": 252,
+      "name": "left_shoulder_cover_magnets",
+      "module": "left_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_pitch_link",
+        "left_shoulder_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        46.0,
+        196.476894,
+        1166.828078,
+        53.999999,
+        204.480125,
+        1169.74195
+      ],
+      "volume_mm3": 50.184768,
+      "faces": 252,
+      "name": "left_shoulder_cover_discs",
+      "module": "left_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_pitch_link",
+        "left_shoulder_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        24.379293,
+        177.63167,
+        1119.646598,
+        30.227534,
+        183.337393,
+        1120.644921
+      ],
+      "volume_mm3": 1.272029,
+      "faces": 18,
+      "name": "left_arm_cable_left_shoulder_pitch_link",
+      "module": "left_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_pitch_link",
+        "left_arm_cable_left_shoulder_pitch_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -5.300105,
+        178.5,
+        1111.499887,
+        55.300105,
+        235.5,
+        1168.50011
+      ],
+      "volume_mm3": 154636.573152,
+      "faces": 3,
+      "name": "left_shoulder_pitch_link_cylinder_8",
+      "module": "left_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_pitch_link",
+        "left_shoulder_pitch_link_cylinder_8"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -10.3,
+        189.9,
+        1122.899999,
+        -5.3,
+        224.1,
+        1157.099999
+      ],
+      "volume_mm3": 3550.549477,
+      "faces": 10,
+      "name": "left_shoulder_roll_hub",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_shoulder_roll_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -17.3,
+        164.0,
+        1031.199999,
+        -10.3,
+        250.0,
+        1182.999999
+      ],
+      "volume_mm3": 38778.137845,
+      "faces": 325,
+      "name": "left_shoulder_roll_plate",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_shoulder_roll_plate"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -19.299997,
+        231.561729,
+        1110.690296,
+        -8.299997,
+        247.102147,
+        1125.691092
+      ],
+      "volume_mm3": 619.999491,
+      "faces": 36,
+      "name": "left_shoulder_roll_plate_clip",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_shoulder_roll_plate_clip"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -10.3,
+        162.0,
+        1090.299999,
+        70.0,
+        252.0,
+        1092.799999
+      ],
+      "volume_mm3": 14889.691744,
+      "faces": 10,
+      "name": "left_shoulder_roll_top",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_shoulder_roll_top"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        59.299999,
+        188.5,
+        1121.499998,
+        66.299999,
+        225.5,
+        1158.499999
+      ],
+      "volume_mm3": 4083.785739,
+      "faces": 512,
+      "name": "left_shoulder_roll_idler",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_shoulder_roll_idler"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        59.3,
+        182.5,
+        1090.299999,
+        67.3,
+        231.5,
+        1164.499999
+      ],
+      "volume_mm3": 16937.460543,
+      "faces": 15,
+      "name": "left_shoulder_roll_yoke",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_shoulder_roll_yoke"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -17.3,
+        172.5,
+        1024.199999,
+        59.5,
+        241.5,
+        1031.199999
+      ],
+      "volume_mm3": 10083.527851,
+      "faces": 36,
+      "name": "left_shoulder_yaw_ring",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_shoulder_yaw_ring"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -22.304931,
+        159.980086,
+        1024.174757,
+        71.999998,
+        254.01641,
+        1086.300135
+      ],
+      "volume_mm3": 19578.409433,
+      "faces": 1000,
+      "name": "left_upper_arm_sleeve",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_upper_arm_sleeve"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -21.299998,
+        180.8,
+        1068.599997,
+        -18.299999,
+        190.8,
+        1078.599999
+      ],
+      "volume_mm3": 235.241004,
+      "faces": 252,
+      "name": "left_upper_arm_sleeve_magnets",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_upper_arm_sleeve_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -17.7,
+        179.8,
+        1067.599995,
+        -16.700002,
+        191.8,
+        1079.599997
+      ],
+      "volume_mm3": 112.915555,
+      "faces": 252,
+      "name": "left_upper_arm_sleeve_discs",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_upper_arm_sleeve_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -18.891067,
+        143.009098,
+        994.027391,
+        93.412533,
+        267.711056,
+        1116.098489
+      ],
+      "volume_mm3": 30637.39179,
+      "faces": 1000,
+      "name": "left_arm_cable_left_shoulder_roll_link",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_arm_cable_left_shoulder_roll_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -3.5,
+        178.5,
+        1029.699999,
+        53.5,
+        235.5,
+        1090.299999
+      ],
+      "volume_mm3": 154636.573152,
+      "faces": 3,
+      "name": "left_shoulder_roll_link_cylinder_11",
+      "module": "left_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "left_shoulder_roll_link",
+        "left_shoulder_roll_link_cylinder_11"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        30.0,
+        60.0,
+        399.999999,
+        50.0,
+        140.0,
+        459.999999
+      ],
+      "volume_mm3": 96000.0,
+      "faces": 6,
+      "name": "left_thigh_link_box_0",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_link_box_0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -56.0,
+        44.0,
+        555.799999,
+        56.0,
+        156.0,
+        567.299999
+      ],
+      "volume_mm3": 38440.243024,
+      "faces": 439,
+      "name": "left_thigh_yaw_ring",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_yaw_ring"
+      ]
+    },
+    {
+      "solids": 4,
+      "bounds": [
+        -47.022601,
+        52.977399,
+        500.699999,
+        47.022601,
+        147.022601,
+        555.799999
+      ],
+      "volume_mm3": 13968.38111,
+      "faces": 28,
+      "name": "left_thigh_cage",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_cage"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -37.999999,
+        62.000001,
+        559.299997,
+        37.999999,
+        137.999999,
+        567.299997
+      ],
+      "volume_mm3": 13650.258648,
+      "faces": 512,
+      "name": "left_hip_yaw_bearing",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_hip_yaw_bearing"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -62.0,
+        38.0,
+        494.699999,
+        62.0,
+        162.0,
+        500.699999
+      ],
+      "volume_mm3": 45848.7136,
+      "faces": 386,
+      "name": "left_thigh_floor",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_floor"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -62.0,
+        128.85,
+        312.999999,
+        62.0,
+        133.85,
+        494.699999
+      ],
+      "volume_mm3": 56690.272864,
+      "faces": 627,
+      "name": "left_thigh_plate",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_plate"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        26.0,
+        112.0,
+        433.999999,
+        32.0,
+        128.85,
+        494.699999
+      ],
+      "volume_mm3": 6055.042303,
+      "faces": 12,
+      "name": "left_thigh_rib_front",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_rib_front"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -32.0,
+        112.0,
+        433.999999,
+        -26.0,
+        128.85,
+        494.699999
+      ],
+      "volume_mm3": 6125.181501,
+      "faces": 10,
+      "name": "left_thigh_rib_back",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_rib_back"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -60.0,
+        114.65,
+        314.999999,
+        60.0,
+        128.85,
+        434.999999
+      ],
+      "volume_mm3": 22752.979107,
+      "faces": 53,
+      "name": "left_thigh_knee_mount",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_knee_mount"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -15.0,
+        133.85,
+        359.999999,
+        15.0,
+        145.85,
+        389.999999
+      ],
+      "volume_mm3": 7801.359957,
+      "faces": 4,
+      "name": "left_thigh_knee_stub",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_knee_stub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -66.590223,
+        90.0,
+        444.999998,
+        -48.451261,
+        136.395545,
+        493.617036
+      ],
+      "volume_mm3": 1246.672357,
+      "faces": 24,
+      "name": "left_thigh_cover",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -58.154462,
+        136.303665,
+        555.054725,
+        -54.002576,
+        140.218053,
+        566.269101
+      ],
+      "volume_mm3": 0.185476,
+      "faces": 4,
+      "name": "left_thigh_top_cover",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_top_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        33.0,
+        115.4,
+        477.7,
+        35.999998,
+        125.4,
+        487.699998
+      ],
+      "volume_mm3": 235.241074,
+      "faces": 252,
+      "name": "left_thigh_cover_magnets",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        31.399999,
+        114.4,
+        476.699998,
+        32.400001,
+        126.4,
+        488.7
+      ],
+      "volume_mm3": 112.915974,
+      "faces": 252,
+      "name": "left_thigh_cover_discs",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        37.471574,
+        51.236039,
+        504.699999,
+        46.663959,
+        60.428428,
+        514.699999
+      ],
+      "volume_mm3": 235.24117,
+      "faces": 252,
+      "name": "left_thigh_top_cover_magnets",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_top_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        35.633095,
+        53.074515,
+        503.699999,
+        44.825487,
+        62.266903,
+        515.699999
+      ],
+      "volume_mm3": 112.915818,
+      "faces": 252,
+      "name": "left_thigh_top_cover_discs",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_top_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -71.551894,
+        72.890572,
+        478.995398,
+        -39.301329,
+        127.667133,
+        518.077071
+      ],
+      "volume_mm3": 11433.963087,
+      "faces": 160,
+      "name": "left_leg_cable_left_thigh_link",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_leg_cable_left_thigh_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -50.0,
+        50.0,
+        514.199999,
+        50.0,
+        150.0,
+        558.299999
+      ],
+      "volume_mm3": 346360.590058,
+      "faces": 3,
+      "name": "left_thigh_link_cylinder_17",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_link_cylinder_17"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -39.0,
+        61.0,
+        501.699999,
+        39.0,
+        139.0,
+        514.199999
+      ],
+      "volume_mm3": 59729.530326,
+      "faces": 3,
+      "name": "left_thigh_link_cylinder_18",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_link_cylinder_18"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -60.0,
+        72.14978,
+        314.999921,
+        60.0,
+        114.65022,
+        435.000077
+      ],
+      "volume_mm3": 480663.675999,
+      "faces": 3,
+      "name": "left_thigh_link_cylinder_19",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_link_cylinder_19"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -47.0,
+        114.649827,
+        327.999974,
+        47.0,
+        127.850173,
+        422.000023
+      ],
+      "volume_mm3": 91605.071867,
+      "faces": 3,
+      "name": "left_thigh_link_cylinder_20",
+      "module": "left_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "left_thigh_link",
+        "left_thigh_link_cylinder_20"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        7.9,
+        189.9,
+        1027.699999,
+        42.1,
+        224.1,
+        1029.699999
+      ],
+      "volume_mm3": 1420.219791,
+      "faces": 10,
+      "name": "left_upper_arm_hub",
+      "module": "left_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_upper_arm_link",
+        "left_upper_arm_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -17.0,
+        165.0,
+        1021.699999,
+        67.0,
+        249.0,
+        1027.699999
+      ],
+      "volume_mm3": 25841.810895,
+      "faces": 218,
+      "name": "left_upper_arm_ring",
+      "module": "left_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_upper_arm_link",
+        "left_upper_arm_ring"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -23.0,
+        230.8,
+        891.999999,
+        73.0,
+        235.8,
+        1021.699999
+      ],
+      "volume_mm3": 33347.161618,
+      "faces": 263,
+      "name": "left_upper_arm_strap",
+      "module": "left_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_upper_arm_link",
+        "left_upper_arm_strap"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        0.0,
+        160.7,
+        914.999999,
+        50.0,
+        171.7,
+        964.999999
+      ],
+      "volume_mm3": 8184.854172,
+      "faces": 12,
+      "name": "left_elbow_idler_stub",
+      "module": "left_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_upper_arm_link",
+        "left_elbow_idler_stub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        44.284145,
+        238.458964,
+        974.499318,
+        59.46871,
+        252.953137,
+        1021.700001
+      ],
+      "volume_mm3": -0.0,
+      "faces": 2,
+      "name": "left_upper_arm_cover",
+      "module": "left_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_upper_arm_link",
+        "left_upper_arm_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -0.5,
+        236.8,
+        1006.0,
+        9.5,
+        239.8,
+        1015.999998
+      ],
+      "volume_mm3": 235.241227,
+      "faces": 252,
+      "name": "left_upper_arm_cover_magnets",
+      "module": "left_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_upper_arm_link",
+        "left_upper_arm_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -1.5,
+        235.200001,
+        1004.999998,
+        10.5,
+        236.200001,
+        1017.0
+      ],
+      "volume_mm3": 112.915751,
+      "faces": 252,
+      "name": "left_upper_arm_cover_discs",
+      "module": "left_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_upper_arm_link",
+        "left_upper_arm_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -3.141216,
+        207.77507,
+        976.946184,
+        -2.439158,
+        208.596279,
+        978.228659
+      ],
+      "volume_mm3": 0.0,
+      "faces": 2,
+      "name": "left_arm_cable_left_upper_arm_link",
+      "module": "left_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_upper_arm_link",
+        "left_arm_cable_left_upper_arm_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -3.5,
+        171.699895,
+        911.499887,
+        53.5,
+        232.300105,
+        968.50011
+      ],
+      "volume_mm3": 154636.573152,
+      "faces": 3,
+      "name": "left_upper_arm_link_cylinder_8",
+      "module": "left_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "left_upper_arm_link",
+        "left_upper_arm_link_cylinder_8"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -2.5,
+        179.5,
+        786.299999,
+        52.5,
+        234.5,
+        789.299999
+      ],
+      "volume_mm3": 5663.443324,
+      "faces": 11,
+      "name": "left_wrist_cradle",
+      "module": "left_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "left_wrist_link",
+        "left_wrist_cradle"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        37.4,
+        177.0,
+        759.999999,
+        40.4,
+        207.0,
+        786.299999
+      ],
+      "volume_mm3": 2361.20575,
+      "faces": 10,
+      "name": "left_wrist_cradle_side_l",
+      "module": "left_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "left_wrist_link",
+        "left_wrist_cradle_side_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        9.6,
+        177.0,
+        759.999999,
+        12.6,
+        207.0,
+        786.299999
+      ],
+      "volume_mm3": 2361.20575,
+      "faces": 10,
+      "name": "left_wrist_cradle_side_r",
+      "module": "left_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "left_wrist_link",
+        "left_wrist_cradle_side_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        9.6,
+        174.0,
+        741.999999,
+        40.4,
+        177.0,
+        786.299999
+      ],
+      "volume_mm3": 3946.413262,
+      "faces": 12,
+      "name": "left_wrist_cradle_back",
+      "module": "left_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "left_wrist_link",
+        "left_wrist_cradle_back"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        21.0,
+        165.000001,
+        747.999997,
+        29.0,
+        174.0,
+        755.999998
+      ],
+      "volume_mm3": 451.662977,
+      "faces": 252,
+      "name": "left_wrist_idler_pin",
+      "module": "left_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "left_wrist_link",
+        "left_wrist_idler_pin"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -2.799999,
+        161.400003,
+        760.999997,
+        27.8,
+        224.6,
+        784.999999
+      ],
+      "volume_mm3": 5822.254974,
+      "faces": 440,
+      "name": "left_arm_cable_left_wrist_link",
+      "module": "left_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "left_wrist_link",
+        "left_arm_cable_left_wrist_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        12.6,
+        177.0,
+        740.849999,
+        37.4,
+        212.8,
+        786.149999
+      ],
+      "volume_mm3": 40219.152,
+      "faces": 6,
+      "name": "left_wrist_link_box_6",
+      "module": "left_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "left_wrist_link",
+        "left_wrist_link_box_6"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        15.0,
+        -10.0,
+        1188.799999,
+        35.0,
+        10.0,
+        1195.799999
+      ],
+      "volume_mm3": 2199.114858,
+      "faces": 3,
+      "name": "neck_hub",
+      "module": "neck_link",
+      "path": [
+        "marvin_bot_max",
+        "neck_link",
+        "neck_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -7.0,
+        -25.0,
+        1195.799999,
+        45.0,
+        25.0,
+        1198.299999
+      ],
+      "volume_mm3": 6412.213778,
+      "faces": 11,
+      "name": "neck_bracket",
+      "module": "neck_link",
+      "path": [
+        "marvin_bot_max",
+        "neck_link",
+        "neck_bracket"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        37.4,
+        -21.9,
+        1198.299999,
+        39.9,
+        19.9,
+        1250.849999
+      ],
+      "volume_mm3": 5321.957547,
+      "faces": 14,
+      "name": "neck_cheek_l",
+      "module": "neck_link",
+      "path": [
+        "marvin_bot_max",
+        "neck_link",
+        "neck_cheek_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        10.1,
+        -21.9,
+        1198.299999,
+        12.6,
+        19.9,
+        1250.849999
+      ],
+      "volume_mm3": 5321.957547,
+      "faces": 14,
+      "name": "neck_cheek_r",
+      "module": "neck_link",
+      "path": [
+        "marvin_bot_max",
+        "neck_link",
+        "neck_cheek_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        44.9,
+        -16.700001,
+        1210.199999,
+        65.853444,
+        -4.9,
+        1221.999999
+      ],
+      "volume_mm3": 2097.198921,
+      "faces": 252,
+      "name": "neck_cover",
+      "module": "neck_link",
+      "path": [
+        "marvin_bot_max",
+        "neck_link",
+        "neck_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        40.899999,
+        -15.800001,
+        1211.099999,
+        43.9,
+        -5.8,
+        1221.099999
+      ],
+      "volume_mm3": 235.221055,
+      "faces": 244,
+      "name": "neck_cover_magnets",
+      "module": "neck_link",
+      "path": [
+        "marvin_bot_max",
+        "neck_link",
+        "neck_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        39.3,
+        -16.799999,
+        1210.099999,
+        40.3,
+        -4.8,
+        1222.099998
+      ],
+      "volume_mm3": 110.369771,
+      "faces": 244,
+      "name": "neck_cover_discs",
+      "module": "neck_link",
+      "path": [
+        "marvin_bot_max",
+        "neck_link",
+        "neck_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        16.4,
+        -18.6,
+        1203.799997,
+        29.1,
+        27.6,
+        1249.999999
+      ],
+      "volume_mm3": 3096.436155,
+      "faces": 384,
+      "name": "head_cable_neck_link",
+      "module": "neck_link",
+      "path": [
+        "marvin_bot_max",
+        "neck_link",
+        "head_cable_neck_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        12.6,
+        -18.9,
+        1225.849999,
+        37.4,
+        16.9,
+        1271.149999
+      ],
+      "volume_mm3": 40219.152,
+      "faces": 6,
+      "name": "neck_link_box_8",
+      "module": "neck_link",
+      "path": [
+        "marvin_bot_max",
+        "neck_link",
+        "neck_link_box_8"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -146.85,
+        -162.0,
+        637.999999,
+        -136.85,
+        162.0,
+        772.699999
+      ],
+      "volume_mm3": 225193.165416,
+      "faces": 1158,
+      "name": "pelvis_back",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_back"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -148.850009,
+        32.082148,
+        726.795196,
+        -134.85001,
+        44.601936,
+        740.794189
+      ],
+      "volume_mm3": 679.999337,
+      "faces": 36,
+      "name": "pelvis_back_clip_l",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_back_clip_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -148.850009,
+        -44.368375,
+        726.817328,
+        -134.85001,
+        -31.70266,
+        740.924004
+      ],
+      "volume_mm3": 679.999416,
+      "faces": 36,
+      "name": "pelvis_back_clip_r",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_back_clip_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -83.65,
+        40.0,
+        639.999999,
+        -71.15,
+        160.0,
+        759.999999
+      ],
+      "volume_mm3": 42860.24244,
+      "faces": 502,
+      "name": "pelvis_roll_carrier_l",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_roll_carrier_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -79.149999,
+        61.999999,
+        662.0,
+        -71.150005,
+        137.999997,
+        737.999997
+      ],
+      "volume_mm3": 13650.245764,
+      "faces": 512,
+      "name": "pelvis_roll_bearing_l",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_roll_bearing_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -136.85,
+        40.0,
+        639.999999,
+        -122.65,
+        160.0,
+        759.999999
+      ],
+      "volume_mm3": 28130.678517,
+      "faces": 53,
+      "name": "pelvis_roll_mount_l",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_roll_mount_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -83.65,
+        -160.0,
+        639.999999,
+        -71.15,
+        -40.0,
+        759.999999
+      ],
+      "volume_mm3": 42860.242441,
+      "faces": 502,
+      "name": "pelvis_roll_carrier_r",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_roll_carrier_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -79.149999,
+        -137.999997,
+        662.0,
+        -71.150005,
+        -61.999999,
+        737.999997
+      ],
+      "volume_mm3": 13650.245764,
+      "faces": 512,
+      "name": "pelvis_roll_bearing_r",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_roll_bearing_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -136.85,
+        -160.0,
+        639.999999,
+        -122.65,
+        -40.0,
+        759.999999
+      ],
+      "volume_mm3": 28130.678517,
+      "faces": 53,
+      "name": "pelvis_roll_mount_r",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_roll_mount_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -136.85,
+        19.0,
+        637.999999,
+        75.0,
+        27.0,
+        772.699999
+      ],
+      "volume_mm3": 89668.811655,
+      "faces": 302,
+      "name": "pelvis_gusset_front_l",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_gusset_front_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -136.85,
+        -27.0,
+        637.999999,
+        75.0,
+        -19.0,
+        772.699999
+      ],
+      "volume_mm3": 89698.264086,
+      "faces": 300,
+      "name": "pelvis_gusset_front_r",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_gusset_front_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -136.85,
+        -19.0,
+        744.999999,
+        -40.0,
+        19.0,
+        747.999999
+      ],
+      "volume_mm3": 11035.10575,
+      "faces": 10,
+      "name": "pelvis_keel_floor",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_keel_floor"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -146.85,
+        -62.0,
+        772.699999,
+        87.0,
+        62.0,
+        776.699999
+      ],
+      "volume_mm3": 70027.656856,
+      "faces": 265,
+      "name": "pelvis_top",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_top"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -30.984935,
+        -55.999004,
+        831.799999,
+        80.991835,
+        55.992375,
+        843.299999
+      ],
+      "volume_mm3": 43432.696643,
+      "faces": 530,
+      "name": "pelvis_waist_ring",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_waist_ring"
+      ]
+    },
+    {
+      "solids": 4,
+      "bounds": [
+        -28.386562,
+        -53.386562,
+        776.699999,
+        78.386562,
+        53.386562,
+        831.799999
+      ],
+      "volume_mm3": 39530.081549,
+      "faces": 28,
+      "name": "pelvis_waist_cage",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_waist_cage"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -13.0,
+        -37.999999,
+        835.300009,
+        63.000001,
+        37.999999,
+        843.299996
+      ],
+      "volume_mm3": 13650.236228,
+      "faces": 512,
+      "name": "waist_bearing",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "waist_bearing"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -133.000001,
+        -25.0,
+        776.999998,
+        -52.999999,
+        25.0,
+        811.0
+      ],
+      "volume_mm3": 136000.012711,
+      "faces": 12,
+      "name": "elec_power_board_pelvis",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "elec_power_board_pelvis"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -123.000003,
+        -17.000001,
+        811.500001,
+        -63.000001,
+        17.000001,
+        836.5
+      ],
+      "volume_mm3": 51000.001758,
+      "faces": 12,
+      "name": "elec_dcdc_servo",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "elec_dcdc_servo"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -119.999997,
+        -15.0,
+        752.0,
+        -79.999998,
+        15.0,
+        771.999996
+      ],
+      "volume_mm3": 23999.99392,
+      "faces": 12,
+      "name": "elec_imu",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "elec_imu"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -64.999998,
+        -5.0,
+        756.999999,
+        -55.0,
+        5.0,
+        767.0
+      ],
+      "volume_mm3": 999.999933,
+      "faces": 12,
+      "name": "elec_harness_pelvis",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "elec_harness_pelvis"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -108.999997,
+        29.999999,
+        640.999998,
+        -79.000004,
+        41.999999,
+        668.999999
+      ],
+      "volume_mm3": 10079.998296,
+      "faces": 12,
+      "name": "elec_bulkhead_leg_l",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "elec_bulkhead_leg_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -108.999997,
+        -41.999999,
+        640.999998,
+        -79.000004,
+        -29.999999,
+        668.999999
+      ],
+      "volume_mm3": 10079.998296,
+      "faces": 12,
+      "name": "elec_bulkhead_leg_r",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "elec_bulkhead_leg_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        72.66935,
+        -43.839108,
+        829.02747,
+        77.528611,
+        -38.86243,
+        833.0
+      ],
+      "volume_mm3": 0.141783,
+      "faces": 4,
+      "name": "pelvis_front_cover",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_front_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -156.391774,
+        46.000291,
+        646.000154,
+        -147.550001,
+        154.13216,
+        753.999732
+      ],
+      "volume_mm3": 17576.257674,
+      "faces": 948,
+      "name": "left_hip_disc",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "left_hip_disc"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        65.571569,
+        39.371572,
+        818.799998,
+        74.763961,
+        48.563961,
+        828.800003
+      ],
+      "volume_mm3": 235.241209,
+      "faces": 252,
+      "name": "pelvis_front_cover_magnets",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_front_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        63.733093,
+        37.533097,
+        817.800003,
+        72.925486,
+        46.725482,
+        829.800005
+      ],
+      "volume_mm3": 112.915737,
+      "faces": 252,
+      "name": "pelvis_front_cover_discs",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_front_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -150.899991,
+        139.699996,
+        698.199999,
+        -147.9,
+        149.700001,
+        708.199999
+      ],
+      "volume_mm3": 235.240483,
+      "faces": 252,
+      "name": "left_hip_disc_magnets",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "left_hip_disc_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -147.300005,
+        138.699993,
+        697.199999,
+        -146.300003,
+        150.700003,
+        709.199999
+      ],
+      "volume_mm3": 112.9159,
+      "faces": 252,
+      "name": "left_hip_disc_discs",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "left_hip_disc_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -156.471147,
+        -153.947542,
+        646.176296,
+        -147.550002,
+        -45.944103,
+        753.999844
+      ],
+      "volume_mm3": 19137.310999,
+      "faces": 948,
+      "name": "right_hip_disc",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "right_hip_disc"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -150.899991,
+        -149.700001,
+        698.199999,
+        -147.9,
+        -139.699996,
+        708.199999
+      ],
+      "volume_mm3": 235.240483,
+      "faces": 252,
+      "name": "right_hip_disc_magnets",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "right_hip_disc_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -147.300005,
+        -150.700003,
+        697.199999,
+        -146.300003,
+        -138.699993,
+        709.199999
+      ],
+      "volume_mm3": 112.9159,
+      "faces": 252,
+      "name": "right_hip_disc_discs",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "right_hip_disc_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -84.354758,
+        34.19674,
+        790.342371,
+        -84.324107,
+        34.22416,
+        790.370699
+      ],
+      "volume_mm3": 0.0,
+      "faces": 2,
+      "name": "trunk_cable_pelvis",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "trunk_cable_pelvis"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -53.568102,
+        41.895183,
+        784.566427,
+        -51.851203,
+        43.27361,
+        792.718633
+      ],
+      "volume_mm3": 0.0,
+      "faces": 4,
+      "name": "waist_motor_cable_pelvis",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "waist_motor_cable_pelvis"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -63.42159,
+        36.012866,
+        665.303483,
+        -62.425127,
+        36.632917,
+        668.53629
+      ],
+      "volume_mm3": -0.0,
+      "faces": 2,
+      "name": "left_leg_cable_pelvis",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "left_leg_cable_pelvis"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -168.801489,
+        -171.008018,
+        651.128477,
+        -43.524699,
+        -36.631026,
+        773.927082
+      ],
+      "volume_mm3": 26582.632141,
+      "faces": 72,
+      "name": "right_leg_cable_pelvis",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "right_leg_cable_pelvis"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -122.65022,
+        40.0,
+        639.999921,
+        -80.14978,
+        160.0,
+        760.000077
+      ],
+      "volume_mm3": 480663.675999,
+      "faces": 3,
+      "name": "pelvis_cylinder_35",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_cylinder_35"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -135.850173,
+        53.0,
+        652.999974,
+        -122.649827,
+        147.0,
+        747.000023
+      ],
+      "volume_mm3": 91605.071867,
+      "faces": 3,
+      "name": "pelvis_cylinder_36",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_cylinder_36"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -122.65022,
+        -160.0,
+        639.999921,
+        -80.14978,
+        -40.0,
+        760.000077
+      ],
+      "volume_mm3": 480663.675999,
+      "faces": 3,
+      "name": "pelvis_cylinder_37",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_cylinder_37"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -135.850173,
+        -147.0,
+        652.999974,
+        -122.649827,
+        -53.0,
+        747.000023
+      ],
+      "volume_mm3": 91605.071867,
+      "faces": 3,
+      "name": "pelvis_cylinder_38",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_cylinder_38"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -25.0,
+        -50.0,
+        790.199999,
+        75.0,
+        50.0,
+        834.299999
+      ],
+      "volume_mm3": 346360.590058,
+      "faces": 3,
+      "name": "pelvis_cylinder_39",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_cylinder_39"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -14.0,
+        -39.0,
+        777.699999,
+        64.0,
+        39.0,
+        790.199999
+      ],
+      "volume_mm3": 59729.530326,
+      "faces": 3,
+      "name": "pelvis_cylinder_40",
+      "module": "pelvis",
+      "path": [
+        "marvin_bot_max",
+        "pelvis",
+        "pelvis_cylinder_40"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -22.0,
+        -126.3,
+        44.999999,
+        22.0,
+        -73.7,
+        74.999999
+      ],
+      "volume_mm3": 17394.651332,
+      "faces": 34,
+      "name": "right_ankle_cross",
+      "module": "right_ankle_link",
+      "path": [
+        "marvin_bot_max",
+        "right_ankle_link",
+        "right_ankle_cross"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -89.999966,
+        -154.999996,
+        -0.0,
+        150.000006,
+        -45.000004,
+        2.999999
+      ],
+      "volume_mm3": 68389.794875,
+      "faces": 280,
+      "name": "right_foot_sole",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_foot_sole"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -84.999975,
+        -150.0,
+        3.499999,
+        145.0,
+        -50.0,
+        7.499999
+      ],
+      "volume_mm3": 34476.231735,
+      "faces": 353,
+      "name": "right_foot_base",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_foot_base"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -55.0,
+        -126.0,
+        7.499999,
+        95.0,
+        -122.0,
+        23.499999
+      ],
+      "volume_mm3": 9592.274334,
+      "faces": 10,
+      "name": "right_foot_rib_a",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_foot_rib_a"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -55.0,
+        -78.0,
+        7.499999,
+        95.0,
+        -74.0,
+        23.499999
+      ],
+      "volume_mm3": 9592.274334,
+      "faces": 10,
+      "name": "right_foot_rib_b",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_foot_rib_b"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        40.0,
+        -96.0,
+        7.499999,
+        142.0,
+        -92.0,
+        27.499999
+      ],
+      "volume_mm3": 8152.274334,
+      "faces": 10,
+      "name": "right_foot_rib_c",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_foot_rib_c"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        -150.0,
+        7.499999,
+        -52.0,
+        -134.0,
+        49.999999
+      ],
+      "volume_mm3": 10727.7756,
+      "faces": 12,
+      "name": "right_foot_post_a",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_foot_post_a"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        -66.0,
+        7.499999,
+        -52.0,
+        -50.0,
+        49.999999
+      ],
+      "volume_mm3": 10727.780852,
+      "faces": 12,
+      "name": "right_foot_post_b",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_foot_post_b"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        28.0,
+        -118.0,
+        7.499999,
+        36.0,
+        -82.0,
+        72.999999
+      ],
+      "volume_mm3": 15230.627892,
+      "faces": 11,
+      "name": "right_foot_lug_front",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_foot_lug_front"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -36.0,
+        -118.0,
+        7.499999,
+        -28.0,
+        -82.0,
+        72.999999
+      ],
+      "volume_mm3": 15230.627892,
+      "faces": 11,
+      "name": "right_foot_lug_back",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_foot_lug_back"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -62.193052,
+        -44.980584,
+        11.13775,
+        -54.762298,
+        -44.562571,
+        22.803411
+      ],
+      "volume_mm3": -0.354035,
+      "faces": 20,
+      "name": "right_shoe_cover",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_shoe_cover"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -65.699995,
+        -49.000001,
+        11.999998,
+        -55.7,
+        -45.999999,
+        22.0
+      ],
+      "volume_mm3": 235.241271,
+      "faces": 252,
+      "name": "right_shoe_cover_magnets",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_shoe_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -66.699997,
+        -50.599998,
+        11.0,
+        -54.700002,
+        -49.6,
+        22.999998
+      ],
+      "volume_mm3": 112.915563,
+      "faces": 252,
+      "name": "right_shoe_cover_discs",
+      "module": "right_foot_link",
+      "path": [
+        "marvin_bot_max",
+        "right_foot_link",
+        "right_shoe_cover_discs"
+      ],
+      "valid": true
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -20.0,
+        -237.0,
+        904.999999,
+        0.0,
+        -177.0,
+        954.999999
+      ],
+      "volume_mm3": 60000.0,
+      "faces": 6,
+      "name": "right_forearm_link_box_0",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_forearm_link_box_0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        7.9,
+        -236.3,
+        922.899999,
+        42.1,
+        -232.3,
+        957.099999
+      ],
+      "volume_mm3": 2840.439582,
+      "faces": 10,
+      "name": "right_forearm_hub",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_forearm_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -10.999507,
+        -241.3,
+        844.199999,
+        60.991091,
+        -236.3,
+        975.993418
+      ],
+      "volume_mm3": 25764.347097,
+      "faces": 267,
+      "name": "right_forearm_frame",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_forearm_frame"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -6.5,
+        -241.3,
+        840.699999,
+        56.5,
+        -175.5,
+        844.199999
+      ],
+      "volume_mm3": 10525.551404,
+      "faces": 16,
+      "name": "right_wrist_bracket",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_wrist_bracket"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        6.5,
+        -167.700002,
+        921.499998,
+        43.5,
+        -160.700002,
+        958.499999
+      ],
+      "volume_mm3": 4083.785739,
+      "faces": 512,
+      "name": "right_elbow_idler",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_elbow_idler"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -9.0,
+        -236.3,
+        876.999999,
+        49.5,
+        -159.7,
+        964.499999
+      ],
+      "volume_mm3": 25098.859551,
+      "faces": 60,
+      "name": "right_forearm_yoke",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_forearm_yoke"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        27.9,
+        -246.267361,
+        896.896857,
+        34.713161,
+        -245.3,
+        903.710194
+      ],
+      "volume_mm3": 17.705684,
+      "faces": 110,
+      "name": "right_elbow_cap_outer",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_elbow_cap_outer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -7.013651,
+        -159.0,
+        907.999997,
+        57.012181,
+        -152.093564,
+        972.078318
+      ],
+      "volume_mm3": 7077.071364,
+      "faces": 1000,
+      "name": "right_elbow_cap_inner",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_elbow_cap_inner"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        56.185058,
+        -228.731117,
+        791.3,
+        60.052842,
+        -198.566697,
+        848.50715
+      ],
+      "volume_mm3": -0.0,
+      "faces": 2,
+      "name": "right_forearm_cover",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_forearm_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        28.3,
+        -244.299998,
+        897.299999,
+        34.3,
+        -242.299998,
+        903.3
+      ],
+      "volume_mm3": 56.457885,
+      "faces": 252,
+      "name": "right_elbow_cap_outer_magnets",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_elbow_cap_outer_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        27.3,
+        -241.700003,
+        896.299997,
+        35.3,
+        -240.7,
+        904.299998
+      ],
+      "volume_mm3": 50.184868,
+      "faces": 252,
+      "name": "right_elbow_cap_outer_discs",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_elbow_cap_outer_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        26.4,
+        -158.700002,
+        910.999999,
+        32.4,
+        -156.700002,
+        916.999999
+      ],
+      "volume_mm3": 56.457883,
+      "faces": 252,
+      "name": "right_elbow_cap_inner_magnets",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_elbow_cap_inner_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        25.4,
+        -160.299999,
+        909.999999,
+        33.4,
+        -159.300001,
+        917.999999
+      ],
+      "volume_mm3": 50.184689,
+      "faces": 252,
+      "name": "right_elbow_cap_inner_discs",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_elbow_cap_inner_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -5.8,
+        -245.3,
+        873.899997,
+        4.2,
+        -242.299998,
+        883.899999
+      ],
+      "volume_mm3": 235.241286,
+      "faces": 252,
+      "name": "right_forearm_cover_magnets",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_forearm_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -6.799998,
+        -241.700003,
+        872.900003,
+        5.2,
+        -240.7,
+        884.900001
+      ],
+      "volume_mm3": 112.915963,
+      "faces": 252,
+      "name": "right_forearm_cover_discs",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_forearm_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        9.451957,
+        -182.392087,
+        860.244914,
+        10.383199,
+        -180.379627,
+        862.059577
+      ],
+      "volume_mm3": -0.0,
+      "faces": 2,
+      "name": "right_arm_cable_right_forearm_link",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_arm_cable_right_forearm_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -3.5,
+        -235.5,
+        789.299999,
+        53.5,
+        -178.5,
+        840.699999
+      ],
+      "volume_mm3": 131160.39373,
+      "faces": 3,
+      "name": "right_forearm_link_cylinder_16",
+      "module": "right_forearm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_forearm_link",
+        "right_forearm_link_cylinder_16"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -40.0,
+        -47.15,
+        659.999999,
+        40.0,
+        -43.15,
+        739.999999
+      ],
+      "volume_mm3": 15744.876982,
+      "faces": 14,
+      "name": "right_hip_pitch_flange",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_pitch_flange"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -33.0,
+        -133.0,
+        558.299999,
+        33.0,
+        -67.0,
+        567.299999
+      ],
+      "volume_mm3": 13634.119417,
+      "faces": 14,
+      "name": "right_hip_yaw_hub",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_yaw_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -40.0,
+        -43.15,
+        570.299999,
+        40.0,
+        -39.15,
+        739.999999
+      ],
+      "volume_mm3": 30040.59921,
+      "faces": 185,
+      "name": "right_hip_pitch_inner",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_pitch_inner"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -38.0,
+        -119.85,
+        570.299999,
+        38.0,
+        -111.85,
+        737.999999
+      ],
+      "volume_mm3": 46000.033341,
+      "faces": 318,
+      "name": "right_hip_pitch_outer",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_pitch_outer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -5.264695,
+        -121.85,
+        727.966284,
+        4.814527,
+        -109.849998,
+        740.032222
+      ],
+      "volume_mm3": 639.999857,
+      "faces": 36,
+      "name": "right_hip_pitch_outer_clip",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_pitch_outer_clip"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -25.999999,
+        -121.85,
+        580.304454,
+        -13.999995,
+        -109.849998,
+        590.30446
+      ],
+      "volume_mm3": 640.000535,
+      "faces": 36,
+      "name": "right_hip_yaw_clip",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_yaw_clip"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -48.0,
+        -148.0,
+        567.299999,
+        48.0,
+        -39.15,
+        570.299999
+      ],
+      "volume_mm3": 18607.443012,
+      "faces": 147,
+      "name": "right_hip_pitch_top",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_pitch_top"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        21.0,
+        -111.85,
+        570.299999,
+        24.0,
+        -43.15,
+        638.00909
+      ],
+      "volume_mm3": 9624.687658,
+      "faces": 250,
+      "name": "right_hip_pitch_front",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_pitch_front"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -24.0,
+        -111.85,
+        570.299999,
+        -21.0,
+        -43.15,
+        638.00909
+      ],
+      "volume_mm3": 9725.668869,
+      "faces": 246,
+      "name": "right_hip_pitch_back",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_pitch_back"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -21.0,
+        -119.349998,
+        678.999999,
+        21.0,
+        -112.349999,
+        720.999998
+      ],
+      "volume_mm3": 4742.460622,
+      "faces": 512,
+      "name": "right_hip_pitch_bearing",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_pitch_bearing"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        10.985714,
+        -126.946952,
+        658.865247,
+        22.862054,
+        -124.800001,
+        670.801645
+      ],
+      "volume_mm3": 172.309235,
+      "faces": 66,
+      "name": "right_hip_cap",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_cap"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        28.000001,
+        -77.3,
+        573.199998,
+        61.126996,
+        -70.5,
+        580.000001
+      ],
+      "volume_mm3": 1128.729981,
+      "faces": 252,
+      "name": "right_upper_thigh_cover",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_upper_thigh_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        11.899999,
+        -123.799999,
+        659.900002,
+        21.9,
+        -120.8,
+        669.899998
+      ],
+      "volume_mm3": 235.241027,
+      "faces": 252,
+      "name": "right_hip_cap_magnets",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_cap_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        10.899999,
+        -120.200001,
+        658.9,
+        22.9,
+        -119.199999,
+        670.899998
+      ],
+      "volume_mm3": 112.915979,
+      "faces": 252,
+      "name": "right_hip_cap_discs",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_hip_cap_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        25.0,
+        -76.9,
+        573.59999,
+        27.000001,
+        -70.9,
+        579.599995
+      ],
+      "volume_mm3": 56.457866,
+      "faces": 252,
+      "name": "right_upper_thigh_cover_magnets",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_upper_thigh_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        23.399999,
+        -77.9,
+        572.600003,
+        24.4,
+        -69.9,
+        580.599997
+      ],
+      "volume_mm3": 50.184779,
+      "faces": 252,
+      "name": "right_upper_thigh_cover_discs",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_upper_thigh_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -73.665297,
+        -143.683166,
+        479.596084,
+        3.354305,
+        -28.654948,
+        750.002957
+      ],
+      "volume_mm3": 55753.608589,
+      "faces": 1000,
+      "name": "right_leg_cable_right_hip_pitch_link",
+      "module": "right_hip_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_pitch_link",
+        "right_leg_cable_right_hip_pitch_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -80.15,
+        -133.0,
+        666.999999,
+        -71.15,
+        -67.0,
+        732.999999
+      ],
+      "volume_mm3": 13278.923098,
+      "faces": 17,
+      "name": "right_hip_roll_hub",
+      "module": "right_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_roll_link",
+        "right_hip_roll_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -66.15,
+        -109.85,
+        637.999999,
+        62.0,
+        -103.85,
+        791.999999
+      ],
+      "volume_mm3": 67268.262567,
+      "faces": 454,
+      "name": "right_hip_roll_web",
+      "module": "right_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_roll_link",
+        "right_hip_roll_web"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -60.0,
+        -103.85,
+        639.999999,
+        60.0,
+        -89.65,
+        759.999999
+      ],
+      "volume_mm3": 24097.40396,
+      "faces": 53,
+      "name": "right_hip_pitch_mount",
+      "module": "right_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_roll_link",
+        "right_hip_pitch_mount"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -15.0,
+        -121.85,
+        684.999999,
+        15.0,
+        -109.85,
+        714.999999
+      ],
+      "volume_mm3": 7801.359957,
+      "faces": 4,
+      "name": "right_hip_pitch_stub",
+      "module": "right_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_roll_link",
+        "right_hip_pitch_stub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -71.15,
+        -149.0,
+        650.999999,
+        -66.15,
+        -51.0,
+        791.999999
+      ],
+      "volume_mm3": 37691.747203,
+      "faces": 77,
+      "name": "right_hip_roll_front",
+      "module": "right_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_roll_link",
+        "right_hip_roll_front"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -56.900002,
+        -145.599997,
+        641.899999,
+        4.9,
+        -89.6,
+        749.999999
+      ],
+      "volume_mm3": 16643.266548,
+      "faces": 1000,
+      "name": "right_leg_cable_right_hip_roll_link",
+      "module": "right_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_roll_link",
+        "right_leg_cable_right_hip_roll_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -60.0,
+        -89.65022,
+        639.999921,
+        60.0,
+        -47.14978,
+        760.000077
+      ],
+      "volume_mm3": 480663.675999,
+      "faces": 3,
+      "name": "right_hip_roll_link_cylinder_6",
+      "module": "right_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_roll_link",
+        "right_hip_roll_link_cylinder_6"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -47.0,
+        -102.850173,
+        652.999974,
+        47.0,
+        -89.649827,
+        747.000023
+      ],
+      "volume_mm3": 91605.071867,
+      "faces": 3,
+      "name": "right_hip_roll_link_cylinder_7",
+      "module": "right_hip_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_hip_roll_link",
+        "right_hip_roll_link_cylinder_7"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        14.0,
+        -218.8,
+        733.999999,
+        36.0,
+        -215.8,
+        762.999999
+      ],
+      "volume_mm3": 1757.889555,
+      "faces": 11,
+      "name": "right_hand_arm_horn",
+      "module": "right_palm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_palm_link",
+        "right_hand_arm_horn"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        14.0,
+        -168.0,
+        733.999999,
+        36.0,
+        -165.0,
+        759.999999
+      ],
+      "volume_mm3": 1179.80053,
+      "faces": 15,
+      "name": "right_hand_arm_idler",
+      "module": "right_palm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_palm_link",
+        "right_hand_arm_idler"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -1.5,
+        -233.5,
+        729.999999,
+        51.5,
+        -165.0,
+        733.999999
+      ],
+      "volume_mm3": 12696.795973,
+      "faces": 20,
+      "name": "right_hand_mount",
+      "module": "right_palm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_palm_link",
+        "right_hand_mount"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        6.954859,
+        -179.878401,
+        676.184594,
+        23.080255,
+        -161.95294,
+        678.778415
+      ],
+      "volume_mm3": 16.166637,
+      "faces": 20,
+      "name": "right_hand",
+      "module": "right_palm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_palm_link",
+        "right_hand"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        30.0,
+        -140.0,
+        314.999999,
+        50.0,
+        -60.0,
+        374.999999
+      ],
+      "volume_mm3": 96000.0,
+      "faces": 6,
+      "name": "right_shin_link_box_0",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_link_box_0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -42.0,
+        -71.2,
+        37.999999,
+        98.0,
+        -67.2,
+        416.999999
+      ],
+      "volume_mm3": 70574.073611,
+      "faces": 820,
+      "name": "right_shin_inner",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_inner"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        -133.8,
+        37.999999,
+        92.0,
+        -128.8,
+        347.999999
+      ],
+      "volume_mm3": 66272.937415,
+      "faces": 571,
+      "name": "right_shin_outer",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_outer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -38.0,
+        -143.85,
+        312.999999,
+        83.0,
+        -135.85,
+        412.999999
+      ],
+      "volume_mm3": 36173.306485,
+      "faces": 107,
+      "name": "right_shin_knee_outer",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_knee_outer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        58.0,
+        -128.8,
+        313.999999,
+        82.0,
+        -71.2,
+        337.999999
+      ],
+      "volume_mm3": 14515.2,
+      "faces": 18,
+      "name": "right_shin_bridge",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_bridge"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        58.0,
+        -135.85,
+        313.999999,
+        82.0,
+        -133.8,
+        337.999999
+      ],
+      "volume_mm3": 516.6,
+      "faces": 18,
+      "name": "right_shin_bridge_spacer",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_bridge_spacer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -21.0,
+        -143.35,
+        353.999999,
+        21.0,
+        -136.349997,
+        395.999998
+      ],
+      "volume_mm3": 4742.463146,
+      "faces": 512,
+      "name": "right_knee_bearing",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_knee_bearing"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        47.0,
+        -128.8,
+        166.999999,
+        63.0,
+        -71.2,
+        182.999999
+      ],
+      "volume_mm3": 8312.654161,
+      "faces": 4,
+      "name": "right_shin_spacer_0",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_spacer_0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -53.0,
+        -128.8,
+        76.999999,
+        -37.0,
+        -71.2,
+        92.999999
+      ],
+      "volume_mm3": 8312.654161,
+      "faces": 4,
+      "name": "right_shin_spacer_1",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_spacer_1"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -78.0,
+        -144.75,
+        121.999999,
+        8.0,
+        -131.3,
+        157.999999
+      ],
+      "volume_mm3": 15623.171556,
+      "faces": 21,
+      "name": "right_ankle_crank_a",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_ankle_crank_a"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -75.000003,
+        -148.0,
+        49.499987,
+        -55.0,
+        -137.0,
+        140.499993
+      ],
+      "volume_mm3": 7236.145531,
+      "faces": 384,
+      "name": "right_ankle_rod_a",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_ankle_rod_a"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -28.0,
+        -68.7,
+        221.999999,
+        58.0,
+        -55.25,
+        257.999999
+      ],
+      "volume_mm3": 15623.171556,
+      "faces": 26,
+      "name": "right_ankle_crank_b",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_ankle_crank_b"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -64.999998,
+        -63.0,
+        49.499987,
+        -15.0,
+        -52.0,
+        240.500002
+      ],
+      "volume_mm3": 15377.02385,
+      "faces": 384,
+      "name": "right_ankle_rod_b",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_ankle_rod_b"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        65.6,
+        -153.364843,
+        283.699995,
+        77.399999,
+        -138.799997,
+        295.500001
+      ],
+      "volume_mm3": 1533.878314,
+      "faces": 252,
+      "name": "right_shin_cover",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -53.999644,
+        -153.5061,
+        321.176295,
+        53.999734,
+        -144.549998,
+        428.999844
+      ],
+      "volume_mm3": 19468.926958,
+      "faces": 896,
+      "name": "right_knee_cap_outer",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_knee_cap_outer"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        30.282159,
+        -63.199999,
+        340.945108,
+        36.589427,
+        -62.744806,
+        347.297888
+      ],
+      "volume_mm3": 4.729795,
+      "faces": 56,
+      "name": "right_knee_cap_inner",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_knee_cap_inner"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        66.500001,
+        -137.799999,
+        284.599996,
+        76.499999,
+        -134.8,
+        294.599994
+      ],
+      "volume_mm3": 235.219869,
+      "faces": 244,
+      "name": "right_shin_cover_magnets",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        65.503446,
+        -134.200002,
+        283.599994,
+        77.500001,
+        -133.199999,
+        295.599996
+      ],
+      "volume_mm3": 112.906796,
+      "faces": 244,
+      "name": "right_shin_cover_discs",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        27.000001,
+        -147.800001,
+        340.699999,
+        37.0,
+        -144.799998,
+        350.699999
+      ],
+      "volume_mm3": 235.241252,
+      "faces": 252,
+      "name": "right_knee_cap_outer_magnets",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_knee_cap_outer_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        26.000001,
+        -144.199999,
+        339.700001,
+        37.999999,
+        -143.200001,
+        351.699999
+      ],
+      "volume_mm3": 112.915557,
+      "faces": 252,
+      "name": "right_knee_cap_outer_discs",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_knee_cap_outer_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        30.7,
+        -66.200002,
+        340.899999,
+        36.699999,
+        -64.200001,
+        346.899998
+      ],
+      "volume_mm3": 56.457895,
+      "faces": 252,
+      "name": "right_knee_cap_inner_magnets",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_knee_cap_inner_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        29.7,
+        -67.799999,
+        339.900001,
+        37.700001,
+        -66.800001,
+        347.899998
+      ],
+      "volume_mm3": 50.184688,
+      "faces": 252,
+      "name": "right_knee_cap_inner_discs",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_knee_cap_inner_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        39.287535,
+        -64.526024,
+        298.226347,
+        40.978159,
+        -61.432711,
+        299.775616
+      ],
+      "volume_mm3": -0.0,
+      "faces": 2,
+      "name": "right_leg_cable_right_shin_link",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_leg_cable_right_shin_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -60.0,
+        -131.300184,
+        89.999918,
+        40.0,
+        -87.199816,
+        190.00008
+      ],
+      "volume_mm3": 346360.590058,
+      "faces": 3,
+      "name": "right_shin_link_cylinder_23",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_link_cylinder_23"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -49.0,
+        -87.200143,
+        100.999976,
+        29.0,
+        -74.699857,
+        179.000022
+      ],
+      "volume_mm3": 59729.530326,
+      "faces": 3,
+      "name": "right_shin_link_cylinder_24",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_link_cylinder_24"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -10.0,
+        -112.800184,
+        189.999918,
+        90.0,
+        -68.699816,
+        290.00008
+      ],
+      "volume_mm3": 346360.590058,
+      "faces": 3,
+      "name": "right_shin_link_cylinder_25",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_link_cylinder_25"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        1.0,
+        -125.300143,
+        200.999976,
+        79.0,
+        -112.799857,
+        279.000022
+      ],
+      "volume_mm3": 59729.530326,
+      "faces": 3,
+      "name": "right_shin_link_cylinder_26",
+      "module": "right_shin_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shin_link",
+        "right_shin_link_cylinder_26"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -10.0,
+        -156.3,
+        1129.999999,
+        60.0,
+        -153.3,
+        1199.999999
+      ],
+      "volume_mm3": 10919.783365,
+      "faces": 10,
+      "name": "right_shoulder_hub",
+      "module": "right_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_pitch_link",
+        "right_shoulder_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -21.0,
+        -162.3,
+        1109.999999,
+        71.0,
+        -156.3,
+        1210.999999
+      ],
+      "volume_mm3": 38193.256813,
+      "faces": 185,
+      "name": "right_shoulder_flange",
+      "module": "right_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_pitch_link",
+        "right_shoulder_flange"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -9.8,
+        -243.5,
+        1103.499999,
+        -3.8,
+        -162.3,
+        1176.499999
+      ],
+      "volume_mm3": 20026.492152,
+      "faces": 38,
+      "name": "right_shoulder_roll_ring",
+      "module": "right_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_pitch_link",
+        "right_shoulder_roll_ring"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        55.3,
+        -232.0,
+        1114.999999,
+        66.3,
+        -182.0,
+        1164.999999
+      ],
+      "volume_mm3": 8184.854172,
+      "faces": 12,
+      "name": "right_shoulder_roll_idler_stub",
+      "module": "right_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_pitch_link",
+        "right_shoulder_roll_idler_stub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -7.062221,
+        -168.935676,
+        1198.331974,
+        57.262055,
+        -165.843679,
+        1206.524341
+      ],
+      "volume_mm3": 76.31896,
+      "faces": 12,
+      "name": "right_shoulder_cover",
+      "module": "right_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_pitch_link",
+        "right_shoulder_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        47.0,
+        -203.121325,
+        1168.623108,
+        53.000001,
+        -196.81518,
+        1172.021051
+      ],
+      "volume_mm3": 56.45787,
+      "faces": 252,
+      "name": "right_shoulder_cover_magnets",
+      "module": "right_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_pitch_link",
+        "right_shoulder_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        46.0,
+        -204.480125,
+        1166.828078,
+        53.999999,
+        -196.476894,
+        1169.74195
+      ],
+      "volume_mm3": 50.184768,
+      "faces": 252,
+      "name": "right_shoulder_cover_discs",
+      "module": "right_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_pitch_link",
+        "right_shoulder_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -1.735564,
+        -246.336763,
+        1096.49404,
+        54.122349,
+        -160.69423,
+        1163.508479
+      ],
+      "volume_mm3": 16700.784644,
+      "faces": 1000,
+      "name": "right_arm_cable_right_shoulder_pitch_link",
+      "module": "right_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_pitch_link",
+        "right_arm_cable_right_shoulder_pitch_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -5.300105,
+        -235.5,
+        1111.499887,
+        55.300105,
+        -178.5,
+        1168.50011
+      ],
+      "volume_mm3": 154636.573152,
+      "faces": 3,
+      "name": "right_shoulder_pitch_link_cylinder_8",
+      "module": "right_shoulder_pitch_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_pitch_link",
+        "right_shoulder_pitch_link_cylinder_8"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -10.3,
+        -224.1,
+        1122.899999,
+        -5.3,
+        -189.9,
+        1157.099999
+      ],
+      "volume_mm3": 3550.549477,
+      "faces": 10,
+      "name": "right_shoulder_roll_hub",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_shoulder_roll_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -17.3,
+        -250.0,
+        1031.199999,
+        -10.3,
+        -164.0,
+        1182.999999
+      ],
+      "volume_mm3": 38778.137845,
+      "faces": 325,
+      "name": "right_shoulder_roll_plate",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_shoulder_roll_plate"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -19.299997,
+        -247.102147,
+        1110.690296,
+        -8.299997,
+        -231.561729,
+        1125.691092
+      ],
+      "volume_mm3": 619.999491,
+      "faces": 36,
+      "name": "right_shoulder_roll_plate_clip",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_shoulder_roll_plate_clip"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -10.3,
+        -252.0,
+        1090.299999,
+        70.0,
+        -162.0,
+        1092.799999
+      ],
+      "volume_mm3": 14889.691744,
+      "faces": 10,
+      "name": "right_shoulder_roll_top",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_shoulder_roll_top"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        59.299999,
+        -225.5,
+        1121.499998,
+        66.299999,
+        -188.5,
+        1158.499999
+      ],
+      "volume_mm3": 4083.785739,
+      "faces": 512,
+      "name": "right_shoulder_roll_idler",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_shoulder_roll_idler"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        59.3,
+        -231.5,
+        1090.299999,
+        67.3,
+        -182.5,
+        1164.499999
+      ],
+      "volume_mm3": 16937.460528,
+      "faces": 15,
+      "name": "right_shoulder_roll_yoke",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_shoulder_roll_yoke"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -17.3,
+        -241.5,
+        1024.199999,
+        59.5,
+        -172.5,
+        1031.199999
+      ],
+      "volume_mm3": 10083.527864,
+      "faces": 36,
+      "name": "right_shoulder_yaw_ring",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_shoulder_yaw_ring"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -22.304931,
+        -254.01641,
+        1024.191951,
+        71.999998,
+        -159.980086,
+        1086.300027
+      ],
+      "volume_mm3": 19533.285531,
+      "faces": 1000,
+      "name": "right_upper_arm_sleeve",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_upper_arm_sleeve"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -21.299998,
+        -190.8,
+        1068.599997,
+        -18.299999,
+        -180.8,
+        1078.599999
+      ],
+      "volume_mm3": 235.241004,
+      "faces": 252,
+      "name": "right_upper_arm_sleeve_magnets",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_upper_arm_sleeve_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -17.7,
+        -191.8,
+        1067.599995,
+        -16.700002,
+        -179.8,
+        1079.599997
+      ],
+      "volume_mm3": 112.915555,
+      "faces": 252,
+      "name": "right_upper_arm_sleeve_discs",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_upper_arm_sleeve_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -18.900002,
+        -267.722122,
+        994.027392,
+        93.423293,
+        -143.19899,
+        1116.072608
+      ],
+      "volume_mm3": 30564.48077,
+      "faces": 1000,
+      "name": "right_arm_cable_right_shoulder_roll_link",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_arm_cable_right_shoulder_roll_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -3.5,
+        -235.5,
+        1029.699999,
+        53.5,
+        -178.5,
+        1090.299999
+      ],
+      "volume_mm3": 154636.573152,
+      "faces": 3,
+      "name": "right_shoulder_roll_link_cylinder_11",
+      "module": "right_shoulder_roll_link",
+      "path": [
+        "marvin_bot_max",
+        "right_shoulder_roll_link",
+        "right_shoulder_roll_link_cylinder_11"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        30.0,
+        -140.0,
+        399.999999,
+        50.0,
+        -60.0,
+        459.999999
+      ],
+      "volume_mm3": 96000.0,
+      "faces": 6,
+      "name": "right_thigh_link_box_0",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_link_box_0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -56.0,
+        -156.0,
+        555.799999,
+        56.0,
+        -44.0,
+        567.299999
+      ],
+      "volume_mm3": 38440.243024,
+      "faces": 439,
+      "name": "right_thigh_yaw_ring",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_yaw_ring"
+      ]
+    },
+    {
+      "solids": 4,
+      "bounds": [
+        -47.022601,
+        -147.022601,
+        500.699999,
+        47.022601,
+        -52.977399,
+        555.799999
+      ],
+      "volume_mm3": 13968.38111,
+      "faces": 28,
+      "name": "right_thigh_cage",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_cage"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -37.999999,
+        -137.999999,
+        559.299997,
+        37.999999,
+        -62.000001,
+        567.299997
+      ],
+      "volume_mm3": 13650.258648,
+      "faces": 512,
+      "name": "right_hip_yaw_bearing",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_hip_yaw_bearing"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -62.0,
+        -162.0,
+        494.699999,
+        62.0,
+        -38.0,
+        500.699999
+      ],
+      "volume_mm3": 45848.7136,
+      "faces": 386,
+      "name": "right_thigh_floor",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_floor"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -62.0,
+        -133.85,
+        312.999999,
+        62.0,
+        -128.85,
+        494.699999
+      ],
+      "volume_mm3": 56690.272864,
+      "faces": 626,
+      "name": "right_thigh_plate",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_plate"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        26.0,
+        -128.85,
+        433.999999,
+        32.0,
+        -112.0,
+        494.699999
+      ],
+      "volume_mm3": 6055.042303,
+      "faces": 12,
+      "name": "right_thigh_rib_front",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_rib_front"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -32.0,
+        -128.85,
+        433.999999,
+        -26.0,
+        -112.0,
+        494.699999
+      ],
+      "volume_mm3": 6125.181501,
+      "faces": 10,
+      "name": "right_thigh_rib_back",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_rib_back"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -60.0,
+        -128.85,
+        314.999999,
+        60.0,
+        -114.65,
+        434.999999
+      ],
+      "volume_mm3": 22752.979107,
+      "faces": 53,
+      "name": "right_thigh_knee_mount",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_knee_mount"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -15.0,
+        -145.85,
+        359.999999,
+        15.0,
+        -133.85,
+        389.999999
+      ],
+      "volume_mm3": 7801.359957,
+      "faces": 4,
+      "name": "right_thigh_knee_stub",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_knee_stub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -66.699047,
+        -136.395545,
+        444.999998,
+        -48.451261,
+        -90.0,
+        493.644092
+      ],
+      "volume_mm3": 1197.367855,
+      "faces": 24,
+      "name": "right_thigh_cover",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -66.932805,
+        -115.069835,
+        546.92463,
+        -65.988295,
+        -113.351059,
+        554.269364
+      ],
+      "volume_mm3": 0.0,
+      "faces": 2,
+      "name": "right_thigh_top_cover",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_top_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        33.0,
+        -125.4,
+        477.7,
+        35.999998,
+        -115.4,
+        487.699998
+      ],
+      "volume_mm3": 235.241074,
+      "faces": 252,
+      "name": "right_thigh_cover_magnets",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        31.399999,
+        -126.4,
+        476.699998,
+        32.400001,
+        -114.4,
+        488.7
+      ],
+      "volume_mm3": 112.915974,
+      "faces": 252,
+      "name": "right_thigh_cover_discs",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        37.471574,
+        -60.428428,
+        504.699999,
+        46.663959,
+        -51.236039,
+        514.699999
+      ],
+      "volume_mm3": 235.24117,
+      "faces": 252,
+      "name": "right_thigh_top_cover_magnets",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_top_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        35.633095,
+        -62.266903,
+        503.699999,
+        44.825487,
+        -53.074515,
+        515.699999
+      ],
+      "volume_mm3": 112.915818,
+      "faces": 252,
+      "name": "right_thigh_top_cover_discs",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_top_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -70.268687,
+        -65.611125,
+        328.77527,
+        -52.15622,
+        -61.255283,
+        341.570074
+      ],
+      "volume_mm3": -0.0,
+      "faces": 2,
+      "name": "right_leg_cable_right_thigh_link",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_leg_cable_right_thigh_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -50.0,
+        -150.0,
+        514.199999,
+        50.0,
+        -50.0,
+        558.299999
+      ],
+      "volume_mm3": 346360.590058,
+      "faces": 3,
+      "name": "right_thigh_link_cylinder_17",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_link_cylinder_17"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -39.0,
+        -139.0,
+        501.699999,
+        39.0,
+        -61.0,
+        514.199999
+      ],
+      "volume_mm3": 59729.530326,
+      "faces": 3,
+      "name": "right_thigh_link_cylinder_18",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_link_cylinder_18"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -60.0,
+        -114.65022,
+        314.999921,
+        60.0,
+        -72.14978,
+        435.000077
+      ],
+      "volume_mm3": 480663.675999,
+      "faces": 3,
+      "name": "right_thigh_link_cylinder_19",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_link_cylinder_19"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -47.0,
+        -127.850173,
+        327.999974,
+        47.0,
+        -114.649827,
+        422.000023
+      ],
+      "volume_mm3": 91605.071867,
+      "faces": 3,
+      "name": "right_thigh_link_cylinder_20",
+      "module": "right_thigh_link",
+      "path": [
+        "marvin_bot_max",
+        "right_thigh_link",
+        "right_thigh_link_cylinder_20"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        7.9,
+        -224.1,
+        1027.699999,
+        42.1,
+        -189.9,
+        1029.699999
+      ],
+      "volume_mm3": 1420.219791,
+      "faces": 10,
+      "name": "right_upper_arm_hub",
+      "module": "right_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_upper_arm_link",
+        "right_upper_arm_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -17.0,
+        -249.0,
+        1021.699999,
+        67.0,
+        -165.0,
+        1027.699999
+      ],
+      "volume_mm3": 25841.810895,
+      "faces": 218,
+      "name": "right_upper_arm_ring",
+      "module": "right_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_upper_arm_link",
+        "right_upper_arm_ring"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -23.0,
+        -235.8,
+        891.999999,
+        73.0,
+        -230.8,
+        1021.699999
+      ],
+      "volume_mm3": 33347.161618,
+      "faces": 257,
+      "name": "right_upper_arm_strap",
+      "module": "right_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_upper_arm_link",
+        "right_upper_arm_strap"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        0.0,
+        -171.7,
+        914.999999,
+        50.0,
+        -160.7,
+        964.999999
+      ],
+      "volume_mm3": 8184.854172,
+      "faces": 12,
+      "name": "right_elbow_idler_stub",
+      "module": "right_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_upper_arm_link",
+        "right_elbow_idler_stub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        43.667489,
+        -186.439749,
+        974.499521,
+        71.191722,
+        -160.18319,
+        1021.700001
+      ],
+      "volume_mm3": 216.354273,
+      "faces": 4,
+      "name": "right_upper_arm_cover",
+      "module": "right_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_upper_arm_link",
+        "right_upper_arm_cover"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -0.5,
+        -239.8,
+        1006.0,
+        9.5,
+        -236.8,
+        1015.999998
+      ],
+      "volume_mm3": 235.241227,
+      "faces": 252,
+      "name": "right_upper_arm_cover_magnets",
+      "module": "right_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_upper_arm_link",
+        "right_upper_arm_cover_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -1.5,
+        -236.200001,
+        1004.999998,
+        10.5,
+        -235.200001,
+        1017.0
+      ],
+      "volume_mm3": 112.915751,
+      "faces": 252,
+      "name": "right_upper_arm_cover_discs",
+      "module": "right_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_upper_arm_link",
+        "right_upper_arm_cover_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -3.210578,
+        -208.609918,
+        976.941311,
+        -2.445047,
+        -207.451595,
+        978.18251
+      ],
+      "volume_mm3": 0.003028,
+      "faces": 4,
+      "name": "right_arm_cable_right_upper_arm_link",
+      "module": "right_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_upper_arm_link",
+        "right_arm_cable_right_upper_arm_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -3.5,
+        -232.300105,
+        911.499887,
+        53.5,
+        -171.699895,
+        968.50011
+      ],
+      "volume_mm3": 154636.573152,
+      "faces": 3,
+      "name": "right_upper_arm_link_cylinder_8",
+      "module": "right_upper_arm_link",
+      "path": [
+        "marvin_bot_max",
+        "right_upper_arm_link",
+        "right_upper_arm_link_cylinder_8"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -2.5,
+        -234.5,
+        786.299999,
+        52.5,
+        -179.5,
+        789.299999
+      ],
+      "volume_mm3": 5663.443324,
+      "faces": 11,
+      "name": "right_wrist_cradle",
+      "module": "right_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "right_wrist_link",
+        "right_wrist_cradle"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        37.4,
+        -207.0,
+        759.999999,
+        40.4,
+        -177.0,
+        786.299999
+      ],
+      "volume_mm3": 2361.20575,
+      "faces": 10,
+      "name": "right_wrist_cradle_side_l",
+      "module": "right_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "right_wrist_link",
+        "right_wrist_cradle_side_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        9.6,
+        -207.0,
+        759.999999,
+        12.6,
+        -177.0,
+        786.299999
+      ],
+      "volume_mm3": 2361.20575,
+      "faces": 10,
+      "name": "right_wrist_cradle_side_r",
+      "module": "right_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "right_wrist_link",
+        "right_wrist_cradle_side_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        9.6,
+        -177.0,
+        741.999999,
+        40.4,
+        -174.0,
+        786.299999
+      ],
+      "volume_mm3": 3946.413262,
+      "faces": 12,
+      "name": "right_wrist_cradle_back",
+      "module": "right_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "right_wrist_link",
+        "right_wrist_cradle_back"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        21.0,
+        -174.0,
+        747.999997,
+        29.0,
+        -165.000001,
+        755.999998
+      ],
+      "volume_mm3": 451.662977,
+      "faces": 252,
+      "name": "right_wrist_idler_pin",
+      "module": "right_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "right_wrist_link",
+        "right_wrist_idler_pin"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -2.799999,
+        -224.6,
+        760.999997,
+        27.8,
+        -161.400003,
+        784.999999
+      ],
+      "volume_mm3": 5822.254926,
+      "faces": 440,
+      "name": "right_arm_cable_right_wrist_link",
+      "module": "right_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "right_wrist_link",
+        "right_arm_cable_right_wrist_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        12.6,
+        -212.8,
+        740.849999,
+        37.4,
+        -177.0,
+        786.149999
+      ],
+      "volume_mm3": 40219.152,
+      "faces": 6,
+      "name": "right_wrist_link_box_6",
+      "module": "right_wrist_link",
+      "path": [
+        "marvin_bot_max",
+        "right_wrist_link",
+        "right_wrist_link_box_6"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -1.0,
+        -55.0,
+        859.999999,
+        71.0,
+        55.0,
+        969.999999
+      ],
+      "volume_mm3": 871200.0,
+      "faces": 6,
+      "name": "torso_link_box_0",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_link_box_0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -67.0,
+        -70.0,
+        935.499999,
+        -7.0,
+        70.0,
+        1105.499999
+      ],
+      "volume_mm3": 1428000.0,
+      "faces": 6,
+      "name": "torso_link_box_1",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_link_box_1"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        -40.0,
+        859.999999,
+        -18.0,
+        40.0,
+        909.999999
+      ],
+      "volume_mm3": 200000.0,
+      "faces": 6,
+      "name": "torso_link_box_2",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_link_box_2"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -8.0,
+        -33.0,
+        834.299999,
+        58.0,
+        33.0,
+        843.299999
+      ],
+      "volume_mm3": 13634.119417,
+      "faces": 14,
+      "name": "torso_waist_hub",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_waist_hub"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -23.0,
+        -48.0,
+        843.299999,
+        73.0,
+        48.0,
+        849.299999
+      ],
+      "volume_mm3": 36007.06201,
+      "faces": 217,
+      "name": "torso_waist_flange",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_waist_flange"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -70.0,
+        -61.0,
+        849.299999,
+        80.0,
+        61.0,
+        851.799999
+      ],
+      "volume_mm3": 40114.882677,
+      "faces": 119,
+      "name": "torso_base",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_base"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -65.0,
+        -77.5,
+        933.999999,
+        -5.0,
+        77.5,
+        935.499999
+      ],
+      "volume_mm3": 7242.845116,
+      "faces": 290,
+      "name": "torso_battery_shelf",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_battery_shelf"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -67.0,
+        77.5,
+        847.549999,
+        82.0,
+        80.5,
+        1161.999999
+      ],
+      "volume_mm3": 41214.612433,
+      "faces": 555,
+      "name": "torso_upright_l",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_upright_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -65.0,
+        61.0,
+        847.549999,
+        75.0,
+        67.0,
+        865.549999
+      ],
+      "volume_mm3": 14909.313066,
+      "faces": 11,
+      "name": "torso_foot_l",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_foot_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -62.0,
+        67.0,
+        853.549999,
+        -38.0,
+        77.5,
+        865.549999
+      ],
+      "volume_mm3": 3003.720126,
+      "faces": 10,
+      "name": "torso_strut_l0",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_strut_l0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        48.0,
+        67.0,
+        853.549999,
+        72.0,
+        77.5,
+        865.549999
+      ],
+      "volume_mm3": 3003.720126,
+      "faces": 10,
+      "name": "torso_strut_l1",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_strut_l1"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -34.331912,
+        150.8,
+        1105.668086,
+        84.331912,
+        155.8,
+        1224.331911
+      ],
+      "volume_mm3": 18356.064401,
+      "faces": 395,
+      "name": "torso_shoulder_ring_l",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_shoulder_ring_l"
+      ]
+    },
+    {
+      "solids": 4,
+      "bounds": [
+        -34.331912,
+        109.2,
+        1105.668086,
+        84.331912,
+        150.8,
+        1224.331911
+      ],
+      "volume_mm3": 16566.688376,
+      "faces": 26,
+      "name": "torso_shoulder_cage_l",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_shoulder_cage_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -62.0,
+        103.2,
+        1089.999999,
+        84.331912,
+        109.2,
+        1224.331911
+      ],
+      "volume_mm3": 40725.016028,
+      "faces": 91,
+      "name": "torso_shoulder_plate_l",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_shoulder_plate_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -56.0,
+        77.5,
+        1135.999999,
+        -34.0,
+        109.2,
+        1157.999999
+      ],
+      "volume_mm3": 13412.632221,
+      "faces": 13,
+      "name": "torso_spacer_l0",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_spacer_l0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        56.0,
+        77.5,
+        1095.999999,
+        78.0,
+        109.2,
+        1117.999999
+      ],
+      "volume_mm3": 13482.757047,
+      "faces": 11,
+      "name": "torso_spacer_l1",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_spacer_l1"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -67.0,
+        -80.5,
+        847.549999,
+        82.0,
+        -77.5,
+        1161.999999
+      ],
+      "volume_mm3": 41290.280087,
+      "faces": 555,
+      "name": "torso_upright_r",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_upright_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -65.0,
+        -67.0,
+        847.549999,
+        75.0,
+        -61.0,
+        865.549999
+      ],
+      "volume_mm3": 15108.411501,
+      "faces": 10,
+      "name": "torso_foot_r",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_foot_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -62.0,
+        -77.5,
+        853.549999,
+        -38.0,
+        -67.0,
+        865.549999
+      ],
+      "volume_mm3": 3003.720126,
+      "faces": 10,
+      "name": "torso_strut_r0",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_strut_r0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        48.0,
+        -77.5,
+        853.549999,
+        72.0,
+        -67.0,
+        865.549999
+      ],
+      "volume_mm3": 3003.720126,
+      "faces": 10,
+      "name": "torso_strut_r1",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_strut_r1"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -34.331912,
+        -155.8,
+        1105.668086,
+        84.331912,
+        -150.8,
+        1224.331911
+      ],
+      "volume_mm3": 18356.064401,
+      "faces": 387,
+      "name": "torso_shoulder_ring_r",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_shoulder_ring_r"
+      ]
+    },
+    {
+      "solids": 4,
+      "bounds": [
+        -34.331912,
+        -150.8,
+        1105.668086,
+        84.331912,
+        -109.2,
+        1224.331911
+      ],
+      "volume_mm3": 16608.997242,
+      "faces": 26,
+      "name": "torso_shoulder_cage_r",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_shoulder_cage_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -62.0,
+        -109.2,
+        1089.999999,
+        84.331912,
+        -103.2,
+        1224.331911
+      ],
+      "volume_mm3": 40756.702132,
+      "faces": 89,
+      "name": "torso_shoulder_plate_r",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_shoulder_plate_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -56.0,
+        -109.2,
+        1135.999999,
+        -34.0,
+        -77.5,
+        1157.999999
+      ],
+      "volume_mm3": 13412.61785,
+      "faces": 13,
+      "name": "torso_spacer_r0",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_spacer_r0"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        56.0,
+        -109.2,
+        1095.999999,
+        78.0,
+        -77.5,
+        1117.999999
+      ],
+      "volume_mm3": 13482.757047,
+      "faces": 11,
+      "name": "torso_spacer_r1",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_spacer_r1"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -31.0,
+        -103.2,
+        1185.799999,
+        81.0,
+        103.2,
+        1193.799999
+      ],
+      "volume_mm3": 93118.627166,
+      "faces": 39,
+      "name": "torso_bridge",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_bridge"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -32.999998,
+        -5.448665,
+        1183.799983,
+        -21.0,
+        4.551335,
+        1195.799978
+      ],
+      "volume_mm3": 640.000345,
+      "faces": 36,
+      "name": "torso_bridge_clip",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_bridge_clip"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -2.5,
+        -52.0,
+        851.799999,
+        -1.0,
+        52.0,
+        966.999999
+      ],
+      "volume_mm3": 9632.217301,
+      "faces": 354,
+      "name": "torso_compute_plate",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_compute_plate"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        5.0,
+        -41.999999,
+        987.000005,
+        54.999999,
+        -7.0,
+        1031.999991
+      ],
+      "volume_mm3": 78749.973532,
+      "faces": 12,
+      "name": "elec_contactor",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_contactor"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        5.0,
+        -41.999999,
+        1033.999995,
+        45.0,
+        -7.0,
+        1046.000005
+      ],
+      "volume_mm3": 16800.012434,
+      "faces": 12,
+      "name": "elec_precharge",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_precharge"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        5.0,
+        -5.0,
+        987.000005,
+        54.999999,
+        7.0,
+        1017.000006
+      ],
+      "volume_mm3": 18000.000469,
+      "faces": 12,
+      "name": "elec_power_board_torso",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_power_board_torso"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        55.999999,
+        -41.999999,
+        987.000005,
+        70.000002,
+        -7.0,
+        1026.999996
+      ],
+      "volume_mm3": 19599.998686,
+      "faces": 12,
+      "name": "elec_estop_relay",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_estop_relay"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        10.0,
+        10.0,
+        987.000005,
+        70.000002,
+        32.000002,
+        998.999999
+      ],
+      "volume_mm3": 15839.9944,
+      "faces": 12,
+      "name": "elec_can_usb_1",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_can_usb_1"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        10.0,
+        10.0,
+        1001.000003,
+        70.000002,
+        32.000002,
+        1012.999998
+      ],
+      "volume_mm3": 15839.9944,
+      "faces": 12,
+      "name": "elec_can_usb_2",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_can_usb_2"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        10.0,
+        10.0,
+        1015.000002,
+        70.000002,
+        32.000002,
+        1026.999996
+      ],
+      "volume_mm3": 15839.9944,
+      "faces": 12,
+      "name": "elec_can_usb_3",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_can_usb_3"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        10.0,
+        2.0,
+        1028.499992,
+        70.000002,
+        41.999999,
+        1041.500003
+      ],
+      "volume_mm3": 31200.027706,
+      "faces": 12,
+      "name": "elec_dcdc_compute",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_dcdc_compute"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -6.500001,
+        29.5,
+        1052.499996,
+        24.5,
+        50.500002,
+        1063.500003
+      ],
+      "volume_mm3": 7161.005462,
+      "faces": 12,
+      "name": "elec_battery_socket",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_battery_socket"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        60.0,
+        25.0,
+        1039.999993,
+        70.000002,
+        35.0,
+        1049.999998
+      ],
+      "volume_mm3": 1000.000678,
+      "faces": 12,
+      "name": "elec_harness_torso",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_harness_torso"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -52.0,
+        43.000001,
+        901.000002,
+        -21.999998,
+        52.999999,
+        928.999999
+      ],
+      "volume_mm3": 8399.997723,
+      "faces": 12,
+      "name": "elec_bulkhead_arm_l",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_bulkhead_arm_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -52.0,
+        -52.999999,
+        901.000002,
+        -21.999998,
+        -43.000001,
+        928.999999
+      ],
+      "volume_mm3": 8399.997723,
+      "faces": 12,
+      "name": "elec_bulkhead_arm_r",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "elec_bulkhead_arm_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -67.0,
+        70.500001,
+        935.499997,
+        -7.000002,
+        73.5,
+        955.499993
+      ],
+      "volume_mm3": 3599.997523,
+      "faces": 12,
+      "name": "torso_battery_guides",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_battery_guides"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -72.000003,
+        -64.999998,
+        935.499997,
+        -68.000002,
+        64.999998,
+        995.499999
+      ],
+      "volume_mm3": 31200.005209,
+      "faces": 12,
+      "name": "torso_battery_latch",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_battery_latch"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        52.6,
+        85.500002,
+        1032.399998,
+        64.4,
+        117.099024,
+        1044.199989
+      ],
+      "volume_mm3": 3366.252063,
+      "faces": 252,
+      "name": "torso_cover_front_l",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_front_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        5.0,
+        -131.317363,
+        1026.499239,
+        136.420963,
+        0.0,
+        1218.065014
+      ],
+      "volume_mm3": 69031.407413,
+      "faces": 462,
+      "name": "torso_cover_front_r",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_front_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        46.299999,
+        -102.022983,
+        908.999995,
+        58.099998,
+        -85.500002,
+        920.800001
+      ],
+      "volume_mm3": 1720.200557,
+      "faces": 252,
+      "name": "torso_band_front",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_band_front"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -43.099998,
+        84.5,
+        1028.899999,
+        -36.299998,
+        117.084809,
+        1035.699994
+      ],
+      "volume_mm3": 1162.664242,
+      "faces": 252,
+      "name": "torso_cover_back_l",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_back_l"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -43.499997,
+        -117.013402,
+        1029.399992,
+        -36.700001,
+        -84.5,
+        1036.200003
+      ],
+      "volume_mm3": 1160.075316,
+      "faces": 252,
+      "name": "torso_cover_back_r",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_back_r"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -49.199997,
+        85.500002,
+        906.199993,
+        -37.400002,
+        100.513645,
+        917.999999
+      ],
+      "volume_mm3": 1540.93537,
+      "faces": 252,
+      "name": "torso_band_back",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_band_back"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        44.243555,
+        111.500002,
+        1218.92959,
+        54.666541,
+        121.5,
+        1225.168885
+      ],
+      "volume_mm3": 235.222276,
+      "faces": 244,
+      "name": "torso_cover_front_l_magnets",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_front_l_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        42.756632,
+        110.5,
+        1217.084081,
+        54.374965,
+        122.500002,
+        1222.1268
+      ],
+      "volume_mm3": 103.193933,
+      "faces": 244,
+      "name": "torso_cover_front_l_discs",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_front_l_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        37.722154,
+        -118.099995,
+        1222.713621,
+        44.045137,
+        -112.099998,
+        1226.645143
+      ],
+      "volume_mm3": 56.453893,
+      "faces": 244,
+      "name": "torso_cover_front_r_magnets",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_front_r_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        36.236018,
+        -119.099997,
+        1220.868112,
+        44.095579,
+        -111.099996,
+        1224.54393
+      ],
+      "volume_mm3": 45.939174,
+      "faces": 244,
+      "name": "torso_cover_front_r_discs",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_front_r_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        47.202874,
+        -84.5,
+        909.898608,
+        57.201397,
+        -81.500001,
+        919.900001
+      ],
+      "volume_mm3": 235.029281,
+      "faces": 156,
+      "name": "torso_band_front_magnets",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_band_front_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        46.198327,
+        -80.899999,
+        911.566579,
+        47.561938,
+        -79.900004,
+        918.706359
+      ],
+      "volume_mm3": 4.034193,
+      "faces": 32,
+      "name": "torso_band_front_discs",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_band_front_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -42.699999,
+        81.500001,
+        1029.300005,
+        -36.700001,
+        83.499998,
+        1035.300003
+      ],
+      "volume_mm3": 56.457758,
+      "faces": 252,
+      "name": "torso_cover_back_l_magnets",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_back_l_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -43.700001,
+        79.900004,
+        1028.300003,
+        -35.699999,
+        80.899999,
+        1036.300005
+      ],
+      "volume_mm3": 50.184534,
+      "faces": 252,
+      "name": "torso_cover_back_l_discs",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_back_l_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -43.099998,
+        -83.499998,
+        1029.799999,
+        -37.099997,
+        -81.500001,
+        1035.799996
+      ],
+      "volume_mm3": 56.4578,
+      "faces": 252,
+      "name": "torso_cover_back_r_magnets",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_back_r_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -44.1,
+        -80.899999,
+        1028.799997,
+        -36.099999,
+        -79.900004,
+        1036.799998
+      ],
+      "volume_mm3": 50.184516,
+      "faces": 252,
+      "name": "torso_cover_back_r_discs",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_cover_back_r_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -48.3014,
+        81.500001,
+        907.100001,
+        -38.299999,
+        84.5,
+        917.099998
+      ],
+      "volume_mm3": 235.21995,
+      "faces": 244,
+      "name": "torso_band_back_magnets",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_band_back_magnets"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -49.300006,
+        79.900004,
+        906.099999,
+        -37.3,
+        80.899999,
+        918.1
+      ],
+      "volume_mm3": 112.608756,
+      "faces": 244,
+      "name": "torso_band_back_discs",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_band_back_discs"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -49.028375,
+        -56.877482,
+        826.649279,
+        88.060009,
+        96.923434,
+        1010.392402
+      ],
+      "volume_mm3": 56883.993923,
+      "faces": 1000,
+      "name": "trunk_cable_torso_link",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "trunk_cable_torso_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -30.986216,
+        -57.701385,
+        1174.853576,
+        -30.335742,
+        -57.618715,
+        1175.531856
+      ],
+      "volume_mm3": 0.0,
+      "faces": 2,
+      "name": "head_cable_torso_link",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "head_cable_torso_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -46.225361,
+        89.765699,
+        1120.480064,
+        55.26487,
+        184.991817,
+        1223.436691
+      ],
+      "volume_mm3": 16792.914991,
+      "faces": 146,
+      "name": "left_arm_cable_torso_link",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "left_arm_cable_torso_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -44.833026,
+        -185.049562,
+        1123.238668,
+        52.682126,
+        -90.845084,
+        1223.594046
+      ],
+      "volume_mm3": 17264.380344,
+      "faces": 142,
+      "name": "right_arm_cable_torso_link",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "right_arm_cable_torso_link"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -25.0,
+        109.199816,
+        1114.999918,
+        75.0,
+        153.300184,
+        1215.00008
+      ],
+      "volume_mm3": 346360.590058,
+      "faces": 3,
+      "name": "torso_link_cylinder_64",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_link_cylinder_64"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -14.0,
+        96.699857,
+        1125.999976,
+        64.0,
+        109.200143,
+        1204.000022
+      ],
+      "volume_mm3": 59729.530326,
+      "faces": 3,
+      "name": "torso_link_cylinder_65",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_link_cylinder_65"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -25.0,
+        -153.300184,
+        1114.999918,
+        75.0,
+        -109.199816,
+        1215.00008
+      ],
+      "volume_mm3": 346360.590058,
+      "faces": 3,
+      "name": "torso_link_cylinder_66",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_link_cylinder_66"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        -14.0,
+        -109.200143,
+        1125.999976,
+        64.0,
+        -96.699857,
+        1204.000022
+      ],
+      "volume_mm3": 59729.530326,
+      "faces": 3,
+      "name": "torso_link_cylinder_67",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_link_cylinder_67"
+      ]
+    },
+    {
+      "solids": 1,
+      "bounds": [
+        13.85,
+        -12.4,
+        1149.999999,
+        59.15,
+        12.4,
+        1185.799999
+      ],
+      "volume_mm3": 40219.152,
+      "faces": 6,
+      "name": "torso_link_box_68",
+      "module": "torso_link",
+      "path": [
+        "marvin_bot_max",
+        "torso_link",
+        "torso_link_box_68"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "repo": "https://github.com/kranthie/marvin-bot",
+  "release": "https://github.com/kranthie/marvin-bot/releases/tag/cad-latest",
+  "tag": "cad-latest",
+  "commit": "e03c4c4f9f91ff11727429f84e99ba5094f5a030",
+  "asset": "https://github.com/kranthie/marvin-bot/releases/download/cad-latest/marvin_bot_max.step.zip",
+  "asset_id": 840365702,
+  "updated_at": "2026-12-06T09:53:14Z",
+  "zip_sha256": "8524271401be0220817f2596bb12ad86a383324e6809d55f2063eacfef161b69",
+  "step_sha256": "cf523f7de9146ffba854863f516e873299a2c1bfd68272704fd5b6cc3400e2a1",
+  "step_bytes": 241671917
+}
