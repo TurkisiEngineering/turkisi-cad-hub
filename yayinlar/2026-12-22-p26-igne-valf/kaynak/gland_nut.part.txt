@@ -1,0 +1,41 @@
+partdown 2
+part "Gland nut" {
+  material "360 brass"
+  color "#c9a24b"
+  made by turn then mill
+  or made by machine
+
+  param hex_af: length = 11.0998 in 10.668..12.7 "Hexagon across flats"
+  param bore_d: length = 6.3246 in 5.08..6.858 "Stem bore"
+  param top_y: length = 16.31188 "Top face height"
+  let ax = -0.8128
+  let hex_y = 13.26388
+  let flat = hex_af / 2
+  let slope = tan(60 deg)
+
+  // Threaded shank with its 45 degree lead-out and the neck under the hexagon.
+  sketch shank_section on xy { half = polygon([[ax, 1.3335], [ax + 5.55625, 1.3335], [ax + 5.55625, 11.2854994], [ax + 4.5938694, 12.24788], [ax + 4.5938694, 14.224], [ax, 14.224]]) }
+  shank = revolve(shank_section, axis: y, at: ax)
+
+  // Wrench hexagon, flats facing left and right.
+  sketch hex_outline on xz(-hex_y) { hexagon = move(turn(polygon([[flat, -flat / sqrt(3)], [flat, flat / sqrt(3)], [0, 2 * flat / sqrt(3)], [-flat, flat / sqrt(3)], [-flat, -flat / sqrt(3)], [0, -2 * flat / sqrt(3)]]), 0 deg), by: [ax, 0]) }
+  hexagon = extrude(hex_outline, top_y - hex_y, down: true)
+
+  // Corner chamfers, 30 degrees off each face, down to the circle inside the flats.
+  sketch lower_corner on xy { ring = polygon([[ax + flat, hex_y - 0.127], [ax + flat, hex_y], [ax + flat + 1.524, hex_y + 1.524 / slope], [ax + flat + 1.524, hex_y - 0.127]]) }
+  lower_corners = cut(lower_corner, axis: y, at: ax)
+  sketch upper_corner on xy { ring = polygon([[ax + flat, top_y + 0.127], [ax + flat, top_y], [ax + flat + 1.524, top_y - 1.524 / slope], [ax + flat + 1.524, top_y + 0.127]]) }
+  upper_corners = cut(upper_corner, axis: y, at: ax)
+
+  // Stem bore, right through.
+  sketch bore_outline on xz { bore = circle(d: bore_d, center: [ax, 0]) }
+  bore = cut(bore_outline)
+
+  // Thread T3: 7/16 in, 20 per inch, right-hand, trapezoidal 60 degree groove.
+  // why: its phase and radii are the sleeve's inside thread exactly, with no clearance, as in the source model.
+  frame thread_axis = place(origin: [ax, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+  let groove_y = 0.738632
+  sketch groove_section on xy { groove = polygon([[ax + 4.731258, groove_y - 0.079375], [ax + 4.731258, groove_y + 0.079375], [ax + 5.6515, groove_y + 0.079375 + 0.920242 / slope], [ax + 5.6515, groove_y - 0.079375 - 0.920242 / slope]]) }
+  gland_thread = cut(groove_section, along: helix(pitch: 1.27, turns: 9.22, about: thread_axis))
+  frame seat = place(origin: [ax, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

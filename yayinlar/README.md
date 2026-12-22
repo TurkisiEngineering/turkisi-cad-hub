@@ -4,6 +4,7 @@ Canlı yayınlarda kullandığımız girdiler ve ajanların ürettiği sonuçlar
 
 | Tarih | Yayın | Klasör |
 |---|---|---|
+| 22 Aralık 2026 | [P26 İğne valf · Claude 3D Builds ile yedi gövdeli montaj](https://www.youtube.com/watch?v=BYmoY9qsriU) | [2026-12-22-p26-igne-valf](2026-12-22-p26-igne-valf/) |
 | 25 Kasım 2026 | [Ajanlar Yarışıyor: SolidWorks MCP vs NX MCP](https://youtu.be/p9tGvunJSg8) | [2026-11-25-nx-vs-solidworks-mcp](2026-11-25-nx-vs-solidworks-mcp/) |
 
 ## Benchmark denemeleri

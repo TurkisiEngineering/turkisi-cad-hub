@@ -1,0 +1,275 @@
+{
+ "title": "Build it",
+ "about": "Machine the brass and put the valve together",
+ "show": "build",
+ "format": "2.116",
+ "before": [
+  {
+   "title": "Treat it as a display model",
+   "note": "As drawn, both ports are blind, and there is no needle, seat or packing. Nothing flows, nothing seals, and only friction keeps the stem in. Don't connect it to any pressure. A working valve needs a design change before you cut metal."
+  },
+  {
+   "title": "Cut every thread to its standard size",
+   "note": "Threads in the model fit with no clearance at all, so parts machined straight from the file would jam. Use the taps and dies named in these steps, which leave the usual clearance."
+  }
+ ],
+ "buy": [
+  {
+   "name": "360 brass flat bar, 1 x 1-1/2 in",
+   "note": "One piece at least 2 in long, for the body",
+   "count": 1
+  },
+  {
+   "name": "360 brass round bar, 5/8 in",
+   "note": "4 in is enough for the sleeve and the gland nut, with some to grip",
+   "count": 1
+  },
+  {
+   "name": "304 stainless rod, 1/4 in",
+   "note": "At least 2 in long, for the stem",
+   "count": 1
+  },
+  {
+   "name": "Lead-free soft solder and flux",
+   "note": "Flux that suits brass"
+  },
+  {
+   "name": "Cutting oil"
+  }
+ ],
+ "tools": [
+  "Metal lathe with a 4-jaw chuck",
+  "Milling machine, or a CNC shop for the body",
+  "Calipers and a depth gauge",
+  "7/16 in drill and a short-projection 1/4-18 NPT tap",
+  "7/16 in end mill",
+  "15/64 in drill and a 1/4 in reamer",
+  "25/64 in drill, and 7/16-20 UNF plug and bottoming taps",
+  "9/16-18 UNF and 7/16-20 UNF dies",
+  "No. 38 drill and a 5-40 tap",
+  "Small torch",
+  "11/16 in and 7/16 in wrenches",
+  "1/16 in hex key"
+ ],
+ "making": [
+  {
+   "parts": [
+    "valve_body.part"
+   ],
+   "steps": [
+    {
+     "title": "Saw the body blank",
+     "note": "Cut 1-3/4 in off the 1 x 1-1/2 in brass bar.",
+     "by": "saw",
+     "with": "band"
+    },
+    {
+     "title": "Machine the outside of the body",
+     "note": "Turn the round bosses and the spigot, then mill the block and the {valve_body.hex_af as length (in):3} hexagon. The rounded block corners need CNC. By hand, file them to a neat radius.",
+     "by": "mill",
+     "with": "machine",
+     "from": [
+      "+z",
+      "-z",
+      "+x",
+      "-x",
+      "+y",
+      "-y"
+     ]
+    },
+    {
+     "title": "Drill the two pipe ports",
+     "note": "Use a 7/16 in drill, then flatten the floors. The bottom port is {port_tap.depth as length (in):3} deep and the side port 0.500 in. They stay blind and never meet.",
+     "by": "drill",
+     "with": "machine"
+    },
+    {
+     "title": "Tap the ports 1/4-18 NPT",
+     "note": "Use the short-projection tap, since the holes are shallow. Stop when a fitting screws in about four turns by hand."
+    },
+    {
+     "title": "Bore the top for the sleeve",
+     "note": "Use a 7/16 in end mill, {(valve_body.ymax - bonnet_sleeve.ymin) as length (in):3} deep from the top face, with a flat floor."
+    },
+    {
+     "title": "Ream the stem hole deeper than drawn",
+     "note": "Drill 15/64 in, then ream 1/4 in to {(valve_body.ymax - stem.ymin) as length (in):3} below the top face. The model stops short of the stem's end and shows a sealed pocket there. This depth clears both."
+    }
+   ]
+  },
+  {
+   "parts": [
+    "bonnet_sleeve.part"
+   ],
+   "steps": [
+    {
+     "title": "Turn the sleeve",
+     "note": "From 5/8 in brass bar, top end outward. Drill 25/64 in through. Turn the thread to {bonnet_sleeve.xsize as length (in):4} and the bottom spigot to 0.437 in.",
+     "by": "turn",
+     "from": "+y"
+    },
+    {
+     "title": "Thread the sleeve outside",
+     "note": "Run a 9/16-18 UNF die down to the undercut."
+    },
+    {
+     "title": "Tap the sleeve part way",
+     "note": "Tap 7/16-20 UNF from the top, 1/4 in deep, then part it off. The spigot wall is too thin to finish the thread now. You do that once it is soldered in."
+    }
+   ]
+  },
+  {
+   "parts": [
+    "gland_nut.part"
+   ],
+   "steps": [
+    {
+     "title": "Turn the gland nut",
+     "note": "From 5/8 in brass bar, threaded end outward. Drill 15/64 in and ream 1/4 in right through. Turn the shank to 0.4375 in, then the neck.",
+     "by": "turn",
+     "from": "-y"
+    },
+    {
+     "title": "Mill the gland nut's hexagon",
+     "note": "Six flats, {gland_nut.hex_af as length (in):3} across. A hexagon collet block sets the angles.",
+     "by": "mill",
+     "with": "machine",
+     "from": "+y"
+    },
+    {
+     "title": "Thread the gland nut",
+     "note": "Run a 7/16-20 UNF die up to the neck."
+    }
+   ]
+  },
+  {
+   "parts": [
+    "stem.part"
+   ],
+   "steps": [
+    {
+     "title": "Cut the stem to length",
+     "note": "Face both ends of the 1/4 in rod to {(stem.top_y - stem.bottom_y) as length (in):3} long, and break the edges.",
+     "by": "saw",
+     "with": "hand"
+    },
+    {
+     "title": "Polish the stem to size",
+     "note": "Spin it in the lathe and use fine emery cloth until it measures {stem.stem_d as length (in):3} all along. It should then turn freely in a 1/4 in reamed hole.",
+     "by": "turn",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "parts": [
+    "knob.part"
+   ],
+   "steps": [
+    {
+     "title": "Mold the knob",
+     "note": "This is a job for a molding shop, in ABS. For just one knob, pick print for it under Parts instead of paying for a mold.",
+     "by": "mold",
+     "with": "inject",
+     "from": "+y"
+    },
+    {
+     "title": "Tap the knob for its set screw",
+     "note": "Ask for a No. 38 (0.1015 in) hole in the hub, not the plain 0.125 in one drawn, which gives the screw nothing to grip. Tap it 5-40."
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Solder the sleeve into the body",
+   "note": "Clean and flux both parts, push the sleeve down to its shoulder, and solder the joint. Keep solder out of the threads, and work where fumes clear. Let it cool.",
+   "moves": [
+    {
+     "add": "bonnet_sleeve",
+     "on": "valve_body",
+     "from": "+y",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Finish the thread inside the sleeve",
+   "note": "Run the 7/16-20 bottoming tap by hand down to the floor. It cuts through the thin spigot in places, as drawn. Clear every chip.",
+   "show": [
+    "bonnet_sleeve"
+   ]
+  },
+  {
+   "title": "Screw on the panel nut",
+   "note": "For a panel, first pass the sleeve through a 9/16 in hole. As drawn there is room for a panel {(panel_nut.ymin - valve_body.ymax) as length (in):3} thick. The nut won't pass over the gland nut, so it goes on now.",
+   "moves": [
+    {
+     "add": "panel_nut",
+     "on": "bonnet_sleeve",
+     "from": "+y",
+     "by": "screw",
+     "slide": [
+      0,
+      5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Screw in the gland nut",
+   "note": "Turn it down by hand to the floor, then nip it up with the 7/16 in wrench. Its hexagon ends {(gland_nut.hex_y - bonnet_sleeve.top_y) as length (in):3} above the sleeve. If it stops higher, run the bottoming tap again.",
+   "moves": [
+    {
+     "add": "gland_nut",
+     "on": "bonnet_sleeve",
+     "from": "+y",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Slide in the stem",
+   "note": "It drops into the deeper hole you reamed, which the model doesn't show. {(stem.ymax - gland_nut.ymax) as length (in):3} should stand above the gland nut, and it should turn freely.",
+   "moves": [
+    {
+     "add": "stem",
+     "on": "valve_body",
+     "from": "+y",
+     "by": "press"
+    }
+   ]
+  },
+  {
+   "title": "Start the set screw",
+   "note": "Use a 5-40 x 1/4 in socket set screw. Leave its tip clear of the hub's bore.",
+   "moves": [
+    {
+     "add": "set_screw",
+     "on": "knob",
+     "from": "-z",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Fit the knob on the stem",
+   "note": "Leave {(knob.ymin - gland_nut.ymax) as length (in):3} between the hub and the gland nut, so the knob doesn't rub.",
+   "moves": [
+    {
+     "add": "knob",
+     "on": "stem",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Tighten the set screw",
+   "note": "Snug it with the 1/16 in key. Stop before the plastic threads give.",
+   "show": [
+    "set_screw"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"v": 1, "createdOnFiles": {"v": 1, "at": "2026-12-22T00:29:00Z"}, "title": "Panel needle valve", "units": "imperial", "up": "y", "couldInjure": true, "suggest": [
+ {"title": "Try it", "about": "Turn the knob on a mounted panel"},
+ {"title": "Build it", "about": "Machine the brass and fit it together"},
+ {"title": "Compare spec", "about": "Volumes and sizes against your table"},
+ {"title": "Test body", "about": "Does the elbow hold line pressure?"}]}

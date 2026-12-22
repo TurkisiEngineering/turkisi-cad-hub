@@ -1,0 +1,21 @@
+partdown 2
+assembly "Panel-mount needle valve" {
+  // Every part is drawn where it stands in the valve, so each joint only holds it there.
+  use valve_body = part("valve_body.part")
+  use bonnet_sleeve = part("bonnet_sleeve.part")
+  use panel_nut = part("panel_nut.part")
+  use gland_nut = part("gland_nut.part")
+  use stem = part("stem.part")
+  use knob = part("knob.part")
+  use set_screw = part("set_screw.part")
+
+  joint sleeve_seat = fixed(valve_body.seat, bonnet_sleeve.seat, same_way: true)
+  joint panel_nut_seat = fixed(bonnet_sleeve.seat, panel_nut.seat, same_way: true)
+  joint gland_nut_seat = fixed(bonnet_sleeve.seat, gland_nut.seat, same_way: true)
+
+  // The knob, set screw and stem turn as one. They don't rise, because the source gives the stem no thread.
+  // why: the stem runs 0.135 in into solid metal of the body. That overlap is in the source model, and the user's spec says to keep it.
+  joint turn = revolute(valve_body.seat, stem.seat, same_way: true, limit: 0..360 deg, at: 0 deg)
+  joint knob_seat = fixed(stem.seat, knob.seat, same_way: true)
+  joint screw_seat = fixed(knob.seat, set_screw.seat, same_way: true)
+}

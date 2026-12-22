@@ -1,0 +1,40 @@
+partdown 2
+part "Knob cavity" {
+  // The hollow under the knob's rim, 0.1 in inside its outer faces. The knob cuts this shape out.
+  material "ABS"
+  let ax = -0.8128
+  let axis_r = 22.86
+  let low_y = 27.432
+
+  // Inner walls of the five lobes and scallops, with sharp corners.
+  sketch plan on xz(-low_y) {
+    lobes = circle(r: 19.685)
+    scallops = spin(circle(r: 10.4775, center: [axis_r * cos(36 deg), axis_r * sin(36 deg)]), count: 5)
+    outline = move(lobes - scallops, by: [ax, 0])
+  }
+  hollow = extrude(plan, 10.16, down: true)
+
+  // Lip at the open end, where the wall gets thicker.
+  lip_slope = chamfer(edges(hollow.start, hollow.sides), 2.032)
+
+  // Ceiling, a 5 degree cone, and the 45 degree chamfer over the lobes.
+  let ceiling_y = 36.0582972
+  sketch ceiling_section on xy { half = polygon([[ax, ceiling_y], [ax + 9.525, ceiling_y], [ax + 18.1249066, 35.306], [ax + 22.9509066, 30.48], [ax + 22.9509066, 40.64], [ax, 40.64]]) }
+  ceiling = cut(ceiling_section, axis: y, at: ax)
+
+  // 45 degree chamfers over the scallops.
+  let c0 = [ax + axis_r * cos(36 deg), axis_r * sin(36 deg)]
+  let c1 = [ax + axis_r * cos(108 deg), axis_r * sin(108 deg)]
+  let c2 = [ax - axis_r, 0]
+  let slant = formula(x, is: polygon([[x, 31.75], [x + 8.4816188, 31.75], [x + 15.3396188, 38.608], [x, 38.608]]))
+  sketch slant_0 on xy(c0[1]) { half = slant(c0[0]) }
+  slant_cut_0 = cut(slant_0, axis: y, at: c0[0])
+  sketch slant_1 on xy(c1[1]) { half = slant(c1[0]) }
+  slant_cut_1 = cut(slant_1, axis: y, at: c1[0])
+  sketch slant_2 on xy(c2[1]) { half = slant(c2[0]) }
+  slant_cut_2 = cut(slant_2, axis: y, at: c2[0])
+  sketch slant_3 on xy(-c1[1]) { half = slant(c1[0]) }
+  slant_cut_3 = cut(slant_3, axis: y, at: c1[0])
+  sketch slant_4 on xy(-c0[1]) { half = slant(c0[0]) }
+  slant_cut_4 = cut(slant_4, axis: y, at: c0[0])
+}

@@ -1,0 +1,38 @@
+partdown 2
+part "Panel nut" {
+  material "360 brass"
+  color "#c9a24b"
+  bought
+  designation "9/16-18 hex panel nut, brass, 0.687 in across flats, 0.094 in thick"
+
+  param hex_af: length = 17.4498 in 16.51..20.32 "Hexagon across flats"
+  param bottom_y: length = 5.9817 "Lower face height"
+  param nut_h: length = 2.3876 in 2.032..2.54 "Thickness"
+  let ax = -0.8128
+  let flat = hex_af / 2
+  let top_y = bottom_y + nut_h
+  let slope = tan(60 deg)
+
+  // Hexagon with rounded corners, flats facing left and right.
+  sketch hex_outline on xz(-bottom_y) { hexagon = move(polygon([[flat, -flat / sqrt(3)], [flat, flat / sqrt(3)], [0, 2 * flat / sqrt(3)], [-flat, flat / sqrt(3)], [-flat, -flat / sqrt(3)], [0, -2 * flat / sqrt(3)]], corner: 1.5875), by: [ax, 0]) }
+  hexagon = extrude(hex_outline, nut_h, down: true)
+
+  // Corner chamfers, 30 degrees off each face.
+  sketch lower_corner on xy { ring = polygon([[ax + flat, bottom_y - 0.254], [ax + flat, bottom_y], [ax + flat + 1.778, bottom_y + 1.778 / slope], [ax + flat + 1.778, bottom_y - 0.254]]) }
+  lower_corners = cut(lower_corner, axis: y, at: ax)
+  sketch upper_corner on xy { ring = polygon([[ax + flat, top_y + 0.254], [ax + flat, top_y], [ax + flat + 1.778, top_y - 1.778 / slope], [ax + flat + 1.778, top_y + 0.254]]) }
+  upper_corners = cut(upper_corner, axis: y, at: ax)
+
+  // Threaded bore's inner diameter with a 45 degree countersink at each face.
+  let sink = 7.3201276
+  let core = 6.227318
+  sketch bore_section on xy { half = polygon([[ax, bottom_y - 0.254], [ax + sink + 0.254, bottom_y - 0.254], [ax + core, bottom_y + sink - core], [ax + core, top_y - sink + core], [ax + sink + 0.254, top_y + 0.254], [ax, top_y + 0.254]]) }
+  bore = cut(bore_section, axis: y, at: ax)
+
+  // Thread T4: 9/16 in, 18 per inch, right-hand, the same surfaces as on the sleeve.
+  frame thread_axis = place(origin: [ax, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+  let root_y = 4.16638994
+  sketch groove_section on xy { groove = polygon([[ax + 7.14375, root_y - 0.088138], [ax + 7.14375, root_y + 0.088138], [ax + 6.151118, root_y + 0.088138 + 0.992632 / slope], [ax + 6.151118, root_y - 0.088138 - 0.992632 / slope]]) }
+  panel_thread = cut(groove_section, along: helix(pitch: 1.41111224, turns: 4, about: thread_axis))
+  frame seat = place(origin: [ax, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}
