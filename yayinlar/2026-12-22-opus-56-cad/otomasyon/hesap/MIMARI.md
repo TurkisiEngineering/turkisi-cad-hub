@@ -1,6 +1,6 @@
-> Bu dosya ilk tahrik taslağını anlatır. CAD modeline uygulanan HTD8M kayış ve mil değişiklikleri için [r1 değişikliklerine](../raporlar/YAPILAN_DEGISIKLIKLER.md) bakın.
+# MIMARI · opus56-mechanical-automation (ilk tasarım taslağı)
 
-# MIMARI · opus56-mechanical-automation (tasarım verisi, tek kaynak: kinematik.py + bu dosya)
+> **Not:** Bu dosya ilk tahrik taslağını anlatır, r6 modelini değil. Modelde kayış HTD8M 36:72'dir. Değişiklikler [YAPILAN_DEGISIKLIKLER.md](../raporlar/YAPILAN_DEGISIKLIKLER.md), geçerli sayılar [GUNCEL_HESAP.md](../raporlar/GUNCEL_HESAP.md) dosyasındadır.
 
 mm, derece, N. Z yukarı, zemin Z=0, orijin tabla ekseni. Ana mil +X etrafında +θ döner, 30 dev/dk, 1 tur = 1 çevrim = 2 s.
 

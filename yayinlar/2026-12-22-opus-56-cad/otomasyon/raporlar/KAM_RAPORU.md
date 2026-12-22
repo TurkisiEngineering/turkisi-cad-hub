@@ -1,5 +1,7 @@
 # KAM RAPORU · opus56-mechanical-automation
 
+> **Not:** Bu rapor ilk tasarım turunda yazıldı. Kam geometrisi ve basınç açıları geçerlidir. Kilit bulgusu (1. bölümdeki YETERSİZ satırı ve B3) mandal eklenmeden önceki durumu anlatır: S1 altına konik yuvaya oturan yaylı mandal sonradan modellendi. Geçerli değerlendirme `GUNCEL_HESAP.md` 7. bölümde, kalan sınır `EKSIKLER.md` E7 maddesindedir.
+
 Durum: analitik hesap. CAD ölçümü yoktur. Bağımsız denetçi önceki sürümde iki hata buldu, ikisi de düzeltildi (son bölüm); düzeltilmiş sürüm yeniden denetlenmedi. Kinematik kaynağı `hesap/kinematik.py`; bu dosyayı `hesap/kam_raporu.py` üretir, elle düzenlenmez.
 Etiketler: başlığında **[analitik hesap]** yazan tablodaki bütün sayılar formülden, **[mühendislik tahmini]** yazanlar varsayımdan gelir. Bu raporda **CAD ölçümü** sınıfından sayı yoktur.
 Birim mm, derece, saniye. Ana mil 30 dev/dk, 1 tur 2 s, 1° = 5,56 ms.

@@ -1,5 +1,7 @@
 # KUVVET, TORK VE GÜÇ HESABI
 
+> **Not:** Bu rapor ilk tasarım turunun hesabıdır ve yöntemi gösterir. Geçerli sayılar `GUNCEL_HESAP.md` dosyasındadır (tepe tork 61,0 N·m). Koç içi disk yay paketi ve HTD5M kayış modelde yoktur; makara iğne burçları modellenmedi.
+
 Durum: analitik hesap. CAD ölçümü yoktur. Bağımsız denetimin sekiz bulgusu işlendi (bölüm 12); düzeltilmiş hali yeniden denetlenmedi. Kinematik kaynağı `hesap/kinematik.py`; bu dosyayı `hesap/guc.py` üretir, elle düzenlenmez.
 
 Etiketler: **analitik hesap** (formül ve kinematik.py sonucu), **mühendislik tahmini** (seçilen kütle, sürtünme, kesit, izin verilen değer), **CAD ölçümü** (bu raporda yok).

@@ -13,7 +13,7 @@ def ust(ad):
     f=math.radians(fi); dz=r*math.sin(f)+(zc-pz)*(math.cos(f)-1); H0=ZD-zc; Hm=min(H0,H0-dz); L=Hm-R*math.sin(t)-.3
     # home'da oturma eğimi: strokun yarısı, böylece iki uçta eşit ve zıt
     return dict(ad=ad,x=x,y=y,zc=zc,R=R,egim=math.copysign(math.degrees(t),fi),L=L,**yay(F0*(py-ry)/r,abs(dz),d,D,n,Hm))
-ALT=dict(ad="Platform",x=0,y=236,zc=108,R=11.4,**yay(190*60/56,56*math.sin(math.radians(10.2)),2.8,20,16.5,58))
+ALT=dict(ad="Platform",x=0,y=236,zc=108,R=11.4,**yay(190*60/56,56*math.sin(math.radians(10.2)),2.8,20,14,55.5))
 ITME={"Magazin":dict(x=262,F=100,strok=12.14,**{}),"Itici":dict(x=148,F=90,strok=10.46)}
 for a,L,n in (("Magazin",53,15),("Itici",54,16.5)): ITME[a].update(L=L,**{k:v for k,v in yay(ITME[a]['F'],ITME[a]['strok'],2.5,22,n,L).items() if k!='strok'})
 if __name__=="__main__":

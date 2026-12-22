@@ -1,1 +1,71 @@
-{"liste": [["kavrayıcı ve robottaki parça", "parça kulesi", 4.762309501369229, 260.0], ["tahliye kaldırıcı", "döner tabla ve yuvalar", 0.9995375523100487, 280.0], ["tahliye bıçağı", "robot kolu ve parça", 2.8629627536945645, 80.0], ["kavrayıcı ve robottaki parça", "üst platform", 28.558473794681102, 220.0], ["kavrayıcı ve robottaki parça (tabla dönerken, θ 20–100°)", "parça kulesi", 5.9394453906950275, 60.0], ["koç ucu (tabla dönerken, θ 20–100°)", "tabladaki parçalar", 19.99987817239213, 80.0], ["platform takımları (tabla dönerken, θ 20–100°)", "tabladaki parçalar", 24.999999999999886, 100.0], ["tahliye kaldırıcı (tabla dönerken, θ 20–100°)", "döner tabla ve yuvalar", 2.999490581925671, 40.0], ["tahliye bıçağı (tabla dönerken, θ 20–100°)", "robot kolu ve parça", 2.8629627536945645, 80.0], ["kavrayıcı ve robottaki parça (tabla dönerken, θ 20–100°)", "döner tabla ve yuvalar", 39.97826603779964, 100.0], ["kavrayıcı ve robottaki parça (tabla dönerken, θ 20–100°)", "üst platform", 29.946121797397147, 100.0]], "not": "`inspect.clearance`, 18 konum (20° adım), son dosya, salt okunur. Çalışırken bilerek temas eden çiftler (koç–parça, zımba–parça, kavrayıcıdaki parça–yuva) yalnız tabla dönerken verilir. Robot kolu ile muhafaza arası bütün konumlarda 60 mm'den büyük çıktı."}
+{
+ "not": "`inspect.clearance`, 18 konum (20° adım), r6 dosyası, o açıda görünen gövdeler, salt okunur. Çalışırken bilerek temas eden çiftler (koç–parça, zımba–parça, kavrayıcıdaki parça–yuva) yalnız tabla dönerken verilir. 60 mm'den büyük boşluklar listeye girmez.",
+ "liste": [
+  [
+   "kavrayıcı ve robottaki parça",
+   "parça kulesi",
+   4.762309451788994,
+   260.0
+  ],
+  [
+   "tahliye kaldırıcı",
+   "döner tabla ve yuvalar",
+   0.9995375523100487,
+   280.0
+  ],
+  [
+   "tahliye bıçağı",
+   "robot kolu ve parça",
+   2.8629627536949127,
+   80.0
+  ],
+  [
+   "kavrayıcı ve robottaki parça",
+   "üst platform",
+   28.558473794683945,
+   220.0
+  ],
+  [
+   "kavrayıcı ve robottaki parça (tabla dönerken, θ 20–100°)",
+   "parça kulesi",
+   5.939445229872474,
+   60.0
+  ],
+  [
+   "koç ucu (tabla dönerken, θ 20–100°)",
+   "tabladaki parçalar",
+   19.99987817530456,
+   80.0
+  ],
+  [
+   "platform takımları (tabla dönerken, θ 20–100°)",
+   "tabladaki parçalar",
+   24.999999999997158,
+   20.0
+  ],
+  [
+   "tahliye kaldırıcı (tabla dönerken, θ 20–100°)",
+   "döner tabla ve yuvalar",
+   2.99949058192567,
+   40.0
+  ],
+  [
+   "tahliye bıçağı (tabla dönerken, θ 20–100°)",
+   "robot kolu ve parça",
+   2.8629627536949127,
+   80.0
+  ],
+  [
+   "kavrayıcı ve robottaki parça (tabla dönerken, θ 20–100°)",
+   "döner tabla ve yuvalar",
+   39.978266423458166,
+   100.0
+  ],
+  [
+   "kavrayıcı ve robottaki parça (tabla dönerken, θ 20–100°)",
+   "üst platform",
+   29.94612189358655,
+   100.0
+  ]
+ ]
+}

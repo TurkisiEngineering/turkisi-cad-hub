@@ -1,7 +1,7 @@
-"""Parça ve burçların hangi taşıyıcıda göründüğü: yalnız ana mil açısından hesaplanır (hesaplanmış gösterim, çözülmüş temas değil)."""
+"""Parçaların, burçların ve yaylı takımların hangi taşıyıcıda göründüğü: yalnız ana mil açısından hesaplanır (hesaplanmış gösterim, çözülmüş temas değil)."""
 import json,os
 KOP=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../kurulum/parca_kopyalari.json')))
-F=.137
+F=.137; DUS=198.7   # burcun kılavuzunun parçaya oturduğu açı (28 mm serbest düşme, hesap/r3_istasyon.py)
 KOP={'kule_p0':'IP_is_parcasi:1','kule_b0':'Burc_parcasi:1',**KOP}
 def kule(t,tur,al,in_):
     N=max(0,8-tur)          # her turda bir parça eksilir; al: itici alttakini alır, in_: itici döner, yığın bir adım iner
@@ -16,7 +16,7 @@ def gorunen(th):
             p=k!=5; yuk=k==2; tam=k in(3,4)
         else:
             if k==0: p=t>=163             # yeni yerleştirme (çene açıldıktan sonra)
-            elif k in(1,2): p=True; yuk=(k==2 and t>=255+F)
+            elif k in(1,2): p=True; yuk=(k==2 and t>=DUS)
             elif k==3: p=True; yuk=t<185.5; tam=t>=250+F      # koç burca 185,5 derecede (Z415) değer
             elif k==4: p=True; tam=True
             elif k==5: p=tam=t<157.78        # kaldırıcı parçayı 26 mm sonra alır
@@ -28,8 +28,13 @@ def gorunen(th):
     if 170<=t<340: g.add("alma_p")
     if 157.78<=t<185: g|={"kaldirici_p","kaldirici_b"}
     if 185<=t<262: g|={"bicak_p","bicak_b"}
-    if 125+F<=t<200: g.add("itici_b")
-    if 200<=t<255+F: g.add("zimba_b")
+    if 262<=t<345: g|={"oluk_p","oluk_b"}   # olukta yer çekimiyle kayar; tek ara konum gösterilir
+    if 125+F<=t<185+F: g.add("itici_b")
+    if 185+F<=t<DUS: g.add("dusen_b")        # kanalın içinde 28 mm düşer; tek ara konum gösterilir
+    # yaylı takımlar: platform temas yüksekliğinin altına inince takım parçanın üstünde kalır, platform inmeye devam eder
+    g|={"halka_t","hyay_t"} if 245.59<=t<284.68 else {"halka_s","hyay_s"}
+    g|={"prob_t","ibre_t","pyay_t"} if 242.79<=t<287.49 else {"prob_s","ibre_s","pyay_s"}
+    g|={"mandal_g","myay_g"} if F<t<120+F else {"mandal_o","myay_o"}
     if 185.5<=t<250+F: g.add("koc_b")
     return g
 def gizli(th): return sorted(set(KOP)-gorunen(th))
@@ -46,7 +51,7 @@ def yollar(sc):
     return _Y
 def uygula(sc,th,onceki=None):
     Y=yollar(sc)
-    g=gorunen(th);
+    g=gorunen(th); 
     if onceki==g: return g
     ac=g if onceki is None else g-onceki; kap=set(KOP)-g if onceki is None else onceki-g; st=[]
     if kap: st.append(("browser.visibility",dict(visible=False,paths=[Y[k] for k in sorted(kap)])))

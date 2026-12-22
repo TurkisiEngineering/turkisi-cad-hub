@@ -1,0 +1,70 @@
+{
+ "model": "opus56-mechanical-automation-r6.sc",
+ "govde": 658,
+ "aday_cift": 1156,
+ "sinir_mm": 0.06,
+ "sorulmayan": [],
+ "belirsiz": [],
+ "havada": [
+  [
+   null,
+   [
+    "Kapama_yayi_Magazin"
+   ]
+  ],
+  [
+   null,
+   [
+    "Kapama_yayi_Itici"
+   ]
+  ],
+  [
+   null,
+   [
+    "Doldurma_kapagi_parca"
+   ]
+  ],
+  [
+   null,
+   [
+    "Doldurma_kapagi_burc"
+   ]
+  ],
+  [
+   null,
+   [
+    "Kayis_HTD8M_800"
+   ]
+  ],
+  [
+   "Cekme_kolu:1",
+   [
+    "Cekme_kolu_2"
+   ]
+  ],
+  [
+   "Cekme_cubugu_takimi:1",
+   [
+    "Kalip_yayi"
+   ]
+  ],
+  [
+   "Ara_mil_takimi:1",
+   [
+    "Segman_20"
+   ]
+  ],
+  [
+   "Ana_mil_takimi:1",
+   [
+    "Segman_30_1"
+   ]
+  ],
+  [
+   "Ana_mil_takimi:1",
+   [
+    "Segman_30_2"
+   ]
+  ]
+ ]
+}
