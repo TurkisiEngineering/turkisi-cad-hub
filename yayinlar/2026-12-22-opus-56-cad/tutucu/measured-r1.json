@@ -1,0 +1,887 @@
+{
+ "D1": {
+  "value": 50.00000000000001,
+  "how": "model.faces Kol-Sag: delik silindirleri yüz 8 (F76:side) ile yüz 9 (F77:side) eksen origin XY farkının boyu, kayıtlı duruş (sürmeden)"
+ },
+ "D2": {
+  "value": 49.99999999999999,
+  "how": "model.faces Kol-Sol: delik silindirleri yüz 8 (F83:side) ile yüz 9 (F84:side) eksen origin XY farkının boyu, kayıtlı duruş (sürmeden)"
+ },
+ "D3": {
+  "value": 10.0,
+  "how": "model.faces Cene-Sag: pim yuvası yüz 4 (F34:side) eksen X eksi kavrama yüzü yüz 6 (F31:-x) merkez X, merkeze doğru pozitif işaretli, kayıtlı duruş (sürmeden)"
+ },
+ "D4": {
+  "value": 10.0,
+  "how": "model.faces Cene-Sol: pim yuvası yüz 4 (F44:side) eksen X eksi kavrama yüzü yüz 16 (F41:+x) merkez X, merkeze doğru pozitif işaretli, kayıtlı duruş (sürmeden)"
+ },
+ "D5": {
+  "value": -8.881784197001252e-16,
+  "how": "model.faces Pim-Ortak: gövde silindiri yüz 1 (F58:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D6": {
+  "value": 30.0,
+  "how": "model.faces Pim-Ortak: gövde silindiri yüz 1 (F58:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D7": {
+  "value": 40.0,
+  "how": "model.faces Pim-Sag: gövde silindiri yüz 1 (F63:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D8": {
+  "value": -2.886579864025407e-15,
+  "how": "model.faces Pim-Sag: gövde silindiri yüz 1 (F63:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D9": {
+  "value": -40.0,
+  "how": "model.faces Pim-Sol: gövde silindiri yüz 1 (F68:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D10": {
+  "value": -2.886579864025407e-15,
+  "how": "model.faces Pim-Sol: gövde silindiri yüz 1 (F68:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D11": {
+  "value": -8.881784197001252e-16,
+  "how": "model.faces Pim-Ortak: gövde silindiri yüz 1 (F58:side) eksen origin X, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D12": {
+  "value": 30.0,
+  "how": "model.faces Pim-Ortak: gövde silindiri yüz 1 (F58:side) eksen origin Y, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D13": {
+  "value": 39.99999999998036,
+  "how": "model.faces Pim-Sag: gövde silindiri yüz 1 (F63:side) eksen origin X, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D14": {
+  "value": -2.886579864025407e-15,
+  "how": "model.faces Pim-Sag: gövde silindiri yüz 1 (F63:side) eksen origin Y, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D15": {
+  "value": -40.00000000000114,
+  "how": "model.faces Pim-Sol: gövde silindiri yüz 1 (F68:side) eksen origin X, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D16": {
+  "value": -2.886579864025407e-15,
+  "how": "model.faces Pim-Sol: gövde silindiri yüz 1 (F68:side) eksen origin Y, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D17": {
+  "value": 59.9999999999815,
+  "how": "model.faces: Cene-Sag yüz 6 (F31:-x) merkez X eksi Cene-Sol yüz 16 (F41:+x) merkez X, işaretli. Çapraz kontrol inspect.measure iki yüz mesafesi 59.9999999999815 mm, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D18": {
+  "value": -1.0389911153652065e-11,
+  "how": "model.faces: Cene-Sag yüz 6 (F31:-x) ve Cene-Sol yüz 16 (F41:+x) merkez X ortalaması, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D19": {
+  "value": 0.0,
+  "how": "model.faces: dışa bakan normaller Cene-Sag yüz 6 (F31:-x) [-1.0, 0.0, 0.0] ve Cene-Sol yüz 16 (F41:+x) [1.0, 0.0, 0.0] arası açının 180'den farkı (atan2 ile), inspect.measure açısı 180.0, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D20": {
+  "value": 0.0,
+  "how": "model.faces Cene-Sag yüz 6 (F31:-x): arccos(abs(nx)/n), normal [-1.0, 0.0, 0.0], h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D21": {
+  "value": 0.0,
+  "how": "model.faces Cene-Sol yüz 16 (F41:+x): arccos(abs(nx)/n), normal [1.0, 0.0, 0.0], h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D22": {
+  "value": -8.881784197001252e-16,
+  "how": "model.faces Pim-Ortak: gövde silindiri yüz 1 (F58:side) eksen origin X, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D23": {
+  "value": 40.0,
+  "how": "model.faces Pim-Ortak: gövde silindiri yüz 1 (F58:side) eksen origin Y, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D24": {
+  "value": 30.00000000296135,
+  "how": "model.faces Pim-Sag: gövde silindiri yüz 1 (F63:side) eksen origin X, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D25": {
+  "value": -2.886579864025407e-15,
+  "how": "model.faces Pim-Sag: gövde silindiri yüz 1 (F63:side) eksen origin Y, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D26": {
+  "value": -30.000000000172207,
+  "how": "model.faces Pim-Sol: gövde silindiri yüz 1 (F68:side) eksen origin X, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D27": {
+  "value": -2.886579864025407e-15,
+  "how": "model.faces Pim-Sol: gövde silindiri yüz 1 (F68:side) eksen origin Y, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D28": {
+  "value": 40.00000000313355,
+  "how": "model.faces: Cene-Sag yüz 6 (F31:-x) merkez X eksi Cene-Sol yüz 16 (F41:+x) merkez X, işaretli. Çapraz kontrol inspect.measure iki yüz mesafesi 40.00000000313356 mm, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D29": {
+  "value": 1.3945715693353122e-09,
+  "how": "model.faces: Cene-Sag yüz 6 (F31:-x) ve Cene-Sol yüz 16 (F41:+x) merkez X ortalaması, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D30": {
+  "value": 0.0,
+  "how": "model.faces: dışa bakan normaller Cene-Sag yüz 6 (F31:-x) [-1.0, 0.0, 0.0] ve Cene-Sol yüz 16 (F41:+x) [1.0, 0.0, 0.0] arası açının 180'den farkı (atan2 ile), inspect.measure açısı 180.0, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D31": {
+  "value": 0.0,
+  "how": "model.faces Cene-Sag yüz 6 (F31:-x): arccos(abs(nx)/n), normal [-1.0, 0.0, 0.0], h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D32": {
+  "value": 0.0,
+  "how": "model.faces Cene-Sol yüz 16 (F41:+x): arccos(abs(nx)/n), normal [1.0, 0.0, 0.0], h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D33": {
+  "value": -8.881784197001252e-16,
+  "how": "model.faces Pim-Ortak: gövde silindiri yüz 1 (F58:side) eksen origin X, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D34": {
+  "value": 45.8257569495584,
+  "how": "model.faces Pim-Ortak: gövde silindiri yüz 1 (F58:side) eksen origin Y, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D35": {
+  "value": 20.000000000354078,
+  "how": "model.faces Pim-Sag: gövde silindiri yüz 1 (F63:side) eksen origin X, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D36": {
+  "value": -2.886579864025407e-15,
+  "how": "model.faces Pim-Sag: gövde silindiri yüz 1 (F63:side) eksen origin Y, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D37": {
+  "value": -20.0000000000151,
+  "how": "model.faces Pim-Sol: gövde silindiri yüz 1 (F68:side) eksen origin X, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D38": {
+  "value": -2.886579864025407e-15,
+  "how": "model.faces Pim-Sol: gövde silindiri yüz 1 (F68:side) eksen origin Y, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D39": {
+  "value": 20.000000000369177,
+  "how": "model.faces: Cene-Sag yüz 6 (F31:-x) merkez X eksi Cene-Sol yüz 16 (F41:+x) merkez X, işaretli. Çapraz kontrol inspect.measure iki yüz mesafesi 20.000000000369177 mm, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D40": {
+  "value": 1.694884232961158e-10,
+  "how": "model.faces: Cene-Sag yüz 6 (F31:-x) ve Cene-Sol yüz 16 (F41:+x) merkez X ortalaması, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D41": {
+  "value": 0.0,
+  "how": "model.faces: dışa bakan normaller Cene-Sag yüz 6 (F31:-x) [-1.0, 0.0, 0.0] ve Cene-Sol yüz 16 (F41:+x) [1.0, 0.0, 0.0] arası açının 180'den farkı (atan2 ile), inspect.measure açısı 180.0, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D42": {
+  "value": 0.0,
+  "how": "model.faces Cene-Sag yüz 6 (F31:-x): arccos(abs(nx)/n), normal [-1.0, 0.0, 0.0], h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D43": {
+  "value": 0.0,
+  "how": "model.faces Cene-Sol yüz 16 (F41:+x): arccos(abs(nx)/n), normal [1.0, 0.0, 0.0], h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D44": {
+  "value": 22,
+  "how": "girisim-r1.json: Pim-Ortak ekseni model.faces ile okunan ve inspect.interference ile inspect.clearance sorguları eksiksiz biten konumların sayımı (21 eşit aralık ve h = 40)"
+ },
+ "D45": {
+  "value": 0,
+  "how": "inspect.interference ve inspect.clearance: 22 konumda ortak hacmi 0.01 mm³ üstünde en az bir çift olan konum sayısı. Ön koşul D180 sağlandı"
+ },
+ "D46": {
+  "value": 0,
+  "how": "22 konumun toplamı: (a) unchecked, pairs_not_checked, skipped_pairs, pairs_excluded ve (b) unchecked_count, pairs_pruned, exact false, 66 eksi pairs_checked"
+ },
+ "D47": {
+  "value": 1,
+  "how": "joint.list dof: hareketli 8 örneğin her birinde 1. Kopyada yalnız orta-surgu rijitleştirilince (joint.edit type rigid) h = 30, 40 ve 10√21'de bütün örneklerin dof değeri 0, diğer 6 eklem ±5 zorlanınca moved false ve gövde kutuları değişmedi. Tek sürücü kilidiyle sıfırlanan serbestlik sayıldı"
+ },
+ "D180": {
+  "value": 73.44244230421323,
+  "how": "geçici kopyada orta-surgu üst sınırı 48 mm - h_open ifadesine açıldı ve sürüldü, inspect.interference ortak hacim toplamı, çift: Kol-Sag ile Kol-Sol, Pim-Ortak ekseni Y 48.0"
+ },
+ "D48": {
+  "value": 30.5,
+  "how": "model.faces Kol-Sol: ortak pim deliğine komşu -Z normalli yüz 1 (F81:start) Z değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D49": {
+  "value": 35.25000000000001,
+  "how": "model.faces Kol-Sol: ortak pim deliğine komşu +Z normalli yüz 6 (F82:bottom) Z değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D50": {
+  "value": 35.74999999999999,
+  "how": "model.faces Kol-Sag: ortak pim deliğine komşu -Z normalli yüz 6 (F75:top) Z değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D51": {
+  "value": 40.50000000000001,
+  "how": "model.faces Kol-Sag: ortak pim deliğine komşu +Z normalli yüz 0 (F74:top) Z değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D52": {
+  "value": 0.4999999999999858,
+  "how": "model.faces: Kol-Sag yüz 6 (F75:top) Z eksi Kol-Sol yüz 6 (F82:bottom) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D53": {
+  "value": 144.0,
+  "how": "inspect.measure Govde bbox X uçlarının farkı, kayıtlı duruş (sürmeden)"
+ },
+ "D54": {
+  "value": 100.0,
+  "how": "inspect.measure Govde bbox Y uçlarının farkı, kayıtlı duruş (sürmeden)"
+ },
+ "D55": {
+  "value": -25.0,
+  "how": "model.faces Govde: -Y normalli yüz 3 (F3:-y) Y değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D56": {
+  "value": 9.999999999999996,
+  "how": "model.faces Govde: üst yüz 0 (F3:+z) Z eksi taban yüz 5 (F3:-z) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D57": {
+  "value": 8.0,
+  "how": "model.faces Govde: ekseni (64, -17) noktasına en yakın köşe silindiri yüz 6 (F4:blend(F3:+x/F3:-y)) yarıçapı (eksen 64.0, -17.0), kayıtlı duruş (sürmeden)"
+ },
+ "D58": {
+  "value": 8.0,
+  "how": "model.faces Govde: ekseni (-64, -17) noktasına en yakın köşe silindiri yüz 7 (F4:blend(F3:-x/F3:-y)) yarıçapı (eksen -64.0, -17.0), kayıtlı duruş (sürmeden)"
+ },
+ "D59": {
+  "value": 8.0,
+  "how": "model.faces Govde: ekseni (64, 67) noktasına en yakın köşe silindiri yüz 8 (F4:blend(F3:+x/F3:+y)) yarıçapı (eksen 64.0, 67.0), kayıtlı duruş (sürmeden)"
+ },
+ "D60": {
+  "value": 8.0,
+  "how": "model.faces Govde: ekseni (-64, 67) noktasına en yakın köşe silindiri yüz 9 (F4:blend(F3:+y/F3:-x)) yarıçapı (eksen -64.0, 67.0), kayıtlı duruş (sürmeden)"
+ },
+ "D61": {
+  "value": 4,
+  "how": "model.faces ve model.edges Govde: hem taban hem üst yüzde kapalı çember kenarı olan silindir yüzlerinin sayımı (yüz 10, 11, 12, 13), kayıtlı duruş (sürmeden)"
+ },
+ "D62": {
+  "value": 6.600000000000048,
+  "how": "model.faces Govde: delik silindiri yüz 10 (F5:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D63": {
+  "value": 62.999999999999986,
+  "how": "model.faces Govde: delik silindiri yüz 10 (F5:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D64": {
+  "value": -16.000000000000014,
+  "how": "model.faces Govde: delik silindiri yüz 10 (F5:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D65": {
+  "value": 6.599999999999979,
+  "how": "model.faces Govde: delik silindiri yüz 11 (F6:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D66": {
+  "value": -62.99999999999999,
+  "how": "model.faces Govde: delik silindiri yüz 11 (F6:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D67": {
+  "value": -15.999999999999991,
+  "how": "model.faces Govde: delik silindiri yüz 11 (F6:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D68": {
+  "value": 6.600000000000003,
+  "how": "model.faces Govde: delik silindiri yüz 12 (F7:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D69": {
+  "value": 63.0,
+  "how": "model.faces Govde: delik silindiri yüz 12 (F7:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D70": {
+  "value": 66.0,
+  "how": "model.faces Govde: delik silindiri yüz 12 (F7:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D71": {
+  "value": 6.5999999999999766,
+  "how": "model.faces Govde: delik silindiri yüz 13 (F8:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D72": {
+  "value": -62.99999999999999,
+  "how": "model.faces Govde: delik silindiri yüz 13 (F8:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D73": {
+  "value": 66.0,
+  "how": "model.faces Govde: delik silindiri yüz 13 (F8:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D74": {
+  "value": 0.0,
+  "how": "model.faces Kizak-Sag: boyun yan yüzleri yüz 0 (F12:+y) ve yüz 1 (F12:-y) Y değerlerinin ortalaması, kayıtlı duruş (sürmeden)"
+ },
+ "D75": {
+  "value": 8.0,
+  "how": "model.faces Kizak-Sag: orijine yakın uç yüzü yüz 3 (F12:-x) X değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D76": {
+  "value": 54.0,
+  "how": "model.faces Kizak-Sag: uç yüzleri yüz 3 (F12:-x) ve yüz 5 (F12:+x) arası X mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D77": {
+  "value": 10.0,
+  "how": "model.faces Kizak-Sag: boyun yan yüzleri yüz 0 (F12:+y) ve yüz 1 (F12:-y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D78": {
+  "value": 5.0,
+  "how": "model.faces Kizak-Sag: başlık alt yüzü yüz 7 (F13:-z) Z eksi ray alt yüzü yüz 2 (F12:-z) Z, iki alt yüz parçasının Z değeri 15.0 ve 15.0, kayıtlı duruş (sürmeden)"
+ },
+ "D79": {
+  "value": 18.0,
+  "how": "model.faces Kizak-Sag: başlık yan yüzleri yüz 6 (F13:-y) ve yüz 9 (F13:+y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D80": {
+  "value": 5.0,
+  "how": "model.faces Kizak-Sag: ray üst yüzü yüz 4 (F13:+z) Z eksi başlık alt yüzü yüz 7 (F13:-z) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D81": {
+  "value": 0.0,
+  "how": "model.faces Kizak-Sol: boyun yan yüzleri yüz 0 (F18:+y) ve yüz 1 (F18:-y) Y değerlerinin ortalaması, kayıtlı duruş (sürmeden)"
+ },
+ "D82": {
+  "value": -8.0,
+  "how": "model.faces Kizak-Sol: orijine yakın uç yüzü yüz 5 (F18:+x) X değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D83": {
+  "value": 54.0,
+  "how": "model.faces Kizak-Sol: uç yüzleri yüz 5 (F18:+x) ve yüz 3 (F18:-x) arası X mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D84": {
+  "value": 10.0,
+  "how": "model.faces Kizak-Sol: boyun yan yüzleri yüz 0 (F18:+y) ve yüz 1 (F18:-y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D85": {
+  "value": 5.0,
+  "how": "model.faces Kizak-Sol: başlık alt yüzü yüz 7 (F19:-z) Z eksi ray alt yüzü yüz 2 (F18:-z) Z, iki alt yüz parçasının Z değeri 15.0 ve 15.0, kayıtlı duruş (sürmeden)"
+ },
+ "D86": {
+  "value": 18.0,
+  "how": "model.faces Kizak-Sol: başlık yan yüzleri yüz 6 (F19:-y) ve yüz 9 (F19:+y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D87": {
+  "value": 5.0,
+  "how": "model.faces Kizak-Sol: ray üst yüzü yüz 4 (F19:+z) Z eksi başlık alt yüzü yüz 7 (F19:-z) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D88": {
+  "value": 0.0,
+  "how": "model.faces Kizak-Orta: boyun yan yüzleri yüz 0 (F24:-x) ve yüz 1 (F24:+x) X değerlerinin ortalaması, kayıtlı duruş (sürmeden)"
+ },
+ "D89": {
+  "value": 16.0,
+  "how": "model.faces Kizak-Orta: orijine yakın uç yüzü yüz 9 (F24:-y) Y değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D90": {
+  "value": 48.0,
+  "how": "model.faces Kizak-Orta: uç yüzleri yüz 9 (F24:-y) ve yüz 4 (F24:+y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D91": {
+  "value": 10.0,
+  "how": "model.faces Kizak-Orta: boyun yan yüzleri yüz 0 (F24:-x) ve yüz 1 (F24:+x) arası X mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D92": {
+  "value": 5.0,
+  "how": "model.faces Kizak-Orta: başlık alt yüzü yüz 3 (F25:-z) Z eksi ray alt yüzü yüz 2 (F24:-z) Z, iki alt yüz parçasının Z değeri 15.0 ve 15.0, kayıtlı duruş (sürmeden)"
+ },
+ "D93": {
+  "value": 18.0,
+  "how": "model.faces Kizak-Orta: başlık yan yüzleri yüz 7 (F25:+x) ve yüz 8 (F25:-x) arası X mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D94": {
+  "value": 5.0,
+  "how": "model.faces Kizak-Orta: ray üst yüzü yüz 5 (F25:+z) Z eksi başlık alt yüzü yüz 3 (F25:-z) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D95": {
+  "value": 24.000000000000007,
+  "how": "model.faces Cene-Sag: araba uç yüzleri yüz 8 (F30:-x) ve yüz 13 (F30:+x) arası X mesafesi, parmak hariç, kayıtlı duruş (sürmeden)"
+ },
+ "D96": {
+  "value": 28.0,
+  "how": "model.faces Cene-Sag: araba yan yüzleri yüz 17 (F30:+y) ve yüz 16 (F30:-y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D97": {
+  "value": 11.0,
+  "how": "model.faces Cene-Sag: alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 1 (F30:-z), kayıtlı duruş (sürmeden)"
+ },
+ "D98": {
+  "value": 30.000000000000004,
+  "how": "model.faces Cene-Sag: üst yüz 3 (F30:+z) Z değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D99": {
+  "value": 10.399999999999999,
+  "how": "model.faces Cene-Sag: yuva boyun yan yüzleri yüz 15 (F32:-y) ve yüz 19 (F32:+y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D100": {
+  "value": 18.4,
+  "how": "model.faces Cene-Sag: yuva başlık yan yüzleri yüz 9 (F33:-y) ve yüz 11 (F33:+y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D101": {
+  "value": 5.400000000000002,
+  "how": "model.faces Cene-Sag: yuva tavanı yüz 10 (F33:+z) Z eksi yuva dudağı yüz 12 (F33:-z) Z, iki dudağın Z değeri 14.799999999999997 ve 14.799999999999997, kayıtlı duruş (sürmeden)"
+ },
+ "D102": {
+  "value": 0.1999999999999993,
+  "how": "inspect.clearance clearance 1000: Cene-Sag ile Kizak-Sag katıları arası kesin en küçük mesafe, kayıtlı duruş (sürmeden)"
+ },
+ "D103": {
+  "value": 23.999999999999993,
+  "how": "model.faces Cene-Sol: araba uç yüzleri yüz 12 (F40:+x) ve yüz 7 (F40:-x) arası X mesafesi, parmak hariç, kayıtlı duruş (sürmeden)"
+ },
+ "D104": {
+  "value": 28.0,
+  "how": "model.faces Cene-Sol: araba yan yüzleri yüz 17 (F40:+y) ve yüz 6 (F40:-y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D105": {
+  "value": 11.0,
+  "how": "model.faces Cene-Sol: alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 1 (F40:-z), kayıtlı duruş (sürmeden)"
+ },
+ "D106": {
+  "value": 29.99999999999999,
+  "how": "model.faces Cene-Sol: üst yüz 3 (F40:+z) Z değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D107": {
+  "value": 10.399999999999999,
+  "how": "model.faces Cene-Sol: yuva boyun yan yüzleri yüz 14 (F42:-y) ve yüz 19 (F42:+y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D108": {
+  "value": 18.4,
+  "how": "model.faces Cene-Sol: yuva başlık yan yüzleri yüz 8 (F43:-y) ve yüz 10 (F43:+y) arası Y mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D109": {
+  "value": 5.400000000000002,
+  "how": "model.faces Cene-Sol: yuva tavanı yüz 9 (F43:+z) Z eksi yuva dudağı yüz 11 (F43:-z) Z, iki dudağın Z değeri 14.799999999999997 ve 14.799999999999997, kayıtlı duruş (sürmeden)"
+ },
+ "D110": {
+  "value": 0.1999999999999993,
+  "how": "inspect.clearance clearance 1000: Cene-Sol ile Kizak-Sol katıları arası kesin en küçük mesafe, kayıtlı duruş (sürmeden)"
+ },
+ "D111": {
+  "value": 24.0,
+  "how": "model.faces Surgu-Orta: araba uç yüzleri yüz 0 (F50:-y) ve yüz 3 (F50:+y) arası Y mesafesi, parmak hariç, kayıtlı duruş (sürmeden)"
+ },
+ "D112": {
+  "value": 28.0,
+  "how": "model.faces Surgu-Orta: araba yan yüzleri yüz 10 (F50:+x) ve yüz 8 (F50:-x) arası X mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D113": {
+  "value": 11.0,
+  "how": "model.faces Surgu-Orta: alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 7 (F50:-z), kayıtlı duruş (sürmeden)"
+ },
+ "D114": {
+  "value": 30.0,
+  "how": "model.faces Surgu-Orta: üst yüz 9 (F50:+z) Z değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D115": {
+  "value": 10.399999999999999,
+  "how": "model.faces Surgu-Orta: yuva boyun yan yüzleri yüz 6 (F51:-x) ve yüz 12 (F51:+x) arası X mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D116": {
+  "value": 18.4,
+  "how": "model.faces Surgu-Orta: yuva başlık yan yüzleri yüz 1 (F52:+x) ve yüz 4 (F52:-x) arası X mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D117": {
+  "value": 5.400000000000002,
+  "how": "model.faces Surgu-Orta: yuva tavanı yüz 13 (F52:+z) Z eksi yuva dudağı yüz 2 (F52:-z) Z, iki dudağın Z değeri 14.799999999999997 ve 14.799999999999997, kayıtlı duruş (sürmeden)"
+ },
+ "D118": {
+  "value": 0.1999999999999993,
+  "how": "inspect.clearance clearance 1000: Surgu-Orta ile Kizak-Orta katıları arası kesin en küçük mesafe, kayıtlı duruş (sürmeden)"
+ },
+ "D119": {
+  "value": 8.0,
+  "how": "model.faces Cene-Sag: pim yuvası yüz 4 (F34:side) eksen X ile araba iç uç yüzü yüz 8 (F30:-x) X farkı, merkeze doğru pozitif, kayıtlı duruş (sürmeden)"
+ },
+ "D120": {
+  "value": 8.0,
+  "how": "model.faces Cene-Sol: pim yuvası yüz 4 (F44:side) eksen X ile araba iç uç yüzü yüz 12 (F40:+x) X farkı, merkeze doğru pozitif, kayıtlı duruş (sürmeden)"
+ },
+ "D121": {
+  "value": 12.0,
+  "how": "model.faces Cene-Sag: kavrama yüz 6 (F31:-x) ile parmak dış yüz 2 (F31:+x) arası X mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D122": {
+  "value": -60.0,
+  "how": "model.faces Cene-Sag: parmak ucu yüz 0 (F31:-y) Y değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D123": {
+  "value": 4.000000000000007,
+  "how": "model.edges Cene-Sag: pah yüz 20 (F35:blend(F31:+x/F31:-y)) kenar uçlarının X aralığı, kayıtlı duruş (sürmeden)"
+ },
+ "D124": {
+  "value": 4.000000000000007,
+  "how": "model.edges Cene-Sag: pah yüz 20 (F35:blend(F31:+x/F31:-y)) kenar uçlarının Y aralığı, kayıtlı duruş (sürmeden)"
+ },
+ "D125": {
+  "value": 12.0,
+  "how": "model.faces Cene-Sol: kavrama yüz 16 (F41:+x) ile parmak dış yüz 0 (F41:-x) arası X mesafesi, kayıtlı duruş (sürmeden)"
+ },
+ "D126": {
+  "value": -60.0,
+  "how": "model.faces Cene-Sol: parmak ucu yüz 2 (F41:-y) Y değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D127": {
+  "value": 4.000000000000014,
+  "how": "model.edges Cene-Sol: pah yüz 20 (F45:blend(F41:-x/F41:-y)) kenar uçlarının X aralığı, kayıtlı duruş (sürmeden)"
+ },
+ "D128": {
+  "value": 4.000000000000014,
+  "how": "model.edges Cene-Sol: pah yüz 20 (F45:blend(F41:-x/F41:-y)) kenar uçlarının Y aralığı, kayıtlı duruş (sürmeden)"
+ },
+ "D129": {
+  "value": 6.000000000000004,
+  "how": "model.faces Pim-Ortak: gövde silindiri yüz 1 (F58:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D130": {
+  "value": 19.000000000000014,
+  "how": "model.faces Pim-Ortak: baş altı yüz 0 (F59:bottom) Z eksi pim alt ucu yüz 2 (F58:bottom) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D131": {
+  "value": 22.0,
+  "how": "model.faces Pim-Ortak: pim alt yüzü yüz 2 (F58:bottom) Z değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D132": {
+  "value": 12.000000000000009,
+  "how": "model.faces Pim-Ortak: baş silindiri yüz 3 (F59:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D133": {
+  "value": 2.999999999999993,
+  "how": "model.faces Pim-Ortak: baş üstü yüz 4 (F59:top) Z eksi baş altı yüz 0 (F59:bottom) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D134": {
+  "value": 6.000000000000007,
+  "how": "model.faces Pim-Sag: gövde silindiri yüz 1 (F63:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D135": {
+  "value": 18.999999999999964,
+  "how": "model.faces Pim-Sag: baş altı yüz 0 (F64:bottom) Z eksi pim alt ucu yüz 2 (F63:bottom) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D136": {
+  "value": 22.0,
+  "how": "model.faces Pim-Sag: pim alt yüzü yüz 2 (F63:bottom) Z değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D137": {
+  "value": 12.000000000000014,
+  "how": "model.faces Pim-Sag: baş silindiri yüz 3 (F64:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D138": {
+  "value": 3.0000000000000284,
+  "how": "model.faces Pim-Sag: baş üstü yüz 4 (F64:top) Z eksi baş altı yüz 0 (F64:bottom) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D139": {
+  "value": 6.000000000000007,
+  "how": "model.faces Pim-Sol: gövde silindiri yüz 1 (F68:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D140": {
+  "value": 18.999999999999982,
+  "how": "model.faces Pim-Sol: baş altı yüz 0 (F69:bottom) Z eksi pim alt ucu yüz 2 (F68:bottom) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D141": {
+  "value": 22.00000000000001,
+  "how": "model.faces Pim-Sol: pim alt yüzü yüz 2 (F68:bottom) Z değeri, kayıtlı duruş (sürmeden)"
+ },
+ "D142": {
+  "value": 12.000000000000014,
+  "how": "model.faces Pim-Sol: baş silindiri yüz 3 (F69:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D143": {
+  "value": 3.0,
+  "how": "model.faces Pim-Sol: baş üstü yüz 4 (F69:top) Z eksi baş altı yüz 0 (F69:bottom) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D144": {
+  "value": 6.000000000000004,
+  "how": "model.faces Surgu-Orta: pim yuvası silindiri yüz 15 (F53:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D145": {
+  "value": -8.881784197001252e-16,
+  "how": "model.faces Surgu-Orta: pim yuvası silindiri yüz 15 (F53:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D146": {
+  "value": 30.0,
+  "how": "model.faces Surgu-Orta: pim yuvası silindiri yüz 15 (F53:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D147": {
+  "value": 7.9999999999999964,
+  "how": "model.faces Surgu-Orta: üst yüz 9 (F50:+z) Z eksi yuva tabanı yüz 14 (F53:bottom) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D148": {
+  "value": 6.000000000000007,
+  "how": "model.faces Cene-Sag: pim yuvası silindiri yüz 4 (F34:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D149": {
+  "value": 40.0,
+  "how": "model.faces Cene-Sag: pim yuvası silindiri yüz 4 (F34:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D150": {
+  "value": -2.886579864025407e-15,
+  "how": "model.faces Cene-Sag: pim yuvası silindiri yüz 4 (F34:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D151": {
+  "value": 8.000000000000007,
+  "how": "model.faces Cene-Sag: üst yüz 3 (F30:+z) Z eksi yuva tabanı yüz 5 (F34:bottom) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D152": {
+  "value": 6.000000000000007,
+  "how": "model.faces Cene-Sol: pim yuvası silindiri yüz 4 (F44:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D153": {
+  "value": -40.0,
+  "how": "model.faces Cene-Sol: pim yuvası silindiri yüz 4 (F44:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D154": {
+  "value": -2.886579864025407e-15,
+  "how": "model.faces Cene-Sol: pim yuvası silindiri yüz 4 (F44:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D155": {
+  "value": 7.999999999999989,
+  "how": "model.faces Cene-Sol: üst yüz 3 (F40:+z) Z eksi yuva tabanı yüz 5 (F44:bottom) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D156": {
+  "value": 13.999999999999998,
+  "how": "model.faces Kol-Sag: yan yüzler yüz 4 (F74:side:l1) ve yüz 5 (F74:side:l2) arası, 4 yüzünün normali boyunca, kayıtlı duruş (sürmeden)"
+ },
+ "D157": {
+  "value": 10.000000000000014,
+  "how": "model.faces Kol-Sag: çene pimi deliğine komşu yüz 0 (F74:top) Z eksi yüz 1 (F74:start) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D158": {
+  "value": 20.000000000000014,
+  "how": "model.faces Kol-Sag: bindirme silindiri yüz 7 (F75:side) yarıçapı, ortak pim deliği eksenine XY uzaklığı 4.189529226675416e-15, kayıtlı duruş (sürmeden)"
+ },
+ "D159": {
+  "value": 6.3000000000000105,
+  "how": "model.faces Kol-Sag: ortak pim deliği silindiri yüz 8 (F76:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D160": {
+  "value": -5.773159728050814e-15,
+  "how": "model.faces Kol-Sag: ortak pim deliği silindiri yüz 8 (F76:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D161": {
+  "value": 29.999999999999996,
+  "how": "model.faces Kol-Sag: ortak pim deliği silindiri yüz 8 (F76:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D162": {
+  "value": 6.300000000000002,
+  "how": "model.faces Kol-Sag: çene pimi deliği silindiri yüz 9 (F77:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D163": {
+  "value": 40.0,
+  "how": "model.faces Kol-Sag: çene pimi deliği silindiri yüz 9 (F77:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D164": {
+  "value": 1.3322676295501878e-15,
+  "how": "model.faces Kol-Sag: çene pimi deliği silindiri yüz 9 (F77:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D165": {
+  "value": 14.00000000000001,
+  "how": "model.faces Kol-Sol: yan yüzler yüz 3 (F81:side:l2) ve yüz 5 (F81:side:l1) arası, 3 yüzünün normali boyunca, kayıtlı duruş (sürmeden)"
+ },
+ "D166": {
+  "value": 10.000000000000007,
+  "how": "model.faces Kol-Sol: çene pimi deliğine komşu yüz 2 (F81:top) Z eksi yüz 1 (F81:start) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D167": {
+  "value": 20.000000000000014,
+  "how": "model.faces Kol-Sol: bindirme silindiri yüz 7 (F82:side) yarıçapı, ortak pim deliği eksenine XY uzaklığı 4.189529226675416e-15, kayıtlı duruş (sürmeden)"
+ },
+ "D168": {
+  "value": 6.3000000000000105,
+  "how": "model.faces Kol-Sol: ortak pim deliği silindiri yüz 8 (F83:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D169": {
+  "value": -5.773159728050814e-15,
+  "how": "model.faces Kol-Sol: ortak pim deliği silindiri yüz 8 (F83:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D170": {
+  "value": 29.999999999999996,
+  "how": "model.faces Kol-Sol: ortak pim deliği silindiri yüz 8 (F83:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D171": {
+  "value": 6.300000000000002,
+  "how": "model.faces Kol-Sol: çene pimi deliği silindiri yüz 9 (F84:side) yarıçapı x 2, kayıtlı duruş (sürmeden)"
+ },
+ "D172": {
+  "value": -40.0,
+  "how": "model.faces Kol-Sol: çene pimi deliği silindiri yüz 9 (F84:side) eksen origin X, kayıtlı duruş (sürmeden)"
+ },
+ "D173": {
+  "value": 1.3322676295501878e-15,
+  "how": "model.faces Kol-Sol: çene pimi deliği silindiri yüz 9 (F84:side) eksen origin Y, kayıtlı duruş (sürmeden)"
+ },
+ "D174": {
+  "value": 0.5,
+  "how": "model.faces: Kol-Sol alt yüz 1 (F81:start) Z eksi Surgu-Orta üst yüz 9 (F50:+z) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D175": {
+  "value": 0.49999999999998934,
+  "how": "model.faces: Kol-Sag alt yüz 1 (F74:start) Z eksi Cene-Sag üst yüz 3 (F30:+z) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D176": {
+  "value": 0.5000000000000107,
+  "how": "model.faces: Kol-Sol alt yüz 1 (F81:start) Z eksi Cene-Sol üst yüz 3 (F40:+z) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D177": {
+  "value": 0.5000000000000071,
+  "how": "model.faces: Pim-Ortak baş altı yüz 0 (F59:bottom) Z eksi Kol-Sag üst yüz 0 (F74:top) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D178": {
+  "value": 0.49999999999995737,
+  "how": "model.faces: Pim-Sag baş altı yüz 0 (F64:bottom) Z eksi Kol-Sag üst yüz 0 (F74:top) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D179": {
+  "value": 0.4999999999999858,
+  "how": "model.faces: Pim-Sol baş altı yüz 0 (F69:bottom) Z eksi Kol-Sol üst yüz 2 (F81:top) Z, kayıtlı duruş (sürmeden)"
+ },
+ "D181": {
+  "value": 11.0,
+  "how": "model.faces Cene-Sag: -Z normalli alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 1 (F30:-z), h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D182": {
+  "value": 11.0,
+  "how": "model.faces Cene-Sol: -Z normalli alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 1 (F40:-z), h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D183": {
+  "value": 11.0,
+  "how": "model.faces Surgu-Orta: -Z normalli alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 7 (F50:-z), h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D184": {
+  "value": 31.999999999980357,
+  "how": "model.faces Cene-Sag: araba iç uç yüz 8 (F30:-x) X değeri, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D185": {
+  "value": 55.99999999998036,
+  "how": "model.faces Cene-Sag: araba dış uç yüz 13 (F30:+x) X değeri, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D186": {
+  "value": -32.00000000000114,
+  "how": "model.faces Cene-Sol: araba iç uç yüz 12 (F40:+x) X değeri, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D187": {
+  "value": -56.00000000000114,
+  "how": "model.faces Cene-Sol: araba dış uç yüz 7 (F40:-x) X değeri, h = 30, önce h_close - h_open'a sürülüp dönüldükten sonra, sürücü orta-surgu ifadesi '0 mm' (eklem 0.0 mm)"
+ },
+ "D188": {
+  "value": 11.0,
+  "how": "model.faces Cene-Sag: -Z normalli alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 1 (F30:-z), h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D189": {
+  "value": 11.0,
+  "how": "model.faces Cene-Sol: -Z normalli alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 1 (F40:-z), h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D190": {
+  "value": 11.0,
+  "how": "model.faces Surgu-Orta: -Z normalli alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 7 (F50:-z), h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D191": {
+  "value": 22.000000002961357,
+  "how": "model.faces Cene-Sag: araba iç uç yüz 8 (F30:-x) X değeri, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D192": {
+  "value": 46.00000000296135,
+  "how": "model.faces Cene-Sag: araba dış uç yüz 13 (F30:+x) X değeri, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D193": {
+  "value": -22.000000000172207,
+  "how": "model.faces Cene-Sol: araba iç uç yüz 12 (F40:+x) X değeri, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D194": {
+  "value": -46.0000000001722,
+  "how": "model.faces Cene-Sol: araba dış uç yüz 7 (F40:-x) X değeri, h = 40, sürücü orta-surgu ifadesi '40 mm - h_open' (eklem 10.0 mm)"
+ },
+ "D195": {
+  "value": 11.0,
+  "how": "model.faces Cene-Sag: -Z normalli alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 1 (F30:-z), h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D196": {
+  "value": 11.0,
+  "how": "model.faces Cene-Sol: -Z normalli alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 1 (F40:-z), h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D197": {
+  "value": 11.0,
+  "how": "model.faces Surgu-Orta: -Z normalli alt yüz parçaları Z 11.0 ve 11.0, 11'den en uzak olan yüz 7 (F50:-z), h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D198": {
+  "value": 12.00000000035408,
+  "how": "model.faces Cene-Sag: araba iç uç yüz 8 (F30:-x) X değeri, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D199": {
+  "value": 36.00000000035408,
+  "how": "model.faces Cene-Sag: araba dış uç yüz 13 (F30:+x) X değeri, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D200": {
+  "value": -12.000000000015099,
+  "how": "model.faces Cene-Sol: araba iç uç yüz 12 (F40:+x) X değeri, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "D201": {
+  "value": -36.0000000000151,
+  "how": "model.faces Cene-Sol: araba dış uç yüz 7 (F40:-x) X değeri, h = 10√21, sürücü orta-surgu ifadesi 'h_close - h_open' (eklem 15.8257569496 mm)"
+ },
+ "V0": {
+  "value": 12,
+  "how": "inspect.measure: closed true ve tek kabuklu gövdelerin sayımı, kayıtlı duruş (sürmeden)"
+ },
+ "V1": {
+  "value": 227321.8886060923,
+  "how": "inspect.measure: 12 gövdenin volume_mm3 toplamı, kayıtlı duruş (sürmeden)"
+ },
+ "V2": {
+  "value": [
+   -72.0,
+   72.0
+  ],
+  "how": "inspect.measure: 12 gövdenin bbox X uçları, kayıtlı duruş (sürmeden)"
+ },
+ "V3": {
+  "value": [
+   -60.0,
+   75.0
+  ],
+  "how": "inspect.measure: 12 gövdenin bbox Y uçları, kayıtlı duruş (sürmeden)"
+ },
+ "V4": {
+  "value": [
+   0.0,
+   44.00000000000001
+  ],
+  "how": "inspect.measure: 12 gövdenin bbox Z uçları, kayıtlı duruş (sürmeden)"
+ },
+ "V5": {
+  "value": 1,
+  "how": "inspect.measure closed 12 gövdede true ve çekirdeğin tam denetimi (validation each_step) açıkken kopyada timeline.compute_all 0 hata, kayıtlı duruş (sürmeden)"
+ },
+ "V6": {
+  "value": 142082.14153839374,
+  "how": "inspect.measure Govde volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V7": {
+  "value": 7560.0,
+  "how": "inspect.measure Kizak-Sag volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V8": {
+  "value": 7560.0,
+  "how": "inspect.measure Kizak-Sol volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V9": {
+  "value": 6720.0,
+  "how": "inspect.measure Kizak-Orta volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V10": {
+  "value": 19544.685328941534,
+  "how": "inspect.measure Cene-Sag volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V11": {
+  "value": 19544.685328941523,
+  "how": "inspect.measure Cene-Sol volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V12": {
+  "value": 9208.685328941532,
+  "how": "inspect.measure Surgu-Orta volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V13": {
+  "value": 876.5043503515528,
+  "how": "inspect.measure Pim-Ortak volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V14": {
+  "value": 876.504350351553,
+  "how": "inspect.measure Pim-Sag volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V15": {
+  "value": 876.5043503515532,
+  "how": "inspect.measure Pim-Sol volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V16": {
+  "value": 6236.089014909657,
+  "how": "inspect.measure Kol-Sag volume_mm3, kayıtlı duruş (sürmeden)"
+ },
+ "V17": {
+  "value": 6236.08901490966,
+  "how": "inspect.measure Kol-Sol volume_mm3, kayıtlı duruş (sürmeden)"
+ }
+}

@@ -1,0 +1,5 @@
+kanat,cift,taraf,taraf_isareti,cad_bileseni,orta_yuzey_govdesi,orta_yuzey_step,uretim_zar_govdesi,uretim_iskelet_govdesi,uretim_step,tasiyici_bileseni,kok_x_mm,kok_y_mm,kok_z_mm,kok_x_m,kok_y_m,kok_z_m,cirpma_eklemi,cirpma_ekseni,kokdonme_eklemi,kokdonme_ekseni,hareket_calismalari,notr_normal
+FL,ön,sol,1,FL,FL_orta,../cad/r1/FL_orta.step,FL_zar,FL_iskelet,../cad/r1/FL.step,FL_tasiyici,7,6,0,0.007,0.006,0,FL_cirpma,+X,FL_kokdonme,-Y (taşıyıcıyla döner),B1_p000;B1_p090;B1_p180;B1_m090,+Z
+FR,ön,sağ,-1,FR,FR_orta,../cad/r1/FR_orta.step,FR_zar,FR_iskelet,../cad/r1/FR.step,FR_tasiyici,7,-6,0,0.007,-0.006,0,FR_cirpma,-X,FR_kokdonme,-Y (taşıyıcıyla döner),B1_p000;B1_p090;B1_p180;B1_m090,+Z
+HL,arka,sol,1,HL,HL_orta,../cad/r1/HL_orta.step,HL_zar,HL_iskelet,../cad/r1/HL.step,HL_tasiyici,-7,6,0,-0.007,0.006,0,HL_cirpma,+X,HL_kokdonme,-Y (taşıyıcıyla döner),B1_p000;B1_p090;B1_p180;B1_m090,+Z
+HR,arka,sağ,-1,HR,HR_orta,../cad/r1/HR_orta.step,HR_zar,HR_iskelet,../cad/r1/HR.step,HR_tasiyici,-7,-6,0,-0.007,-0.006,0,HR_cirpma,-X,HR_kokdonme,-Y (taşıyıcıyla döner),B1_p000;B1_p090;B1_p180;B1_m090,+Z

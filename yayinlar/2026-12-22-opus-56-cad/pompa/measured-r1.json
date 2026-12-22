@@ -1,0 +1,627 @@
+{
+ "V0": {
+  "value": 7,
+  "how": "inspect.measure, closed=true ve hacmi olan gövdeler: Kilavuz, Mil, Krank, KrankPimi, Biyel, Piston, PistonPimi"
+ },
+ "V1": {
+  "value": 527210.5660789787,
+  "how": "inspect.measure, gövdelerin volume_mm3 toplamı"
+ },
+ "V2": {
+  "value": [
+   -50.0,
+   155.0
+  ],
+  "how": "inspect.measure, 7 gövdenin bbox min ve max değeri, krank 0°"
+ },
+ "V3": {
+  "value": [
+   -45.0,
+   45.0
+  ],
+  "how": "inspect.measure, 7 gövdenin bbox min ve max değeri, krank 0°"
+ },
+ "V4": {
+  "value": [
+   -75.0,
+   30.0
+  ],
+  "how": "inspect.measure, 7 gövdenin bbox min ve max değeri, krank 0°"
+ },
+ "V5": {
+  "value": 1,
+  "how": "diagnostics.validation mode=each_step (SMLib tam denetimi her adımda) + timeline.compute_all: 38 özellik, 0 hata; inspect.measure yeniden hesaptan önce ve sonra 7 gövdede closed=true, shells=1"
+ },
+ "V6": {
+  "value": 412601.45199142065,
+  "how": "inspect.measure volume_mm3, Kilavuz"
+ },
+ "V7": {
+  "value": 23346.182722435275,
+  "how": "inspect.measure volume_mm3, Mil"
+ },
+ "V8": {
+  "value": 17397.344572538565,
+  "how": "inspect.measure volume_mm3, Krank"
+ },
+ "V9": {
+  "value": 4636.990756698535,
+  "how": "inspect.measure volume_mm3, KrankPimi"
+ },
+ "V10": {
+  "value": 17428.584841623295,
+  "how": "inspect.measure volume_mm3, Biyel"
+ },
+ "V11": {
+  "value": 48658.41854067259,
+  "how": "inspect.measure volume_mm3, Piston"
+ },
+ "V12": {
+  "value": 3141.5926535897934,
+  "how": "inspect.measure volume_mm3, PistonPimi"
+ },
+ "D1": {
+  "value": 25.0,
+  "how": "model.faces Krank, mil deliği ile pim deliği eksenleri arası XY mesafesi"
+ },
+ "D2": {
+  "value": 100.0,
+  "how": "model.faces Biyel, büyük göz ile küçük göz delik eksenleri arası XY mesafesi"
+ },
+ "D3": {
+  "value": 1.7763568394002505e-15,
+  "how": "model.faces Mil, gövde silindiri origin X"
+ },
+ "D4": {
+  "value": 8.881784197001252e-16,
+  "how": "model.faces Mil, gövde silindiri origin Y"
+ },
+ "D5": {
+  "value": 19.999999999999993,
+  "how": "model.faces Mil, gövde silindiri yarıçapı × 2"
+ },
+ "D6": {
+  "value": -6.0,
+  "how": "model.faces Mil, en üstteki +Z düzleminin Z'si"
+ },
+ "D7": {
+  "value": 30.000000000000004,
+  "how": "model.faces Mil, en büyük silindir (fatura) yarıçapı × 2"
+ },
+ "D8": {
+  "value": 5.000000000000014,
+  "how": "model.faces Mil, fatura üst düzlemi Z eksi fatura alt düzlemi Z"
+ },
+ "D9": {
+  "value": -43.0,
+  "how": "model.faces Mil, fatura üst düzleminin Z'si"
+ },
+ "D10": {
+  "value": 26.999999999999986,
+  "how": "model.faces Mil, fatura alt düzlemi Z eksi mil alt alın düzlemi Z"
+ },
+ "D11": {
+  "value": 8.0,
+  "how": "model.faces Mil, dış normali +X olan tek düzlemin X'i"
+ },
+ "D12": {
+  "value": 18.0,
+  "how": "model.faces Mil, düzlüğün üst basamak düzlemi Z eksi mil alt alın düzlemi Z"
+ },
+ "D13": {
+  "value": 19.999999999999993,
+  "how": "model.faces Krank, mil eksenindeki delik yarıçapı × 2"
+ },
+ "D14": {
+  "value": 1.7763568394002505e-15,
+  "how": "model.faces Krank, mil deliği origin X"
+ },
+ "D15": {
+  "value": 8.881784197001252e-16,
+  "how": "model.faces Krank, mil deliği origin Y"
+ },
+ "D16": {
+  "value": 13.999999999999998,
+  "how": "model.faces Krank, pim deliği yarıçapı × 2"
+ },
+ "D17": {
+  "value": 25.0,
+  "how": "model.faces Krank, pim deliği origin X"
+ },
+ "D18": {
+  "value": 0.0,
+  "how": "model.faces Krank, pim deliği origin Y"
+ },
+ "D19": {
+  "value": 36.0,
+  "how": "model.faces Krank, +Y ve -Y düzlemleri arası; uç yayı yarıçapları 18.0, 17.999999999999996, 17.999999999999996"
+ },
+ "D20": {
+  "value": 12.0,
+  "how": "model.faces Krank, +Z ve -Z düzlemleri arası"
+ },
+ "D21": {
+  "value": -18.0,
+  "how": "model.faces Krank, -Z düzleminin Z'si"
+ },
+ "D22": {
+  "value": 13.999999999999998,
+  "how": "model.faces KrankPimi, küçük silindir (gövde) yarıçapı × 2"
+ },
+ "D23": {
+  "value": 25.0,
+  "how": "model.faces KrankPimi, gövde silindiri origin X"
+ },
+ "D24": {
+  "value": 0.0,
+  "how": "model.faces KrankPimi, gövde silindiri origin Y"
+ },
+ "D25": {
+  "value": 24.0,
+  "how": "model.faces KrankPimi, baş altı düzlemi Z eksi pim alt ucu Z"
+ },
+ "D26": {
+  "value": 20.000000000000025,
+  "how": "model.faces KrankPimi, büyük silindir (baş) yarıçapı × 2"
+ },
+ "D27": {
+  "value": 3.0,
+  "how": "model.faces KrankPimi, baş üst düzlemi Z eksi baş alt düzlemi Z"
+ },
+ "D28": {
+  "value": -18.0,
+  "how": "model.faces KrankPimi, en alttaki -Z düzleminin Z'si"
+ },
+ "D29": {
+  "value": 14.299999999999995,
+  "how": "model.faces Biyel, büyük göz deliği yarıçapı × 2"
+ },
+ "D30": {
+  "value": 25.0,
+  "how": "model.faces Biyel, büyük göz deliği origin X"
+ },
+ "D31": {
+  "value": 8.881784197001252e-16,
+  "how": "model.faces Biyel, büyük göz deliği origin Y"
+ },
+ "D32": {
+  "value": 10.300000000000034,
+  "how": "model.faces Biyel, küçük göz deliği yarıçapı × 2"
+ },
+ "D33": {
+  "value": 125.0,
+  "how": "model.faces Biyel, küçük göz deliği origin X"
+ },
+ "D34": {
+  "value": -7.105427357601002e-15,
+  "how": "model.faces Biyel, küçük göz deliği origin Y"
+ },
+ "D35": {
+  "value": 29.99999999999999,
+  "how": "model.faces Biyel, büyük baş dış silindiri yarıçapı × 2"
+ },
+ "D36": {
+  "value": 21.99999999999999,
+  "how": "model.faces Biyel, küçük baş dış silindiri yarıçapı × 2"
+ },
+ "D37": {
+  "value": 12.0,
+  "how": "model.faces Biyel, +Y ve -Y gövde düzlemleri arası"
+ },
+ "D38": {
+  "value": 10.0,
+  "how": "model.faces Biyel, +Z ve -Z düzlemleri arası"
+ },
+ "D39": {
+  "value": 4.999999999999999,
+  "how": "model.faces Biyel, +Z düzleminin Z'si"
+ },
+ "D40": {
+  "value": 43.99999999999999,
+  "how": "model.faces Piston, X eksenli dış silindir yarıçapı × 2"
+ },
+ "D41": {
+  "value": 0.0,
+  "how": "model.faces Piston, dış silindir origin Y, eksen yönü [1.0, 0.0, 0.0]"
+ },
+ "D42": {
+  "value": 1.7763568394002505e-15,
+  "how": "model.faces Piston, dış silindir origin Z, eksen yönü [1.0, 0.0, 0.0]"
+ },
+ "D43": {
+  "value": 9.999999999999979,
+  "how": "model.faces Piston, Z eksenli pim deliği yarıçapı × 2, iki yüzde aynı: True"
+ },
+ "D44": {
+  "value": 125.0,
+  "how": "model.faces Piston, pim deliği origin X"
+ },
+ "D45": {
+  "value": 9.325873406851315e-15,
+  "how": "model.faces Piston, pim deliği origin Y"
+ },
+ "D46": {
+  "value": 18.000000000000014,
+  "how": "model.faces Piston, pim deliği ekseni X eksi etek alın düzlemi X"
+ },
+ "D47": {
+  "value": 22.0,
+  "how": "model.faces Piston, tepe alın düzlemi X eksi pim deliği ekseni X"
+ },
+ "D48": {
+  "value": 26.0,
+  "how": "model.faces Piston, cebin iki yan düzlemi arası Y"
+ },
+ "D49": {
+  "value": 13.0,
+  "how": "model.faces Piston, cep dibi düzlemi X eksi pim deliği ekseni X"
+ },
+ "D50": {
+  "value": 12.0,
+  "how": "model.faces Piston, cebin üst ve alt düzlemi arası Z"
+ },
+ "D51": {
+  "value": 10.0,
+  "how": "model.faces PistonPimi, silindir yarıçapı × 2"
+ },
+ "D52": {
+  "value": 125.0,
+  "how": "model.faces PistonPimi, silindir origin X"
+ },
+ "D53": {
+  "value": 0.0,
+  "how": "model.faces PistonPimi, silindir origin Y"
+ },
+ "D54": {
+  "value": 40.0,
+  "how": "model.faces PistonPimi, üst ve alt alın düzlemleri arası Z"
+ },
+ "D55": {
+  "value": 20.0,
+  "how": "model.faces PistonPimi, üst alın düzleminin Z'si"
+ },
+ "D56": {
+  "value": 44.29999999999999,
+  "how": "model.faces Kilavuz, X eksenli silindir yarıçapı × 2"
+ },
+ "D57": {
+  "value": 3.552713678800501e-15,
+  "how": "model.faces Kilavuz, X eksenli delik origin Y"
+ },
+ "D58": {
+  "value": 0.0,
+  "how": "model.faces Kilavuz, X eksenli delik origin Z"
+ },
+ "D59": {
+  "value": 50.0,
+  "how": "model.faces Kilavuz, blok krank tarafı düzleminin X'i (ikinci -X düzlemi)"
+ },
+ "D60": {
+  "value": 155.0,
+  "how": "model.faces Kilavuz, en dıştaki +X düzleminin X'i"
+ },
+ "D61": {
+  "value": 60.0,
+  "how": "model.faces Kilavuz, bloğun iki yan düzlemi arası Y"
+ },
+ "D62": {
+  "value": 60.0,
+  "how": "model.faces Kilavuz, blok üst düzlemi Z eksi plaka üst düzlemi Z"
+ },
+ "D63": {
+  "value": 60.0,
+  "how": "model.faces Kilavuz, pencerenin krank tarafı uç düzleminin X'i"
+ },
+ "D64": {
+  "value": 145.0,
+  "how": "model.faces Kilavuz, pencerenin +X tarafı uç düzleminin X'i"
+ },
+ "D65": {
+  "value": 34.0,
+  "how": "model.faces Kilavuz, pencerenin iki yan düzlemi arası Y"
+ },
+ "D66": {
+  "value": -50.0,
+  "how": "model.faces Kilavuz, plakanın -X uç düzleminin X'i"
+ },
+ "D67": {
+  "value": 90.0,
+  "how": "model.faces Kilavuz, plakanın iki yan düzlemi arası Y"
+ },
+ "D68": {
+  "value": 12.0,
+  "how": "model.faces Kilavuz, plaka üst düzlemi Z eksi alt düzlemi Z"
+ },
+ "D69": {
+  "value": -30.0,
+  "how": "model.faces Kilavuz, plaka üst düzleminin Z'si"
+ },
+ "D70": {
+  "value": 39.999999999999986,
+  "how": "model.faces Kilavuz, Z eksenli en büyük silindir (göbek) yarıçapı × 2"
+ },
+ "D71": {
+  "value": -19.0,
+  "how": "model.faces Kilavuz, göbek üst düzleminin Z'si"
+ },
+ "D72": {
+  "value": 20.300000000000004,
+  "how": "model.faces Kilavuz, yatak deliği yarıçapı × 2"
+ },
+ "D73": {
+  "value": -1.7763568394002505e-15,
+  "how": "model.faces Kilavuz, yatak deliği origin X"
+ },
+ "D74": {
+  "value": -2.6645352591003757e-15,
+  "how": "model.faces Kilavuz, yatak deliği origin Y"
+ },
+ "D75": {
+  "value": 4,
+  "how": "model.faces Kilavuz, göbek ve yatak dışındaki Z eksenli delik yüzleri sayıldı, inspect.holes hepsi için through=true ve derinlik 12.0, 12.0, 12.0, 12.0 mm verdi"
+ },
+ "D76": {
+  "value": 6.6000000000000005,
+  "how": "model.faces Kilavuz, bağlama deliği 1 yarıçapı × 2"
+ },
+ "D77": {
+  "value": -40.0,
+  "how": "model.faces Kilavuz, bağlama deliği 1 origin X"
+ },
+ "D78": {
+  "value": -37.5,
+  "how": "model.faces Kilavuz, bağlama deliği 1 origin Y"
+ },
+ "D79": {
+  "value": 6.6000000000000005,
+  "how": "model.faces Kilavuz, bağlama deliği 2 yarıçapı × 2"
+ },
+ "D80": {
+  "value": -40.0,
+  "how": "model.faces Kilavuz, bağlama deliği 2 origin X"
+ },
+ "D81": {
+  "value": 37.5,
+  "how": "model.faces Kilavuz, bağlama deliği 2 origin Y"
+ },
+ "D82": {
+  "value": 6.60000000000001,
+  "how": "model.faces Kilavuz, bağlama deliği 3 yarıçapı × 2"
+ },
+ "D83": {
+  "value": 145.0,
+  "how": "model.faces Kilavuz, bağlama deliği 3 origin X"
+ },
+ "D84": {
+  "value": -37.50000000000001,
+  "how": "model.faces Kilavuz, bağlama deliği 3 origin Y"
+ },
+ "D85": {
+  "value": 6.60000000000001,
+  "how": "model.faces Kilavuz, bağlama deliği 4 yarıçapı × 2"
+ },
+ "D86": {
+  "value": 145.0,
+  "how": "model.faces Kilavuz, bağlama deliği 4 origin X"
+ },
+ "D87": {
+  "value": 37.49999999999999,
+  "how": "model.faces Kilavuz, bağlama deliği 4 origin Y"
+ },
+ "D88": {
+  "value": 125.0,
+  "how": "joint.drive 0°, geri okunan 0.0°, model.faces PistonPimi silindir origin X"
+ },
+ "D89": {
+  "value": 96.82458365518704,
+  "how": "joint.drive 90°, geri okunan 90.0°, model.faces PistonPimi silindir origin X"
+ },
+ "D90": {
+  "value": 75.00000000000125,
+  "how": "joint.drive 180°, geri okunan 180.0°, model.faces PistonPimi silindir origin X"
+ },
+ "D91": {
+  "value": 96.82458365519324,
+  "how": "joint.drive 270°, geri okunan 270.0°, model.faces PistonPimi silindir origin X"
+ },
+ "D92": {
+  "value": 125.00000000000502,
+  "how": "joint.drive 360°, geri okunan 360.0°, model.faces PistonPimi silindir origin X"
+ },
+ "D93": {
+  "value": 0.0,
+  "how": "73 açıda model.faces PistonPimi origin Y, en büyük mutlak değer"
+ },
+ "D94": {
+  "value": 1.5308084989341915e-15,
+  "how": "joint.drive 90°, model.faces KrankPimi gövde silindiri origin X"
+ },
+ "D95": {
+  "value": 25.0,
+  "how": "joint.drive 90°, model.faces KrankPimi gövde silindiri origin Y"
+ },
+ "D96": {
+  "value": 49.99999999999875,
+  "how": "ölçülen X(0°) eksi X(180°)"
+ },
+ "D97": {
+  "value": -3.175416344813584,
+  "how": "ölçülen X(90°) eksi (X(0°) + X(180°)) / 2"
+ },
+ "D98": {
+  "value": 14.477512185929744,
+  "how": "73 açıda Biyel iki göz ekseninden geçen doğrunun X ekseniyle açısı, en büyüğü 90°'de"
+ },
+ "D99": {
+  "value": 1.0190640726499998e-11,
+  "how": "73 açıda göz ile pim eksenleri arası XY mesafesi, en büyüğü 300°'de"
+ },
+ "D100": {
+  "value": 1,
+  "how": "motion.list, 'tur' etüdünde anahtarı olan eklemler: krank-donme, parametre anahtarı 0, konfigürasyon anahtarı 0"
+ },
+ "D101": {
+  "value": 1,
+  "how": "joint.list dof: 6 hareketli parçanın her biri [1], sabitler 0, conflicts=[] errors=[]; kaydedilmeyen kopyada krank-donme kilitlenince (joint.edit rigid) bütün parçaların en büyük dof değeri 0, yani serbestlik ortak ve tek"
+ },
+ "D102": {
+  "value": 0.0,
+  "how": "motion.list, ilk anahtar (adım 0.0)"
+ },
+ "D103": {
+  "value": 360.0,
+  "how": "motion.list, son anahtar (adım 72.0, etüt 72 adım)"
+ },
+ "D104": {
+  "value": 90.0,
+  "how": "motion.plot ile etüt örneklendi (73 örnek), adım 18/72 değeri; adım başına artış 4.999999999999943..5.000000000000057°"
+ },
+ "D105": {
+  "value": 0.0,
+  "how": "73 açıda inspect.measure Kilavuz bbox 6 sınırının 0° duruşuna farkı, en büyüğü"
+ },
+ "D106": {
+  "value": 0.14999999999999925,
+  "how": "73 açıda inspect.clearance Kilavuz / Mil, en küçüğü 5°'de"
+ },
+ "D107": {
+  "value": 0.14999999999094857,
+  "how": "73 açıda inspect.clearance KrankPimi / Biyel, en küçüğü 315°'de"
+ },
+ "D108": {
+  "value": 0.1499999999992941,
+  "how": "73 açıda inspect.clearance Biyel / PistonPimi, en küçüğü 190°'de"
+ },
+ "D109": {
+  "value": 0.14999971945855842,
+  "how": "73 açıda inspect.clearance Kilavuz / Piston, en küçüğü 5°'de"
+ },
+ "D110": {
+  "value": 0.9999999999999958,
+  "how": "73 açıda inspect.clearance Kilavuz / Krank, en küçüğü 320°'de"
+ },
+ "D111": {
+  "value": 0.9999999999999964,
+  "how": "73 açıda inspect.clearance Krank / Biyel, en küçüğü 0°'de"
+ },
+ "D112": {
+  "value": 0.9999999999999984,
+  "how": "73 açıda inspect.clearance Biyel / Piston, en küçüğü 220°'de"
+ },
+ "D113": {
+  "value": 1.0,
+  "how": "model.faces Kilavuz plaka alt düzlemi Z eksi Mil fatura üst düzlemi Z, kayıtlı duruş"
+ },
+ "D114": {
+  "value": 1.8270369558926542,
+  "how": "73 açıda inspect.clearance Kilavuz / Biyel, en küçüğü 70°'de"
+ },
+ "D115": {
+  "value": 2.0871958751741673,
+  "how": "joint.drive 90°, model.faces Biyel yan düzleminden Piston cebi ağız kenarına (x=78.82458365518703, y=13.0) dik uzaklık, iki yanın küçüğü; öbür yan 11.08719587517406"
+ },
+ "D116": {
+  "value": 1.5344718719116894,
+  "how": "73 açıda inspect.clearance Kilavuz / PistonPimi, en küçüğü 265°'de"
+ },
+ "D117": {
+  "value": 6.999999999999993,
+  "how": "model.faces Kilavuz blok krank tarafı düzlemi X eksi inspect.measure Krank bbox X maks, kayıtlı duruş"
+ },
+ "D118": {
+  "value": 73,
+  "how": "sürülüp sonucu kaydedilen farklı istenen açılar sayıldı (ham-r1.json duruslar)"
+ },
+ "D119": {
+  "value": 1533,
+  "how": "duruş başına joint.drive + inspect.interference ham sayaçları ve geri okunan açı denetlendi, koşulu tutan her duruş için 21 çift toplandı; tutmayan duruş: yok"
+ },
+ "D120": {
+  "value": 0,
+  "how": "73 açıda joint.drive + inspect.interference, volume_mm3 > 0 olan çiftler: yok"
+ },
+ "D121": {
+  "value": 0,
+  "how": "ham sayaç ya da açı koşulu tutmayan duruşlar × 21: yok"
+ },
+ "D122": {
+  "value": 59.99999999999895,
+  "how": "kaydedilmeyen kopya, parameters.change crank_r=30, ölçülen X(0°) eksi X(180°)"
+ },
+ "D123": {
+  "value": 95.39392014169627,
+  "how": "kaydedilmeyen kopya, parameters.change crank_r=30, joint.drive 90°, model.faces PistonPimi origin X"
+ },
+ "D124": {
+  "value": 1.2505905313688445e-11,
+  "how": "kaydedilmeyen kopya, parameters.change crank_r=30, 0°, 90°, 180°, 270°, 360° duruşlarında göz ve pim eksenleri arası en büyük XY mesafesi"
+ },
+ "D125": {
+  "value": 7.160723346098895e-15,
+  "how": "model.faces Mil, fatura ekseni ile iki gövde silindiri ekseni arası en büyük XY mesafesi"
+ },
+ "D126": {
+  "value": 0.0,
+  "how": "model.faces Krank, +Y ve -Y düzlemlerinin Y ortalaması"
+ },
+ "D127": {
+  "value": 6.4047456679787536e-15,
+  "how": "model.faces Krank, 3 uç yayı yüzü ile kendi deliği eksenleri arası en büyük XY mesafesi"
+ },
+ "D128": {
+  "value": 1.1374233532693354e-14,
+  "how": "model.faces KrankPimi, baş ile gövde silindiri eksenleri arası XY mesafesi"
+ },
+ "D129": {
+  "value": 0.0,
+  "how": "model.faces Biyel, +Y ve -Y gövde düzlemlerinin Y ortalaması"
+ },
+ "D130": {
+  "value": 7.160723346098895e-15,
+  "how": "model.faces Biyel, büyük başın 2 dış silindir yüzü ile göz deliği eksenleri arası en büyük XY mesafesi"
+ },
+ "D131": {
+  "value": 1.1546319456101628e-14,
+  "how": "model.faces Biyel, küçük başın 2 dış silindir yüzü ile göz deliği eksenleri arası en büyük XY mesafesi"
+ },
+ "D132": {
+  "value": 0.0,
+  "how": "model.faces Piston, cebin iki yan düzleminin Y ortalaması"
+ },
+ "D133": {
+  "value": 0.0,
+  "how": "model.faces Piston, cebin üst ve alt düzleminin Z ortalaması"
+ },
+ "D134": {
+  "value": 0.0,
+  "how": "model.faces Kilavuz, bloğun iki yan düzleminin Y ortalaması"
+ },
+ "D135": {
+  "value": 0.0,
+  "how": "model.faces Kilavuz, pencerenin iki yan düzleminin Y ortalaması"
+ },
+ "D136": {
+  "value": 3.552713678800501e-15,
+  "how": "model.faces Kilavuz, göbek dış silindiri origin X"
+ },
+ "D137": {
+  "value": 1.7763568394002505e-15,
+  "how": "model.faces Kilavuz, göbek dış silindiri origin Y"
+ },
+ "D138": {
+  "value": 1,
+  "how": "kaydedilmeyen kopya, parameters.change crank_r=30, joint.drive 65° (okunan 65.0°) + inspect.interference: Kilavuz / Biyel 15.459383330460414 mm³; checked=7, unchecked=[], truncated=false, budget_exceeded=false, skipped_pairs=0, pairs_excluded=0"
+ },
+ "D139": {
+  "value": 130.0,
+  "how": "kaydedilmeyen kopya, parameters.change rod_l=105, joint.drive 0°, model.faces PistonPimi origin X"
+ },
+ "D140": {
+  "value": 101.9803902718574,
+  "how": "kaydedilmeyen kopya, parameters.change rod_l=105, joint.drive 90°, model.faces PistonPimi origin X"
+ },
+ "D141": {
+  "value": 8.258874984818414e-12,
+  "how": "kaydedilmeyen kopya, parameters.change rod_l=105, 0°, 90°, 180°, 270°, 360° duruşlarında göz ve pim eksenleri arası en büyük XY mesafesi"
+ }
+}
