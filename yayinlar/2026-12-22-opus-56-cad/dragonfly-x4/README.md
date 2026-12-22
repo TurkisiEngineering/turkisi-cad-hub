@@ -4,7 +4,18 @@
 
 22 Aralık 2026 canlı yayınında tek bir yazılı prompttan kuruldu. Claude Opus 5.6 iki çıktı hazırladı: tarayıcıda çalışan etkileşimli bir 3B simülasyon ve claude.ai içindeki 3D Builds'te bir CAD modeli.
 
-![Dragonfly X4 simülasyonu](gorsel/arayuz.jpg)
+<p align="center">
+  <a href="https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="gorsel/dragonfly-x4-onizleme.png">
+      <img src="gorsel/dragonfly-x4.webp" width="100%" alt="Dragonfly X4’ün dört kanadı 90° faz farkıyla çırpılıyor. Mavi ve yeşil izler kanat uçlarının yolunu gösteriyor.">
+    </picture>
+  </a>
+</p>
+
+[**3B simülasyonu indir (ZIP)**](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip) · [Tam kontrol panelini gör](gorsel/arayuz.jpg) · [Montaj STEP dosyası](cad/dragonfly-x4-montaj.step)
+
+Önizlemede arka kanat çifti, ön çiftten 90° önde. Modeldeki 30 Hz’lik hareketin bir çevrimi burada iki saniye sürüyor. Renkli izler kanat uçlarının yörüngelerini gösteriyor.
 
 | Patlatılmış montaj | Kanat kökü ve aktarım |
 |---|---|
@@ -15,8 +26,11 @@
 
 ## Hemen deneyin
 
-- **Kurulumsuz:** [dragonfly-x4-tek-dosya.html](dragonfly-x4-tek-dosya.html) dosyasını indirip tarayıcıda açın. İnternet gerekmez.
-- **Kaynaktan:** `uygulama/` klasöründe `python -m http.server` çalıştırıp `http://localhost:8000` adresini açın. Modüller `file://` üzerinden yüklenmez.
+1. [ZIP dosyasını indirin](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip) ve çıkarın.
+2. `dragonfly-x4-tek-dosya.html` dosyasını WebGL 2 destekleyen bir tarayıcıda açın. İnternet bağlantısı gerekmez.
+3. **Sunumu başlat** ile 60 saniyelik turu izleyin. Esc ile turdan çıkıp **Kanat kökü** veya **İç aktarım** görünümünü seçin.
+
+[Tek HTML dosyasını](dragonfly-x4-tek-dosya.html) doğrudan da indirebilirsiniz. Kaynak kodla çalışmak için `uygulama/` klasöründe `python -m http.server` çalıştırıp `http://localhost:8000` adresini açın.
 
 Fareyle döndürün, tekerlekle yakınlaşın, bir parçaya tıklayıp bilgisini okuyun. Kısayollar: boşluk oynatır ya da duraklatır, sağ ok 5° ilerletir, Esc sunumu bitirir.
 

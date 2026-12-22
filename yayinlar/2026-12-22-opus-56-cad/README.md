@@ -10,7 +10,7 @@ Krank çeyrek tur döndüğünde piston strokun ortasını 3,175 mm geçmişti. 
 | [Altı istasyonlu burç montaj makinesi](otomasyon/) | [Dört kanatlı yusufçuk](yusufcuk/) |
 | ![Robot, döner tabla ve pres](otomasyon/gorseller/genel.gif) | ![Ön ve arka kanatların hareketi](yusufcuk/cad/r1/yusufcuk-hareket.gif) |
 | [Dragonfly X4 · etkileşimli model](dragonfly-x4/) | [P26 · montaj ve kesit videosu](../2026-12-22-p26-igne-valf/P26-Igne-Valf.mp4) |
-| ![Dragonfly X4 kanat hareketi ve denetimler](dragonfly-x4/gorsel/arayuz.jpg) | [![P26 iğne valfin eksen kesiti](../2026-12-22-p26-igne-valf/kesit.png)](../2026-12-22-p26-igne-valf/P26-Igne-Valf.mp4) |
+| [![Dragonfly X4 kanat hareketi ve uç izleri](dragonfly-x4/gorsel/dragonfly-x4.webp)](dragonfly-x4/) | [![P26 iğne valfin eksen kesiti](../2026-12-22-p26-igne-valf/kesit.png)](../2026-12-22-p26-igne-valf/P26-Igne-Valf.mp4) |
 
 ## Modeller ve sonuçlar
 
@@ -20,7 +20,7 @@ Krank çeyrek tur döndüğünde piston strokun ortasını 3,175 mm geçmişti. 
 | [Simetrik robot tutucu](tutucu/) | [Kaynak](tutucu/opus56-tutucu-r1.sc) · [STEP](tutucu/opus56-tutucu-r1.step) · [Çene girişim testi](tutucu/GIRISIM.md) |
 | [Burç montaj makinesi](otomasyon/) | [Ana STEP](otomasyon/opus56-mechanical-automation-r1.step) · [13 alt montaj](otomasyon/alt_montajlar/) · [Dokuz GIF](otomasyon/gorseller/) · [28 bağımsız ölçüm](otomasyon/VERIFY_R1.md) · [Açık tasarım konuları](otomasyon/raporlar/EKSIKLER.md) |
 | [Yusufçuk B1](yusufcuk/) | [15 katılı montaj](yusufcuk/cad/r1/montaj.step) · [Dört fazın hareket verileri](yusufcuk/solver/) · [Ölçümler](yusufcuk/rapor/r1/b1_olcum.csv) |
-| [Dragonfly X4 · Claude 3D](dragonfly-x4/) | [Çevrimdışı 3B uygulama](dragonfly-x4/dragonfly-x4-tek-dosya.html) · [Kranklı montaj STEP](dragonfly-x4/cad/dragonfly-x4-montaj.step) · [Çözücü verileri](dragonfly-x4/veri/) |
+| [Dragonfly X4 · Claude 3D](dragonfly-x4/) | [Çevrimdışı 3B uygulamayı indir (ZIP)](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip) · [Kranklı montaj STEP](dragonfly-x4/cad/dragonfly-x4-montaj.step) · [Çözücü verileri](dragonfly-x4/veri/) |
 | [ReCADBench Open](recadbench-open/) | [10 parçalık özgün gönderim ZIP’i](recadbench-open/submission.zip) · [Nokta bulutu ve STEP karşılaştırması](recadbench-open/recadbench-opus56.mp4) |
 | [P26 İğne valf](../2026-12-22-p26-igne-valf/) | [Claude 3D Builds kaynakları](../2026-12-22-p26-igne-valf/kaynak/) · [Montaj ve kesit videosu](../2026-12-22-p26-igne-valf/P26-Igne-Valf.mp4) |
 
