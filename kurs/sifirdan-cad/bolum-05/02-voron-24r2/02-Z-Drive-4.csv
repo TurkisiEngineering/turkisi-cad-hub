@@ -1,0 +1,181 @@
+﻿No;Bileşen;Katı;Geçerli;X mm;Y mm;Z mm;Merkez X;Merkez Y;Merkez Z;Montaj
+1;GT2 16T;3;True;13.9;15.5;13.9;264.19953;358.10008;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Z Motor Unit
+2;NEMA17 Stepper;2;True;42.608;70.84814;42.2;263.99553;329.72415;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Z Motor Unit
+3;Z Motor Mount;1;True;42.0;30.7;51.00001;264.19953;356.65008;-82.59601;(Unsaved) / Z Assembly / Z Belt Drive A / Z Motor Unit
+4;M3x8 SHCS (3);1;True;5.5;11.0;5.5;248.69953;342.80008;-102.59601;(Unsaved) / Z Assembly / Z Belt Drive A / Z Motor Unit
+5;M3x8 SHCS (5);1;True;5.5;11.0;5.5;279.69953;342.80008;-71.59601;(Unsaved) / Z Assembly / Z Belt Drive A / Z Motor Unit
+6;M3x8 SHCS (6);1;True;5.5;11.0;5.5;248.69953;342.80008;-71.59601;(Unsaved) / Z Assembly / Z Belt Drive A / Z Motor Unit
+7;Belt Tensioner;1;True;35.70001;20.0;8.80001;271.54953;362.00008;-62.496;(Unsaved) / Z Assembly / Z Belt Drive A
+8;M3x8 SHCS (94);1;True;5.5;5.5;11.0;327.19901;366.20008;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive A / Base Plate
+9;M3x8 SHCS (106);1;True;5.5;5.5;11.0;327.19901;341.90008;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive A / Base Plate
+10;M3x8 SHCS (107);1;True;5.5;5.5;11.0;293.99953;366.20008;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive A / Base Plate
+11;M5 Hex Nut (13);1;True;9.2376;8.0;4.4;308.49899;346.50007;-119.69602;(Unsaved) / Z Assembly / Z Belt Drive A / Base Plate
+12;M5x16 BHCS (14);1;True;9.5;9.5;18.75;308.49899;346.50007;-128.47102;(Unsaved) / Z Assembly / Z Belt Drive A / Base Plate
+13;SOLID;1;True;43.0;44.0;10.0;310.49899;349.00007;-122.09602;(Unsaved) / Z Assembly / Z Belt Drive A / Base Plate
+14;5x60 Shaft - With Flat (1);1;True;4.30001;60.0;4.99;304.85453;337.20008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Belt Drive Shaft Assembly
+15;625 2RS (1);1;True;16.0;5.0;16.0;305.19953;365.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Belt Drive Shaft Assembly
+16;GT2 20T 9mm (2);3;True;16.0;20.0;16.0;305.19953;324.00008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Belt Drive Shaft Assembly
+17;M5 1mm Shim (26);1;True;10.0;1.0;10.0;305.19953;341.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Belt Drive Shaft Assembly
+18;GT2 80T Pulley Powge;1;True;55.0;18.0;55.0;305.19953;352.00008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Belt Drive Shaft Assembly
+19;625 2RS;1;True;16.0;5.0;16.0;305.19953;309.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Belt Drive Shaft Assembly
+20;M5 1mm Shim (27);1;True;10.0;1.0;10.0;305.19953;334.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Belt Drive Shaft Assembly
+21;625 2RS (2);1;True;16.0;5.0;16.0;305.19953;338.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Belt Drive Shaft Assembly
+22;M5 1mm Shim (28);1;True;10.0;1.0;10.0;305.19953;335.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Belt Drive Shaft Assembly
+23;M5 1mm Shim (29);1;True;10.0;1.0;10.0;305.19953;342.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A / Belt Drive Shaft Assembly
+24;GT2 188mm Belt Loop;1;True;72.06175;6.0;51.438;294.88765;355.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A
+25;M3x40 SHCS (2);1;True;43.0;5.5;5.5;310.50001;309.50008;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive A
+26;M3 Threaded Insert (16);1;True;5.00003;5.00002;3.85;293.99953;366.20009;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive A
+27;M3x40 SHCS (3);1;True;43.0;5.5;5.5;310.50001;365.50008;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive A
+28;M3 Threaded Insert (26);1;True;3.85;5.00002;5.00004;290.92453;338.50009;-98.746;(Unsaved) / Z Assembly / Z Belt Drive A
+29;M3x40 SHCS (6);1;True;43.0;5.5;5.5;310.50001;365.50008;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive A
+30;M3 Threaded Insert (27);1;True;3.85;5.00002;5.00004;290.92453;309.50009;-98.746;(Unsaved) / Z Assembly / Z Belt Drive A
+31;M3 Threaded Insert (28);1;True;3.85;5.00002;5.00004;290.92453;309.50009;-77.446;(Unsaved) / Z Assembly / Z Belt Drive A
+32;M3x40 SHCS (7);1;True;43.0;5.5;5.5;310.50001;338.50008;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive A
+33;M3x40 SHCS (8);1;True;43.0;5.5;5.5;310.50001;338.50008;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive A
+34;M3 Threaded Insert (29);1;True;3.85;5.00002;5.00004;290.92453;365.50009;-77.446;(Unsaved) / Z Assembly / Z Belt Drive A
+35;M3 Threaded Insert (30);1;True;3.85;5.00002;5.00004;290.92453;338.50009;-77.446;(Unsaved) / Z Assembly / Z Belt Drive A
+36;M3x40 SHCS (9);1;True;43.0;5.5;5.5;310.50001;309.50008;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive A
+37;M3 Threaded Insert (35);1;True;5.00004;5.00002;3.85;327.199;366.20009;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive A
+38;M3 Threaded Insert (36);1;True;3.85;5.00002;5.00004;290.92453;365.50009;-98.746;(Unsaved) / Z Assembly / Z Belt Drive A
+39;M3 Threaded Insert (37);1;True;5.00004;5.00002;3.85;327.199;341.90009;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive A
+40;M5x10 BHCS (17);1;True;9.5;9.5;12.75;276.69953;362.00008;-60.071;(Unsaved) / Z Assembly / Z Belt Drive A
+41;M5x10 BHCS (18);1;True;9.5;9.5;12.75;251.69953;362.00008;-60.071;(Unsaved) / Z Assembly / Z Belt Drive A
+42;M5x40 SHCS (14);1;True;8.5;8.5;45.0;322.00001;315.70008;-75.59603;(Unsaved) / Z Assembly / Z Belt Drive A
+43;M5x40 SHCS (15);1;True;8.5;8.5;45.0;322.00001;332.30008;-75.59603;(Unsaved) / Z Assembly / Z Belt Drive A
+44;Rubber Foot (3);1;True;39.0;39.0;19.0;308.49899;346.50007;-133.59602;(Unsaved) / Z Assembly / Z Belt Drive A
+45;COMPOUND;2;True;43.00047;66.7;60.0;310.49977;338.65007;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive A
+46;GT2 16T (1);3;True;13.9;15.5;13.9;-10.19952;358.10008;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Z Motor Unit (1)
+47;NEMA17 Stepper (1);2;True;42.608;70.84814;42.2;-9.99552;329.72415;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Z Motor Unit (1)
+48;Z Motor Mount (1);1;True;42.0;30.7;51.00001;-10.19952;356.65008;-82.59601;(Unsaved) / Z Assembly / Z Belt Drive B / Z Motor Unit (1)
+49;M3x8 SHCS (7);1;True;5.5;11.0;5.5;5.30048;342.80008;-102.59601;(Unsaved) / Z Assembly / Z Belt Drive B / Z Motor Unit (1)
+50;M3x8 SHCS (9);1;True;5.5;11.0;5.5;-25.69952;342.80008;-71.59601;(Unsaved) / Z Assembly / Z Belt Drive B / Z Motor Unit (1)
+51;M3x8 SHCS (10);1;True;5.5;11.0;5.5;5.30048;342.80008;-71.59601;(Unsaved) / Z Assembly / Z Belt Drive B / Z Motor Unit (1)
+52;Belt Tensioner (1);1;True;35.70001;20.0;8.80001;-17.54951;362.00008;-62.496;(Unsaved) / Z Assembly / Z Belt Drive B
+53;M3x8 SHCS (11);1;True;5.5;5.5;11.0;-39.99952;366.20008;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive B / Base Plate (1)
+54;M5 Hex Nut (1);1;True;9.2376;8.0;4.4;-54.49899;346.50007;-119.69602;(Unsaved) / Z Assembly / Z Belt Drive B / Base Plate (1)
+55;M5x16 BHCS (17);1;True;9.5;9.5;18.75;-54.49899;346.50007;-128.47102;(Unsaved) / Z Assembly / Z Belt Drive B / Base Plate (1)
+56;M3x8 SHCS (12);1;True;5.5;5.5;11.0;-73.19899;366.20008;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive B / Base Plate (1)
+57;M3x8 SHCS (13);1;True;5.5;5.5;11.0;-73.19899;341.90008;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive B / Base Plate (1)
+58;SOLID;1;True;43.0;44.0;10.0;-56.49899;349.00007;-122.09602;(Unsaved) / Z Assembly / Z Belt Drive B / Base Plate (1)
+59;M5x40 SHCS (17);1;True;8.5;8.5;45.0;-67.99999;315.70008;-75.59603;(Unsaved) / Z Assembly / Z Belt Drive B
+60;5x60 Shaft - With Flat;1;True;4.30001;60.0;4.99;-50.85453;337.20008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Belt Drive Shaft Assembly (1)
+61;625 2RS (3);1;True;16.0;5.0;16.0;-51.19952;365.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Belt Drive Shaft Assembly (1)
+62;GT2 20T 9mm;3;True;16.0;20.0;16.0;-51.19952;324.00008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Belt Drive Shaft Assembly (1)
+63;M5 1mm Shim (30);1;True;10.0;1.0;10.0;-51.19952;341.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Belt Drive Shaft Assembly (1)
+64;GT2 80T Pulley Powge (1);1;True;55.0;18.0;55.0;-51.19952;352.00008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Belt Drive Shaft Assembly (1)
+65;625 2RS (4);1;True;16.0;5.0;16.0;-51.19952;309.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Belt Drive Shaft Assembly (1)
+66;M5 1mm Shim (31);1;True;10.0;1.0;10.0;-51.19952;334.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Belt Drive Shaft Assembly (1)
+67;625 2RS (5);1;True;16.0;5.0;16.0;-51.19952;338.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Belt Drive Shaft Assembly (1)
+68;M5 1mm Shim (32);1;True;10.0;1.0;10.0;-51.19952;335.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Belt Drive Shaft Assembly (1)
+69;M5 1mm Shim (33);1;True;10.0;1.0;10.0;-51.19952;342.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B / Belt Drive Shaft Assembly (1)
+70;GT2 188mm Belt Loop (1);1;True;72.06176;6.0;51.438;-40.88764;355.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B
+71;M3x40 SHCS (10);1;True;43.0;5.5;5.5;-56.49999;309.50008;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive B
+72;M3 Threaded Insert (38);1;True;5.00003;5.00002;3.85;-73.19898;341.90009;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive B
+73;M5x40 SHCS (16);1;True;8.5;8.5;45.0;-67.99999;332.30008;-75.59603;(Unsaved) / Z Assembly / Z Belt Drive B
+74;M3 Threaded Insert (39);1;True;5.00004;5.00002;3.85;-39.99951;366.20009;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive B
+75;M3x40 SHCS (11);1;True;43.0;5.5;5.5;-56.49999;365.50008;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive B
+76;M3 Threaded Insert (40);1;True;3.85;5.00002;5.00004;-36.92452;338.50009;-98.746;(Unsaved) / Z Assembly / Z Belt Drive B
+77;M3x40 SHCS (12);1;True;43.0;5.5;5.5;-56.49999;365.50008;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive B
+78;M3 Threaded Insert (41);1;True;3.85;5.00002;5.00004;-36.92452;309.50009;-98.746;(Unsaved) / Z Assembly / Z Belt Drive B
+79;M3 Threaded Insert (42);1;True;3.85;5.00002;5.00004;-36.92452;309.50009;-77.446;(Unsaved) / Z Assembly / Z Belt Drive B
+80;M3x40 SHCS (13);1;True;43.0;5.5;5.5;-56.49999;338.50008;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive B
+81;M3x40 SHCS (14);1;True;43.0;5.5;5.5;-56.49999;338.50008;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive B
+82;M3 Threaded Insert (43);1;True;3.85;5.00002;5.00004;-36.92452;365.50009;-77.446;(Unsaved) / Z Assembly / Z Belt Drive B
+83;M3 Threaded Insert (44);1;True;3.85;5.00002;5.00004;-36.92452;338.50009;-77.446;(Unsaved) / Z Assembly / Z Belt Drive B
+84;M3x40 SHCS (15);1;True;43.0;5.5;5.5;-56.49999;309.50008;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive B
+85;M3 Threaded Insert (45);1;True;5.00003;5.00002;3.85;-73.19898;366.20009;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive B
+86;M3 Threaded Insert (46);1;True;3.85;5.00002;5.00004;-36.92452;365.50009;-98.746;(Unsaved) / Z Assembly / Z Belt Drive B
+87;M5x10 BHCS (19);1;True;9.5;9.5;12.75;-22.69952;362.00008;-60.071;(Unsaved) / Z Assembly / Z Belt Drive B
+88;M5x10 BHCS (20);1;True;9.5;9.5;12.75;2.30048;362.00008;-60.071;(Unsaved) / Z Assembly / Z Belt Drive B
+89;Rubber Foot (1);1;True;39.0;39.0;19.0;-54.49899;346.50007;-133.59602;(Unsaved) / Z Assembly / Z Belt Drive B
+90;COMPOUND;2;True;43.00047;66.7;60.0;-56.49975;338.65007;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive B
+91;Z Motor Mount (2);1;True;42.0;30.7;51.00001;-10.19952;-22.64992;-82.59601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Z Motor Unit (2)
+92;M3x8 SHCS (19);1;True;5.5;11.0;5.5;5.30048;-8.79992;-71.59601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Z Motor Unit (2)
+93;GT2 16T (2);3;True;13.9;15.5;13.9;-10.19952;-24.09992;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Z Motor Unit (2)
+94;NEMA17 Stepper (2);2;True;42.608;70.84814;42.2;-9.99552;4.27601;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Z Motor Unit (2)
+95;M3x8 SHCS (14);1;True;5.5;11.0;5.5;5.30048;-8.79992;-102.59601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Z Motor Unit (2)
+96;M3x8 SHCS (17);1;True;5.5;11.0;5.5;-25.69952;-8.79992;-71.59601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Z Motor Unit (2)
+97;5x60 Shaft - With Flat (2);1;True;4.30001;59.99999;4.99;-50.85453;-3.19992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Belt Drive Shaft Assembly (2)
+98;625 2RS (6);1;True;16.0;5.0;16.0;-51.19952;-31.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Belt Drive Shaft Assembly (2)
+99;GT2 20T 9mm (1);3;True;16.0;20.0;16.0;-51.19952;10.00008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Belt Drive Shaft Assembly (2)
+100;M5 1mm Shim (34);1;True;10.0;1.0;10.0;-51.19952;-7.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Belt Drive Shaft Assembly (2)
+101;GT2 80T Pulley Powge (2);1;True;55.0;18.0;55.0;-51.19952;-17.99992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Belt Drive Shaft Assembly (2)
+102;625 2RS (7);1;True;16.0;5.0;16.0;-51.19952;24.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Belt Drive Shaft Assembly (2)
+103;M5 1mm Shim (35);1;True;10.0;1.0;10.0;-51.19952;-0.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Belt Drive Shaft Assembly (2)
+104;625 2RS (8);1;True;16.0;5.0;16.0;-51.19952;-4.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Belt Drive Shaft Assembly (2)
+105;M5 1mm Shim (36);1;True;10.0;1.0;10.0;-51.19952;-1.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Belt Drive Shaft Assembly (2)
+106;M5 1mm Shim (37);1;True;10.0;1.0;10.0;-51.19952;-8.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Belt Drive Shaft Assembly (2)
+107;GT2 188mm Belt Loop (2);1;True;72.06176;6.0;51.438;-40.88764;-21.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+108;Belt Tensioner (2);1;True;35.70001;20.0;8.80001;-17.54951;-27.99992;-62.496;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+109;M3x40 SHCS (16);1;True;43.0;5.5;5.5;-56.49999;24.50008;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+110;M3 Threaded Insert (47);1;True;5.00003;5.00001;3.85;-73.19898;-7.89992;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+111;M3x8 SHCS (1);1;True;5.5;5.5;11.0;-39.99952;-32.19992;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Base Plate (2)
+112;M5 Hex Nut (12);1;True;9.2376;8.0;4.4;-54.49899;-12.49992;-119.69602;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Base Plate (2)
+113;M5x16 BHCS (16);1;True;9.5;9.5;18.75;-54.49899;-12.49992;-128.47102;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Base Plate (2)
+114;M3x8 SHCS (8);1;True;5.5;5.5;11.0;-73.19899;-7.89992;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Base Plate (2)
+115;M3x8 SHCS (4);1;True;5.5;5.5;11.0;-73.19899;-32.19992;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Base Plate (2)
+116;SOLID;1;True;43.0;44.0;10.0;-56.49899;-14.99992;-122.09602;(Unsaved) / Z Assembly / Z Belt Drive A (1) / Base Plate (2)
+117;M5x40 SHCS (18);1;True;8.5;8.5;45.0;-67.99999;1.70008;-75.59603;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+118;M3 Threaded Insert (50);1;True;5.00004;5.00002;3.85;-39.99951;-32.19992;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+119;M3x40 SHCS (17);1;True;43.0;5.5;5.5;-56.49999;-31.49992;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+120;M3 Threaded Insert (51);1;True;3.85;5.00002;5.00004;-36.92452;-4.49992;-98.746;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+121;M3x40 SHCS (18);1;True;43.0;5.5;5.5;-56.49999;-31.49992;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+122;M3 Threaded Insert (52);1;True;3.85;5.00002;5.00004;-36.92452;24.50008;-98.746;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+123;M3 Threaded Insert (53);1;True;3.85;5.00002;5.00004;-36.92452;24.50008;-77.446;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+124;M3x40 SHCS (19);1;True;43.0;5.5;5.5;-56.49999;-4.49992;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+125;M3x40 SHCS (20);1;True;43.0;5.5;5.5;-56.49999;-4.49992;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+126;M3 Threaded Insert (54);1;True;3.85;5.00002;5.00004;-36.92452;-31.49992;-77.446;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+127;M3 Threaded Insert (55);1;True;3.85;5.00002;5.00004;-36.92452;-4.49992;-77.446;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+128;M3x40 SHCS (21);1;True;43.0;5.5;5.5;-56.49999;24.50008;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+129;M3 Threaded Insert (56);1;True;5.00003;5.00002;3.85;-73.19898;-32.19992;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+130;M3 Threaded Insert (57);1;True;3.85;5.00002;5.00004;-36.92452;-31.49992;-98.746;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+131;M5x10 BHCS (21);1;True;9.5;9.5;12.75;-22.69952;-27.99992;-60.071;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+132;M5x10 BHCS (22);1;True;9.5;9.5;12.75;2.30048;-27.99992;-60.071;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+133;M5x40 SHCS (19);1;True;8.5;8.5;45.0;-67.99999;18.30008;-75.59603;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+134;Rubber Foot;1;True;39.0;39.0;19.0;-54.49899;-12.49992;-133.59602;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+135;COMPOUND;2;True;43.00047;66.7;60.0;-56.49975;-4.64992;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive A (1)
+136;GT2 16T (3);3;True;13.9;15.5;13.9;264.19954;-24.09992;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Z Motor Unit (3)
+137;NEMA17 Stepper (3);2;True;42.608;70.84814;42.2;263.99554;4.27601;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Z Motor Unit (3)
+138;Z Motor Mount (3);1;True;42.0;30.7;51.00001;264.19954;-22.64992;-82.59601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Z Motor Unit (3)
+139;M3x8 SHCS (20);1;True;5.5;11.0;5.5;248.69954;-8.79992;-102.59601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Z Motor Unit (3)
+140;M3x8 SHCS (22);1;True;5.5;11.0;5.5;279.69954;-8.79992;-71.59601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Z Motor Unit (3)
+141;M3x8 SHCS (23);1;True;5.5;11.0;5.5;248.69954;-8.79992;-71.59601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Z Motor Unit (3)
+142;Belt Tensioner (3);1;True;35.70001;20.0;8.80001;271.54953;-27.99992;-62.496;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+143;M3x8 SHCS (66);1;True;5.5;5.5;11.0;327.19901;-7.89992;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Base Plate (3)
+144;M5 Hex Nut;1;True;9.2376;8.0;4.4;308.49899;-12.49992;-119.69602;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Base Plate (3)
+145;M3x8 SHCS (21);1;True;5.5;5.5;11.0;327.19901;-32.19992;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Base Plate (3)
+146;M3x8 SHCS (16);1;True;5.5;5.5;11.0;293.99954;-32.19992;-118.59603;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Base Plate (3)
+147;M5x16 BHCS (18);1;True;9.5;9.5;18.75;308.49899;-12.49992;-128.47102;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Base Plate (3)
+148;SOLID;1;True;43.0;44.0;10.0;310.49899;-14.99992;-122.09602;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Base Plate (3)
+149;5x60 Shaft - With Flat (3);1;True;4.30001;59.99999;4.99;304.85455;-3.19992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Belt Drive Shaft Assembly (3)
+150;625 2RS (9);1;True;16.0;5.0;16.0;305.19954;-31.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Belt Drive Shaft Assembly (3)
+151;GT2 20T 9mm (3);3;True;16.0;20.0;16.0;305.19954;10.00008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Belt Drive Shaft Assembly (3)
+152;M5 1mm Shim (38);1;True;10.0;1.0;10.0;305.19954;-7.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Belt Drive Shaft Assembly (3)
+153;GT2 80T Pulley Powge (3);1;True;55.0;18.0;55.0;305.19954;-17.99992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Belt Drive Shaft Assembly (3)
+154;625 2RS (10);1;True;16.0;5.0;16.0;305.19954;24.50008;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Belt Drive Shaft Assembly (3)
+155;M5 1mm Shim (39);1;True;10.0;1.0;10.0;305.19954;-0.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Belt Drive Shaft Assembly (3)
+156;625 2RS (11);1;True;16.0;5.0;16.0;305.19954;-4.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Belt Drive Shaft Assembly (3)
+157;M5 1mm Shim (40);1;True;10.0;1.0;10.0;305.19954;-1.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Belt Drive Shaft Assembly (3)
+158;M5 1mm Shim (41);1;True;10.0;1.0;10.0;305.19954;-8.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1) / Belt Drive Shaft Assembly (3)
+159;GT2 188mm Belt Loop (3);1;True;72.06176;6.0;51.438;294.88766;-21.49992;-88.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+160;M3x40 SHCS (22);1;True;43.0;5.5;5.5;310.50001;24.50008;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+161;M3 Threaded Insert (58);1;True;5.00004;5.00001;3.85;327.19901;-7.89992;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+162;M5x40 SHCS (20);1;True;8.5;8.5;45.0;322.00001;1.70008;-75.59603;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+163;M3 Threaded Insert (59);1;True;5.00004;5.00002;3.85;293.99953;-32.19992;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+164;M3x40 SHCS (23);1;True;43.0;5.5;5.5;310.50001;-31.49992;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+165;M3 Threaded Insert (60);1;True;3.85;5.00002;5.00004;290.92454;-4.49992;-98.746;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+166;M3x40 SHCS (24);1;True;43.0;5.5;5.5;310.50001;-31.49992;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+167;M3 Threaded Insert (61);1;True;3.85;5.00002;5.00004;290.92454;24.50008;-98.746;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+168;M3 Threaded Insert (62);1;True;3.85;5.00002;5.00004;290.92454;24.50008;-77.446;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+169;M3x40 SHCS (25);1;True;43.0;5.5;5.5;310.50001;-4.49992;-98.74601;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+170;M3x40 SHCS (26);1;True;43.0;5.5;5.5;310.50001;-4.49992;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+171;M3 Threaded Insert (63);1;True;3.85;5.00002;5.00004;290.92454;-31.49992;-77.446;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+172;M3 Threaded Insert (64);1;True;3.85;5.00002;5.00004;290.92454;-4.49992;-77.446;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+173;M3x40 SHCS (27);1;True;43.0;5.5;5.5;310.50001;24.50008;-77.44601;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+174;M3 Threaded Insert (65);1;True;5.00004;5.00002;3.85;327.19901;-32.19992;-115.17101;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+175;M3 Threaded Insert (66);1;True;3.85;5.00002;5.00004;290.92454;-31.49992;-98.746;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+176;M5x10 BHCS (23);1;True;9.5;9.5;12.75;276.69954;-27.99992;-60.071;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+177;M5x10 BHCS (24);1;True;9.5;9.5;12.75;251.69954;-27.99992;-60.071;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+178;M5x40 SHCS (21);1;True;8.5;8.5;45.0;322.00001;18.30008;-75.59603;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+179;Rubber Foot (2);1;True;39.0;39.0;19.0;308.49899;-12.49992;-133.59602;(Unsaved) / Z Assembly / Z Belt Drive B (1)
+180;COMPOUND;2;True;43.00047;66.7;60.0;310.49977;-4.64992;-87.09601;(Unsaved) / Z Assembly / Z Belt Drive B (1)

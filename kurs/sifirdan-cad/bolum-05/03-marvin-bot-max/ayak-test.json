@@ -1,0 +1,387 @@
+{
+  "parts": {
+    "left_ankle_cross": {
+      "solids": 1,
+      "bounds": [
+        -22.0,
+        73.7,
+        44.999999,
+        22.0,
+        126.3,
+        74.999999
+      ],
+      "volume_mm3": 17394.651332,
+      "faces": 34,
+      "valid": true
+    },
+    "left_foot_sole": {
+      "solids": 1,
+      "bounds": [
+        -89.999966,
+        45.000004,
+        -0.0,
+        150.000006,
+        154.999996,
+        2.999999
+      ],
+      "volume_mm3": 68389.794875,
+      "faces": 280,
+      "valid": true
+    },
+    "left_foot_base": {
+      "solids": 1,
+      "bounds": [
+        -84.999975,
+        50.0,
+        3.499999,
+        145.0,
+        150.0,
+        7.499999
+      ],
+      "volume_mm3": 34476.231735,
+      "faces": 353,
+      "valid": true
+    },
+    "left_foot_rib_a": {
+      "solids": 1,
+      "bounds": [
+        -55.0,
+        122.0,
+        7.499999,
+        95.0,
+        126.0,
+        23.499999
+      ],
+      "volume_mm3": 9592.274334,
+      "faces": 10,
+      "valid": true
+    },
+    "left_foot_rib_b": {
+      "solids": 1,
+      "bounds": [
+        -55.0,
+        74.0,
+        7.499999,
+        95.0,
+        78.0,
+        23.499999
+      ],
+      "volume_mm3": 9592.274334,
+      "faces": 10,
+      "valid": true
+    },
+    "left_foot_rib_c": {
+      "solids": 1,
+      "bounds": [
+        40.0,
+        92.0,
+        7.499999,
+        142.0,
+        96.0,
+        27.499999
+      ],
+      "volume_mm3": 8152.274334,
+      "faces": 10,
+      "valid": true
+    },
+    "left_foot_post_a": {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        134.0,
+        7.499999,
+        -52.0,
+        150.0,
+        49.999999
+      ],
+      "volume_mm3": 10727.7756,
+      "faces": 12,
+      "valid": true
+    },
+    "left_foot_post_b": {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        50.0,
+        7.499999,
+        -52.0,
+        66.0,
+        49.999999
+      ],
+      "volume_mm3": 10727.780844,
+      "faces": 12,
+      "valid": true
+    },
+    "left_foot_lug_front": {
+      "solids": 1,
+      "bounds": [
+        28.0,
+        82.0,
+        7.499999,
+        36.0,
+        118.0,
+        72.999999
+      ],
+      "volume_mm3": 15230.627892,
+      "faces": 11,
+      "valid": true
+    },
+    "left_foot_lug_back": {
+      "solids": 1,
+      "bounds": [
+        -36.0,
+        82.0,
+        7.499999,
+        -28.0,
+        118.0,
+        72.999999
+      ],
+      "volume_mm3": 15230.627892,
+      "faces": 11,
+      "valid": true
+    },
+    "left_shoe_cover": {
+      "solids": 1,
+      "bounds": [
+        -90.40387,
+        51.489687,
+        3.5,
+        -78.167842,
+        148.74904,
+        54.000063
+      ],
+      "volume_mm3": 10723.787596,
+      "faces": 10,
+      "valid": true
+    },
+    "left_shoe_cover_magnets": {
+      "solids": 1,
+      "bounds": [
+        -65.699995,
+        45.999999,
+        11.999998,
+        -55.7,
+        49.000001,
+        22.0
+      ],
+      "volume_mm3": 235.241271,
+      "faces": 252,
+      "valid": true
+    },
+    "left_shoe_cover_discs": {
+      "solids": 1,
+      "bounds": [
+        -66.699997,
+        49.6,
+        11.0,
+        -54.700002,
+        50.599998,
+        22.999998
+      ],
+      "volume_mm3": 112.915563,
+      "faces": 252,
+      "valid": true
+    },
+    "right_ankle_cross": {
+      "solids": 1,
+      "bounds": [
+        -22.0,
+        -126.3,
+        44.999999,
+        22.0,
+        -73.7,
+        74.999999
+      ],
+      "volume_mm3": 17394.651332,
+      "faces": 34,
+      "valid": true
+    },
+    "right_foot_sole": {
+      "solids": 1,
+      "bounds": [
+        -89.999966,
+        -154.999996,
+        -0.0,
+        150.000006,
+        -45.000004,
+        2.999999
+      ],
+      "volume_mm3": 68389.794875,
+      "faces": 280,
+      "valid": true
+    },
+    "right_foot_base": {
+      "solids": 1,
+      "bounds": [
+        -84.999975,
+        -150.0,
+        3.499999,
+        145.0,
+        -50.0,
+        7.499999
+      ],
+      "volume_mm3": 34476.231735,
+      "faces": 353,
+      "valid": true
+    },
+    "right_foot_rib_a": {
+      "solids": 1,
+      "bounds": [
+        -55.0,
+        -126.0,
+        7.499999,
+        95.0,
+        -122.0,
+        23.499999
+      ],
+      "volume_mm3": 9592.274334,
+      "faces": 10,
+      "valid": true
+    },
+    "right_foot_rib_b": {
+      "solids": 1,
+      "bounds": [
+        -55.0,
+        -78.0,
+        7.499999,
+        95.0,
+        -74.0,
+        23.499999
+      ],
+      "volume_mm3": 9592.274334,
+      "faces": 10,
+      "valid": true
+    },
+    "right_foot_rib_c": {
+      "solids": 1,
+      "bounds": [
+        40.0,
+        -96.0,
+        7.499999,
+        142.0,
+        -92.0,
+        27.499999
+      ],
+      "volume_mm3": 8152.274334,
+      "faces": 10,
+      "valid": true
+    },
+    "right_foot_post_a": {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        -150.0,
+        7.499999,
+        -52.0,
+        -134.0,
+        49.999999
+      ],
+      "volume_mm3": 10727.7756,
+      "faces": 12,
+      "valid": true
+    },
+    "right_foot_post_b": {
+      "solids": 1,
+      "bounds": [
+        -68.0,
+        -66.0,
+        7.499999,
+        -52.0,
+        -50.0,
+        49.999999
+      ],
+      "volume_mm3": 10727.780852,
+      "faces": 12,
+      "valid": true
+    },
+    "right_foot_lug_front": {
+      "solids": 1,
+      "bounds": [
+        28.0,
+        -118.0,
+        7.499999,
+        36.0,
+        -82.0,
+        72.999999
+      ],
+      "volume_mm3": 15230.627892,
+      "faces": 11,
+      "valid": true
+    },
+    "right_foot_lug_back": {
+      "solids": 1,
+      "bounds": [
+        -36.0,
+        -118.0,
+        7.499999,
+        -28.0,
+        -82.0,
+        72.999999
+      ],
+      "volume_mm3": 15230.627892,
+      "faces": 11,
+      "valid": true
+    },
+    "right_shoe_cover": {
+      "solids": 1,
+      "bounds": [
+        -62.193052,
+        -44.980584,
+        11.13775,
+        -54.762298,
+        -44.562571,
+        22.803411
+      ],
+      "volume_mm3": -0.354035,
+      "faces": 20,
+      "valid": true
+    },
+    "right_shoe_cover_magnets": {
+      "solids": 1,
+      "bounds": [
+        -65.699995,
+        -49.000001,
+        11.999998,
+        -55.7,
+        -45.999999,
+        22.0
+      ],
+      "volume_mm3": 235.241271,
+      "faces": 252,
+      "valid": true
+    },
+    "right_shoe_cover_discs": {
+      "solids": 1,
+      "bounds": [
+        -66.699997,
+        -50.599998,
+        11.0,
+        -54.700002,
+        -49.6,
+        22.999998
+      ],
+      "volume_mm3": 112.915563,
+      "faces": 252,
+      "valid": true
+    }
+  },
+  "n_components": 26,
+  "n_valid": 26,
+  "n_solids": 26,
+  "left": {
+    "sole_to_base": 0.5,
+    "sole_to_ankle": 42.0,
+    "base_to_ankle": 37.5,
+    "common_base_ankle": 0.0,
+    "common_sole_base": 0.0,
+    "common_sole_ankle": 0.0
+  },
+  "right": {
+    "sole_to_base": 0.5,
+    "sole_to_ankle": 42.0,
+    "base_to_ankle": 37.5,
+    "common_base_ankle": 0.0,
+    "common_sole_base": 0.0,
+    "common_sole_ankle": 0.0
+  }
+}

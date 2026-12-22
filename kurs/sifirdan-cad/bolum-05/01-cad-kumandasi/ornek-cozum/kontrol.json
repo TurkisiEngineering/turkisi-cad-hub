@@ -1,0 +1,41 @@
+{
+  "katilar": 145,
+  "kapali": true,
+  "gecerli": true,
+  "boyut_mm": [
+    100.0,
+    58.0,
+    32.0
+  ],
+  "ortak_hacimler_mm3": {
+    "Alt / Plaka": 0.0,
+    "Alt / Kadran": 0,
+    "Alt / Tus1": 0,
+    "Alt / Tus2": 0,
+    "Alt / Tus3": 0,
+    "Plaka / Kadran": 0,
+    "Plaka / Tus1": 0,
+    "Plaka / Tus2": 0,
+    "Plaka / Tus3": 0,
+    "Kadran / Tus1": 0,
+    "Kadran / Tus2": 0,
+    "Kadran / Tus3": 0,
+    "Tus1 / Tus2": 0,
+    "Tus1 / Tus3": 0,
+    "Tus2 / Tus3": 0,
+    "Alt / elektronik": 0.0,
+    "Plaka / elektronik": 0.0,
+    "Kadran / elektronik": 0.0,
+    "Tus1 / elektronik": 0.0,
+    "Tus2 / elektronik": 0.0,
+    "Tus3 / elektronik": 0.0
+  },
+  "fis_12x6_yolu_mm3": 0.0,
+  "kadran_360_kasa_ve_tuslar_mm3": 0.0,
+  "tek_tus_dikey_sinama_mm3": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+  }
+}
