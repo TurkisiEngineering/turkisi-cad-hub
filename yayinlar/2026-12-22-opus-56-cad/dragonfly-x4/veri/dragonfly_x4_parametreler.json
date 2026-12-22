@@ -1,0 +1,153 @@
+{
+  "project": "TURKISI ENGINEERING — DRAGONFLY X4",
+  "units": "SI (m, s, rad, Hz)",
+  "conventions": {
+    "axes": "+X ileri, +Y sol, +Z yukari",
+    "rotation": "R = Rx(s*phi) * Ry(-theta)",
+    "position": "p = root + R*q, q = (x, s*r, 0), sutun vektorleri",
+    "phase": "psi = 2*pi*f*t; on kanat psi, arka kanat psi + delta",
+    "angles": "phi = A*sin(psi_i), theta = B*cos(psi_i)",
+    "side": "s = +1 sol, -1 sag"
+  },
+  "motion": {
+    "frequency_Hz": 30,
+    "flapping_amplitude_rad": 0.5235987755982988,
+    "pitch_amplitude_rad": 0.3490658503988659,
+    "hindwing_phase_offset_rad": 1.5707963267948966,
+    "playback_speed": 0.03333333333333333
+  },
+  "geometry": {
+    "body_length_m": 0.05,
+    "body_max_width_m": 0.008,
+    "wingspan_m": 0.10034,
+    "total_wing_area_m2": 0.0017664,
+    "membrane_thickness_m": 0.00001,
+    "primary_spar_diameter_m": 0.0003,
+    "roots_m": {
+      "FL": [
+        0.007,
+        0.006,
+        0
+      ],
+      "FR": [
+        0.007,
+        -0.006,
+        0
+      ],
+      "HL": [
+        -0.007,
+        0.006,
+        0
+      ],
+      "HR": [
+        -0.007,
+        -0.006,
+        0
+      ]
+    }
+  },
+  "wings": {
+    "fore": {
+      "length_m": 0.04417,
+      "area_m2": 0.00037183,
+      "leading_edge_bezier_xr_m": [
+        [
+          0.000925997,
+          0
+        ],
+        [
+          0.001959783,
+          0.014723333
+        ],
+        [
+          0.005532377,
+          0.029446667
+        ],
+        [
+          0,
+          0.04417
+        ]
+      ],
+      "trailing_edge_bezier_xr_m": [
+        [
+          -0.002777992,
+          0
+        ],
+        [
+          -0.005879348,
+          0.014723333
+        ],
+        [
+          -0.016597131,
+          0.029446667
+        ],
+        [
+          0,
+          0.04417
+        ]
+      ]
+    },
+    "hind": {
+      "length_m": 0.04183,
+      "area_m2": 0.00051137,
+      "leading_edge_bezier_xr_m": [
+        [
+          0.002139368,
+          0
+        ],
+        [
+          0.005390488,
+          0.013943333
+        ],
+        [
+          0.004695103,
+          0.027886667
+        ],
+        [
+          0,
+          0.04183
+        ]
+      ],
+      "trailing_edge_bezier_xr_m": [
+        [
+          -0.006418103,
+          0
+        ],
+        [
+          -0.016171463,
+          0.013943333
+        ],
+        [
+          -0.014085308,
+          0.027886667
+        ],
+        [
+          0,
+          0.04183
+        ]
+      ]
+    }
+  },
+  "linkage_conceptual_m": {
+    "a": 0.0028,
+    "L": 0.0034,
+    "b": 0.0038,
+    "horn": 0.0016,
+    "railY": 0.00375,
+    "railZ": -0.0016,
+    "Lp": 0.0046
+  },
+  "flexible_wing": {
+    "active": false,
+    "note": "Yalniz gosterim; yapisal denklem cozulmez",
+    "scale": 0,
+    "tip_bend_m": 0.006,
+    "tip_twist_rad": 0.24434609527920614
+  },
+  "root_separation_is_nominal": true,
+  "provenance": {
+    "reference": "https://www.mdpi.com/2075-4450/17/5/529 (Table 1), proje tanimindan",
+    "conceptual": "Aktuator, kart, pil, kablo, sensor ve baglanti elemanlari kavramsaldir; dogrulanmis degerler degildir",
+    "aerodynamics": "Hesaplanmadi"
+  }
+}

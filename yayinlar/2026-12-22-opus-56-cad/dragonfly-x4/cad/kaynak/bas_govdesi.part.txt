@@ -1,0 +1,24 @@
+partdown 2
+part "Baş gövdesi" {
+  material "Karbon fiber" (density: 0.0016 g/mm3, modulus: 60000 MPa, ultimate: 600 MPa)
+  color "#5b6067"
+  made by layup then machine
+  or made by print(process: "SLS"), material "PA12-CF" (density: 0.00108 g/mm3)
+
+  param orta_genislik: length = 1.3 in 1..1.6 "Gözler arası genişlik"
+  // Göğsün ön perdesine oturan boyun plakası.
+  sketch boyun_cizimi on yz(11.2) { plaka = polygon([[-3.2, 1.6], [3.2, 1.6], [3, -4], [1.8, -5.6], [-1.8, -5.6], [-3, -4]], corner: 1) - circle(d: 1.6, center: [0, -2.9]) }
+  boyun = extrude(boyun_cizimi, 0.27)
+  // İki göz arasındaki orta sırt; önünde kamera yuvası var.
+  sketch sirt_cizimi on xz { profil = polygon([[11.3, 1.3], [13.2, 1.35], [15.2, 0.5], [15.55, -0.7], [15.55, -2.5], [14.6, -4.3], [12.6, -5.2], [11.3, -5.2]], corner: [0.1, 1, 0.8, 0.4, 0.5, 0.9, 0.9, 0.1]) }
+  sirt = extrude(sirt_cizimi, orta_genislik, both: true)
+  // Antenlerin oturduğu iki küçük yuva.
+  anten_yuvasi_sol = cut(along: [[13.6, 0.35, 0.95], [14.1, 0.45, 1.9]], d: 0.2)
+  anten_yuvasi_sag = cut(along: [[13.6, -0.35, 0.95], [14.1, -0.45, 1.9]], d: 0.2)
+  // Kamera kovanı.
+  sketch kovan_cizimi on yz(15) { kovan = circle(d: 1.9, center: [0, -1.6]) }
+  kovan = extrude(kovan_cizimi, 0.85)
+  sketch kamera_cizimi on yz(16) { yuva = circle(d: 1.4, center: [0, -1.6]) }
+  kamera_yuvasi = cut(kamera_cizimi, depth: 1.2)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

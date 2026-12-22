@@ -1,0 +1,28 @@
+partdown 2
+part "Kuyruk bölümü" {
+  material "Karbon fiber" (density: 0.0016 g/mm3, modulus: 60000 MPa, ultimate: 600 MPa)
+  color "#565b62"
+  made by layup
+  or made by print(process: "SLS"), material "PA12-CF" (density: 0.00108 g/mm3)
+
+  param on_x: length = -14.38 in -40..0 "Ön uç, x"
+  param boy: length = 2.02 in 1..4 "Bölüm boyu"
+  param r_on: length = 2 in 0.8..3 "Ön yarıçap"
+  param r_arka: length = 1.8 in 0.8..3 "Arka yarıçap"
+  let et = 0.2
+  let z0 = -1.6
+  let orta = on_x - boy / 2
+  let r_orta = (r_on + r_arka) / 2 + 0.1
+
+  // Hafif bombeli, içi boş karbon halka kabuk.
+  sketch kesit_cizimi on xz {
+    yari = path([on_x, z0 + 0.5], line([on_x, z0 + r_on - 0.05]), arc([on_x - boy, z0 + r_arka - 0.05], through: [orta, z0 + r_orta]), line([on_x - boy, z0 + 0.5]))
+  }
+  bolum = revolve(kesit_cizimi, axis: x, at: z0)
+  sketch ic_cizimi on xz { ic = polygon([[on_x - et, z0 + 0.62], [on_x - et, z0 + r_on - 0.05 - et], [on_x - boy + et, z0 + r_arka - 0.05 - et], [on_x - boy + et, z0 + 0.62]]) }
+  bosluk = cut(ic_cizimi, axis: x, at: z0)
+  // Kütleyi azaltan yan pencereler.
+  sketch pencere_cizimi on xz { pencere = slot(from: [on_x - 0.62, z0], to: [on_x - boy + 0.62, z0], width: 0.5) }
+  pencereler = cut(pencere_cizimi)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

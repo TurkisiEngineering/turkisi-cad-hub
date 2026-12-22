@@ -1,0 +1,28 @@
+partdown 2
+part "Krank dişlisi (kavramsal)" {
+  material "360 brass"
+  color "#c9a24b"
+  made by machine
+  or made by print(process: "SLM"), material "316L" (density: 0.00799 g/mm3)
+
+  // rough: diş sayısı, modül ve strok kavramsaldır; ±30° çırpma genliğini verecek biçimde seçildi.
+  param arka: count = 0 in 0..1 "0 ön, 1 arka istasyon"
+  param dis_fazi: angle = 0 in 0..20 "Diş fazı"
+  param krank_boyu: length = 1.08411 in 0.9..1.2 "Krank yarıçapı"
+  let yuz = [7.45, -2.9][arka]
+  let c = [1.8, -4.6]
+  let pim = [1.8 + krank_boyu * cos(160.5038 deg), -4.6 + krank_boyu * sin(160.5038 deg)]
+
+  // 18 dişli, 0,2 modüllü dişli; sol ve sağ dişli birbirini ters yönde çevirir.
+  sketch disli_cizimi on yz(yuz) { dis = move(gear(18, module: 0.2, backlash: 0.03, turn: dis_fazi), by: c) }
+  disli = extrude(disli_cizimi, 0.7)
+  // Biyel pimi: krank yarıçapında, dişlinin dış yüzünde.
+  sketch pim_cizimi on yz([7.45, -3.45][arka]) { pim = circle(d: 0.5, center: pim) }
+  krank_pimi = extrude(pim_cizimi, [1.24, 1.0][arka])
+  // Mil: krank perdesindeki yatağın içinde döner.
+  sketch mil_cizimi on yz([6.45, -2.4][arka]) { mil = circle(d: 0.8, center: c) }
+  mil = extrude(mil_cizimi, 1.15)
+
+  frame eksen = place(origin: [[7.45, -2.2][arka], 1.8, -4.6], z: [1, 0, 0], x: [0, 1, 0])
+  frame biyel_pimi = place(origin: [[8.45, -3.2][arka], 1.8 + krank_boyu * cos(160.5038 deg), -4.6 + krank_boyu * sin(160.5038 deg)], z: [1, 0, 0], x: [0, 1, 0])
+}

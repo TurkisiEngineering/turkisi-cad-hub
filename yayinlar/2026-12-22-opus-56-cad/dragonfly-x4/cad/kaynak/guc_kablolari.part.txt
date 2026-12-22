@@ -1,0 +1,19 @@
+partdown 2
+part "Pil ve motor kabloları" {
+  material "copper"
+  color "#dca03a"
+  bought
+  designation "Emaye bakır tel, çap 0,2 mm"
+
+  param kablo_capi: length = 0.2 in 0.15..0.25 "Kablo çapı"
+  // why: kablolar CAD'de esnemez; hepsi gövdeye sabit parçalar arasında çizildi, kanatlara giden kablo yok.
+  pil_kablosu_0 = tube(along: [[-5.2, 0.8, -2.96], [-5.2, 0.8, -1.2], [-4.4, 1.1, 0.6], [-4.4, 1.1, 2.3]], d: kablo_capi, bend: 0.5)
+  motor_kablosu_0_0 = tube(along: [[0.9, 1.7, -2.89], [0.9, 1.7, -1.6], [0.9, 1.0, 0.4], [0.9, 1.0, 2.3]], d: kablo_capi, bend: 0.5)
+  motor_kablosu_0_1 = tube(along: [[1.35, 1.7, -2.89], [1.35, 1.7, -1.6], [1.35, 1.25, 0.4], [1.35, 1.25, 2.3]], d: kablo_capi, bend: 0.5)
+  motor_kablosu_0_2 = tube(along: [[1.8, 1.7, -2.89], [1.8, 1.7, -1.6], [1.8, 1.5, 0.4], [1.8, 1.5, 2.3]], d: kablo_capi, bend: 0.5)
+  pil_kablosu_1 = tube(along: [[-5.2, -0.8, -2.96], [-5.2, -0.8, -1.2], [-4.4, -1.1, 0.6], [-4.4, -1.1, 2.3]], d: kablo_capi, bend: 0.5)
+  motor_kablosu_1_0 = tube(along: [[3.4, -1.7, -2.89], [3.4, -1.7, -1.6], [3.4, -1.0, 0.4], [3.4, -1.0, 2.3]], d: kablo_capi, bend: 0.5)
+  motor_kablosu_1_1 = tube(along: [[3.85, -1.7, -2.89], [3.85, -1.7, -1.6], [3.85, -1.25, 0.4], [3.85, -1.25, 2.3]], d: kablo_capi, bend: 0.5)
+  motor_kablosu_1_2 = tube(along: [[4.3, -1.7, -2.89], [4.3, -1.7, -1.6], [4.3, -1.5, 0.4], [4.3, -1.5, 2.3]], d: kablo_capi, bend: 0.5)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

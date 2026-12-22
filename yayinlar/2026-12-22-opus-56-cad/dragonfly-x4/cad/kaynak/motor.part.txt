@@ -1,0 +1,19 @@
+partdown 2
+part "Aktüatör motoru (kavramsal)" {
+  material "Bakır ve çelik" (density: 0.0065 g/mm3)
+  color "#6b7178"
+  bought
+  designation "Fırçasız mikro motor, çap 3,4 x 7,3 mm (kavramsal)"
+
+  // rough: ticari bir motor seçilmedi; yalnızca yer tutan kavramsal gövde.
+  param cap: length = 3.4 in 3..3.6 "Motor çapı"
+  param boy: length = 7.3 in 6..7.4 "Motor boyu"
+  sketch yari_kesit on xz {
+    yari = polygon([[0, 0], [cap / 2 - 0.25, 0], [cap / 2, 0.25], [cap / 2, 1.1], [cap / 2 - 0.14, 1.1], [cap / 2 - 0.14, 1.4], [cap / 2, 1.4], [cap / 2, 5.2], [cap / 2 - 0.14, 5.2], [cap / 2 - 0.14, 5.5], [cap / 2, 5.5], [cap / 2, boy - 0.3], [cap / 2 - 0.3, boy], [0, boy]])
+  }
+  govde = revolve(yari_kesit, axis: y)
+  // Soğutma pencereleri.
+  sketch pencere_cizimi on xy(boy) { pencereler = spin(slot(from: [0.75, 0], to: [1.05, 0], width: 0.42), count: 6) }
+  pencereler = cut(pencere_cizimi, depth: 0.5)
+  frame on_yuz = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+}

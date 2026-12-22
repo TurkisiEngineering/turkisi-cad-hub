@@ -1,0 +1,17 @@
+partdown 2
+part "Pil bölmesi kelepçesi" {
+  material "Karbon fiber" (density: 0.0016 g/mm3, modulus: 60000 MPa, ultimate: 600 MPa)
+  color "#5b6067"
+  made by layup then machine
+
+  param kalinlik: length = 0.7 in 0.5..1 "Kelepçe genişliği"
+  // Pili alt kirişlere bastıran iki kelepçe ve aralarındaki lama.
+  let kelepce = formula(is: polygon([[-3.1, -5.6], [-3.1, -2.7], [3.1, -2.7], [3.1, -5.6], [3.05, -6.74], [2.68, -6.74], [2.68, -3.02], [-2.68, -3.02], [-2.68, -6.74], [-3.05, -6.74]]))
+  sketch kelepce_1_cizimi on yz(-9.4) { k = kelepce() }
+  kelepce_1 = extrude(kelepce_1_cizimi, kalinlik)
+  sketch kelepce_2_cizimi on yz(-6.1) { k = kelepce() }
+  kelepce_2 = extrude(kelepce_2_cizimi, kalinlik)
+  sketch lama_cizimi on xy(-3.02) { lama = rect(3.6, 1.6, center: [-7.45, 0]) }
+  lama = extrude(lama_cizimi, 0.32)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

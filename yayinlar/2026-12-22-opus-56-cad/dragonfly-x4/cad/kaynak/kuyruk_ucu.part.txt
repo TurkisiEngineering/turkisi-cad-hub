@@ -1,0 +1,18 @@
+partdown 2
+part "Kuyruk ucu yüzgeçleri (kavramsal)" {
+  material "Karbon fiber" (density: 0.0016 g/mm3, modulus: 60000 MPa, ultimate: 600 MPa)
+  color "#565b62"
+  made by layup
+
+  param kalinlik: length = 0.24 in 0.16..0.4 "Yüzgeç kalınlığı"
+  // Uçtaki yuvarlatılmış kapak, kuyruk milinin ucuna geçer.
+  sketch kapak_kesiti on xz { yari = path([-33.510, -1.6], line([-33.510, -1.08]), line([-32.630, -1.08]), line([-32.630, -0.420]), arc([-33.7, -1.4], through: [-33.3, -0.72]), line([-33.7, -1.6])) }
+  kapak = revolve(kapak_kesiti, axis: x, at: -1.6)
+  // Yusufçuğun kuyruk ucundaki çıkıntılardan esinlenen iki küçük yüzgeç.
+  sketch yuzgec_cizimi on xy(-1.6) {
+    sol = polygon([[-32.66, 0.56], [-33.3, 0.56], [-34, 0.8], [-34, 1.3], [-33.1, 1.5], [-32.66, 1.12]], corner: 0.12)
+    ikisi = sol + mirror(sol, across: x)
+  }
+  yuzgecler = extrude(yuzgec_cizimi, kalinlik, both: true)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

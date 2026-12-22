@@ -1,0 +1,158 @@
+{
+ "p090": {
+  "ornek": 361,
+  "en_buyuk_fark": {
+   "nokta_cirpma_deg": {
+    "deger": 3.35548518894401e-12,
+    "nerede": "HR@341"
+   },
+   "nokta_kokdonme_deg": {
+    "deger": 3.2091796735966886e-12,
+    "nerede": "HR@243"
+   },
+   "uc_mm": {
+    "deger": 7.077095769616396e-12,
+    "nerede": "HR@331"
+   },
+   "kok_mm": {
+    "deger": 9.155133597044475e-16,
+    "nerede": "HR@246"
+   },
+   "aci_deg": {
+    "deger": 3.920026548325048e-12,
+    "nerede": "FR@335"
+   },
+   "he_mm": {
+    "deger": 1.4108534575196717e-12,
+    "nerede": "FR@200"
+   },
+   "cirpma_deg": {
+    "deger": 3.35548518894401e-12,
+    "nerede": "HR@341"
+   },
+   "kokdonme_deg": {
+    "deger": 3.205999118915225e-12,
+    "nerede": "FR@333"
+   }
+  },
+  "kapanis_uc_mm": 0.0,
+  "sol_sag_ayna_farki_mm": 0.0
+ },
+ "p000": {
+  "ornek": 361,
+  "en_buyuk_fark": {
+   "nokta_cirpma_deg": {
+    "deger": 3.35548518894401e-12,
+    "nerede": "HR@289"
+   },
+   "nokta_kokdonme_deg": {
+    "deger": 3.2091796735966886e-12,
+    "nerede": "HR@333"
+   },
+   "uc_mm": {
+    "deger": 7.077095769616396e-12,
+    "nerede": "HR@299"
+   },
+   "kok_mm": {
+    "deger": 9.155133597044475e-16,
+    "nerede": "HR@336"
+   },
+   "aci_deg": {
+    "deger": 3.920026548325048e-12,
+    "nerede": "HR@335"
+   },
+   "he_mm": {
+    "deger": 1.4108534575196717e-12,
+    "nerede": "FR@200"
+   },
+   "cirpma_deg": {
+    "deger": 3.35548518894401e-12,
+    "nerede": "HR@289"
+   },
+   "kokdonme_deg": {
+    "deger": 3.205999118915225e-12,
+    "nerede": "HR@333"
+   }
+  },
+  "kapanis_uc_mm": 0.0,
+  "sol_sag_ayna_farki_mm": 0.0
+ },
+ "p180": {
+  "ornek": 361,
+  "en_buyuk_fark": {
+   "nokta_cirpma_deg": {
+    "deger": 3.35548518894401e-12,
+    "nerede": "FR@289"
+   },
+   "nokta_kokdonme_deg": {
+    "deger": 3.2091796735966886e-12,
+    "nerede": "HR@333"
+   },
+   "uc_mm": {
+    "deger": 7.077095769616396e-12,
+    "nerede": "HR@299"
+   },
+   "kok_mm": {
+    "deger": 9.155133597044475e-16,
+    "nerede": "HR@336"
+   },
+   "aci_deg": {
+    "deger": 3.920026548325048e-12,
+    "nerede": "HR@335"
+   },
+   "he_mm": {
+    "deger": 1.4108534575196717e-12,
+    "nerede": "FR@200"
+   },
+   "cirpma_deg": {
+    "deger": 3.35548518894401e-12,
+    "nerede": "FR@289"
+   },
+   "kokdonme_deg": {
+    "deger": 3.205999118915225e-12,
+    "nerede": "HR@333"
+   }
+  },
+  "kapanis_uc_mm": 0.0,
+  "sol_sag_ayna_farki_mm": 0.0
+ },
+ "m090": {
+  "ornek": 361,
+  "en_buyuk_fark": {
+   "nokta_cirpma_deg": {
+    "deger": 3.35548518894401e-12,
+    "nerede": "HR@341"
+   },
+   "nokta_kokdonme_deg": {
+    "deger": 3.2091796735966886e-12,
+    "nerede": "HR@243"
+   },
+   "uc_mm": {
+    "deger": 7.077095769616396e-12,
+    "nerede": "HR@331"
+   },
+   "kok_mm": {
+    "deger": 9.155133597044475e-16,
+    "nerede": "HR@246"
+   },
+   "aci_deg": {
+    "deger": 3.920026548325048e-12,
+    "nerede": "FR@335"
+   },
+   "he_mm": {
+    "deger": 1.4108534575196717e-12,
+    "nerede": "FR@200"
+   },
+   "cirpma_deg": {
+    "deger": 3.35548518894401e-12,
+    "nerede": "HR@341"
+   },
+   "kokdonme_deg": {
+    "deger": 3.205999118915225e-12,
+    "nerede": "FR@333"
+   }
+  },
+  "kapanis_uc_mm": 0.0,
+  "sol_sag_ayna_farki_mm": 0.0
+ }
+}

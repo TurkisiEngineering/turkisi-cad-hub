@@ -1,6 +1,6 @@
 # P26 · İğne valf
 
-[← Yayın dosyaları](../README.md) · [Canlı yayın](https://www.youtube.com/watch?v=BYmoY9qsriU) · [Şartname](https://github.com/TurkisiEngineering/turkisi-cad/blob/main/benchmark/specs/P26-igne-valf/spec.md) · [Yapım notları](NOTLAR.md)
+[← Yayın dosyaları](../README.md) · [Aynı yayının projeleri](../2026-12-22-opus-56-cad/) · [20 saniyelik montaj ve kesit animasyonu](P26-Igne-Valf.mp4) · [Canlı yayın](https://www.youtube.com/watch?v=BYmoY9qsriU) · [Şartname](https://github.com/TurkisiEngineering/turkisi-cad/blob/main/benchmark/specs/P26-igne-valf/spec.md) · [Yapım notları](NOTLAR.md)
 
 22 Aralık 2026 canlı yayınında, yalnız yazılı şartnameden kuruldu. Claude Opus 5.6, modeli claude.ai içindeki 3D Builds'te hazırladı. Görsel ya da teknik resim verilmedi.
 

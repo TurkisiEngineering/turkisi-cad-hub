@@ -1,0 +1,20 @@
+partdown 2
+part "Karbon fiber taban" {
+  material "Karbon fiber" (density: 0.0016 g/mm3, modulus: 60000 MPa, ultimate: 600 MPa)
+  color "#53585f"
+  made by laser
+  or made by waterjet
+
+  param kalinlik: length = 0.3 in 0.2..0.5 "Levha kalınlığı"
+  // Göğüs altındaki kafes levha; pil ve optik akış sensörü buna yaslanır.
+  sketch taban_cizimi on xy(-7.4) {
+    dis = rect(20.4, 5.2, center: [-0.3, 0], corner: 1)
+    bosluk_1 = polygon([[-1.4, -1.8], [1.6, -1.8], [1.6, 1.8], [-1.4, 1.8]], corner: 0.5)
+    bosluk_2 = polygon([[6, -1.8], [9.2, -1.2], [9.2, 1.2], [6, 1.8]], corner: 0.5)
+    bosluk_3 = polygon([[-9.6, 0.35], [-2.6, 0.35], [-2.6, 1.8], [-9.6, 1.8]], corner: 0.5)
+    bosluk_4 = polygon([[-9.6, -1.8], [-2.6, -1.8], [-2.6, -0.35], [-9.6, -0.35]], corner: 0.5)
+    levha = dis - bosluk_1 - bosluk_2 - bosluk_3 - bosluk_4
+  }
+  levha = extrude(taban_cizimi, kalinlik, down: true)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

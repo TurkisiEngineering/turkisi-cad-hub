@@ -1,0 +1,12 @@
+partdown 2
+part "Arka kanat pterostigması" {
+  material "Kehribar polimer dolgu" (density: 0.0013 g/mm3)
+  color "#e0901c"
+  made by laser
+
+  param kalinlik: length = 0.16 in 0.05..0.3 "Kalınlık"
+  // Uca yakın kehribar hücre: yusufçuktaki uç ağırlığının karşılığı.
+  sketch hucre_cizimi on xy { hucre = polygon([[0.657, 38.675], [1.139, 36.971], [1.555, 35.364], [0.612, 35.597], [-0.096, 38.229], [-0.087, 38.462]]) }
+  hucre = extrude(hucre_cizimi, kalinlik, both: true)
+  frame kok = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,31 @@
+partdown 2
+part "Ön kanat kök göbeği" {
+  material "Ti-6Al-4V"
+  color "#b9bdc2"
+  made by machine
+  or made by print(process: "SLM"), material "Ti-6Al-4V"
+
+  param mil_capi: length = 0.7 in 0.6..0.72 "Hatve mili çapı"
+  param yan: count = 1 in -1..1 "1 sol, -1 sağ"
+
+  // Kök kelepçesi: damar iskeletini alttan ve üstten sıkıştırır.
+  sketch kelepce_cizimi on xy { levha = polygon([[0.826, -0.16], [0.973, 1.9], [0.423, 2.1], [-1.025, 1.5], [-2.278, 1], [-2.278, -0.16]], corner: 0.12) }
+  kelepce = extrude(kelepce_cizimi, 0.62, both: true)
+  // Lonjeron yuvası: hücum kenarı çubuğu bu borunun içine girer.
+  yuva = tube(along: [[0.726, -0.16, 0], [0.873, 1.9, 0]], d: 0.92)
+  // Hatve mili: külbütördeki yatağın içinde Y ekseni çevresinde döner.
+  sketch mil_cizimi on xz(-0.1) { mil = circle(d: mil_capi) }
+  hatve_mili = extrude(mil_cizimi, 1.78)
+  // Mil başı kanadın dışarı kaymasını önlemek için.
+  sketch bas_cizimi on xz(1.66) { bas = circle(d: 1.04) }
+  mil_basi = extrude(bas_cizimi, 0.28)
+  // Zar ve damar ağının girdiği yarık.
+  sketch yarik_cizimi on yz { yarik = rect(4, 0.15, center: [1.99, 0]) }
+  yarik = cut(yarik_cizimi)
+  lonjeron_deligi = cut(along: [[0.726, -0.01, 0], [0.946, 2.85, 0]], d: 0.5)
+  // Kelepçe vidaları için iki delik.
+  vida_delikleri = hole(kelepce.top, at: [[-0.866, 0.75], [-1.822, 0.45]], d: 0.3)
+  frame kok = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame hatve = place(origin: [0, 0, 0], z: [0, -yan, 0], x: [1, 0, 0])
+  frame vidalar = axis(vida_delikleri, at: kelepce.top)
+}

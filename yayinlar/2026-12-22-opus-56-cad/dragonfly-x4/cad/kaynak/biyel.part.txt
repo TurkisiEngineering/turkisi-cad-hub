@@ -1,0 +1,25 @@
+partdown 2
+part "Biyel kolu (kavramsal)" {
+  material "7075-T6"
+  color "#e4e7ea"
+  made by machine
+  or made by laser, material "Karbon fiber levha" (density: 0.0016 g/mm3)
+
+  param arka: count = 0 in 0..1 "0 ön, 1 arka istasyon"
+  param kol_genisligi: length = 0.42 in 0.36..0.5 "Kol genişliği"
+  let yuz = [8.25, -3.4][arka]
+  let alt = [0.77805, -4.23818]
+  let ust = [3.6, 0]
+
+  // İki gözlü biyel, merkezler arası 5.092 mm.
+  sketch kol_cizimi on yz(yuz) {
+    dis = stroke([alt, ust], width: kol_genisligi) + circle(d: 0.92, center: alt) + circle(d: 0.92, center: ust)
+    delik_alt = circle(d: 0.54, center: alt)
+    delik_ust = circle(d: 0.54, center: ust)
+    kol = dis - delik_alt - delik_ust
+  }
+  kol = extrude(kol_cizimi, 0.4)
+
+  frame alt_goz = place(origin: [[8.45, -3.2][arka], 0.77805, -4.23818], z: [1, 0, 0], x: [0, 1, 0])
+  frame ust_goz = place(origin: [[8.45, -3.2][arka], 3.6, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

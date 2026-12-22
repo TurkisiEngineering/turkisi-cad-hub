@@ -1,0 +1,28 @@
+partdown 2
+part "Karbon fiber dış iskelet" {
+  material "Karbon fiber" (density: 0.0016 g/mm3, modulus: 60000 MPa, ultimate: 600 MPa)
+  color "#5b6067"
+  made by layup then machine
+  or made by print(process: "SLS"), material "PA12-CF" (density: 0.00108 g/mm3)
+
+  param kemer_kalinligi: length = 0.6 in 0.5..0.8 "Kemer kalınlığı"
+  // Devre kartının üzerinden geçen beş kemer, üst kirişlere oturur.
+  let kemer = formula(is: polygon([[-3.75, 2.3], [-3.62, 3.1], [-1.95, 4.66], [1.95, 4.66], [3.62, 3.1], [3.75, 2.3]], corner: [0, 0.8, 0.8, 0.8, 0.8, 0]) - polygon([[-3.2, 2.2], [-3.2, 2.35], [-3.1, 2.95], [-1.7, 4.16], [1.7, 4.16], [3.1, 2.95], [3.2, 2.35], [3.2, 2.2]], corner: [0, 0, 0.6, 0.6, 0.6, 0.6, 0, 0]))
+  sketch kemer_1_cizimi on yz(10.6) { kemer = kemer() }
+  kemer_1 = extrude(kemer_1_cizimi, kemer_kalinligi)
+  sketch kemer_2_cizimi on yz(4.7) { kemer = kemer() }
+  kemer_2 = extrude(kemer_2_cizimi, kemer_kalinligi)
+  sketch kemer_3_cizimi on yz(0) { kemer = kemer() }
+  kemer_3 = extrude(kemer_3_cizimi, kemer_kalinligi)
+  sketch kemer_4_cizimi on yz(-5.3) { kemer = kemer() }
+  kemer_4 = extrude(kemer_4_cizimi, kemer_kalinligi)
+  sketch kemer_5_cizimi on yz(-10.6) { kemer = kemer() }
+  kemer_5 = extrude(kemer_5_cizimi, kemer_kalinligi)
+  // Sırt omurgası: kemerleri boydan boya bağlar.
+  sketch sirt_cizimi on xy(4.14) { sirt = slot(from: [-10.1, 0], to: [10.7, 0], width: 1.1) - repeat(slot(from: [-1.4, 0], to: [1.4, 0], width: 0.5), at: [[7.9, 0], [2.65, 0], [-2.35, 0], [-7.65, 0]]) }
+  sirt = extrude(sirt_cizimi, 0.52)
+  // Yan boylamalar.
+  sketch boylama_cizimi on yz(-10.6) { yan = rect(0.4, 0.4, center: [2.62, 3.68]) + rect(0.4, 0.4, center: [-2.62, 3.68]) }
+  boylamalar = extrude(boylama_cizimi, 21.8)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

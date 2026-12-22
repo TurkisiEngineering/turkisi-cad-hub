@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Dragonfly X4</title>
+<meta name="claude:search" content="Interactive 3D engineering simulation of Dragonfly X4, a concept four-winged dragonfly micro aerial robot. Viewers orbit the model, change flapping frequency, amplitude, pitch and front–rear phase, open an exploded view, watch solved linkages, synced plots and a validation table, run a 60-second cinematic tour and export GLB, STL, OBJ, CSV and JSON. Dark navy with cyan and lime accents, Turkish interface.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23081228'/%3E%3Cpath d='M15 5h2v23h-2z' fill='%23b8ff3c'/%3E%3Cpath d='M15 12 2 7l3 6zm2 0 13-5-3 6zM15 15 3 20l4 1zm2 0 12 5-4 1z' fill='%2339e0ff'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Saira Semi Condensed";font-weight:500;font-display:swap;src:url(vendor/font/saira-semi-condensed-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+2122,U+2212}
+@font-face{font-family:"Saira Semi Condensed";font-weight:500;font-display:swap;src:url(vendor/font/saira-semi-condensed-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:"Saira Semi Condensed";font-weight:600;font-display:swap;src:url(vendor/font/saira-semi-condensed-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+2122,U+2212}
+@font-face{font-family:"Saira Semi Condensed";font-weight:600;font-display:swap;src:url(vendor/font/saira-semi-condensed-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+@font-face{font-family:"Saira Semi Condensed";font-weight:700;font-display:swap;src:url(vendor/font/saira-semi-condensed-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+2122,U+2212}
+@font-face{font-family:"Saira Semi Condensed";font-weight:700;font-display:swap;src:url(vendor/font/saira-semi-condensed-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
+:root{color-scheme:dark;--bg:#060d1f;--pane:rgba(8,18,40,.86);--line:rgba(110,170,220,.22);--ink:#e8f3ff;--dim:#9db4cc;--cy:#39e0ff;--li:#b8ff3c;--red:#ff4048;--am:#ffb02e}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(circle at 50% 45%,#10244a,#060d1f 70%);color:var(--ink);font:500 14px/1.35 "Saira Semi Condensed","Arial Narrow",system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:rgba(120,180,230,.09);border:1px solid var(--line);border-radius:5px;padding:5px 9px;min-height:32px;line-height:1.15}
+button:hover{background:rgba(57,224,255,.17)}
+button[aria-pressed=true]{background:var(--li);border-color:var(--li);color:#0b1604;font-weight:600}
+:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+h2{margin:0 0 6px;font-size:14px;font-weight:600;color:var(--cy)}
+[hidden]{display:none!important}
+#stage,#gl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#ann,#labels{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden}
+#labels span{position:absolute;left:0;top:0;white-space:nowrap;font-size:14px;padding:2px 7px;background:rgba(6,14,32,.82);border:1px solid rgba(57,224,255,.5);border-radius:3px;will-change:transform}
+#labels .dim{color:var(--cy);border-color:transparent;font-weight:600}
+#labels .ax{border:0;background:none;font-weight:700}
+#labels .hit{border-color:var(--red);color:#fff;background:rgba(150,10,20,.85)}
+.pane{position:absolute;background:var(--pane);border:1px solid var(--line);border-radius:8px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="gl" aria-label="Dragonfly X4 üç boyutlu model"></canvas><svg id="ann" aria-hidden="true"></svg><div id="labels"></div></div>
+
+<style>
+header{position:absolute;left:20px;top:14px;pointer-events:none;text-shadow:0 1px 8px #060d1f}
+header p{margin:0;font-size:15px;font-weight:600;color:var(--li)}
+header h1{margin:0;font-size:38px;line-height:1;font-weight:700}
+header p+h1+p{color:var(--dim);font-weight:500}
+#load{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:min(320px,80vw)}
+#load i{display:block;height:3px;background:rgba(120,180,230,.2);margin-top:10px}#load b{display:block;height:100%;width:4%;background:var(--li)}
+#top{position:absolute;top:14px;right:20px;display:flex;gap:6px}
+#cams button:not([aria-pressed=true]),#top button:not([aria-pressed=true]),#dock button:not([aria-pressed=true]){background:rgba(12,26,54,.88)}
+#cams{position:absolute;top:14px;left:340px;right:340px;display:flex;gap:5px;justify-content:center;flex-wrap:wrap}
+</style>
+<header><p>TÜRKİŞİ ENGINEERING</p><h1>DRAGONFLY X4</h1><p>DÖRT KANATLI MİKRO ROBOT</p></header>
+<div id="load" role="status">Model hazırlanıyor<i><b></b></i></div>
+<nav id="cams" aria-label="Kamera"></nav>
+<div id="top">
+  <button id="bCine">Sunumu başlat</button>
+  <button id="bFull">Tam ekran</button>
+  <button id="bHide" aria-pressed="false">Panelleri gizle</button>
+</div>
+
+<style>
+#left{left:16px;top:112px;width:296px;max-height:calc(100% - 128px);overflow:auto;padding:12px;scrollbar-width:thin;scrollbar-color:#2c4a6c transparent}
+#left section+section{margin-top:11px;padding-top:10px;border-top:1px solid var(--line)}
+.row{display:flex;gap:5px;flex-wrap:wrap}.row button{flex:1 1 auto}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+label.sl{display:grid;grid-template-columns:1fr auto;column-gap:8px;margin-top:5px;color:var(--dim)}
+label.sl output{color:var(--ink);font-weight:600}
+input[type=range]{grid-column:1/-1;-webkit-appearance:none;appearance:none;width:100%;height:20px;margin:0;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--cy) var(--f,50%),rgba(120,180,230,.24) var(--f,50%))}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:rgba(120,180,230,.24)}
+input[type=range]::-moz-range-progress{height:4px;background:var(--cy)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-5px;border-radius:50%;background:#fff;border:3px solid var(--cy)}
+input[type=range]::-moz-range-thumb{width:9px;height:9px;border-radius:50%;background:#fff;border:3px solid var(--cy)}
+.note{margin:6px 0 0;font-size:13px;color:var(--dim)}.note.w{color:var(--am)}
+</style>
+<aside id="left" class="pane" aria-label="Kontroller">
+  <section><h2>Oynatma</h2>
+    <div class="g2"><button id="bPlay">Duraklat</button><button id="bStep">Tek kare ilerlet</button><button id="bSlow" aria-pressed="true">Yavaş çekim</button><button id="bReset">Sıfırla</button></div>
+    <div id="sSpeed"></div><p class="note" id="nSpeed"></p></section>
+  <section><h2>Kanat hareketi</h2><div id="sMotion"></div><div class="g2" id="presets" style="margin-top:6px"></div></section>
+  <section><h2>Görünüm</h2><div class="g2" id="toggles"></div><div id="sView"></div></section>
+  <section><h2>Esnek kanat</h2><div id="sFlex"></div><p class="note">Gösterim amaçlı şekil değiştirme modeli; yapısal denklem çözülmez.</p></section>
+</aside>
+
+<style>
+#right{right:16px;top:60px;width:312px;max-height:calc(100% - 76px);overflow:auto;padding:12px;scrollbar-width:thin;scrollbar-color:#2c4a6c transparent}
+#tabs{display:grid;grid-template-columns:repeat(4,auto);gap:4px;margin-bottom:10px}#tabs button{padding:5px 4px;font-size:13px}
+dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:3px 10px}dt{color:var(--dim)}dd{margin:0;text-align:right;font-weight:600}
+dl .f{color:var(--cy)}dl .h{color:var(--li)}dl hr{grid-column:1/-1;width:100%;border:0;border-top:1px solid var(--line);margin:4px 0}
+#right table{width:100%;border-collapse:collapse;font-size:13px}#right td{white-space:nowrap}#right td:first-child{white-space:normal;line-height:1.2}#right th{font-weight:500;color:var(--dim);text-align:right;padding:2px 0 4px}#right th:first-child,#right td:first-child{text-align:left}
+#right td{text-align:right;padding:4px 0 4px 6px;border-top:1px solid var(--line);vertical-align:top}#right td:first-child{padding-left:0}
+.ok{color:var(--li);font-weight:700}.no{color:var(--red);font-weight:700}
+#part h3{margin:0 0 4px;font-size:20px;line-height:1.1}#part p{margin:0 0 9px;line-height:1.45}#part dl{grid-template-columns:auto 1fr}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 7px;border-radius:3px;margin-bottom:7px;background:var(--am);color:#241500}.tag.r{background:var(--cy);color:#03202a}
+#exp button{width:100%;text-align:left;margin-top:5px}#exp small{display:block;font-size:13px;color:var(--dim);font-weight:400}
+#toast{position:absolute;left:50%;bottom:210px;transform:translateX(-50%);padding:8px 14px;max-width:min(460px,90vw)}
+</style>
+<aside id="right" class="pane" aria-label="Analiz">
+  <div id="tabs" role="tablist"></div>
+  <div id="pState"><dl id="readout"></dl><p class="note" id="nMech"></p>
+    <div id="colBox" hidden><h2 style="margin-top:10px">Çarpışma denetimi</h2><p class="note" id="nCol" role="status"></p><div id="sCol"></div><p class="note">Kök aralığını daraltarak algılayıcıyı deneyebilirsiniz. Nominal değer 14 mm’dir.</p></div></div>
+  <div id="pPart" hidden><div id="part"><p>Bilgisini görmek için modelde bir parçaya tıklayın.</p></div></div>
+  <div id="pVal" hidden><table><thead><tr><th>Hareket</th><th>Hesap</th><th>Model</th><th>Fark</th><th></th></tr></thead><tbody id="tVal"></tbody></table>
+    <table style="margin-top:10px"><thead><tr><th>Geometri</th><th>Hedef</th><th>Model</th><th>Fark</th><th></th></tr></thead><tbody id="tGeo"></tbody></table>
+    <p class="note">Hareket satırları nominal ayarlarla (30 Hz, ±30°, ±20°, +90°) hesaplanır. “Model” değeri ekrandaki 3B nesnelerin dönüşüm matrislerinden okunur. Bunlar geometrik doğrulamadır; deney sonucu değildir.</p></div>
+  <div id="pExp" hidden><div id="exp"></div></div>
+</aside>
+
+<style>
+#plots{left:328px;right:344px;bottom:16px;height:168px;padding:8px 10px;display:grid;grid-template-columns:128px repeat(7,minmax(128px,1fr));gap:10px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#2c4a6c transparent}
+#plots figure{margin:0;display:flex;flex-direction:column}#plots figcaption{font-size:13px;line-height:1.15;color:var(--dim);display:flex;justify-content:space-between;gap:6px;min-height:31px}
+#plots figcaption b{font-weight:600;text-align:right;white-space:nowrap}#plots .f{color:var(--cy)}#plots .h{color:var(--li)}
+#plots canvas{flex:1;width:100%;min-height:0;display:block}
+#cine{position:absolute;left:0;right:0;bottom:0;padding:70px 5vw 26px;background:linear-gradient(transparent,rgba(4,9,22,.88));pointer-events:none}
+#cine h2{font-size:34px;line-height:1.1;color:#fff;margin:0}#cine p{margin:5px 0 14px;font-size:18px;color:#c4d8ec;max-width:60ch}
+#cine ol{list-style:none;display:flex;gap:4px;margin:0;padding:0}#cine li{height:4px;background:rgba(160,200,235,.25)}#cine li i{display:block;height:100%;width:0;background:var(--li)}
+.cine #left,.cine #right,.cine #cams,.cine #dock{display:none}.cine #plots{left:5vw;right:5vw;bottom:158px;opacity:0;transition:opacity .6s}.cine.grafik #plots{opacity:1}.cine header{transform:scale(1.12);transform-origin:0 0}
+.clean #left,.clean #right,.clean #plots,.clean #cams{display:none}
+#dock{display:none}
+@media(pointer:coarse){button{min-height:42px}input[type=range]{height:34px}input[type=range]::-webkit-slider-thumb{width:22px;height:22px;margin-top:-9px}}
+@media(max-width:1279px){
+  header h1{font-size:28px}header p{font-size:13px}#top{right:12px}header{left:14px}
+  #cams{top:auto;bottom:64px;left:12px;right:12px;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}#cams button{flex:none}
+  #dock{position:absolute;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;left:12px;right:12px;bottom:12px}#dock button{min-height:42px}
+  #left,#right,#plots{display:none;left:12px;right:12px;top:auto;bottom:112px;width:auto;max-height:min(46%,420px)}
+  .o-left #left,.o-right #right{display:block}.o-plots #plots{display:grid;height:190px}
+  #cine h2{font-size:24px}#cine p{font-size:15px}.cine #plots{display:grid;height:168px}
+  #toast{bottom:120px}
+}
+@media(max-width:620px){#top #bFull{display:none}#top button{padding:5px 7px}header h1{font-size:24px}#top{top:auto;top:78px;left:14px;right:auto}.cine #plots{display:none}}
+@media(min-width:1280px) and (max-width:1679px){#plots{height:158px}#cams{left:300px;right:340px}}
+@media(max-height:860px) and (min-width:1280px){#left{top:98px;max-height:calc(100% - 110px)}#plots{height:150px}}
+</style>
+<section id="plots" class="pane" aria-label="Eşzamanlı grafikler"></section>
+<nav id="dock"></nav>
+<div id="cine" hidden aria-live="polite"><h2></h2><p></p><ol></ol></div>
+<div id="toast" class="pane" role="status" hidden></div>
+
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+<script>addEventListener('error',e=>{const l=document.getElementById('load');if(l&&!window.X4)l.firstChild.textContent='Model açılamadı: '+(e.message||'dosya yüklenemedi')},true)</script>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+partdown 2
+part "Bileşik göz optik sensörü (kavramsal)" {
+  material "Optik polimer (PMMA)" (density: 0.00119 g/mm3)
+  color "#b8e234"
+  made by injection_mold
+  or made by print(process: "SLA"), material "Şeffaf reçine" (density: 0.00115 g/mm3)
+
+  // rough: mercek sayısı ve optik düzen kavramsaldır; ticari bir sensör seçilmedi.
+  param cap: length = 4.4 in 4..4.44 "Göz çapı"
+  let r = cap / 2
+  // Baş sırtına yaslanan, iç yanı düz kesilmiş küre.
+  sketch kure_cizimi on xz(1.73) { yari = path([13.7, -1.4 - r], arc([13.7, -1.4 + r], through: [13.7 + r, -1.4])) }
+  kure = revolve(kure_cizimi, axis: y, at: 13.7)
+  ic_duzluk = cut(below: xz(0.67))
+  // Burun kamerasının kovanı için pay.
+  sketch kamera_cizimi on yz(17) { pay = circle(d: 2, center: [0, -1.6]) }
+  kamera_payi = cut(kamera_cizimi)
+  // Yusufçuk gözündeki petek düzeninden esinlenen altıgen mercekler.
+  sketch mercek_cizimi on xz(1.73) { mercekler = repeat(ngon(6, across: 0.47), at: [[11.275, -2.240], [11.275, -1.680], [11.275, -1.120], [11.275, -0.560], [11.760, -2.520], [11.760, -1.960], [11.760, -1.400], [11.760, -0.840], [11.760, -0.280], [12.245, -2.800], [12.245, -2.240], [12.245, -1.680], [12.245, -1.120], [12.245, -0.560], [12.245, 0.000], [12.730, -2.520], [12.730, -1.960], [12.730, -1.400], [12.730, -0.840], [12.730, -0.280], [13.215, -2.800], [13.215, -2.240], [13.215, -1.680], [13.215, -1.120], [13.215, -0.560], [13.215, 0.000], [13.700, -2.520], [13.700, -1.960], [13.700, -1.400], [13.700, -0.840], [13.700, -0.280], [14.185, -2.800], [14.185, -2.240], [14.185, -1.680], [14.185, -1.120], [14.185, -0.560], [14.185, 0.000], [14.670, -2.520], [14.670, -1.960], [14.670, -1.400], [14.670, -0.840], [14.670, -0.280], [15.155, -2.800], [15.155, -2.240], [15.155, -1.680], [15.155, -1.120], [15.155, -0.560], [15.155, 0.000], [15.640, -2.520], [15.640, -1.960], [15.640, -1.400], [15.640, -0.840], [15.640, -0.280], [16.125, -2.240], [16.125, -1.680], [16.125, -1.120], [16.125, -0.560], [16.610, -1.960], [16.610, -1.400], [16.610, -0.840]]) }
+  mercekler = extrude(mercek_cizimi, 0.05, wrap: kure.sides)
+  frame merkez = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,14 @@
+partdown 2
+part "Menteşe pimi" {
+  material "304 stainless"
+  color "#d9dcdf"
+  bought
+  designation "Çelik pim, çap 0,5 x {boy} mm"
+
+  param boy: length = 1.7 in 1.6..2.4 "Boy"
+  // Kanat çırpma ekseni olan ince pim.
+  sketch pim_cizimi on xy { pim = circle(d: 0.5) }
+  pim = extrude(pim_cizimi, boy, both: true)
+  uc_pahlari = chamfer(edges(pim, circular), 0.06)
+  frame orta = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
