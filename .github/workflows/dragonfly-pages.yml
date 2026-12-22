@@ -1,0 +1,61 @@
+name: Dragonfly X4 · GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/uygulama/**"
+      - ".github/workflows/dragonfly-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/uygulama/
+      - name: Demoyu ve ana sayfa yönlendirmesini hazırla
+        run: |
+          mkdir -p _site/dragonfly-x4
+          cp -R yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/uygulama/. _site/dragonfly-x4/
+          test -s _site/dragonfly-x4/index.html
+          test -s _site/dragonfly-x4/js/main.js
+          test -s _site/dragonfly-x4/vendor/three/three.module.js
+          cat > _site/index.html <<'HTML'
+          <!doctype html>
+          <html lang="tr">
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <meta http-equiv="refresh" content="0; url=./dragonfly-x4/">
+          <title>Dragonfly X4 · Türkişi Engineering</title>
+          <a href="./dragonfly-x4/">Dragonfly X4 canlı demosunu aç</a>
+          </html>
+          HTML
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}dragonfly-x4/
+    steps:
+      - name: GitHub Pages ile yayımla
+        id: deployment
+        uses: actions/deploy-pages@v4

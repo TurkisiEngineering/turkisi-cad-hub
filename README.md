@@ -25,7 +25,7 @@
 ## Dragonfly X4 · Dört kanatlı mikro robot
 
 <p align="center">
-  <a href="yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/">
+  <a href="https://turkisiengineering.github.io/turkisi-cad-hub/dragonfly-x4/">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/gorsel/dragonfly-x4-onizleme.png">
       <img src="yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/gorsel/dragonfly-x4.webp" width="100%" alt="Dragonfly X4’ün dört kanadı 90° faz farkıyla çırpılıyor. Mavi ve yeşil izler kanat uçlarının yolunu gösteriyor.">
@@ -33,11 +33,11 @@
   </a>
 </p>
 
-[**3B simülasyonu indir (ZIP)**](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip) · [CAD modeli ve ölçümler](yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/) · [Yayındaki tüm projeler](yayinlar/2026-12-22-opus-56-cad/)
+[**Canlı demo →**](https://turkisiengineering.github.io/turkisi-cad-hub/dragonfly-x4/) · [Çevrimdışı sürüm (ZIP)](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip) · [CAD modeli ve ölçümler](yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/) · [Yayındaki tüm projeler](yayinlar/2026-12-22-opus-56-cad/)
 
 **Arka kanatlar çeyrek çevrim önden giderse ne olur?** Mavi ve yeşil izler, ön ve arka kanat uçlarının izlediği yolları gösteriyor. Yayında hazırladığımız 30 Hz’lik hareketi burada 60 kat yavaşlattık.
 
-ZIP’i çıkarıp `dragonfly-x4-tek-dosya.html` dosyasını tarayıcıda açın. **Sunumu başlat** ile bir dakikalık turu izleyin veya faz farkını değiştirip kanatları karşılaştırın. Modelin uçuşu doğrulanmadı.
+Görsele tıklayıp modeli doğrudan tarayıcıda açın. **Sunumu başlat** ile bir dakikalık turu izleyin veya **Karşı faz 180°** seçeneğiyle kanatların hareketini karşılaştırın. Telefonda önce **Kontrol** panelini açın. Modelin uçuşu doğrulanmadı.
 
 ---
 
