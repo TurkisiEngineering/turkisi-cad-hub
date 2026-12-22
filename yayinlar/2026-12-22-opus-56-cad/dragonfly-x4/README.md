@@ -5,7 +5,7 @@
 22 Aralık 2026 canlı yayınında tek bir yazılı prompttan kuruldu. Claude Opus 5.6 iki çıktı hazırladı: tarayıcıda çalışan etkileşimli bir 3B simülasyon ve claude.ai içindeki 3D Builds'te bir CAD modeli.
 
 <p align="center">
-  <a href="https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip">
+  <a href="https://turkisiengineering.github.io/turkisi-cad-hub/dragonfly-x4/">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gorsel/dragonfly-x4-onizleme.png">
       <img src="gorsel/dragonfly-x4.webp" width="100%" alt="Dragonfly X4’ün dört kanadı 90° faz farkıyla çırpılıyor. Mavi ve yeşil izler kanat uçlarının yolunu gösteriyor.">
@@ -13,7 +13,7 @@
   </a>
 </p>
 
-[**3B simülasyonu indir (ZIP)**](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip) · [Tam kontrol panelini gör](gorsel/arayuz.jpg) · [Montaj STEP dosyası](cad/dragonfly-x4-montaj.step)
+[**Canlı demo →**](https://turkisiengineering.github.io/turkisi-cad-hub/dragonfly-x4/) · [Çevrimdışı sürüm (ZIP)](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip) · [Tam kontrol panelini gör](gorsel/arayuz.jpg) · [Montaj STEP dosyası](cad/dragonfly-x4-montaj.step)
 
 Önizlemede arka kanat çifti, ön çiftten 90° önde. Modeldeki 30 Hz’lik hareketin bir çevrimi burada iki saniye sürüyor. Renkli izler kanat uçlarının yörüngelerini gösteriyor.
 
@@ -26,9 +26,11 @@
 
 ## Hemen deneyin
 
-1. [ZIP dosyasını indirin](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip) ve çıkarın.
-2. `dragonfly-x4-tek-dosya.html` dosyasını WebGL 2 destekleyen bir tarayıcıda açın. İnternet bağlantısı gerekmez.
-3. **Sunumu başlat** ile 60 saniyelik turu izleyin. Esc ile turdan çıkıp **Kanat kökü** veya **İç aktarım** görünümünü seçin.
+1. [Canlı demoyu açın](https://turkisiengineering.github.io/turkisi-cad-hub/dragonfly-x4/). WebGL 2 destekleyen bir tarayıcı yeterli.
+2. **Sunumu başlat** ile 60 saniyelik turu izleyin. **Sunumu durdur** ile turdan çıkıp **Kanat kökü** veya **İç aktarım** görünümünü seçin.
+3. **Karşı faz 180°** ile **Eşzamanlı 0°** arasında geçiş yapın. Dar ekranlarda bu seçenekler **Kontrol** panelinde. **Tek kare ilerlet** her basışta çevrimi 5° ilerletir.
+
+**Çevrimdışı kullanım** için [ZIP dosyasını indirin](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-22-opus-56-cad/dragonfly-x4/dragonfly-x4.zip), çıkarın ve `dragonfly-x4-tek-dosya.html` dosyasını tarayıcıda açın.
 
 [Tek HTML dosyasını](dragonfly-x4-tek-dosya.html) doğrudan da indirebilirsiniz. Kaynak kodla çalışmak için `uygulama/` klasöründe `python -m http.server` çalıştırıp `http://localhost:8000` adresini açın.
 
