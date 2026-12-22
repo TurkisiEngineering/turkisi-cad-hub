@@ -1,6 +1,6 @@
 # P26 · İğne valf
 
-[← Yayın dosyaları](../README.md) · [Şartname](https://github.com/TurkisiEngineering/turkisi-cad/tree/main/benchmark/specs/P26-igne-valf) · [Yapım notları](NOTLAR.md)
+[← Yayın dosyaları](../README.md) · [Canlı yayın](https://www.youtube.com/watch?v=BYmoY9qsriU) · [Şartname](https://github.com/TurkisiEngineering/turkisi-cad/blob/main/benchmark/specs/P26-igne-valf/spec.md) · [Yapım notları](NOTLAR.md)
 
 22 Aralık 2026 canlı yayınında, yalnız yazılı şartnameden kuruldu. Claude Opus 5.6, modeli claude.ai içindeki 3D Builds'te hazırladı. Görsel ya da teknik resim verilmedi.
 
@@ -36,6 +36,14 @@ Hacimler, teslim STEP dosyaları OpenCascade ile açılıp ince ağ üzerinden �
 | H2 Set vidası | [H2-set-vidasi](step/H2-set-vidasi.step) | [set_screw](kaynak/set_screw.part.txt) |
 
 STEP dosyaları mm birimindedir ve bütün gövdeler şartnamenin global çerçevesindedir (valf ekseni Y). `kaynak/` klasöründe 3D Builds'in metin tabanlı CAD dosyaları (Partdown) ile deneme ve montaj sekmeleri var.
+
+Montajdaki dosya adlarıyla eşleştirmek için kaynakların bir kopyasında yalnızca sondaki `.txt` uzantısını kaldırın. Örneğin `main.asm.txt` dosyası `main.asm`, `stem.part.txt` dosyası `stem.part` olur. Montajın kullandığı parçaları aynı klasörde tutun.
+
+## STEP dosyalarının yeniden kontrolü
+
+FreeCAD 26.3 ile montajı ve yedi parça dosyasını ayrı ayrı açtık. Montajda yedi geçerli katı var. Her katının hacmi ve ağırlık merkezi kendi STEP dosyasındaki değerlerle eşleşti. Y eksenindeki toplam yükseklik 77,216 mm. Şartnamenin koruduğu mil ve gövde kesişimi 107,73 mm³.
+
+FreeCAD montaj hacmini 24 049,57 mm³ hesapladı. Üst tablodaki 24 048,99 mm³ değeri ince ağ hesabından geliyor. İki yöntemin farkı 0,58 mm³. [Ölçüm notları](NOTLAR.md#ölçerken-dikkat) helisel yüzeylerin hesaba etkisini açıklıyor.
 
 ## Bilmeniz gerekenler
 
