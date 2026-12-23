@@ -1,0 +1,287 @@
+{
+ "V0": {
+  "value": 1488,
+  "how": "eval çıktısındaki katı gövde sayısı; GLB ağındaki gövde sayısı 1488"
+ },
+ "V1": {
+  "value": 505663747.1466624,
+  "how": "1488 gövdenin eval hacimlerinin toplamı; ağ hacmi toplamı 505559500.1495875"
+ },
+ "V2": {
+  "value": [
+   -1095.9584114227032,
+   1958.0
+  ],
+  "how": "gövde sınır kutularının (eval) birleşimi, θ=0; ağ köşelerinden [-1095.95654296875, 1958.0]"
+ },
+ "V3": {
+  "value": [
+   -1108.0000000000002,
+   886.0000000000002
+  ],
+  "how": "gövde sınır kutularının (eval) birleşimi, θ=0; ağ köşelerinden [-1107.9918212890625, 885.9917602539062]"
+ },
+ "V4": {
+  "value": [
+   -840.0000000000001,
+   754.2303678074717
+  ],
+  "how": "gövde sınır kutularının (eval) birleşimi, θ=0; ağ köşelerinden [-840.0, 754.2278442382812]"
+ },
+ "V5": {
+  "value": 1,
+  "how": "eval: 1488 gövdenin hepsi closed=true, atlanan açık gövde 0"
+ },
+ "D1": {
+  "value": 266.70000000000016,
+  "how": "istasyon 4 mandreninin burnu (MT_burun_4) dış uç halka yüzünün alan merkezi Z; koni ekseni denetimi 266.69999999999965"
+ },
+ "D2": {
+  "value": 266.82700000000006,
+  "how": "DH_zimba_gomlek R 44.45 dış yüzünün ekseni, Z"
+ },
+ "D3": {
+  "value": 556.6000003325607,
+  "how": "EN_T_mil ve EN_M_mil alt uç yüzlerinin alan merkezleri arası yatay uzaklık; silindir eksenleriyle 556.6000003325607"
+ },
+ "D4": {
+  "value": 620.199999502261,
+  "how": "EN_M_mil ve EN_A_mil alt uç yüzlerinin alan merkezleri arası yatay uzaklık; silindir eksenleriyle 620.1999995022613"
+ },
+ "D5": {
+  "value": 64.99999999999999,
+  "how": "AnaMil_govde uç yüzünün alanından çap (2·√(alan/π)); silindir yüzünden 65.0"
+ },
+ "D6": {
+  "value": -333.99999999999994,
+  "how": "AnaMil_govde uç yüzünün alan merkezi Z"
+ },
+ "D7": {
+  "value": 31.750000000000014,
+  "how": "SA_kaide üst ve alt düzlem yüzleri arası uzaklık (model.faces)"
+ },
+ "D8": {
+  "value": 2452.0,
+  "how": "SA_kaide ±X yan düzlem yüzleri arası uzaklık (model.faces)"
+ },
+ "D9": {
+  "value": 2489.2,
+  "how": "ayar vidaları SA_ayar_00 ve SA_ayar_10 silindir eksenleri arası X; ayak tabanlarıyla 2489.2"
+ },
+ "D10": {
+  "value": 7,
+  "how": "MT_mandren_* gövdeleri; ağırlık merkezlerinin taret ekseni çevresindeki ardışık açı aralıkları [51.429, 51.429, 51.429, 51.429, 51.429, 51.429, 51.429]"
+ },
+ "D11": {
+  "value": 7,
+  "how": "AgizTareti oluşumundaki AT_kalip gövdeleri; açı aralıkları [51.429, 51.429, 51.429, 51.429, 51.429, 51.429, 51.429]"
+ },
+ "D12": {
+  "value": 5,
+  "how": "TT_cene yerleşimleri (TT_cene_govde kopyaları); açı aralıkları [72.0, 72.0, 72.0, 72.0, 72.0]"
+ },
+ "D13": {
+  "value": 22.225000000000026,
+  "how": "EN_T_makara1 sapının uç yüz alanından çap; silindir yüzünden 22.224999999999653"
+ },
+ "D14": {
+  "value": 111.29983293221213,
+  "how": "IS_A4_govde ağ köşelerinin koni ekseni (model.faces) doğrultusundaki yayılımı"
+ },
+ "D15": {
+  "value": 89.57645200000002,
+  "how": "IS_A4_govde kesin sınır kutusu Z boyu (inspect.measure); ağdan 89.5764465332031"
+ },
+ "D16": {
+  "value": 48.17999999999988,
+  "how": "AT_itici_pimi: omuz düzlemi (alan 1270.262) ile segman kanalının uçtaki düzlemi arası, düzlem normali boyunca"
+ },
+ "D17": {
+  "value": -51.42857142857143,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; MandrenTareti'nin gövde dönmesi θ=360"
+ },
+ "D18": {
+  "value": 51.42857142857142,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; AgizTareti'nin gövde dönmesi θ=360"
+ },
+ "D19": {
+  "value": 72.0,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; TransferTareti'nin gövde dönmesi θ=360"
+ },
+ "D20": {
+  "value": 0.00041336143781277193,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; θ 0-200 arasındaki 201 konumun en büyük mutlak dönmesi (yalnız altı açıda 0.00014706013016195133)"
+ },
+ "D21": {
+  "value": 0.00041336143781414513,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; θ 0-200 arasındaki 201 konumun en büyük mutlak dönmesi (yalnız altı açıda 0.00014706013016472548)"
+ },
+ "D22": {
+  "value": 0.0005787060129401557,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; θ 0-200 arasındaki 201 konumun en büyük mutlak dönmesi (yalnız altı açıda 0.00020588418222345023)"
+ },
+ "D23": {
+  "value": 360.0,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; sekiz istasyon milinin dönmesi, 360'tan en çok ayrılan: {'J_mil_DI': 360.0, 'J_mil_DI1': 360.0, 'J_mil_DH': 360.0, 'J_mil_DS': 360.0, 'J_mil_IK': 360.0, 'J_mil_OK': 360.0, 'J_mil_SK': 360.0, 'J_mil_YG': 360.0}"
+ },
+ "D24": {
+  "value": 720.0,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; IK_kafa'nın bağıl dönmesi, açılmış"
+ },
+ "D25": {
+  "value": 1800.0,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; DS_ig'in bağıl dönmesi, açılmış"
+ },
+ "D26": {
+  "value": 90.0,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; BS_kafa'nın dönmesi"
+ },
+ "D27": {
+  "value": 17.997268530530278,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_SR_pabuc: mutlak(θ=100 − θ=280); bütün çevrimde en büyük−en küçük 18.002367923314125"
+ },
+ "D28": {
+  "value": 12.508368599278025,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_SR_pim: mutlak(θ=150 − θ=0); bütün çevrimde en büyük−en küçük 12.513595488824327"
+ },
+ "D29": {
+  "value": 44.500038547712066,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_DH_cekme: mutlak(θ=110 − θ=0); bütün çevrimde en büyük−en küçük 44.50008818201159"
+ },
+ "D30": {
+  "value": 13.600000425158981,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_DH_zimba en büyük (θ=30) − en küçük (θ=210), 361 konum"
+ },
+ "D31": {
+  "value": 40.00003967022488,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_di1: mutlak(θ=80 − θ=215); bütün çevrimde en büyük−en küçük 40.000341548664885"
+ },
+ "D32": {
+  "value": 40.000039613281075,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_di: mutlak(θ=80 − θ=215); bütün çevrimde en büyük−en küçük 40.0003415528825"
+ },
+ "D33": {
+  "value": 31.999970470083642,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_ik: mutlak(θ=93 − θ=242); bütün çevrimde en büyük−en küçük 32.00011354171921"
+ },
+ "D34": {
+  "value": 32.000036823060114,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_AI_OK: mutlak(θ=97 − θ=232); bütün çevrimde en büyük−en küçük 32.00017919386827"
+ },
+ "D35": {
+  "value": 32.00003685118488,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_AI_SK: mutlak(θ=97 − θ=232); bütün çevrimde en büyük−en küçük 32.00017919021931"
+ },
+ "D36": {
+  "value": 45.00008287385036,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_AI_YG_kizak: mutlak(θ=80 − θ=0); bütün çevrimde en büyük−en küçük 45.000247350143695"
+ },
+ "D37": {
+  "value": 21.300074475301933,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_DS_k1: mutlak(θ=100 − θ=280); bütün çevrimde en büyük−en küçük 21.300336459576304"
+ },
+ "D38": {
+  "value": 12.899917249793226,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; (J_DS_k2−J_DS_k1): mutlak(θ=100 − θ=280)"
+ },
+ "D39": {
+  "value": 10.000343950735951,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_AT_itici_4: mutlak(θ=360 − θ=0); bütün çevrimde en büyük−en küçük 10.00045973808703"
+ },
+ "D40": {
+  "value": 7.901668969590147,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_MT_mil3: mutlak(θ=0 − θ=360); bütün çevrimde en büyük−en küçük 7.902798215443542"
+ },
+ "D41": {
+  "value": 14.999972200277455,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_MT_kiskac2: mutlak(θ=0 − θ=180); bütün çevrimde en büyük−en küçük 15.000101109911213"
+ },
+ "D42": {
+  "value": 11.999999890055534,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_TT_surgu_3: mutlak(θ=0 − θ=60); bütün çevrimde en büyük−en küçük 12.000078452301295"
+ },
+ "D43": {
+  "value": 0.0031203016596776934,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_SR_kanatA, 13 açı; en büyük fark θ=120"
+ },
+ "D44": {
+  "value": 0.003278622413617427,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_SR_kanatB, 13 açı; en büyük fark θ=120"
+ },
+ "D45": {
+  "value": 0.005774070840594447,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_SR_pabuc, 13 açı; en büyük fark θ=240"
+ },
+ "D46": {
+  "value": 0.0006456810454125161,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_DH_cekme, 13 açı; en büyük fark θ=180"
+ },
+ "D47": {
+  "value": 0.0004486429108214729,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_di, 13 açı; en büyük fark θ=210"
+ },
+ "D48": {
+  "value": 0.0006148544054376259,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_ik, 13 açı; en büyük fark θ=180"
+ },
+ "D49": {
+  "value": 0.00046986310987584545,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_DS_k2, 13 açı; en büyük fark θ=210"
+ },
+ "D50": {
+  "value": 0.0005479541369930452,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_AI_OK, 13 açı; en büyük fark θ=330"
+ },
+ "D51": {
+  "value": 0.000203501754182156,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_AI_YG_kizak, 13 açı; en büyük fark θ=150"
+ },
+ "D52": {
+  "value": 0.0044482564218917275,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_BS_pim, 13 açı; en büyük fark θ=240"
+ },
+ "D53": {
+  "value": 0.0023986339585961858,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_MT_mil3, 13 açı; en büyük fark θ=300"
+ },
+ "D54": {
+  "value": 0.007792303743431983,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_MT_kiskac2, 13 açı; en büyük fark θ=120"
+ },
+ "D55": {
+  "value": 0.0007257024300706405,
+  "how": "θ 0-360, 1° adımlı motion.export konumlarından; J_AT_itici_4, 13 açı; en büyük fark θ=330"
+ },
+ "D56": {
+  "value": 2.281385346236675e-05,
+  "how": "θ=0: 7 çenenin kesin ağırlık merkezi (inspect.measure) yönü ile en yakın mandrenin ağ ağırlık merkezi yönü farkı"
+ },
+ "D57": {
+  "value": 12.000000288972045,
+  "how": "7 kopyada MT_eks_plaka ve MT_eks_pim silindir eksenleri arası yatay uzaklık, 12'den en çok ayrılan"
+ },
+ "D58": {
+  "value": 2.783466754863184e-07,
+  "how": "θ=0,90,180,270, 7 kopya: bilezik ekseninin MT_mil_pim iç uç düzlemine uzaklığı − 14; 361 konumda en büyük 2.786098658447145e-07 (θ=319)"
+ },
+ "D59": {
+  "value": 0.01315614827876464,
+  "how": "θ=0: EN_T_globoid_kam ile 10 makaranın her biri inspect.clearance (tolerance 1e-7), en küçük: EN_T_makara1; girişim yok; 1 mm'den yakın: 4"
+ },
+ "D60": {
+  "value": 0.01808148800506414,
+  "how": "θ=0: EN_M_globoid_kam ile 7 makaranın her biri inspect.clearance (tolerance 1e-7), en küçük: EN_M_makara7; girişim yok; 1 mm'den yakın: 2"
+ },
+ "D61": {
+  "value": 0.018010983767994582,
+  "how": "θ=0: EN_A_globoid_kam ile 7 makaranın her biri inspect.clearance (tolerance 1e-7), en küçük: EN_A_makara1; girişim yok; 1 mm'den yakın: 2"
+ },
+ "D62": {
+  "value": 0,
+  "how": "kendi taramam: 361 konum (1°), 9563 yakın çift, 1024445 çift-konum, FCL + Manifold ağ; derinliği 0.01 mm üstünde 319 çift, 16'sı Ek B'de; kalan 303 çift, ağda en derin oldukları açılarda (46 farklı açı) toplam 360 inspect.clearance ölçümüyle ölçüldü, en büyük kesin derinlik 0.00016676013445508913 mm; clearance'ın sonuç vermediği 5 sıkı geçme model.faces yarıçap ve eksenleriyle denetlendi (en büyük 0.000145 mm)"
+ },
+ "D63": {
+  "value": 0,
+  "how": "GLB ağında 1 µm'ye yuvarlanıp birleştirilen köşelerle bağlantısız parça sayısı 1'den büyük gövdeler (1488 gövde)"
+ }
+}

@@ -22,6 +22,31 @@
 
 ---
 
+## Tek mil, üç taret · Karton bardak makinesi
+
+<p align="center">
+  <a href="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/gorsel/genel.jpg">
+      <img src="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/gorsel/genel.gif" width="100%" alt="PMC-1002 karton bardak makinesi çalışıyor: besleme kafası düz kartonu alıyor, üç taret adım adım dönüyor, istasyonlar bardağı sarıyor ve ağzını kıvırıyor.">
+    </picture>
+  </a>
+</p>
+
+**Düz karton nasıl bardağa dönüşür?** PMC-1002'de üç taret ve bütün istasyonlar aynı ana milden çalışıyor. Mil bir tur dönünce taretler bir adım ilerliyor ve makineden bir bardak çıkıyor. Makineyi, yayımlanmış belgelerdeki ölçülerden yola çıkarak Claude Opus 5.6 SolidCraft'ta kurdu: 1566 gövde, 68 senkron hareket.
+
+| Kanatlar kartonu mandrene sarıyor | Makine gizli, yalnız kartonlar |
+|:---:|:---:|
+| <a href="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/"><img src="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/gorsel/sarma.gif" width="390" alt="Turuncu kanatlar alttan kalkıp kartonu mandrenin çevresine sarıyor"></a> | <a href="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/"><img src="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/gorsel/karton.gif" width="390" alt="Düz taslaklar soldan geliyor, sarılıyor, dibi takılıyor ve ağzı kıvrılmış bardak olarak çıkıyor"></a> |
+| **Üç globoid kam, üç taret** | **Ağız kıvırma** |
+| <a href="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/"><img src="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/gorsel/taretler.gif" width="390" alt="Ana mildeki üç globoid kam transfer, mandren ve ağız taretlerini döndürüyor"></a> | <a href="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/"><img src="yayinlar/2026-12-24-pmc-1002-bardak-makinesi/gorsel/agiz.gif" width="390" alt="Turuncu kıvırma kafaları bardağın ağzına yanaşıp geri çekiliyor"></a> |
+
+[**Projeyi incele →**](yayinlar/2026-12-24-pmc-1002-bardak-makinesi/) · [SolidCraft dosyasını indir](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-24-pmc-1002-bardak-makinesi/pmc-1002-r3.sc) · [STEP indir (ZIP)](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-24-pmc-1002-bardak-makinesi/pmc-1002-r3.step.zip) · [3B görüntüleyiciyi indir (ZIP)](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-24-pmc-1002-bardak-makinesi/Goruntuleyici.zip)
+
+İkinci revizyonda 69 ölçünün hepsi doğruydu, ama bağımsız inceleme makaraları kamda tutan yayların eksik olduğunu buldu. Üçüncü revizyonda yaylar eklendi; bu sürüm bağımsız olarak yeniden incelenmedi. Zamanlama varsayımdır, sonuçlar CAD ölçümü ve hesaptır, prototip yapılmadı. Model bizim mühendislik yorumumuzdur, PMC'nin çizimi değildir.
+
+---
+
 ## Tek motor, altı istasyon · Burç montaj makinesi
 
 <p align="center">
