@@ -1,0 +1,392 @@
+﻿modul;id;ne;nominal;tol;birim;sinif;kaynak;olcum
+genel;n_uretim;azami üretim hızı;300;;adet/dk;B;S1 s.2;
+genel;n_tasarim;tasarım hızı;330;;adet/dk;B;S1 s.2;
+genel;ENDEKS_BAS;ana mil açısı, θ=0 durak başlangıcı;200;;°;V;"US5337622A PDF s.13: klasik endeksli taret örneği 160° hareket / 200° durak; PMC-1002 için yayımlanmış değer yok";
+genel;ENDEKS_ACI;üç taret aynı pencerede ilerler;160;;°;V;US5337622A PDF s.13;
+genel;Z_MANDREN;mandren ekseninin kaide üstünden yüksekliği;266,7;;mm;B;INST 106.1 s.2 (10,500 in);
+genel;Z_DIP;dip hazırlama ve dip son işlem istasyon ekseni;266,827;;mm;B;INST 106.1 s.2 (+0,005 in);
+genel;Z_ZEMIN;"zemin; kaide üstü 0";-840;;mm;Ö;S1 s.2 yan görünüş, 79 in = 163 px ölçeği (±15 mm);
+genel;KAIDE_KALINLIK;kaide plakası;31,75;;mm;Ö;INST 98.1 çizimi, ≈31 mm;
+genel;KAIDE_X;kaide plakasının X sınırları;-968 / 1484;;mm;Ö;"S1 s.2 plan; ölçek yazılı 98 in ayak aralığından";
+genel;KAIDE_Y;kaide plakasının Y sınırları;-923 / 701;;mm;Ö;S1 s.2 plan;
+genel;N_M;mandren sayısı;7;;adet;Ö;"S1 s.2 planı görsel sayımı; INST 90.3 yedi takipçi seti yalnız endeks kamı içindir, yazılı mandren adedi yok";
+genel;N_A;ağız kalıbı sayısı;7;;adet;Ö;S1 plan ve US7686753B2 Şekil 1 sayımı;
+genel;N_T;transfer tutucu modülü sayısı;5;;adet;H;"S1 s.2 sayımı; SB 229.1 on takipçi / INST 90.3 çift ağız = 5 bölüntü; SB 217.2 beş adaptör plakası";
+genel;L_TM;transfer-mandren eksen uzaklığı;556,6;;mm;Ö;S1 s.2 plan;
+genel;L_MA;mandren-ağız eksen uzaklığı;620,2;;mm;Ö;S1 s.2 plan;
+genel;A_MA;mandrenden ağız taretine doğrultu;10,404;;°;Ö;S1 s.2 plan (610, 112);
+genel;C_T;transfer endeks eksen aralığı;190,5;;mm;Ö;SB 229.1 vektör çizimi (7,50 in), 7/8 in saplamaya göre ölçek;
+genel;C_M;mandren endeks eksen aralığı;342,9;;mm;V;"US5544537A Şekil 1 ≈340 mm; 13,5 in seçildi";
+genel;BETA;ana milin planda +X ile açısı;20,2275;;°;H;"tek doğrusal mil, C_T ve C_M koşulundan; servis fotoğrafı ≈18°, US5544537A ≈20°";
+genel;C_A;ağız endeks eksen aralığı;237,0859;;mm;H;"doğrusal mil koşulu; US5544537A Şekil 1 ≈245 mm";
+genel;Z_MIL;ana mil ekseni;-334;;mm;V;"INST 226.1 kesiti: takipçi ekseni alt gövdenin üst ucundan 334 mm aşağıda; gövde üst ucunun kaide üstünde olması varsayım";
+genel;GLOB_T;transfer;C 190,5, Rf 104, Ro 19,05, B 22,225, Z 10, H 2, W 63,5, yon 1;;mm;Ö;"SB 229.1 (10 takipçi, 1½ in makara, uç R115, kam boyu 5 in); INST 90.3 çift ağız";
+genel;GLOB_M;mandren;C 342,9, Rf 160, Ro 31,75, B 38,1, Z 7, H 1, W 114, yon -1;;mm;V;"INST 90.3 fotoğraf ölçeği makara ≈68 mm, US5544537A kam boyu ≈228 mm; 2½ in makara seçildi. SB 082.1 eski kodu 2 in";
+genel;GLOB_A;ağız;C 237,0859, Rf 129, Ro 28,575, B 31,75, Z 7, H 1, W 91, yon 1;;mm;V;"INST 90.3 fotoğraf ölçeği makara ≈58 mm, US5544537A kam boyu ≈182 mm; 2¼ in makara seçildi. SB 082.1 (model adı yok) 1½ in yazar";
+genel;AYAK_X;X yönünde ayak aralığı;2489,2;;mm;B;S1 s.2: 98 in, plan ve ön görünüşte köşe ayaklarının eksenleri arası;
+genel;AYAK_Y;Y yönünde ayak aralığı;1884;;mm;Ö;S1 s.2 plan: ayak merkezleri kaide plakasının dışında;
+genel;KAM_BOSLUK;endeks kamı-makara boşluğu;0,018;;mm;H;yazılı 0,0025-0,033 mm aralığının (INST 90.3, B) ortası;
+genel;BARDAK_AGIZ;kıvrık ağız dış çapı;89,6;;mm;B;Huhtamaki 50001881 (12 oz);
+genel;BARDAK_TABAN;taban dış çapı;59,9;;mm;B;Huhtamaki 50001881 (12 oz);
+genel;BARDAK_BOY;bitmiş bardak boyu;111,3;;mm;B;Huhtamaki 50001881 (12 oz);
+genel;KIVRIM;ağız kıvrımı kalınlığı;3,5;;mm;B;Huhtamaki 50001881 (12 oz);
+genel;T_GOVDE;gövde kartonu;0,42;;mm;V;"malzeme seçimi: başka üreticinin 12 oz kartonu 0,419 mm (US12234059B2 Tablo 1); TruServ 419 mikron sınıfı";
+genel;T_DIP;dip kartonu;0,3;;mm;V;"malzeme seçimi. TruServ föyünde dip kartonu 0,315 mm (kaplamasız), bir yüzü kaplı 0,348 mm; model ince sınıfta (0,287 + kaplama) kalır";
+genel;DIP_GIRINTI;"taban kenarından diske; başka üreticinin bardağından";7,62;;mm;V;"Visstun C913 dip derinliği 0,300 in değerinden benzetildi; Huhtamaki hacim hesabı ≈6,3 mm verir";
+genel;DIP_ETEK;disk eteği;6,35;;mm;V;"kaynak yok; 7,62 mm girintiye sığan 1/4 in";
+genel;DIP_KATLAMA;gövdenin içe katlanan payı;6,8;;mm;V;girintiye sığma koşulu;
+genel;KIVRIM_PAYI;ağız kıvırma payı, kesik kenar kıvrık ağız düzleminden 9,6 mm ileride;9,7;;mm;H;π·(3,5−0,42);
+genel;DIKIS;yan dikiş bindirmesi;8;;mm;V;US7311243: 6,35-9,5 mm aralığı;
+genel;KONI;bardak yarı konikliği;6,04;;°;H;Huhtamaki ölçülerinden yarı koniklik;
+genel;D_MANDREN;mandren uç çapı;60,7;;mm;H;bardak iç çapı, disk düzleminde;
+genel;R_UC;mandren ucu (uzamış mil yüzü = burun kenarı = disk düzlemi);336;;mm;Ö;S1 plan 332-346 mm;
+genel;R_GOBEK_M;yedigen gövde iç teğet yarıçapı;150;;mm;V;"S1 planından ≈141 mm, US5752907 oranından 139,6 mm okunur; kıskaç milleri ve mil geri yayı için 150 seçildi";
+genel;R_KALIP;ağız kalıbı ön yüzü, ağız taret ekseninden;268;;mm;Ö;S1 plan ağız kalıbı flanşı R247-270;
+genel;R_GOBEK_A;ağız gövdesi iç teğet yarıçapı;145;;mm;V;"S1 planından ≈154 mm iç teğet okunur; itici yayı ve omuz konumu için 145 seçildi";
+genel;R_TRANSFER;transfer diski;205;;mm;Ö;S1 plan transfer diski ≈204-208 mm;
+genel;Z_TASLAK;taslak kartonun orta düzlemi;221,5;;mm;V;mandren altı ile 2-14 mm boşluk;
+genel;MIL_STROK;mandren mili uzama stroku;7,9;;mm;Ö;SB 177.1 Şekil 1: ≈0,13·D_s;
+genel;KISKAC_KALKIS;dikiş kıskacı kalkışı;15;;mm;Ö;US5752907 ≈0,24·D_s;
+genel;RS_DH;dip hazırlama;635;;mm;Ö;US5624367A Şekil 7: mil-mandren yüzü 299 mm;
+genel;RS_DI1;ön dip ısıtma (reformer heat);480;;mm;V;S1 plan istasyon gövdesi R≈370-840;
+genel;RS_DI;dip ısıtma;480;;mm;V;S1 plan;
+genel;RS_IK;içe kıvırma;438;;mm;Ö;US5556364A Şekil 5: geri konumda mil-disk düzlemi 102 mm;
+genel;RS_DS;dip son işlem;527,6;;mm;Ö;"US5569143A Şekil 5-6: mil-bardak kenarı 181-186 mm; SB 235.1 takım ön yüzü 168 mm";
+genel;RS_OK;ön kıvırma, ağız taretinden;440;;mm;V;S1 plan;
+genel;RS_SK;son kıvırma, ağız taretinden;440;;mm;V;S1 plan;
+genel;TUTUCU_R;"tutucu makarasının transfer ekseninden yarıçapı; makara ekseni radyal";146;;mm;V;;
+genel;TUTUCU_Z;tutucu kapalıyken makaranın alt noktası;176;;mm;V;;
+genel;TUTUCU_KALKIS;"makara kalkışı; açık konumda makara altı 188";12;;mm;V;;
+genel;PIM_ARALIK;tutucu kapalı, pim aşağıdayken makara-pim aralığı;0,508;;mm;B;"SB 195.1 (0,020 in); belge makine modeli yazmıyor";
+genel;PIM_YAY;açma pimi pabucunun ve kıskaç segmanının yarı açısı;13;;°;V;;
+genel;KISKAC_R;kıskaç mil çifti ve boyunduruk makarasının mandren ekseninden yarıçapı;124;;mm;Ö;US5752907 2,04·D_s;
+genel;KISKAC_MAK_D;boyunduruk makarası çapı, ekseni radyal;48;;mm;Ö;US5752907 0,79·D_s;
+genel;KISKAC_MAK_Z;kıskaç kapalıyken boyunduruk makarası merkezi;57,7;;mm;Ö;US5752907 3,45·D_s;
+genel;DH_EKS;kesme zımbası eksantriği (strok 13,6);6,8;;mm;Ö;US5624367A Şekil 7-14 eksantrik ≈6,8 mm;
+genel;DH_FAZ;kesme zımbası ön ölü noktası;30;;°;V;;
+genel;IK_DEVIR;içe kıvırma kafası;2;;dev/çevrim;V;"US5556364A 300-600 dev/dk; 300 adet/dk'da 600 dev/dk";
+genel;DS_DEVIR;tırtıllı merdane iğinin dönüşü;5;;dev/çevrim;V;"US5569143A en az 1, tipik 1¼ tur; durakta sığması için 1500 dev/dk";
+genel;ITICI_STROK;ağız kalıbı iticisi;10;;mm;V;"226-500 pimi (Ø19,1×114) arkadan itiliyor; strok yayımlanmamış";
+genel;BES_ORAN;besleme kafası;0,25;;dev/çevrim;H;4 vakum mili, çevrim başına bir taslak (INST 96.1);
+genel;yasa_dh_cekme;hareket yasası dh_cekme: düğümler (θ°, değer);"15→0; 105→44,5; 150→44,5; 240→0";;;V;"strok Ö US5624367A 44,5 mm; fazlar V";
+genel;yasa_dh_web;hareket yasası dh_web: düğümler (θ°, değer);"225→0; 318→1";;;V;dip bandı ilerlemesi (adım kesri), zımba geri konumdayken;
+genel;yasa_di1;hareket yasası di1: düğümler (θ°, değer);"-20→0; 75→40; 130→40; 215→0";;;V;"ön dip ısıtma memesi, strok V; US4490130A çevrimin ≈%50'si geride";
+genel;yasa_di;hareket yasası di: düğümler (θ°, değer);"-20→0; 75→40; 130→40; 215→0";;;V;dip ısıtma memesi;
+genel;yasa_ik;hareket yasası ik: düğümler (θ°, değer);"-22→0; 88→32; 142→32; 242→0";;;V;içe kıvırma taşıyıcısı, strok Ö US5556364A 32 mm;
+genel;yasa_ds1;hareket yasası ds1: düğümler (θ°, değer);"-50→0; 25→21,3; 159→21,3; 234→0";;;V;dip son işlem 1. kızak, strok Ö SB 235.1 kam 59→80,3;
+genel;yasa_ds2_ek;hareket yasası ds2_ek: düğümler (θ°, değer);"10→0; 45→12,9; 139→12,9; 174→0";;;V;2. kızağın göreli ilerlemesi, Ö SB 235.1 34,2−21,3;
+genel;yasa_sarma_pabuc;hareket yasası sarma_pabuc: düğümler (θ°, değer);"-20→0; 20→1; 160→1; 215→0";;;V;"alt pabuç kursu (0..1 kesir); taslağa değme θ≈354, taret 0,3 mm içinde durmuşken";
+genel;yasa_sarma_A;hareket yasası sarma_A: düğümler (θ°, değer);"12→0; 92→0,95; 107→1; 150→1; 222→0";;;V;"önce kapanan kanat (0..1 kesir); açılar Ö US3745891A Şekil 7: 80/15/35/72";
+genel;yasa_sarma_B;hareket yasası sarma_B: düğümler (θ°, değer);"20→0; 100→0,95; 115→1; 150→1; 222→0";;;V;sonra kapanan kanat, 8° geriden;
+genel;yasa_tutucu;hareket yasası tutucu: düğümler (θ°, değer);"14→0; 36→1; 780→1; 805→0";;;V;"tutucu açıklığı (0 kapalı,1 açık); θ, tutucunun sarma istasyonuna varışından; besleme istasyonu 2 çevrim sonra";
+genel;yasa_kiskac;hareket yasası kiskac: düğümler (θ°, değer);"105→1; 154→0; 1336→0; 1432→1";;;V;"dikiş kıskacı kalkışı (1 açık); θ, mandrenin sarma istasyonuna varışından";
+genel;yasa_pim_sarma;hareket yasası pim_sarma: düğümler (θ°, değer);"14→0; 36→1; 250→1; 308→0";;;V;sarma istasyonundaki tutucu açma pimi (0 aşağı, 1 yukarı);
+genel;yasa_pim_besleme;hareket yasası pim_besleme: düğümler (θ°, değer);"60→1; 85→0; 250→0; 308→1";;;V;besleme istasyonundaki tutucu açma pimi;
+genel;yasa_segman;hareket yasası segman: düğümler (θ°, değer);"105→1; 154→0; 250→0; 308→1";;;V;halka kamın sarma istasyonundaki hareketli segmanı (1 yukarı: kıskaç açık);
+genel;yasa_mil_uzama;hareket yasası mil_uzama: düğümler (θ°, değer);"240→0; 320→1; 1320→1; 1400→0";;;V;"mandren mili uzaması; θ, mandrenin dip ısıtma istasyonuna varışından";
+genel;yasa_itici;hareket yasası itici: düğümler (θ°, değer);"1728→0; 1796,8→1; 2008→1; 2080→0";;;V;"ağız kalıbı iticisi; θ, kalıbın alma istasyonuna varışından";
+genel;yasa_yaglama;hareket yasası yaglama: düğümler (θ°, değer);"0→0; 75→45; 110→45; 185→0";;;V;tamper/yağlama;
+genel;yasa_ok;hareket yasası ok: düğümler (θ°, değer);"-22→0; 92→32; 118→32; 232→0";;;V;ön kıvırma kafası;
+genel;yasa_sk;hareket yasası sk: düğümler (θ°, değer);"-22→0; 92→32; 118→32; 232→0";;;V;son kıvırma kafası;
+genel;yasa_isitici;hareket yasası isitici: düğümler (θ°, değer);"-25→0; 20→1; 175→1; 222→0";;;V;taslak ısıtıcıları yaklaşması;
+genel;yasa_devir_bardak;hareket yasası devir_bardak: düğümler (θ°, değer);"18→0; 112→1";;;V;"bardağın hava ile kalıba kayması (iş parçası, 0..1); sonraki çevrimde yeniden başlar";
+genel;yasa_tahliye_bardak;hareket yasası tahliye_bardak: düğümler (θ°, değer);"15→0; 120→1";;;V;bardağın tahliyesi (iş parçası);
+endeks;EN_T_C;T endeks eksen aralığı;190,5;0,01;mm;Ö;tasarim.GLOB_T;ana mil ekseni ile taret ekseni arası dik uzaklık
+endeks;EN_M_C;M endeks eksen aralığı;342,9;0,01;mm;V;tasarim.GLOB_M;ana mil ekseni ile taret ekseni arası dik uzaklık
+endeks;EN_A_C;A endeks eksen aralığı;237,086;0,01;mm;H;tasarim.GLOB_A;ana mil ekseni ile taret ekseni arası dik uzaklık
+endeks;EN_T_sap;transfer takipçisi sap çapı;22,225;0,01;mm;B;SB 229.1 (7/8 in);EN_T_makara1 sap silindiri
+isitma;DI-1;kızak stroku;40;0,01;mm;V;yayımlanmamış, tasarım varsayımı;J_di θ=100 ile θ=300 farkı
+isitma;DI-2;yay adedi;2;0;adet;B;SB 183.1 (2 x SP-12136), INST 90.3 (yaylı istasyon uyarısı);DI_yay1_s*, DI_yay2_s* gövdeleri
+isitma;DI-3;kam temas yarıçapı, kızak geride;103,55;0,01;mm;H;basınç açısı sınırından;DI_kam: mil ekseninden takipçi yönünde kam yüzü, θ=300
+isitma;DI-4;kam temas yarıçapı, kızak ileride;63,55;0,01;mm;H;strok 40 mm;DI_kam: aynı ölçü, θ=100
+isitma;DI-5;takipçi çapı;38,1;0,01;mm;V;1,5 in standart takipçi seçildi;DI_makara dış çapı
+isitma;DI-6;en büyük basınç açısı;25,2;0,2;°;H;sınır 30°;T.Y yasası ve RHO_GERI ile hesap
+isitma;DI-7;merkez eğrisinin en küçük dışbükey eğrilik yarıçapı;66,9;0,2;mm;H;takipçi yarıçapı 19,05'ten büyük olmalı;egrilik(M)
+isitma;DI-8;istasyon mili çapı;40;0,01;mm;V;yayımlanmamış, tasarım varsayımı;Mil_DI_govde çapı
+isitma;DI-9;kafa ekseninin kaide üstünden yüksekliği;266,7;0,01;mm;H;mandren merkezi (INST 106.1, B) ile eş eksenli;DI_meme ekseni Z
+isitma;DI1-1;kızak stroku;40;0,01;mm;V;yayımlanmamış, tasarım varsayımı;J_di1 θ=100 ile θ=300 farkı
+isitma;DI1-2;yay adedi;2;0;adet;B;SB 183.1 (2 x SP-12136), INST 90.3 (yaylı istasyon uyarısı);DI1_yay1_s*, DI1_yay2_s* gövdeleri
+isitma;DI1-3;kam temas yarıçapı, kızak geride;103,55;0,01;mm;H;basınç açısı sınırından;DI1_kam: mil ekseninden takipçi yönünde kam yüzü, θ=300
+isitma;DI1-4;kam temas yarıçapı, kızak ileride;63,55;0,01;mm;H;strok 40 mm;DI1_kam: aynı ölçü, θ=100
+isitma;DI1-5;takipçi çapı;38,1;0,01;mm;V;1,5 in standart takipçi seçildi;DI1_makara dış çapı
+isitma;DI1-6;en büyük basınç açısı;25,2;0,2;°;H;sınır 30°;T.Y yasası ve RHO_GERI ile hesap
+isitma;DI1-7;merkez eğrisinin en küçük dışbükey eğrilik yarıçapı;66,9;0,2;mm;H;takipçi yarıçapı 19,05'ten büyük olmalı;egrilik(M)
+isitma;DI1-8;istasyon mili çapı;40;0,01;mm;V;yayımlanmamış, tasarım varsayımı;Mil_DI1_govde çapı
+isitma;DI1-9;kafa ekseninin kaide üstünden yüksekliği;266,7;0,01;mm;H;mandren merkezi (INST 106.1, B) ile eş eksenli;DI1_meme ekseni Z
+isitma;DI-10;meme ucu ile disk düzlemi arası, ileri konum;4;0,02;mm;V;yayımlanmamış, tasarım varsayımı;DI_meme - REF_mandren3 uzaklığı, θ=100
+isitma;DI-11;meme ile gövde kartonu arası radyal boşluk;3,32;0,05;mm;H;kıvrılmamış kenarın iç yarıçapı 28,82;DI_meme - REF_bardak3 uzaklığı, θ=100
+isitma;DI-12;dış başlık ile gövde kartonu arası boşluk;3;en az;mm;H;sözleşme koşulu ≥3 mm;DI_baslik - REF_bardak3 uzaklığı, θ=100
+isitma;DI1-10;biçim halkası yarıçapı;29,33;0,01;mm;H;disk eteği ucunun iç yarıçapı 29.38 mm eksi 0,05;DI1_meme bilezik çapı / 2
+isitma;DI1-11;halka ucu ile disk düzlemi arası, ileri konum;1;0,02;mm;V;yayımlanmamış, tasarım varsayımı;DI1_meme - REF_mandren1 uzaklığı, θ=100
+dip_hazirlama;DH-01;çekme ekseni yüksekliği;266,827;0,01;mm;B;INST 106.1 s.2 (10,500+0,005 in);DH_cekme_mili silindir ekseni Z
+dip_hazirlama;DH-02;çekme stroku;44,5;0,01;mm;Ö;US5624367A Şekil 7-8 (±1,5);J_DH_cekme θ=120 eksi θ=0
+dip_hazirlama;DH-03;çekme yasası sapması;0;0,01;mm;H;T.Y['dh_cekme'];J_DH_cekme ile yasa farkı, 20+ açı
+dip_hazirlama;DH-04;üst kam en küçük/en büyük yarıçapı;39,4 / 83,9;0,02;mm;Ö;US5624367A Şekil 7-8: 39,4 / 84,4;DH_kam_ust yan yüzü
+dip_hazirlama;DH-05;ön+arka temas yarıçapı toplamı;123,9;0,02;mm;Ö;US5624367A Şekil 7-8;DH_makara_on/arka eksen aralığı 168,35 - 44,45
+dip_hazirlama;DH-06;kam basınç açısı (en büyük);31,6;0,2;°;H;"yasa ve temas yarıçapından; ≤30° kuralını 1,6° aşar";"üst kam θ=53,5; alt kam 31,4°"
+dip_hazirlama;DH-07;kam merkez eğrisi dışbükey eğrilik yarıçapı;54,3;0,5;mm;H;"sc.egrilik; makara yarıçapı 22,2";üst 54,3 alt 54,8
+dip_hazirlama;DH-08;zımba stroku;13,6;0,01;mm;Ö;US5624367A Şekil 8-14, eksantrik 6,8;J_DH_zimba θ=30 eksi θ=210
+dip_hazirlama;DH-09;biyel boyu;224;0,01;mm;Ö;US5624367A Şekil 14 (222±5);J_DH_kol_eks - J_DH_kol_pim eksen aralığı
+dip_hazirlama;DH-10;çekme mili çapı;38,1;0,01;mm;H;SB 228.1 keçe kodu + Parker EPS 5370;DH_cekme_mili
+dip_hazirlama;DH-11;zımba gömleği çapı;88,9;0,01;mm;H;SB 228.1 keçe kodu + Parker EPS 5370;DH_zimba_gomlek
+dip_hazirlama;DH-12;taslak çapı (kesici halka deliği);73,4;0,02;mm;H;60,7+2x6,35;DH_kesici_halka delik
+dip_hazirlama;DH-13;zımba-kesici halka çap boşluğu;0,1;0,02;mm;V;karton kesme boşluğu varsayımı;DH_zimba_halkasi / DH_kesici_halka
+dip_hazirlama;DH-14;kovan deliği;60,8;0,02;mm;H;disk 60,7 + 0,1 boşluk;DH_sekillendirme_kovani
+dip_hazirlama;DH-15;tam strokta disk yüzü - mandren ucu;0;0,02;mm;H;kafa yüzü x=298,695 + 0,30 karton (0,005 sayısal pay);DH_dip_disk ile REF_mandren0 aralığı θ=120
+dip_hazirlama;DH-16;kovan çıkışı - mandren ucu;17;0,02;mm;V;"R≥353 bölge sınırı; çizimde 7,7-13,9";DH_sekillendirme_kovani ön yüzü x=282
+dip_hazirlama;DH-17;nervür sayısı;40;0;adet;Ö;US5624367A Şekil 12;DH_sekillendirme_kovani arka yüzü
+dip_hazirlama;DH-18;bant adımı;78,5;0,05;mm;H;1,07 x taslak çapı (oran Ö Şekil 5);"DH_dip_bandi delik aralığı; rulo dönüşü 272,6°"
+dip_hazirlama;DH-19;besleme rulosu çapı / yüksekliği;33 / 107;0,05;mm;Ö;US5624367A Şekil 7, 9: Ø32-35, eksenden 107;DH_rulo1_govde
+dip_hazirlama;DH-20;aşırı yük cıvataları aralığı;90;0,01;mm;Ö;US5624367A Şekil 14;DH_yayli_civata / 2
+dip_hazirlama;DH-21;gövde genişliği (kam çıkıntısında);166 / 190,6;0,1;mm;Ö;"US5624367A Şekil 15: 166 / 213; çıkıntı bölge sınırı için küçültüldü";DH_govde
+dip_hazirlama;DH-22;montaj cıvatası;5;0;adet;B;INST 106.1 s.2 (1/2-13, 75 ft-lb);"DH_kaide_civata1..5; yerleri V"
+dip_hazirlama;DH-23;kalıp bloğu genişliği;180;0,1;mm;Ö;US5624367A Şekil 15;DH_kalip_on
+dip_son;DS-01;iğ ekseninin kaide üstünden yüksekliği;266,827;0,01;mm;B;INST 106.1 (10,500+0,005 in);DS_ig_mil silindir ekseni Z
+dip_son;DS-02;kam makarası çapı (iki adet);50,8;0,01;mm;B;INST 105.1 kalem 4 ve 25 (2 in);DS_k1_makara, DS_k2_makara çapı
+dip_son;DS-03;alt kam en küçük / en büyük yarıçap;59,0 / 80,3;0,05;mm;Ö;SB 235.1 kesiti;DS_kam_alt profilinin mil eksenine uzaklığı
+dip_son;DS-04;üst kam en büyük / en küçük yarıçap;81,0 / 46,8;0,05;mm;Ö;SB 235.1 kesiti;DS_kam_ust profilinin mil eksenine uzaklığı
+dip_son;DS-05;1. kızak stroku;21,3;0,01;mm;Ö;SB 235.1 kesiti (59→80,3);J_DS_k1: θ=90 değeri − θ=270 değeri
+dip_son;DS-06;2. kızağın toplam stroku;34,2;0,01;mm;Ö;SB 235.1 kesiti (81→46,8);J_DS_k2: θ=90 değeri − θ=270 değeri
+dip_son;DS-07;2. kızağın 1. kızağa göre stroku;12,9;0,01;mm;Ö;SB 235.1 kesiti (34,2−21,3);J_DS_k2 − J_DS_k1, θ=90
+dip_son;DS-08;göreli geçiş süresi (sözleşmede 20°);35;0,1;°;V;"20° ile basınç açısı 39,7° ve alttan kesme; strok ve 45-139° durağı aynı";EK düğümleri 10-45° ve 139-174°
+dip_son;DS-09;1. makara geri konumda mil ekseninden;84,4;0,05;mm;H;"59+25,4; çizimden ölçülen 84,1";DS_k1_makara ekseni, θ=270
+dip_son;DS-10;2. makara geri konumda mil ekseninden;106,4;0,05;mm;Ö;SB 235.1 kesiti;DS_k2_makara ekseni, θ=270
+dip_son;DS-11;alt kam basınç açısı (≤30);16,9;0,2;°;H;yasadan;rho1 türevi, θ=198,8
+dip_son;DS-12;üst kam basınç açısı (≤30);25,4;0,2;°;H;yasadan;rho2 türevi, θ=28,3
+dip_son;DS-13;alt kam merkez eğrisi en küçük dışbükey yarıçapı (>25,4);63,7;0,5;mm;H;yasadan;egrilik(M)
+dip_son;DS-14;üst kam merkez eğrisi en küçük dışbükey yarıçapı (>25,4);36,1;0,5;mm;H;"yasadan; kam yüzeyinde 10,7";egrilik(M)
+dip_son;DS-15;rampa açısı;19,0108;0,05;°;Ö;SB 235.1 kesiti (19,0°);DS_rampa_kovan kanal yüzü ile iğ ekseni arası
+dip_son;DS-16;merdane tam kaçıklığı;4,4445;0,01;mm;H;12,9·4,1/11,9 (çizimde 11,9 yol için 4,1 Ö);J_DS_duzlem x,y bileşkesi, θ=60..139
+dip_son;DS-17;merdane iği devri;5;0,001;dev/çevrim;V;US5569143A: en az 1, tipik 1¼ tur;J_DS_ig(360)/360
+dip_son;DS-18;tam kaçıkken bardak çevresindeki tur;1,3056;0,01;tur;H;US5569143A ≈1¼;45-139° arasında J_DS_ig farkı/360
+dip_son;DS-19;merdane çapı, çemberin ortasında;49,3657;0,05;mm;H;"iç kat yarıçapı − kaçıklık; bardak iç çapının 0,83'ü (çizimde 0,88 Ö)";DS_merdane_tirtil, geri konumda x=165,6
+dip_son;DS-20;merdane-iç kat aralığı, merdane ortadayken;4,4445;0,05;mm;H;en az 0,5 istendi;r_ic − merdane yarıçapı, θ=10
+dip_son;DS-21;merdane-iç kat aralığı, tam kaçıkta;0;0,15;mm;H;"anma teması; eksen farkı 0,127 iki yana ± verir";r_ic − (yarıçap+kaçıklık), θ=90
+dip_son;DS-22;merdane önünün diske uzaklığı;1,3;0,02;mm;V;"en az 0,3 istendi; giriş payı için 1,3";DS_merdane_tirtil ile REF_mandren5, θ=90
+dip_son;DS-23;halka gömleği-bardak dış yüzü aralığı (çift kat zarf);0,25;0,13;mm;V;tek kat karton tarafında 0,42 daha fazla;DS_k1_halka ile REF_bardak5, θ=90
+dip_son;DS-24;halka gömleği ön yüzü, geri konumda;168;0,05;mm;Ö;SB 235.1 kesiti;DS_k1_halka ön yüz x, θ=270
+dip_son;DS-25;ön halka dış çapı;152,4;0,05;mm;Ö;SB 235.1 kesiti (6,0 in);DS_k1_sogutma
+dip_son;DS-26;dış / iç V-ray tepeleri y;±83,5 / ±57,5;0,2;mm;Ö;US5569143A Şekil 7;DS_ray_dis_*, DS_k2_ray_* yanaklarının kesişimi
+dip_son;DS-27;ray ekseni yüksekliği;104;0,2;mm;Ö;US5569143A Şekil 8;DS_k1_ray_* orta düzlemi
+dip_son;DS-28;yay zarfı, geri konumda;Ø38,1 × 175,5;0,5;mm;Ö;"SB 235.1 kesiti; parça SP-12962, 2 adet B";DS_yay_* dış çapı ve boyu
+dip_son;DS-29;konik yatak dış bilezikleri 29520;107,95;0,02;mm;H;"SB 235.1 kesiti numara (B); ölçü yatak kataloğundan";DS_29520_ust, DS_29520_alt
+dip_son;DS-30;konik yatak aralığı;49,5;0,5;mm;V;"çizimde ≈73; Z<−62 altı Ø40 kalsın diye kısaldı";iki yatağın orta düzlemleri
+dip_son;DS-31;iğ mili / ön kafa çapı;25,4 / 34,9;0,05;mm;Ö;SB 235.1 kesiti;DS_ig_mil
+dip_son;DS-32;kasnak dış çapı;133;0,1;mm;Ö;SB 235.1 kesiti;DS_kasnak
+dip_son;DS-33;motor mili oranı;10,5172;0,001;dev/çevrim;V;"tambur Ø50; motor ve yeri kaynakta yok";J_DS_motor(360)/360
+dip_son;DS-34;merdanenin kendi dönüşü;-0,9003;0,001;dev/çevrim;H;kaymasız yuvarlanma −Ω·e/r;J_DS_merdane(360)/360
+ice_kivirma;IK-1;taşıyıcı stroku;32;0,01;mm;Ö;US5556364A Şekil 5, 32±1 mm;J_ik θ=115 ile θ=300 farkı
+ice_kivirma;IK-2;üst kam temas yarıçapı, geri / ileri;40 / 72;0,01;mm;Ö;US5556364A Şekil 5: 40 / ≈72;IK_kam_ust: mil ekseninden mandren yönünde kam yüzü, θ=300 / 115
+ice_kivirma;IK-3;alt kam temas yarıçapı, geri / ileri;82,6 / 50,6;0,01;mm;Ö;US5556364A Şekil 5: 82,5 / 50,5;IK_kam_alt: mil ekseninden arkaya kam yüzü, θ=300 / 115
+ice_kivirma;IK-4;iki takipçi eksen aralığı;173,4;0,01;mm;Ö;US5556364A Şekil 5, temas yarıçapları toplamı 122,6;IK_makara_on ve IK_makara_arka eksenleri
+ice_kivirma;IK-5;takipçi çapı x genişliği;50,8 / 31,75;0,01;mm;Ö;"US5556364A Şekil 5 ≈Ø49x32; 2 x 1,25 in seçildi";IK_makara_on
+ice_kivirma;IK-6;en büyük basınç açısı, üst / alt kam;21,99 / 19,58;0,05;°;H;sınır 30°;T.Y['ik'] ve temas yarıçaplarıyla hesap
+ice_kivirma;IK-7;merkez eğrisinin en küçük dışbükey eğrilik yarıçapı, üst / alt;60,4 / 69,6;0,2;mm;H;takipçi yarıçapı 25,4'ten büyük olmalı;egrilik(M)
+ice_kivirma;IK-8;kafa ekseninin kaide üstünden yüksekliği;266,7;0,01;mm;H;mandren merkezi (INST 106.1, B) ile eş eksenli;IK_ig ekseni Z
+ice_kivirma;IK-9;kafa ekseninden taşıyıcı üst yüzüne;123,5;0,01;mm;Ö;SB 182.2 kesiti (rulman ölçüleriyle ölçekli) ;IK_araba_govde üst yüzü Z=143,2
+ice_kivirma;IK-10;kam orta düzlemleri Z, üst / alt;73,5 / 39;0,01;mm;Ö;US5556364A Şekil 10;IK_kam_ust, IK_kam_alt
+ice_kivirma;IK-11;V ray ekseni Z / iki ray aralığı;102 / 155,5;0,1;mm;Ö;"US5556364A Şekil 10: yükseklik 102; aralık ≈166 okunur, yer darlığından 155,5 seçildi (V)";IK_ray_sol, IK_ray_sag
+ice_kivirma;IK-12;makara plakası çapı;158,8;0,05;mm;Ö;SB 182.2 kesiti (rulman ölçüleriyle ölçekli) ;IK_makara_plaka
+ice_kivirma;IK-13;kayar kovan çapı;57,15;0,01;mm;Ö;SB 182.2 kesiti (rulman ölçüleriyle ölçekli) ;IK_kovan
+ice_kivirma;IK-14;ön bilyalı rulman ile arka iğneli rulman aralığı;165;0,1;mm;Ö;SB 182.2 kesiti (rulman ölçüleriyle ölçekli) ;IK_rulman_on ve IK_rulman_arka orta düzlemleri
+ice_kivirma;IK-15;kasnak dış çapı;136;0,05;mm;Ö;SB 182.2 kesiti (rulman ölçüleriyle ölçekli) ;IK_kasnak
+ice_kivirma;IK-16;aşırı yük yayı dış çapı / eksenden uzaklığı;22,9 / 73;0,1;mm;Ö;US5556364A Şekil 10: ≈23 / 73;IK_yay
+ice_kivirma;IK-17;kıvırma makarası: dış / bel / iç kenar çapı, kalınlık;35,8 / 28,1 / 29,3 / 6,5;0,05;mm;Ö;SB 182.2 kesiti (rulman ölçüleriyle ölçekli) ;IK_merdane_govde
+ice_kivirma;IK-18;makara adedi;5;0;adet;V;"US5556364A s.11 (tercih edilen beş, en az dört); PMC-1002 adedi yayımlanmamış";IK_merdane yerleşimleri
+ice_kivirma;IK-19;kafa devri;2;0,001;dev/çevrim;V;"US5556364A 300-600 dev/dk; 300 bardak/dk'da 600 dev/dk";J_ik_kafa / J_ana
+ice_kivirma;IK-20;makara ekseni ile tapa yüzü arası;20,87;0,02;mm;H;"SB 182.2 kesiti (rulman ölçüleriyle ölçekli) 19,2 mm; 7,62 mm dip girintisine göre braketten 1,7 mm geri ayarlandı";IK_merdane ekseni, IK_tapa ön yüzü
+ice_kivirma;IK-21;tapa ile disk düzlemi arası, ileri konum;0,8;0,02;mm;H;iki karton kalınlığı (0,42+0,30) ve pay;IK_tapa - REF_mandren4 uzaklığı, θ=115
+ice_kivirma;IK-22;tapa yarıçapı;28,5;0,01;mm;H;"gövde kenarı iç yarıçapı 28,83 mm; daha büyük tapa kenara çarpar";"IK_tapa; IK_tapa - REF_bardak4 uzaklığı ≥0,3, θ=0..360"
+ice_kivirma;IK-23;kasnak-motor oranı;3,316;0,001;-;V;motor ve kayış yayımlanmamış;J_ik_motor / J_ik_kafa
+ice_kivirma;IK-24;makara dönüşü / kafa dönüşü;2,114;0,001;-;H;kağıt kenarı yarıçapı 29,7, bel yarıçapı 14,05;J_ik_merdane1 / J_ik_kafa
+agiz_istasyon;AI_eksen_z;ön/son kıvırma takım ekseni yüksekliği;266,7;0,01;mm;H;mandren merkezi 10,500 in (INST 106.1, B) + eş eksenli aktarım;AI_OK_koc ve AI_SK_koc silindir ekseni, Z
+agiz_istasyon;AI_OK_strok;ön kıvırma kursu;32;0,01;mm;V;kurs yayımlanmamış;J_AI_OK: θ=105 ile θ=285 farkı
+agiz_istasyon;AI_SK_strok;son kıvırma kursu;32;0,01;mm;V;kurs yayımlanmamış;J_AI_SK: θ=105 ile θ=285 farkı
+agiz_istasyon;AI_YG_strok;tampon kursu;45;0,02;mm;V;kurs yayımlanmamış;J_AI_YG_kizak: θ=92 ile θ=270 farkı
+agiz_istasyon;AI_makara;kızak makarası çapı;50,8;0,01;mm;V;"dip son işlem kızağının 2 in takipçisinden (INST 105.1, SB 209.2) benzetildi; bu istasyon için yayımlanmış değer yok";AI_OK_makara_ileri silindir çapı
+agiz_istasyon;AI_kam_kal;kam kalınlığı;28,6;0,05;mm;Ö;SB 235.1 kesiti 1 1/8 in;AI_OK_kam_ileri yüksekliği
+agiz_istasyon;AI_ray_z;V ray ekseni yüksekliği;104,3;0,5;mm;Ö;US5569143A Şekil 7-8: 104 mm;AI_OK_ray1 tepe kenarı Z
+agiz_istasyon;AI_ray_bosluk;ray V yüzü boşluğu (dik);0,05;0,01;mm;V;"gerçek istasyonda makaralı kafes var; sadeleştirildi";AI_OK_ray1 ile AI_OK_kizak_plaka arası
+agiz_istasyon;AI_OK_basinc;ön kıvırma kamı en büyük basınç açısı;17,332;0,2;°;H;"yasa ve makara merkezi 76-108 mm; sınır 30°";kam_sayilari()
+agiz_istasyon;AI_SK_basinc;son kıvırma kamı en büyük basınç açısı;17,332;0,2;°;H;aynı;kam_sayilari()
+agiz_istasyon;AI_YG_basinc;tampon kamı en büyük basınç açısı;32,664;0,3;°;H;"salınımlı takipçi; sınır 45°";kam_sayilari()
+agiz_istasyon;AI_OK_egrilik;ön/son kıvırma kamı merkez eğrisi en küçük dışbükey yarıçap;75,525;0,5;mm;H;makara yarıçapı 25,4 mm'den büyük olmalı;kam_sayilari()
+agiz_istasyon;AI_YG_egrilik;tampon kamı merkez eğrisi en küçük dışbükey yarıçap;32,61;0,5;mm;H;makara yarıçapı 15,875 mm'den büyük olmalı;kam_sayilari()
+agiz_istasyon;AI_SK_yuz;son kıvırma kalıp yüzü ile taret kalıbı arası, tam ileride;0,15;0,03;mm;V;kalıplar değmeden kapanır;AI_SK_kalip ile taret kalıbı arası, θ=105
+agiz_istasyon;AI_OK_yuz;ön kıvırma kalıp yüzü ile taret kalıbı arası, tam ileride;5;0,05;mm;V;ön/son kıvırma payı belgede yok;AI_OK_kalip ön yüzü ile taret kalıbı arası, θ=105
+agiz_istasyon;AI_SK_kanal;son kıvırma kanalı yarıçapı;1,75;0,02;mm;H;kıvrım kalınlığı 3,5 mm (B, Huhtamaki) / 2;AI_SK_kalip kanal yüzü
+agiz_istasyon;AI_SK_kanal_r;son kıvırma kanalı orta yarıçapı;43,05;0,02;mm;H;(89,6−3,5)/2;AI_SK_kalip kanal yüzü ekseninden
+agiz_istasyon;AI_OK_kanal;ön kıvırma kanalı yarıçapı;2,4;0,02;mm;V;kaynak yok;AI_OK_kalip kanal yüzü
+agiz_istasyon;AI_kilavuz_aci;kılavuz koni yarı açısı;6,04;0,05;°;H;"bardak konikliğinden; US3065677A ≈6° destekler";AI_SK_kalip kılavuz konisi
+agiz_istasyon;AI_YG_tutucu;keçe tutucu kalınlığı;7,62;0,02;mm;B;SB 224.1 (0,300 in, PMC-1002 tipi);AI_YG_tutucu eksenel boyu
+agiz_istasyon;AI_YG_giris;tampon takımının ağza giriş derinliği;13,35;0,05;mm;V;görev: 12-15 mm;θ=92'de AI_YG_tutucu ön yüzü R=266, kesik kenar R=279,35
+agiz_istasyon;AI_TH_ic;tahliye kanalı iç çapı;110;0,1;mm;V;kıvrık ağız 89,6 mm + pay;AI_TH_kanal iç silindiri
+agiz_istasyon;AI_TH_giris;tahliye hunisi girişinin taret yarıçapı;296;0,1;mm;V;itilmiş bardak kenarı en çok R 292,5 süpürür;AI_TH_huni ön yüzü
+besleme;BS-01;besleme kafasının çevrim başına dönüşü;90;0,01;°;H;4 vakum mili, bardak başına bir taslak (INST 96.1);"J_BS_kafa: θ=360 değeri; ara değerler 0,25·θ"
+besleme;BS-02;vakum milinin kafaya göre dönüş oranı (sabit orta kasnak / mil kasnağı);3;0,001;oran;Ö;"INST 96.1 Şekil 4'ten ölçeklendi (belge makine modeli yazmıyor): 3,06; çizilen vantuz yönleri tam 3 verir";-J_BS_vak1 / J_BS_kafa
+besleme;BS-03;alma konumu, yataydan;30;0,05;°;B;"INST 96.1 ayar yönergesi: 30° alma konumu; makine modeli ve başlangıç doğrusu yazmaz, yataydan ölçme yorumdur (V)";"BS_yigin yığın ekseninin yatayla açısı; θ=280'de BS_vak:3 vantuz ekseni aynı doğrultuda"
+besleme;BS-04;döner vakum plakası deliği;58,67;0,02;mm;B;"SB 207.2 (2,31 in; belgede 3,3 mm derinlik, modelde boydan boya)";BS_vakum_plaka iç silindir çapı
+besleme;BS-05;vakum plakası dış çapı;124;0,05;mm;Ö;SB 207.2 fotoğrafı, 2,31 in deliğe göre ölçek;BS_vakum_plaka dış silindir çapı
+besleme;BS-06;mil dairesi / orta kasnak yarıçap oranı;1,904;0,005;oran;Ö;INST 96.1 Şekil 4'ten ölçeklendi (belge makine modeli yazmıyor): 1,91;J_BS_vak1 ekseninin J_BS_kafa eksenine uzaklığı / BS_orta_kasnak yarıçapı
+besleme;BS-07;vantuz dudağı uzaklığı / mil dairesi yarıçapı;0,52;0,005;oran;Ö;INST 96.1 Şekil 4'ten ölçeklendi (belge makine modeli yazmıyor): 0,53;BS_vak_vantuz ucunun J_BS_vak1 eksenine uzaklığı / mil dairesi yarıçapı
+besleme;BS-08;vakum milleri dairesi yarıçapı;150;0,01;mm;V;"kaynakta yok, bu modelde seçildi; 145'in altında taslak kafa miline çarpar";J_BS_vak1 ekseni - J_BS_kafa ekseni uzaklığı
+besleme;BS-09;vantuz sırasının transfer ekseninden uzaklığı;240;0,01;mm;V;kaynakta yok, bu modelde seçildi;J_BS_kafa ekseni - transfer ekseni yatay uzaklığı
+besleme;BS-10;bırakmada (θ=40) vantuz dudağı yüksekliği;221,71;0,02;mm;H;taslak üst yüzü: Z_TASLAK + karton/2;θ=40: BS_vak_vantuz en küçük Z
+besleme;BS-11;almada (θ=280) dudak ile ön taslak aralığı;0,4;0,02;mm;V;"kaynakta yok, bu modelde seçildi; körük esnemesi kapatır";θ=280: BS_vak_vantuz (BS_vak:3) - BS_yigin uzaklığı
+besleme;BS-12;açma pimi üst konumu;188;0,01;mm;V;tasarim.py: TUTUCU_Z + kalkış;θ=40: BS_pim_pabuc en büyük Z
+besleme;BS-13;pim aşağıdayken kapalı tutucunun makarası ile pabuç arası;0,508;0,01;mm;B;"SB 195.1 (0,020 in); belge makine modeli yazmıyor";"θ=150: TT_makara - BS_pim_pabuc düşey aralığı; pabuç üst yüzü Z=175,492"
+besleme;BS-14;ısıtıcı stroku;14;0,01;mm;V;kaynakta yok, bu modelde seçildi;"J_BS_is1: θ=100 değeri - θ=280 değeri; J_BS_is2 aynı, ters işaretli"
+besleme;BS-15;çalışırken meme ağzı ile karton aralığı;2,5;0,01;mm;V;kaynakta yok, bu modelde seçildi;θ=100: BS_is1_meme - IS_taslak1 ve BS_is2_meme - IS_taslak2 uzaklığı
+besleme;BS-16;ana mil / dikey mil çevrim oranı;1;0,001;oran;V;kaynakta yok, bu modelde seçildi;-J_BS_dikey / J_ana
+besleme;BS-17;dikey mil / ara mil çevrim oranı (konik);2;0,001;oran;V;kaynakta yok, bu modelde seçildi;-J_BS_dikey / J_BS_ara
+besleme;BS-18;ara mil / kafa çevrim oranı (dişli kayış);2;0,001;oran;V;kaynakta yok, bu modelde seçildi;"J_BS_ara / J_BS_kafa; kasnak yarıçapları BS_kafa_kasnak, BS_ara_kasnak"
+besleme;BS-19;açma pimi kamı en büyük basınç açısı (sınır 45);15,463;0,1;°;H;kam yasasından hesap;BS_pim_kam profil normali ile J_BS_pim_kol makara hızı arasındaki açı
+besleme;BS-20;açma pimi kamı merkez eğrisinin en küçük dışbükey yarıçapı (makara 12.7);24,841;0,2;mm;H;kam yasasından hesap;BS_pim_kam profilinin 12,7 mm dış ofseti
+besleme;BS-21;açma pimi kamının makara kalkışı;4,805;0,02;mm;H;kızak stroku / kol oranı;BS_pim_kam en büyük - en küçük profil yarıçapı
+besleme;BS-22;ısıtıcı 1 kamı en büyük basınç açısı (sınır 45);15,884;0,1;°;H;kam yasasından hesap;BS_is1_kam profil normali ile J_BS_is1_kol makara hızı arasındaki açı
+besleme;BS-23;ısıtıcı 1 kamı merkez eğrisinin en küçük dışbükey yarıçapı (makara 12.7);36,055;0,2;mm;H;kam yasasından hesap;BS_is1_kam profilinin 12,7 mm dış ofseti
+besleme;BS-24;ısıtıcı 1 kamının makara kalkışı;8,88;0,02;mm;H;kızak stroku / kol oranı;BS_is1_kam en büyük - en küçük profil yarıçapı
+besleme;BS-25;ısıtıcı 2 kamı en büyük basınç açısı (sınır 45);12,207;0,1;°;H;kam yasasından hesap;BS_is2_kam profil normali ile J_BS_is2_kol makara hızı arasındaki açı
+besleme;BS-26;ısıtıcı 2 kamı merkez eğrisinin en küçük dışbükey yarıçapı (makara 12.7);40,242;0,2;mm;H;kam yasasından hesap;BS_is2_kam profilinin 12,7 mm dış ofseti
+besleme;BS-27;ısıtıcı 2 kamının makara kalkışı;6,689;0,02;mm;H;kızak stroku / kol oranı;BS_is2_kam en büyük - en küçük profil yarıçapı
+tahrik;TH_zincir_oran;ana mil / istasyon mili oranı;1;0;-;V;her istasyon çevrimde bir tur;J_mil_* = J_ana
+tahrik;TH_motor_red;motor-redüktör mil aralığı;552,4;2;mm;H;"SB 230.1 kayış serbest açıklığı 21,74 in (B); yön S1 planından";iki dikey mil ekseni arası
+tahrik;TH_red_oran;redüktör oranı;6;0;-;V;330 dev/dk ana mil ile ≈1500 dev/dk motor;J_TH_red_giris / J_ana
+tahrik;TH_red_birim;"redüktör: satın alınan kapalı birim; giriş vidası ve çıkış göbeği bölüm silindiriyle çizildi";Ø48,4 / Ø90;;mm;V;"S1 planı redüktörün yerini gösterir, tipini yazmaz; iç dişliler temsilidir";TH_red_cikis_gobegi AnaMil ile birlikte döner
+sase;SA_kalinlik;kaide kalınlığı;31,75;0,01;mm;Ö;INST 98.1;SA_kaide Z aralığı
+sase;SA_boy;kaide X uzunluğu;2452;0,01;mm;Ö;S1 plan;SA_kaide X aralığı
+sase;SA_en;kaide Y genişliği;1624;0,01;mm;Ö;S1 plan;SA_kaide Y aralığı
+sase;SA_ayak_x;ayak eksenleri arası, X;2489,2;0,05;mm;B;S1 s.2 (98 in);SA_taban_00 ile SA_taban_10 silindir eksenleri
+sase;SA_ayak_y;ayak eksenleri arası, Y;1884;0,05;mm;Ö;S1 plan;SA_taban_00 ile SA_taban_01 silindir eksenleri
+agiz_taret;AT_ITICI_STROK;itici kursu;10;0,01;mm;V;kaynakta yok;J_AT_itici_4: θ=360 değeri - θ=0 değeri
+agiz_taret;AT_ITICI_BOY;itici pimi toplam boyu;114;0,05;mm;Ö;SB 194.1 şekli, 226-500;AT_itici_pimi eksen boyu
+agiz_taret;AT_ITICI_CAP;itici pimi çapı;19,05;0,02;mm;Ö;SB 194.1 şekli, 226-500 (3/4 in);AT_itici_pimi arka silindir çapı
+agiz_taret;AT_ITICI_PLAKA;itici ön plaka çapı;52;0,02;mm;Ö;SB 194.1 şekli, 226-500;AT_itici_pimi ön disk çapı
+agiz_taret;AT_ITICI_KANAL;segman kanalı-omuz uzaklığı;48,18;0,02;mm;B;"SB 194.1 şekli, 226-500, 1,897 in; belge makine modeli yazmıyor";AT_itici_pimi kanal kenarı ile omuz yüzü arası
+agiz_taret;AT_ITICI_KANAL_CAP;segman kanalı çapı;17,882;0,02;mm;B;SB 194.1 şekli, 226-500, 0,704 in;AT_itici_pimi kanal çapı
+agiz_taret;AT_DISK_ARALIK;itici geri konumda plaka-dip diski aralığı;0,3;0,01;mm;V;sözleşme;θ=0, AT_itici_pimi (AT_itici:2) ön yüzü ile IS_A1_disk arası (R165,47 / R165,77)
+agiz_taret;AT_KAM_TEMAS;itici kuyruğu ile sabit kam arası;0;0,05;mm;H;kam profili yasadan üretildi;inspect.clearance AT_itici_pimi (AT_itici:5,:6) - AT_itici_kami, θ=280..360 ve 0..280
+agiz_taret;AT_KAM_BASINC;itici kamı en büyük basınç açısı (sınır 30);29,606;0,1;°;H;yasa ve küre merkezi yolundan;kod: _kam_sayi()
+agiz_taret;AT_KAM_EGRILIK;itici kamı merkez eğrisi en küçük dışbükey yarıçapı (sınır 12,7);16,038;0,2;mm;H;yasa ve küre merkezi yolundan;kod: _kam_sayi()
+agiz_taret;AT_KALIP_YUZ;ağız kalıbı ön yüzünün taret eksenine uzaklığı;268;0,01;mm;Ö;S1 plan;AT_alt_kalip en dış nokta
+agiz_taret;AT_KALIP_FLANS;kalıp ön flanşı çapı;120;0,05;mm;V;"S1 planından 133 ±6 okunur; 12 oz takımına göre 120 seçildi";AT_kalip en büyük çap
+agiz_taret;AT_KALIP_KONI;kalıp konik deliğinin yarı açısı;6,04;0,02;°;H;"bardak ölçülerinden; US3065677 ≈6° (B)";AT_kalip iç koni yarı açısı
+agiz_taret;AT_KANAL_R;kıvrım kanalı orta yarıçapı;43,05;0,02;mm;H;89,6/2 - 3,5/2;AT_alt_kalip kanal dibi yarıçapı
+agiz_taret;AT_KANAL_DERIN;kıvrım kanalı derinliği;1,75;0,01;mm;H;3,5 mm kıvrımın yarısı;AT_alt_kalip ön yüzü ile kanal dibi arası
+agiz_taret;AT_GOBEK_A;yedigen göbek iç teğet yarıçapı;145;0,02;mm;V;S1 planından ≈154 okunur;AT_gobek düz yüzünün taret eksenine uzaklığı
+agiz_taret;AT_ES_EKSEN;evde kalıp 0 ile mandren 6 eksen kaçıklığı;0;0,01;mm;H;istasyon açıları A_MA ve A_MA+180;θ=0, AT_alt_kalip ile mandren 6 silindir/koni eksenleri arası uzaklık
+agiz_taret;AT_EKSEN_Z;kalıp ekseni yüksekliği;266,7;0,01;mm;H;mandren merkezi (INST 106.1, B) + eş eksenli aktarım;AT_alt_kalip ekseni Z
+transfer_taret;TT_KALKIS;tutucu sürgüsü (makara) kalkışı;12;0,01;mm;V;sözleşme (KILAVUZ/tasarim.py), kaynakta yok;J_TT_surgu_3: θ=60 değeri - θ=0 değeri
+transfer_taret;TT_CENE_ACI;üst çenenin açılma açısı;45,837;0,01;°;H;12 mm / pinyon bölüm yarıçapı 15 mm;J_TT_cene_3: θ=60 değeri - θ=0 değeri
+transfer_taret;TT_MAKARA_ALT;kapalı tutucuda makara alt noktası Z;176;0,01;mm;V;sözleşme (KILAVUZ/tasarim.py), kaynakta yok;θ=0, TT_makara (TT_surgu:4) en küçük Z
+transfer_taret;TT_MAKARA_CAP;tutucu makarası çapı;25,4;0,02;mm;V;1 in seçildi;TT_makara silindir çapı
+transfer_taret;TT_YAY_CAP;tutucu yayı dış çapı;15,875;0,02;mm;B;SB 217.2 / 227.1: SP-10018, 5/8 in;TT_yay_a dış çapı
+transfer_taret;TT_YAY_BOY;yayın kapalı konumda takılı boyu;69,9;0,1;mm;Ö;SB 217.2 çizimi, 5/8 in yaya göre ölçek;"θ=0, TT_yay_a (TT_surgu:4) Z boyu; gövde rijittir, açılırken kapağın içindeki 12 mm boşluğa girer"
+transfer_taret;TT_YAY_ARALIK;iki yay arası;61,6;0,05;mm;Ö;SB 217.2 çizimi;TT_yay_a ile TT_yay_b eksen uzaklığı
+transfer_taret;TT_CENE_EN;üst çene genişliği;85,5;0,05;mm;Ö;SB 217.2 çizimi;TT_cene_govde teğetsel genişliği
+transfer_taret;TT_ADAPTOR_EN;adaptör plakası uzunluğu;184,8;0,05;mm;Ö;SB 217.2 çizimi;TT_adaptor teğetsel genişliği
+transfer_taret;TT_ADAPTOR_KAL;adaptör plakası kalınlığı;10,3;0,02;mm;Ö;SB 217.2 çizimi;TT_adaptor Z boyu
+transfer_taret;TT_KOVAN_BOY;yay kovanı boyu;37,6;0,05;mm;Ö;SB 217.2 çizimi;TT_yay_kovani_a Z boyu
+transfer_taret;TT_PLAKA_R;üst plaka yarıçapı;205;0,02;mm;Ö;S1 plan;TT_ust_plaka dış yarıçapı
+transfer_taret;TT_ESIK;alt sabit çenenin üst yüzü Z;221,29;0,01;mm;H;taslak orta düzlemi 221,5 - karton/2;TT_tutucu_govdesi en büyük Z
+transfer_taret;TT_CENE_ARALIK;kapalı çenede eşik ile burun arası;0,42;0,01;mm;H;tek kat gövde kartonuna eşit;θ=0, TT_cene_govde (TT_cene:4) burun alt yüzü - TT_tutucu_govdesi (4) üst yüzü
+transfer_taret;TT_BURUN_UST;kapalı burnun üst noktası Z (sınır 232);231;0,01;mm;V;sınır mandren alt kenarından (236,3);θ=0, TT_cene_govde (TT_cene:4) en büyük Z
+transfer_taret;TT_ACIK_X;açık çenenin taret eksenine göre en dış noktası (sınır 203);189,245;0,02;mm;H;çene geometrisi;θ=60, TT_cene_govde (TT_cene:4) en büyük yerel x
+transfer_taret;TT_RAY_Z;sabit tutucu rayının üst yüzü Z;188;0,01;mm;V;sözleşme (KILAVUZ/tasarim.py), kaynakta yok;TT_ray_govde en büyük Z
+transfer_taret;TT_RAY_ACI;rayın sardığı açı;116,8;0,02;°;V;sözleşme (KILAVUZ/tasarim.py), kaynakta yok;TT_ray_govde uç yüzleri arası açı
+transfer_taret;TT_MODUL;kremayer ve pinyon modülü;1,5;0,001;mm;V;"ilke US3364825 (kremayerle dönen parmak mili); ölçü yok";TT_pinyon: diş üstü yarıçapı 16,5 = RP+m
+sarma;SR_mentese;kanat menteşesinin mandren ekseninden aşağı uzaklığı (x=292, pabuç yukarıda);83,5;0,02;mm;Ö;INST 98.1 çizim 503-716, 1,912 mm/px;SR_mentese_pimi ekseni, θ=50
+sarma;SR_mentese_egim;menteşe ekseninin yatayla açısı;6,04;0,01;°;H;"mandrenin alt doğrusuna paralel; çizimde 4,6-4,9° (başka bardak boyu)";SR_mentese_pimi ekseni
+sarma;SR_kol;kanat kolu: menteşe-çubuk pimi;79,5;0,02;mm;Ö;INST 98.1 çizim 503-716, 1,912 mm/px;SR_KanatB: SR_mentese_pimi ile SR_KanatB_pim eksenleri arası
+sarma;SR_kapali;kapalı kol açısı (yataydan);41,6;0,02;°;Ö;INST 98.1 çizim 503-716, 1,912 mm/px;θ=130, J_SR_kanatB + açık açı
+sarma;SR_acik;dinlenmede açık kol açısı (kızak aşağıda);-25,15;0,02;°;H;"çizimdeki -40.6° kızak yukarıdayken geçerli; aynı çubuk konumunda kızak 18 mm inince";θ=0, SR_KanatB_pim konumu
+sarma;SR_donus;kanat dönüşü (yasa 0..1);66,75;0,02;°;H;kapalı - açık;J_SR_kanatA, J_SR_kanatB: θ=130 ile θ=0 farkı
+sarma;SR_cubuk;itme çubuğu, mafsal merkezleri arası;337;0,02;mm;Ö;"INST 98.1 çizim 503-716, 1,912 mm/px: 341 ±%3; pim menteşe eğimi yüzünden 4,8 mm alçakta kaldığından rot başından kısaltıldı";SR_CubukB alt ve üst göz merkezleri
+sarma;SR_kardan;itme çubuğunun alt gözündeki kardan pimlerinin çapı;4;0,02;mm;V;"belgede alt ucun iç yapısı görünmüyor; iki ucu küresel çubuk kendi ekseninde serbest kalır";SR_CubukB_kardan_pimi1
+sarma;SR_cubuk_strok;çubuk alt ucunun düşey stroku;103,9;0,2;mm;H;çizimden ölçeklenen ≈102;SR_KulB_uc_pimi, θ=130 ile θ=230
+sarma;SR_kul_eksen_z;kanat külbütörü ekseni, kaide üstünden;157,2;0,02;mm;Ö;INST 98.1 çizim 503-716, 1,912 mm/px;SR_B_kulbutor_mili
+sarma;SR_kul_eksen_t;kanat külbütörü ekseninden sarma eksenine, kam düzleminde;258,33;0,05;mm;H;çizimde 259 ±4;SR_B_kulbutor_mili ile y=0 düzlemi, t̂ boyunca
+sarma;SR_cubuk_kolu;külbütör çubuk kolu;202;0,02;mm;Ö;INST 98.1 çizim 503-716, 1,912 mm/px;SR_KulB
+sarma;SR_makara_kolu;külbütör makara kolu;101;0,02;mm;Ö;INST 98.1 çizim 503-716, 1,912 mm/px;SR_KulB
+sarma;SR_kol_acisi;iki kol arasındaki açı;39;0,02;°;Ö;INST 98.1 çizim 503-716, 1,912 mm/px;SR_KulB
+sarma;SR_makara;kanat takipçisi çapı;50,8;0,02;mm;Ö;INST 98.1 çizim 503-716, 1,912 mm/px: ≈51;SR_KulB_makara
+sarma;SR_cubuk_cap;itme çubuğu çapı;16;0,02;mm;Ö;INST 98.1 çizim 503-716, 1,912 mm/px;SR_CubukB_govde
+sarma;SR_yuva_aralik;iki disk yuvasının ara uzaklığı;129;0,02;mm;Ö;INST 98.1 çizim 503-716, 1,912 mm/px;SR_ust_yuva Ø82 delikler
+sarma;SR_yuva;disk yuvası çapı;82;0,05;mm;Ö;INST 98.1 çizim 503-716, 1,912 mm/px;SR_ust_yuva
+sarma;SR_disk;yüzen disk çapı;70;0,05;mm;V;"yuvada ±6 mm yüzme payı; gereken ±5,3";SR_DiskB_govde
+sarma;SR_kanat_en;kanat genişliği (menteşe boyunca);118;0,02;mm;Ö;INST 98.1, oku:mandren-sarma ≈118;SR_KanatB_govde uç yüzleri
+sarma;SR_kanat_bosluk;kapalı kanat iç yüzü - mandren yüzü;0,47;0,03;mm;V;tek kat karton 0,42 + 0,05;θ=130, SR_KanatA_govde / mandren mesafesi
+sarma;SR_uc_yarigi;kapalı kanat uçları arasındaki yarık;24;0,05;mm;V;"kıskaç çubuğu ±11; çizimde 9-10 (dar çubuk)";θ=130, SR_KanatA_govde - SR_KanatB_govde üst uç
+sarma;SR_kurs;kağıt pabucu kursu;18;0,02;mm;V;dinlenmede taslaktan ≥3 mm aşağı koşulu;J_SR_pabuc: θ=50 ile θ=280
+sarma;SR_pabuc_alt;dinlenmede pabuç üst ucunun taslağın altında kalması;3,92;0,05;mm;H;≥3;θ=280, SR_pabuc en üst nokta
+sarma;SR_pabuc_en;pabuç eni;29;0,02;mm;Ö;INST 98.1 çizim 503-716, 1,912 mm/px: ≈28-29;SR_pabuc
+sarma;SR_pim_alt;açma pimi pabucu üst yüzü, aşağıda;175,492;0,02;mm;H;makara altı 176 (V) - aralık 0,508 (B, SB 195.1);θ=0, SR_pim_pabucu
+sarma;SR_pim_ust;açma pimi pabucu üst yüzü, yukarıda;188;0,02;mm;V;tasarim.TUTUCU_KALKIS;θ=100, SR_pim_pabucu
+sarma;SR_capraz_aci;ana mil - çapraz mil arası açı;31,782;0,01;°;H;"sarma ekseni iki mili ortalar; servis fotoğrafından ≈33°";SR_capraz_govde ile AnaMil_govde eksenleri
+sarma;SR_capraz_oran;çapraz mil / ana mil oranı;-1;0;-;H;"çevrimde bir tur; US3745891A kanat kamları 1:1";J_SR_capraz = -J_ana
+sarma;SR_konik_dis;konik dişli diş sayısı;28;0;-;V;"fotoğrafta ≈28 dişli bir çark sayıldı; hangi çark olduğu belirsiz";SR_konik_ana, SR_konik_capraz
+sarma;SR_basinc_B;B kamı en büyük basınç açısı;30,4;0,5;°;H;sınır ≤45 (salınan takipçi);kam_sayi()
+sarma;SR_basinc_A;A kamı en büyük basınç açısı;30,4;0,5;°;H;sınır ≤45 (salınan takipçi);kam_sayi()
+sarma;SR_basinc_pabuc;pabuc kamı en büyük basınç açısı;11,2;0,5;°;H;sınır ≤45 (salınan takipçi);kam_sayi()
+sarma;SR_basinc_pim;pim kamı en büyük basınç açısı;29,7;0,5;°;H;sınır ≤45 (salınan takipçi);kam_sayi()
+sarma;SR_egrilik_B;B kamı merkez eğrisi dışbükey en küçük eğrilik yarıçapı;76,1;0,5;mm;H;makara yarıçapından büyük olmalı (25.4);kam_sayi()
+sarma;SR_egrilik_A;A kamı merkez eğrisi dışbükey en küçük eğrilik yarıçapı;78,4;0,5;mm;H;makara yarıçapından büyük olmalı (25.4);kam_sayi()
+sarma;SR_egrilik_pabuc;pabuc kamı merkez eğrisi dışbükey en küçük eğrilik yarıçapı;75,1;0,5;mm;H;makara yarıçapından büyük olmalı (19.05);kam_sayi()
+sarma;SR_egrilik_pim;pim kamı merkez eğrisi dışbükey en küçük eğrilik yarıçapı;37,9;0,5;mm;H;makara yarıçapından büyük olmalı (19.05);kam_sayi()
+mandren_taret;MT_eksen;mandren ekseninin kaide üstünden yüksekliği;266,7;0,02;mm;B;INST 106.1 s.2;MT_mandren_1 ekseni Z
+mandren_taret;MT_adet;mandren sayısı;7;0;adet;Ö;"S1 s.2 planı görsel sayımı; INST 90.3 yedi takipçi seti endeks kamı içindir";MT_mandren_1..7
+mandren_taret;MT_gobek;yedigen gövde iç teğet yarıçapı;150;0,1;mm;V;"S1 planından ≈141 okunur; kıskaç milleri sığsın diye 150";taret ekseni - MT_govde yan yüzü
+mandren_taret;MT_gobek_boy;gövde yüksekliği;126;0,1;mm;Ö;US5752907 çiziminden oran (D_s=60,7) 2,08·D_s;MT_govde Z 203,7..329,7
+mandren_taret;MT_uc;mandren ucu / uzamış mil yüzü yarıçapı;336;0,05;mm;Ö;S1 planı 332-346;θ=0, istasyon 4-6: MT_mil_govde ve MT_burun ön yüzü aynı düzlemde
+mandren_taret;MT_uc_cap;mandren uç çapı;60,7;0,05;mm;H;Huhtamaki 12 oz bardak iç çapı;MT_burun_1 R336
+mandren_taret;MT_koni;mandren yarı koniklik;6,04;0,02;°;H;Huhtamaki 12 oz ölçüleri;MT_mandren_1 / MT_burun_1 dış yüzü
+mandren_taret;MT_flans;mandren flanşı çapı;121;0,1;mm;Ö;US5752907 çiziminden oran (D_s=60,7) 2,0·D_s;MT_mandren_1, R150-163
+mandren_taret;MT_burun;ayrı burun halkası boyu;28;0,1;mm;Ö;SB 177.1 Şekil 1, 0,4-0,5·D_s;MT_burun_1 R308..336
+mandren_taret;MT_mil_strok;mil uzama stroku;7,9;0,02;mm;Ö;SB 177.1 Şekil 1, 0,13·D_s;J_MT_mil3: θ=200 ve θ=340 farkı
+mandren_taret;MT_yarik;mil başındaki hava yarığı;8;0;adet;Ö;US5752907 Şekil 6, 45°;MT_mil_govde ön yüzü
+mandren_taret;MT_istif;istifteki temas makarası sayısı;3;0;adet;Ö;"SB 193.1 fotoğrafı L38-01 (PMC-1002 #503-672) sayımı; metin adet yazmaz";"2 kam makarası (MT_eks_kam_makarasi) + 1 itme makarası (MT_itme_bilezik); işlev paylaşımı V"
+mandren_taret;MT_makara;temas makarası çapı;28;0,02;mm;Ö;US5752907 çiziminden oran (D_s=60,7) 0,47·D_s;MT_eks_kam_makarasi
+mandren_taret;MT_eks_R;eksantrik plaka ekseni yarıçapı;66,1;0,05;mm;V;"Şekil 5 oranı 0,46·150=69; rulman sığsın diye 66,1";MT_eks_plaka ekseni
+mandren_taret;MT_eks;makara piminin eksantrikliği;12;0,02;mm;V;kaynak yok;MT_eks_plaka ekseni - MT_eks_pim ekseni
+mandren_taret;MT_mk_basinc;mil kamı en büyük basınç açısı (salınımlı);25,72;0,5;°;H;"kam_sayilari(); sınır 45°";hesap
+mandren_taret;MT_mk_egri;mil kamı merkez eğrisi en küçük dışbükey yarıçap;25,98;0,5;mm;H;"kam_sayilari(); makara yarıçapı 14";hesap
+mandren_taret;MT_mk_temas;mil kamı - kam makarası aralığı, bütün çevrim;0;0,05;mm;H;kam profili yasadan;mesafe MT_mil_kami / MT_eks_kam_makarasi
+mandren_taret;MT_kis_R;kıskaç mili ve makarasının taret yarıçapı;124;0,05;mm;Ö;US5752907 çiziminden oran (D_s=60,7) 2,04·D_s;MT_kiskac_makara orta düzlemi
+mandren_taret;MT_kis_ara;kıskaç mil çifti aralığı;77;0,05;mm;Ö;US5752907 çiziminden oran (D_s=60,7) 1,27·D_s;MT_kiskac_mili_a - MT_kiskac_mili_b
+mandren_taret;MT_kis_strok;kıskaç kalkışı;15;0,02;mm;Ö;US5752907 çiziminden oran (D_s=60,7) 0,24·D_s;J_MT_kiskac2: θ=0 ve θ=140 farkı
+mandren_taret;MT_kis_mak;boyunduruk makarası çapı;48;0,02;mm;Ö;"US5752907 çiziminden oran (D_s=60,7) 0,79·D_s; bağlama düzeni SB 205.1 (505-364)";MT_kiskac_makara
+mandren_taret;MT_kis_mak_z;kıskaç kapalıyken makara merkezi;57,7;0,02;mm;Ö;US5752907 çiziminden oran (D_s=60,7) 3,45·D_s;MT_kiskac_makara, istasyon 3-5
+mandren_taret;MT_cene_boy;çene çubuğu boyu (radyal izdüşüm);109;0,1;mm;V;"çene mandren ucundan 1 mm önce biter; dip ısıtıcı, içe kıvırma ve dip son işlem takımlarına yer kalır";MT_kiskac_cenesi R226..335
+mandren_taret;MT_cene_pim;çene mafsal pimi;9,5;0,05;mm;H;SB 189.1 segman kodu -37 = 3/8 in (yorum);MT_kiskac_mafsal_pimi
+mandren_taret;MT_cene_temas;kapalı çene - mandren yüzeyi aralığı (iki kat karton);0,84;0,03;mm;H;2 x 0,42 mm karton;mesafe MT_kiskac_cenesi / MT_mandren, istasyon 3-5
+mandren_taret;MT_halka_ara;kıskaç kapalıyken makara - halka kam aralığı;0,5;0,03;mm;V;"kaynak yok; kıskacın yayla basması için";mesafe MT_kiskac_makara / MT_halka_alcak
+mandren_taret;MT_halka_temas;kıskaç kalkıkken makara - halka kam aralığı;0,03;0,03;mm;V;"montaj boşluğu; kaynak yok, endeks kamlarının yazılı 0,0025-0,033 mm aralığıyla aynı düzeyde";mesafe MT_kiskac_makara / MT_halka_yuksek, MT_halka_rampa
+mandren_taret;MT_halka_egim;halka kam rampası en büyük eğimi;16,53;0,5;°;H;"kam_sayilari(); sınır 30°";hesap
+mandren_taret;MT_halka_kesilme;rampa sonunda gerçek kalkışın T.Y['kiskac'] yasasından farkı;0,09;0,02;mm;H;yasa R4 mm eğrilik ister, Ø48 makara izleyemez;J_MT_kiskac5, θ=340..360
+mandren_taret;MT_segman_strok;halka kam segmanı stroku;15,5;0,02;mm;V;15 kalkış + 0,5 aralık;J_MT_segman: θ=0 ve θ=200 farkı
+mandren_taret;MT_sk_basinc;segman kamı en büyük basınç açısı (salınımlı);8,67;0,5;°;H;"kam_sayilari(); sınır 45°";hesap
+mandren_taret;MT_sk_egri;segman kamı merkez eğrisi en küçük dışbükey yarıçap;76,35;0,5;mm;H;"kam_sayilari(); makara yarıçapı 19,05";hesap
+mandren_taret;MT_man_vak;manifold vakum yarığı;108;1;°;Ö;US5752907 Şekil 7 (±5°);MT_manifold alt yüzü, istasyon 0-2
+mandren_taret;MT_man_bas;manifold basınç yarığı;22;1;°;Ö;US5752907 Şekil 7 (±5°);MT_manifold alt yüzü, istasyon 6
+mandren_taret;MT_man_tah;manifold tahliye yarığı;18;1;°;Ö;US5752907 Şekil 7 (±5°);MT_manifold alt yüzü, istasyon 3
+mandren_taret;MT_kap;kıskaç kaldırma kabı dış çapı;190;0,1;mm;Ö;US5752907 çiziminden oran (D_s=60,7) 3,14·D_s;MT_kiskac_kaldirma_kabi
+mandren_taret;MT_tork;tork kolu ucu, mandren ekseninden;309,6;0,1;mm;V;"iki kolun ortası; bağlantı plakası ve 4 cıvata INST 106.1";MT_tork_kolu
+is_parcasi;IS_L1;taslak iç yarıçapı;275,93;0,05;mm;H;koni açınımı;IS_taslak1 iç yay
+is_parcasi;IS_L2;taslak dış yarıçapı;404,34;0,05;mm;H;koni açınımı;IS_taslak1 dış yay
+is_parcasi;IS_aci;taslak açısı (bindirme dahil);39,228;0,02;°;H;360·sin(6,04°)+8 mm bindirme;IS_taslak1 yan kenarlar arası açı
+is_parcasi;IS_boy;bitmiş bardak boyu;111,3;0,05;mm;B;Huhtamaki 50001881;IS_A4_govde eksenel boy
+is_parcasi;IS_agiz;bitmiş ağız dış çapı;89,6;0,1;mm;B;Huhtamaki 50001881;IS_A4_govde en büyük çap
+isitma;yay_DI;dip ısıtma kızakları yayı: tel çapı / dış çap / etkin sarım;5 / 41 / 7;;mm / mm / -;H;"adet belgeli (SB 183.1, SP-12136), ölçü varsayım, hesapla denetlendi; 2 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+dip_son;yay_DS;iki kızak arası yayı: tel çapı / dış çap / etkin sarım;7 / 38,1 / 9;;mm / mm / -;H;"dış çap ve boy SB 235.1 kesitinden (SP-12962); tel ve sarım gerekli kuvvetten seçildi; 2 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+sarma;yay_KA;A kanadı yayı: tel çapı / dış çap / etkin sarım;7,5 / 57 / 14;;mm / mm / -;H;"yay çubuğu düzeni INST 98.1 çizim 503-716; tel ve sarım gerekli kuvvetten seçildi; 1 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+sarma;yay_KB;B kanadı yayı: tel çapı / dış çap / etkin sarım;7,5 / 57 / 14;;mm / mm / -;H;"yay çubuğu düzeni INST 98.1 çizim 503-716; tel ve sarım gerekli kuvvetten seçildi; 1 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+sarma;yay_KI;kağıt pabucu kızağı yayı: tel çapı / dış çap / etkin sarım;4,5 / 23,5 / 13;;mm / mm / -;H;"INST 98.1 çizim 503-716 kızakta uzun yay gösterir (parça 31); adet ve ölçü boşluğa göre, tel ve sarım gerekli kuvvetten seçildi; 3 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+sarma;yay_SP;tutucu açma pimi yayı: tel çapı / dış çap / etkin sarım;6 / 39 / 6;;mm / mm / -;H;"belgede yay görünmüyor; tel ve sarım gerekli kuvvetten seçildi; 1 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+besleme;yay_BP;tutucu açma pimi yayı: tel çapı / dış çap / etkin sarım;3,5 / 22,5 / 6;;mm / mm / -;H;"belgede yay görünmüyor; tel ve sarım gerekli kuvvetten seçildi; 2 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+besleme;yay_IS;taslak ısıtıcısı yayı: tel çapı / dış çap / etkin sarım;3,5 / 28 / 4;;mm / mm / -;H;"ölçü varsayım, hesapla denetlendi; 2 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+mandren_taret;yay_SE;kıskaç segmanı yayı: tel çapı / dış çap / etkin sarım;3,6 / 34,1 / 4;;mm / mm / -;H;"belgede yok; tel ve sarım gerekli kuvvetten seçildi; 1 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+mandren_taret;yay_KS;dikiş kıskacı yayı: tel çapı / dış çap / etkin sarım;5 / 29,5 / 9;;mm / mm / -;H;"kapatma yayı US5752907; tel ve sarım gerekli kuvvetten seçildi; 1 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+mandren_taret;yay_MM;mandren mili geri yayı: tel çapı / dış çap / etkin sarım;4 / 44 / 3,5;;mm / mm / -;H;"ölçü varsayım, hesapla denetlendi; 1 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+agiz_taret;yay_IT;ağız kalıbı iticisi yayı: tel çapı / dış çap / etkin sarım;3,5 / 38 / 4;;mm / mm / -;H;"ölçü varsayım, hesapla denetlendi; 1 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+agiz_istasyon;yay_YG;tampon-yağlama kolu yayı: tel çapı / dış çap / etkin sarım;5 / 27 / 8;;mm / mm / -;H;"belgede yok; tel ve sarım gerekli kuvvetten seçildi; 1 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı
+transfer_taret;yay_TU;tutucu yayı: tel çapı / dış çap / etkin sarım;2,286 / 15,875 / 10;;mm / mm / -;B;"SB 217.2 / 227.1: SP-10018, tel 0,090 in, dış çap 5/8 in (B); etkin sarım çizimden sayıldı (Ö); 2 adet. Kuvvet ve gerilme HESAPLAR.md'de";yay gövdesinin tel ve dış çapı

@@ -1,0 +1,287 @@
+{
+ "V0": {
+  "value": 1488,
+  "how": "solidcraft-cli eval, gövde listesi sayıldı (body_count aynı); GLB ağında da 1488 gövde"
+ },
+ "V1": {
+  "value": 505663747.1466607,
+  "how": "solidcraft-cli eval, gövdelerin B-rep hacim toplamı (total.volume_mm3)"
+ },
+ "V2": {
+  "value": [
+   -1095.9584114227032,
+   1958.0
+  ],
+  "how": "eval, 1488 gövdenin bbox xmin en küçüğü ve xmax en büyüğü, J_ana=0"
+ },
+ "V3": {
+  "value": [
+   -1108.0000000000002,
+   886.0000000000002
+  ],
+  "how": "eval, 1488 gövdenin bbox ymin en küçüğü ve ymax en büyüğü, J_ana=0"
+ },
+ "V4": {
+  "value": [
+   -840.0000000000001,
+   754.2303678074717
+  ],
+  "how": "eval, 1488 gövdenin bbox zmin en küçüğü ve zmax en büyüğü, J_ana=0"
+ },
+ "V5": {
+  "value": 1,
+  "how": "eval: closed=true olan gövde 1488/1488, zaman çizelgesinde hata yok; 1488 gövde ağının hepsi Manifold'da kapalı katı (programda ayrı bir geçerlilik komutu yok)"
+ },
+ "D1": {
+  "value": 266.7,
+  "how": "model.faces, θ=0: MT_burun_1 silindir ekseni Z (MT_mandren_1..7 eksenleri de okundu, aynı)"
+ },
+ "D2": {
+  "value": 266.82700000000006,
+  "how": "model.faces, θ=0: DH_zimba_gomlek R 44.45 silindirinin ekseni Z"
+ },
+ "D3": {
+  "value": 556.6000003325607,
+  "how": "model.faces, θ=0: EN_T_mil ve EN_M_mil silindir eksenleri arası XY uzaklığı"
+ },
+ "D4": {
+  "value": 620.1999995022613,
+  "how": "model.faces, θ=0: EN_A_mil ve EN_M_mil silindir eksenleri arası XY uzaklığı"
+ },
+ "D5": {
+  "value": 65.0,
+  "how": "model.faces, θ=0: AnaMil_govde silindir yarıçapı × 2"
+ },
+ "D6": {
+  "value": -334.0,
+  "how": "model.faces, θ=0: AnaMil_govde silindir ekseni Z (eksen yatay)"
+ },
+ "D7": {
+  "value": 31.75,
+  "how": "eval, SA_kaide sınır kutusu zmax-zmin"
+ },
+ "D8": {
+  "value": 2452.0,
+  "how": "eval, SA_kaide sınır kutusu xmax-xmin"
+ },
+ "D9": {
+  "value": 2489.2,
+  "how": "model.faces, θ=0: SA_taban_10 ve SA_taban_00 silindir eksenlerinin X farkı"
+ },
+ "D10": {
+  "value": 7,
+  "how": "eval gövde adlarında MT_mandren_1..7 sayımı"
+ },
+ "D11": {
+  "value": 7,
+  "how": "component.list, AgizTareti bileşeninde AT_kalip ve AT_kalip (2)..(7) sayımı; AT_alt_kalip ve AT_kalip_civata gövdeleri sayılmadı"
+ },
+ "D12": {
+  "value": 5,
+  "how": "component.list, TT_cene bileşeninin yerleşim sayısı (TT_cene:1..5)"
+ },
+ "D13": {
+  "value": 22.224999999999653,
+  "how": "model.faces, θ=0: EN_T_makara1 üzerindeki üç silindirden sap olanın (alan 1598.9 mm²) yarıçapı × 2"
+ },
+ "D14": {
+  "value": 111.299783999997,
+  "how": "model.edges, IS_A4_govde kenar uçları (köşeler); EN_A_mil ekseninden bardağa giden yatay doğrultudaki izdüşümün en büyüğü - en küçüğü; doğrultu bardağın koni ekseniyle aynı"
+ },
+ "D15": {
+  "value": 89.57645200000002,
+  "how": "eval, IS_A4_govde sınır kutusu zmax-zmin"
+ },
+ "D16": {
+  "value": 48.17999999999987,
+  "how": "model.faces, θ=0: AT_itici_pimi omuz düzlemi (alan 1270.26 mm²) ile kanalın uzak düzlemi (alan 33.88 mm²) arası, pim ekseni boyunca"
+ },
+ "D17": {
+  "value": -51.4285714286,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: θ=360 değerinde J_tas_M + J_M (θ=0 toplamı 0)"
+ },
+ "D18": {
+  "value": 51.4285714286,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: θ=360 değerinde J_tas_A + J_A (θ=0 toplamı 0)"
+ },
+ "D19": {
+  "value": 72.0,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: θ=360 değerinde J_tas_T + J_T (θ=0 toplamı 0)"
+ },
+ "D20": {
+  "value": 0.00014706019999977116,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: θ=0,40,80,120,160,200 için J_tas_M + J_M, en büyük mutlak değer θ=80"
+ },
+ "D21": {
+  "value": 0.00014706019999977116,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: θ=0,40,80,120,160,200 için J_tas_A + J_A, en büyük mutlak değer θ=80"
+ },
+ "D22": {
+  "value": 0.000205884199999673,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: θ=0,40,80,120,160,200 için J_tas_T + J_T, en büyük mutlak değer θ=80"
+ },
+ "D23": {
+  "value": 360.0,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: θ=360, J_mil_DH; öteki yedi istasyon mili (DI, DI1, DS, IK, OK, SK, YG) de okundu, hepsi 360.0"
+ },
+ "D24": {
+  "value": 720.0,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: θ=360, J_ik_kafa"
+ },
+ "D25": {
+  "value": 1800.0,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: θ=360, J_DS_ig"
+ },
+ "D26": {
+  "value": 90.0,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: θ=360, J_BS_kafa"
+ },
+ "D27": {
+  "value": 17.99726853052,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_SR_pabuc, θ=100 ile θ=280 farkının mutlak değeri"
+ },
+ "D28": {
+  "value": 12.5083685993,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_SR_pim, θ=150 ile θ=0 farkının mutlak değeri"
+ },
+ "D29": {
+  "value": 44.5000385477,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_DH_cekme, θ=110 ile θ=0 farkının mutlak değeri"
+ },
+ "D30": {
+  "value": 13.600000425188,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_DH_zimba, θ=0,30,..,330 (30 ve 210 içinde) en büyük - en küçük"
+ },
+ "D31": {
+  "value": 40.00003967021,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_di1, θ=80 ile θ=215 farkının mutlak değeri"
+ },
+ "D32": {
+  "value": 40.00003961323,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_di, θ=80 ile θ=215 farkının mutlak değeri"
+ },
+ "D33": {
+  "value": 31.999970470079997,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_ik, θ=93 ile θ=242 farkının mutlak değeri"
+ },
+ "D34": {
+  "value": 32.00003682309,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_AI_OK, θ=97 ile θ=232 farkının mutlak değeri"
+ },
+ "D35": {
+  "value": 32.000036851189996,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_AI_SK, θ=97 ile θ=232 farkının mutlak değeri"
+ },
+ "D36": {
+  "value": 45.0000828739,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_AI_YG_kizak, θ=80 ile θ=0 farkının mutlak değeri"
+ },
+ "D37": {
+  "value": 21.30007447528,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_DS_k1, θ=100 ile θ=280 farkının mutlak değeri"
+ },
+ "D38": {
+  "value": 12.89991724982,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_DS_k2 - J_DS_k1, θ=100 ile θ=280 farkının mutlak değeri"
+ },
+ "D39": {
+  "value": 10.0003439507,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_AT_itici_4, θ=360 ile θ=0 farkının mutlak değeri"
+ },
+ "D40": {
+  "value": 7.90166896959,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_MT_mil3, θ=0 ile θ=360 farkının mutlak değeri"
+ },
+ "D41": {
+  "value": 14.9999722003,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_MT_kiskac2, θ=0 ile θ=180 farkının mutlak değeri"
+ },
+ "D42": {
+  "value": 11.9999998901,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_TT_surgu_3, θ=0 ile θ=60 farkının mutlak değeri"
+ },
+ "D43": {
+  "value": 0.003120301699993888,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_SR_kanatA, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=120, ölçülen 66.749880, tablo 66.753"
+ },
+ "D44": {
+  "value": 0.003278622400003428,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_SR_kanatB, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=120, ölçülen 66.749721, tablo 66.753"
+ },
+ "D45": {
+  "value": 0.005774069930000181,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_SR_pabuc, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=240, ölçülen -8.994226, tablo -9.0"
+ },
+ "D46": {
+  "value": 0.0006456810000017299,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_DH_cekme, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=180, ölçülen 34.524646, tablo 34.524"
+ },
+ "D47": {
+  "value": 0.00044864290999990786,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_di, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=210, ölçülen -3.012551, tablo -3.013"
+ },
+ "D48": {
+  "value": 0.000614854400001974,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_ik, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=180, ölçülen 20.357385, tablo 20.358"
+ },
+ "D49": {
+  "value": 0.0004698631000010778,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_DS_k2, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=210, ölçülen -12.155530, tablo -12.156"
+ },
+ "D50": {
+  "value": 0.0005479541400004173,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_AI_OK, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=330, ölçülen -2.002548, tablo -2.002"
+ },
+ "D51": {
+  "value": 0.00020350169999971968,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_AI_YG_kizak, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=150, ölçülen 19.867204, tablo 19.867"
+ },
+ "D52": {
+  "value": 0.004448256400001682,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_BS_pim, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=240, ölçülen -12.512448, tablo -12.508"
+ },
+ "D53": {
+  "value": 0.0023986339599995077,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_MT_mil3, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=300, ölçülen 6.976399, tablo 6.974"
+ },
+ "D54": {
+  "value": 0.007792303740000062,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_MT_kiskac2, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=120, ölçülen -2.783208, tablo -2.791"
+ },
+ "D55": {
+  "value": 0.0007257024299995862,
+  "how": "joint.drive J_ana (en çok 10° adım), joint.list: J_AT_itici_4, 13 açıda (değer - θ=0 değeri) - Ek A; en büyük mutlak fark θ=330, ölçülen 9.903274, tablo 9.904"
+ },
+ "D56": {
+  "value": 2.274609994401544e-05,
+  "how": "eval, 7 MT_kiskac_cenesi ağırlık merkezinin EN_M_mil ekseninden yönü ile en yakın MT_mandren silindir ekseninin yönü (model.faces) farkı, en büyüğü; yedi çene yedi ayrı mandrene düştü"
+ },
+ "D57": {
+  "value": 12.000000288972045,
+  "how": "model.faces, θ=0: 7 kopyada MT_eks_pim ve MT_eks_plaka silindir eksenleri arası XY uzaklığı; 12'den en çok sapan kopya"
+ },
+ "D58": {
+  "value": 2.7834632909673473e-07,
+  "how": "J_ana=0,90,180,270 sürülüp model.faces: MT_itme_bilezik ekseninin en yakın MT_mil_pim uç düzlemine dik uzaklığı - 14.00 (bilezik yarıçapı da 14.0 ölçüldü); 7 kopya × 4 açının mutlak değerce en büyüğü"
+ },
+ "D59": {
+  "value": 0.01315614827876464,
+  "how": "inspect.clearance (kesin yüzey), θ=0, EN_T_globoid_kam ile bütün EN_T_makara gövdeleri; en küçüğü EN_T_makara1, ortak hacim yok"
+ },
+ "D60": {
+  "value": 0.01808148800506414,
+  "how": "inspect.clearance (kesin yüzey), θ=0, EN_M_globoid_kam ile bütün EN_M_makara gövdeleri; en küçüğü EN_M_makara7, ortak hacim yok"
+ },
+ "D61": {
+  "value": 0.018010983767994582,
+  "how": "inspect.clearance (kesin yüzey), θ=0, EN_A_globoid_kam ile bütün EN_A_makara gövdeleri; en küçüğü EN_A_makara1, ortak hacim yok"
+ },
+ "D62": {
+  "value": 0,
+  "how": "motion.export 361 konum (1° adım), bütün gövde çiftleri kendi FCL + Manifold taramamla; izin listesi dışında ağ derinliği 0.01 mm üstünde 303 çift, 350 inspect.clearance ölçümü (5 çift 0.001 mm kirişli ağla); kesin derinliği 0.002 mm üstünde olan yok, en büyüğü 0.00023 mm. Eşiğin altında kalıp 0.002 mm'yi aşan iki çift raporda ayrıca yazıldı"
+ },
+ "D63": {
+  "value": 0,
+  "how": "file.export GLB ağı (θ=0), 1488 gövdede köşeler 1 µm'ye yuvarlanıp birleştirildi, bağlantısız üçgen parçası 1'den çok olan gövde sayıldı (aynı betik r1 ağında 12 buluyor)"
+ }
+}
