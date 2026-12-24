@@ -9,3 +9,5 @@
 *.txt -text
 *.md -text
 *.zip.00? binary
+*.blend binary
+*.jpg binary
