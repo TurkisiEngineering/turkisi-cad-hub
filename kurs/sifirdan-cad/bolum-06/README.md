@@ -12,6 +12,8 @@ Arşivdeki `bolum-06` klasörünü [Türkişi CAD Agent v2](https://github.com/T
 | [Promptu kopyala](01-p26/AJAN.txt) | [Promptu kopyala](02-x4/AJAN.txt) | [Promptu kopyala](03-burc/AJAN.txt) |
 | [Montaj STEP](01-p26/P26-igne-valf-montaji.step) · [Malzeme ve hareket](01-p26/NOTLAR.md) | [GLB](02-x4/dragonfly_x4_montaj.glb) · [Hareket CSV](02-x4/hareket_361_si.csv) · [Parametreler](02-x4/dragonfly_x4_parametreler.json) | [SolidCraft r6](03-burc/burc-r6.sc) · [Hareket CSV](03-burc/hareket.csv) · [Çevrim MP4](03-burc/cevrim.mp4) |
 
+**[Burç makinesinin hareketli Blender sahnesi ve 121 orijinal PNG karesi](03-burc/ekler/)** · Kamera veya ışık değiştireceksen sahneyi indir. İlk kurgu için küçük paketteki video yeterli.
+
 ## Yayında ne yapıyoruz?
 
 1. **Yedi parça, tek imza.** Set vidasının içinden başlayıp parçaları havada ayırıyoruz. Topuz, mil ve set vidası birlikte dönüyor. [P26](../../../yayinlar/2026-12-22-p26-igne-valf/) bir şekil modelidir. Akış veya sızdırmazlık gösterilmez.
