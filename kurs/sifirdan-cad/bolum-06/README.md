@@ -14,6 +14,14 @@ Arşivdeki `bolum-06` klasörünü [Türkişi CAD Agent v2](https://github.com/T
 
 **[Burç makinesinin hareketli Blender sahnesi ve 121 orijinal PNG karesi](03-burc/ekler/)** · Kamera veya ışık değiştireceksen sahneyi indir. İlk kurgu için küçük paketteki video yeterli.
 
+## Claude ile yapılan sonuçlar
+
+| P26 iğne valf | Dragonfly X4 | Burç montaj makinesi |
+|:---:|:---:|:---:|
+| [![Patlatılmış iğne valf](cekimler/onizleme/p26.jpg)](cekimler/01-p26/p26_film.mp4) | [![Kanat uçlarının ışık izleri](cekimler/onizleme/x4.jpg)](cekimler/02-x4/x4_film.mp4) | [![Çalışan burç montaj makinesi](cekimler/onizleme/burc.jpg)](cekimler/03-burc/burc_film.mp4) |
+
+Aynı üç prompt Claude Code (Opus 5.6) ve Blender 5.2.6 ile çalıştırıldı. [Filmler, PNG'ler, Blender sahneleri ve betikler](cekimler/)
+
 ## Yayında ne yapıyoruz?
 
 1. **Yedi parça, tek imza.** Set vidasının içinden başlayıp parçaları havada ayırıyoruz. Topuz, mil ve set vidası birlikte dönüyor. [P26](../../../yayinlar/2026-12-22-p26-igne-valf/) bir şekil modelidir. Akış veya sızdırmazlık gösterilmez.
