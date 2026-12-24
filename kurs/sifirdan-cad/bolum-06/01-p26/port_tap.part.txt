@@ -1,0 +1,37 @@
+partdown 2
+part "Port cutter" {
+  // The space inside a tapered pipe port, 18 per inch, right-hand. The body cuts this shape twice.
+  // Its axis is Z, z = 0 is the port's mouth, and z is the depth into the port.
+  material "1018 steel"
+
+  param mouth_r: length = 7.222236 "Mouth radius"
+  param mouth_slope: ratio = 1.06427 "Mouth chamfer, radius lost per depth"
+  param depth: length = 12.5095 "Depth"
+  param floor_r: length = 5.379974 "Floor radius"
+  param floor_slope: ratio = 1.06427 "Floor cone, radius gained per height"
+  param crest_a: length = 2.204974 "Depth of the first full crest at angle 0"
+
+  let taper = 0.031135
+  let pitch = 1.41111224
+  let root_r = 6.858
+  let crest_r = 5.922264
+
+  // Tapered blank out to the thread's root, with the floor cone.
+  let root_end = (floor_r + floor_slope * depth - root_r) / (floor_slope - taper)
+  sketch blank_section on xz { half = polygon([[0, -0.254], [root_r + taper * 0.254, -0.254], [root_r - taper * root_end, root_end], [floor_r, depth], [0, depth]]) }
+  blank = revolve(blank_section, axis: y)
+
+  // The body's thread ridge, wound round the blank as four ruled surfaces that follow the taper.
+  let start = crest_a - 2 * pitch
+  let slope = tan(60 deg)
+  let wind = formula(out, side, is: plot(t, from: 0, to: 10, count: 241, at: [(crest_r - taper * (start + pitch * t) + out) * cos(360 deg * t), (crest_r - taper * (start + pitch * t) + out) * sin(360 deg * t), start + pitch * t + side * (0.088138 + out / slope)]))
+  let inner = -0.0508
+  let outer = 1.037336
+  ridge = cut(sew: [[wind(inner, -1), wind(inner, 1)], [wind(inner, 1), wind(outer, 1)], [wind(outer, 1), wind(outer, -1)], [wind(outer, -1), wind(inner, -1)]])
+
+  // The bore over the thread's crests, with the chamfer at the mouth.
+  let crest_start = (mouth_r - crest_r) / (mouth_slope - taper)
+  let crest_end = (floor_r + floor_slope * depth - crest_r) / (floor_slope - taper)
+  sketch bore_section on xz { half = polygon([[0, -0.254], [mouth_r + mouth_slope * 0.254, -0.254], [crest_r - taper * crest_start, crest_start], [crest_r - taper * crest_end, crest_end], [floor_r, depth], [0, depth]]) }
+  bore = revolve(bore_section, axis: y)
+}

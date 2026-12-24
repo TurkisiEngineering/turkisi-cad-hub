@@ -1,0 +1,13 @@
+Canlı yayının finali için Opus 5.6’nın tek motorlu burç montaj makinesinden 8–10 saniyelik çarpıcı bir mühendislik filmi yap. Türkişi CAD Agent v2 ile hazırlanmış gerçek r6 sahnelerini kullan. Seyirci bir ana milin altı istasyonu nasıl eşzamanladığını takip edebilsin.
+
+Kaynak klasörü out/bolum-06/03-burc/. NOTLAR.md ve hareket.csv dosyalarını oku. urun.png ve patlatma.png sabit çekimler. cevrim.mp4 içinde 24 kare/sn hızında 121 kare var. Kaynak CAD burc-r6.sc. Klasörde frames/0001.png … 0121.png dizisinin tamamı varsa onu tercih et. Yoksa cevrim.mp4 dosyasını kullan. İlk kurguda 121 kareyi yeniden render etme. Zaman çizelgesini, yakın planları ve geçişleri yeni bir Blender Video Sequencer projesinde kur.
+
+İlk saniyede makineyi muhafazasıyla göster. Gövdenin bir kenarından geçen ışık çizgisiyle patlatılmış görünüme kes. Tahrik grubunu kısa bir an vurgula. Sonra aynı makineyi muhafazası gizlenmiş çalışma planında harekete geçir.
+
+41. karede tabla 60° ilerlemiş durumda. 56. karede robot parçayı bırakıyor. 85. karede pres 35 mm aşağıda. 89. karede tahliye edilen parça olukta. Bu anları kaynak karelerde doğrula. En çarpıcı anda hareketi kısa süre dondur, keskin bir yakın plana gir ve hareketi kaldığı kareden sürdür. Son karede tabla bir istasyon ileride kalsın. Altı işlemi tek parçanın bir turda bitirdiği izlenimini verme.
+
+Grafit gövde, turuncu mekanizma ve soğuk metal kontrastını koru. Işık geçişlerinin biçimi ve bir özgün kamera fikri sana ait. İlave grafik kullanırsan gerçek hareketi takip etsin. Oranları, kam zamanlamasını veya parça teslim sırasını değiştirme.
+
+Önce mevcut karelerden sessiz MP4 kurguyu göster. Klasörde burc-r6.blend varsa kopyasını aç ve 85. karede yeni kamerayla dramatik bir pres yakın planı render et. Sahne yoksa 85. kareyi kaynak videodan çıkararak yakın planı oluştur ve bunun kırpılmış görüntü olduğunu belirt. PNG’yi kaydet ve kurguya ekle. Düzenlenebilir kurgu .blend dosyasını da ver.
+
+Çalışma kökü turkisi-cad-agent v2 klasörü. AGENTS.md ve blender/INDEX.md üzerinden ilgili v2 stüdyo becerisini kullan. Hazır medyayı yeni bir klasörde kurgula. Yeni PNG için gerekirse işe özel bpy betiği yaz. Depo kodunu değiştirme. Yeni çıktıları out/bolum-06/cekimler/03-burc/ altında yeni bir klasöre yaz. 16:9 ve 24 kare/sn hedefle. Süre kısıtlıysa önce 720p kurgu ver. Sadece plan anlatma, üret ve dosyaları açıp kontrol et. Taslak ve bağımsız incelemeden geçmiş çıktıları açıkça ayır.

@@ -1,0 +1,27 @@
+partdown 2
+part "Bonnet sleeve" {
+  material "360 brass"
+  color "#d0aa55"
+  made by turn
+
+  param top_y: length = 10.6045 in 8.89..12.7 "Top face height"
+  let ax = -0.8128
+  let slope = tan(60 deg)
+
+  // Plain spigot that sits in the body, shoulder, thread undercut, and the outside thread's blank with its 45 degree ends.
+  sketch wall_section on xy { half = polygon([[ax + 4.731258, 1.3335], [ax + 5.55625, 1.3335], [ax + 5.55625, 3.7465], [ax + 6.0744608, 3.7465], [ax + 6.0744608, 4.4410884], [ax + 7.14375, 5.5103776], [ax + 7.14375, top_y - 0.3527806], [ax + 6.7909694, top_y], [ax + 4.731258, top_y]]) }
+  wall = revolve(wall_section, axis: y, at: ax)
+  frame thread_axis = place(origin: [ax, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+
+  // Thread T4: 9/16 in, 18 per inch, right-hand, for the panel nut.
+  let panel_y = 3.46075 + 1.41111224 / 4
+  sketch panel_section on yz(ax) { groove = polygon([[panel_y - 0.088138, -6.227318], [panel_y + 0.088138, -6.227318], [panel_y + 0.088138 + 0.992632 / slope, -7.21995], [panel_y - 0.088138 - 0.992632 / slope, -7.21995]]) }
+  panel_thread = cut(panel_section, along: helix(pitch: 1.41111224, turns: 5.8, about: thread_axis))
+
+  // Thread T3: 7/16 in, 20 per inch, right-hand, for the gland nut.
+  // why: below y = 0.1475 in the outside radius equals this groove's root, so the wall is open along a helix there, as in the source model. The root is 0.00005 in deeper than stated, so that the slot opens cleanly.
+  let gland_y = 0.103632 + 1.27 / 4
+  sketch gland_section on yz(ax) { groove = polygon([[gland_y - 0.079375, -5.55752], [gland_y + 0.079375, -5.55752], [gland_y + 0.079375 + 0.89662 / slope, -4.6609], [gland_y - 0.079375 - 0.89662 / slope, -4.6609]]) }
+  gland_thread = cut(gland_section, along: helix(pitch: 1.27, turns: 9, about: thread_axis))
+  frame seat = place(origin: [ax, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

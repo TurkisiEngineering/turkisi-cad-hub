@@ -1,0 +1,16 @@
+partdown 2
+part "Stem" {
+  material "304 stainless"
+  color "#c9ccd1"
+  made by turn
+
+  param stem_d: length = 6.3246 in 5.08..6.3246 "Stem diameter"
+  param bottom_y: length = -5.334 "Lower end height"
+  param top_y: length = 27.432 "Upper end height"
+  let ax = -0.8128
+
+  // why: the source models the stem as a plain rod that runs on into the body, with no needle point or thread; the user's spec says to keep that.
+  sketch rod_outline on xz(-bottom_y) { rod = circle(d: stem_d, center: [ax, 0]) }
+  rod = extrude(rod_outline, top_y - bottom_y, down: true)
+  frame seat = place(origin: [ax, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}
