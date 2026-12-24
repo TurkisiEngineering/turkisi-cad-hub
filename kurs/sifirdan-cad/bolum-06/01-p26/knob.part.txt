@@ -1,0 +1,84 @@
+partdown 2
+part "Knob" {
+  material "ABS"
+  color "#585b60"
+  made by injection_mold
+  or made by print, material "PA12", warning "The fine grip grooves and thin walls need a small nozzle or a powder process"
+
+  param hub_d: length = 19.05 in 17.78..20.32 "Hub diameter"
+  param stem_bore_d: length = 6.3246 in 5.08..6.604 "Stem bore"
+  param stem_bore_y: length = 36.068 in 33.02..36.576 "Top of the stem bore"
+  // why: these two set the hollow in knob_cavity.part too, so change both files together.
+  let knob_d = 44.45
+  let scallop_r = 7.9375
+  let ax = -0.8128
+  let axis_r = 22.86
+  let low_y = 27.432
+  let wall_y = 34.798
+  let top_y = 38.608
+
+  // Five lobes and five scallops, joined by rounds.
+  sketch plan on xz(-low_y) {
+    lobes = circle(d: knob_d)
+    scallops = spin(circle(r: scallop_r, center: [axis_r * cos(36 deg), axis_r * sin(36 deg)]), count: 5)
+    outline = move(round(lobes - scallops, 1.524), by: [ax, 0])
+  }
+  rim = extrude(plan, top_y - low_y, down: true)
+  rim_chamfer = chamfer(edges(rim.start, rim.sides), 1.016)
+
+  // Domed top: flat to the hub's radius, then a 5 degree cone, then a 45 degree chamfer over the lobes.
+  let knob_r = knob_d / 2
+  sketch top_section on xy { half = polygon([[ax + 8.128, top_y + 1.397 * tan(5 deg)], [ax + 19.2680844, top_y - 9.7430844 * tan(5 deg)], [ax + knob_r, wall_y], [ax + knob_r + 2.032, wall_y - 2.032], [ax + knob_r + 2.032, top_y + 2.54], [ax + 8.128, top_y + 2.54]]) }
+  top_shape = cut(top_section, axis: y, at: ax)
+
+  // 45 degree chamfers over the scallops.
+  let c0 = [ax + axis_r * cos(36 deg), axis_r * sin(36 deg)]
+  let c1 = [ax + axis_r * cos(108 deg), axis_r * sin(108 deg)]
+  let c2 = [ax - axis_r, 0]
+  let slant = formula(x, is: polygon([[x, wall_y - 1.016], [x + scallop_r - 1.016, wall_y - 1.016], [x + scallop_r + 5.334, wall_y + 5.334], [x, wall_y + 5.334]]))
+  sketch slant_0 on xy(c0[1]) { half = slant(c0[0]) }
+  slant_cut_0 = cut(slant_0, axis: y, at: c0[0])
+  sketch slant_1 on xy(c1[1]) { half = slant(c1[0]) }
+  slant_cut_1 = cut(slant_1, axis: y, at: c1[0])
+  sketch slant_2 on xy(c2[1]) { half = slant(c2[0]) }
+  slant_cut_2 = cut(slant_2, axis: y, at: c2[0])
+  sketch slant_3 on xy(-c1[1]) { half = slant(c1[0]) }
+  slant_cut_3 = cut(slant_3, axis: y, at: c1[0])
+  sketch slant_4 on xy(-c0[1]) { half = slant(c0[0]) }
+  slant_cut_4 = cut(slant_4, axis: y, at: c0[0])
+
+  // Grip grooves: eight V-grooves 0.03 deep down each scallop, open at the bottom.
+  let step = 16.533 deg
+  let v = formula(r, k, is: [axis_r - r * cos(k * step), r * sin(k * step)])
+  let ridge = scallop_r
+  let valley = scallop_r + 0.762
+  sketch grip_plan on xz(-26.67) {
+    zigzag = polygon([v(6.35, -4), v(ridge, -4), v(valley, -3.5), v(ridge, -3), v(valley, -2.5), v(ridge, -2), v(valley, -1.5), v(ridge, -1), v(valley, -0.5), v(ridge, 0), v(valley, 0.5), v(ridge, 1), v(valley, 1.5), v(ridge, 2), v(valley, 2.5), v(ridge, 3), v(valley, 3.5), v(ridge, 4), v(6.35, 4), v(5.08, 0)])
+    outline = move(spin(turn(zigzag, 36 deg), count: 5), by: [ax, 0])
+  }
+  grip = cut(grip_plan, depth: 8.001)
+
+  // Hollow underside, leaving a 0.1 wall.
+  use cavity = part("knob_cavity.part")
+  underside = cut(import: cavity)
+
+  // Hub on the stem's axis, down past the rim.
+  let hub_y = 20.828
+  sketch hub_outline on xz(-hub_y) { hub = circle(d: hub_d, center: [ax, 0]) }
+  hub = extrude(hub_outline, 16.002, down: true)
+  hub_edge = fillet(edges(hub.start, hub.sides), 0.127)
+
+  // Stem bore, blind.
+  sketch bore_outline on xz(-hub_y) { bore = circle(d: stem_bore_d, center: [ax, 0]) }
+  stem_bore = cut(bore_outline, depth: stem_bore_y - hub_y)
+
+  // Seven blind core holes round the bore. There is none over the set screw.
+  sketch core_outline on xz(-hub_y) { cores = move(repeat(circle(r: 0.79375), at: ring(center: [0, 0], d: 12.6873, count: 7, start: -45 deg, step: 45 deg)), by: [ax, 0]) }
+  core_holes = cut(core_outline, depth: low_y - hub_y)
+
+  // Plain hole for the set screw, from the bore out through the back of the hub.
+  sketch screw_outline on xy { hole = circle(d: 3.175, center: [ax, 24.13]) }
+  screw_hole = cut(screw_outline, depth: 12.7)
+
+  frame seat = place(origin: [ax, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}

@@ -1,0 +1,10 @@
+*.step -text
+*.sc binary
+*.glb binary
+*.zip binary
+*.mp4 binary
+*.png binary
+*.csv -text
+*.json -text
+*.txt -text
+*.md -text

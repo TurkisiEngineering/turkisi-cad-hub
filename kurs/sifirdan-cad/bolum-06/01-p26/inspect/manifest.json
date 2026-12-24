@@ -1,0 +1,283 @@
+{
+  "blender_version": "5.3.1",
+  "center_m": [
+    0.0009280266240239143,
+    0.0,
+    -5.8673322200775146e-08
+  ],
+  "span_m": [
+    0.044219546020030975,
+    0.0772159993648529,
+    0.0441880077123642
+  ],
+  "nodes": [
+    {
+      "name": "Panel-mount needle valve",
+      "type": "EMPTY",
+      "parent": null,
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Valve body",
+      "type": "MESH",
+      "parent": "Panel-mount needle valve",
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Bonnet sleeve",
+      "type": "MESH",
+      "parent": "Panel-mount needle valve",
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Panel nut",
+      "type": "MESH",
+      "parent": "Panel-mount needle valve",
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Gland nut",
+      "type": "MESH",
+      "parent": "Panel-mount needle valve",
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Stem",
+      "type": "MESH",
+      "parent": "Panel-mount needle valve",
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Knob",
+      "type": "MESH",
+      "parent": "Panel-mount needle valve",
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Set screw",
+      "type": "MESH",
+      "parent": "Panel-mount needle valve",
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "source": "P26-igne-valf-montaji.step",
+  "source_sha256": "c3e3a2a5730b63bb4957305a59e771ef3f154df32e3a823436620a2f3592c517",
+  "shot": {
+    "output": "still",
+    "width": 960,
+    "height": 640,
+    "frames": 48,
+    "fps": 24,
+    "samples": 24,
+    "azimuth": -65,
+    "elevation": 36,
+    "orbit": 0,
+    "still_at": 0,
+    "background": "slate",
+    "materials": {},
+    "tracks": [],
+    "bevel_mm": 0,
+    "source": "P26-igne-valf-montaji.step"
+  },
+  "files": {}
+}

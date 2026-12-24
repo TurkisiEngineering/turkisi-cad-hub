@@ -1,0 +1,13 @@
+Canlı yayında Dragonfly X4’ü bir doğa belgeselinin makro çekimiyle bilimkurgu ürün filmi arasında yorumla. Türkişi CAD Agent v2 ve Blender kullan. Film 6 saniye sürsün. İzleyen kişi arka kanatların önce hareket ettiğini yazı okumadan fark etsin.
+
+Kaynak klasörü out/bolum-06/02-x4/. dragonfly_x4_montaj.glb ile eşleşen hareket_361_si.csv, dragonfly_x4_parametreler.json, NOTLAR.md ve inspect/manifest.json dosyalarını kullan. Bu GLB doğrusal aktüatörlü sürüm. Kranklı STEP tasarımını karıştırma.
+
+İlk planda tek kanadın damarlarına çok yaklaş. Işığın zar boyunca kaymasıyla dört kanadın tamamını açığa çıkar. İlk çevrimde saf hareketi göster. İkinci çevrimde ön ve arka uçların gerçek yörüngelerini iki ayrı renkte, ince ve giderek sönen ışık izleriyle çiz. Son çevrimde izleri söndür, kanat kökünü kısa bir yakın planla göster ve temiz bir ürün karesinde bitir.
+
+Üç çevrim, çevrim başına 2 saniye. Arka çift ön çiftten 90° önde. CSV’deki kökleri ve rotasyon matrislerini kullan. GLB’nin kayıtlı pozunu sıfır faz sayma. Eksen dönüşümünü ve metre ölçeğini doğrula. İlgili kanat zarını, kirişleri ve damarları birlikte taşı. Kök hareketini linkage.js.txt ve kinematics.js.txt üzerinden kontrol et. Fazı iki kere ekleme. Uç izlerini CSV’den üret, serbest elle çizme.
+
+Zar yüzeyinde açıyla değişen ince renkler ve keskin kenar ışığı istiyorum. Paleti, fonu ve özgün bir görsel sürprizi sen seç. Gövdeyi sabit tut. Bu kinematik bir gösterim, gerçek uçuş veya aerodinamik sonucu sunma.
+
+Bir makro PNG, dört kanadın birlikte göründüğü bir PNG, sessiz MP4 ve düzenlenebilir Blender sahnesi ver.
+
+Çalışma kökü turkisi-cad-agent v2 klasörü. AGENTS.md ve blender/INDEX.md üzerinden ilgili v2 stüdyo becerisini kullan. Önce üç kritik pozu 640 × 360 önizlemeyle göster. Blender ve Python ortamını kontrol et. Özel kamera, ışık ve hareketler için gerekirse işe özel bpy betiği yaz. Depo kodunu değiştirme. Yeni çıktıları out/bolum-06/cekimler/02-x4/ altında yeni bir klasöre yaz. 16:9 ve 24 kare/sn hedefle. Süre kısıtlıysa önce 720p kurgu ver. Sadece plan anlatma, üret ve dosyaları açıp kontrol et. Taslak ve bağımsız incelemeden geçmiş çıktıları açıkça ayır.

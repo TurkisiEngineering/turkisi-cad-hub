@@ -1,0 +1,74 @@
+partdown 2
+part "Valve body" {
+  material "360 brass"
+  color "#c9a24b"
+  made by machine
+  or made by forge then machine as "Hot forging"
+
+  param block_w: length = 18.8722 in 17.78..20.32 "Block width"
+  param boss_d: length = 17.78 in 16.764..18.542 "Port boss diameter"
+  param side_reach: length = 23.8506 in 20.32..30.48 "Side port face from valve axis"
+  param hex_af: length = 17.4498 in 16.51..17.78 "Hexagon across flats"
+  param stem_d: length = 6.3246 in 5.08..7.62 "Stem bore"
+  let ax = -0.8128
+  let side_y = -14.859
+  let bottom_y = -38.608
+  let side_x = ax + side_reach
+  let boss_r = boss_d / 2
+  let flat = hex_af / 2
+  let slope = tan(60 deg)
+  let soft = 1.143
+
+  // Central block: a ball with six flats, so its corners stay round.
+  // why: at the measured 0.52538 in the four side flats touch at single points, which other CAD programs may reject. 0.5253 in leaves a gap of 0.003 mm.
+  let half_w = block_w / 2
+  let ball_r = 13.34262
+  sketch ball_section on xy { half = path([ax, side_y - ball_r], arc([ax, side_y + ball_r], through: [ax + ball_r, side_y])) }
+  ball = revolve(ball_section, axis: y, at: ax)
+  flat_top = cut(below: xz(5.334))
+  flat_bottom = cut(above: xz(24.384))
+  flat_right = cut(above: yz(ax + half_w))
+  flat_left = cut(below: yz(ax - half_w))
+  flat_front = cut(above: xy(half_w))
+  flat_back = cut(below: xy(-half_w))
+
+  // Round boss down to the bottom port, with a rounded rim.
+  sketch bottom_section on xy { half = path([ax, bottom_y], line([ax + boss_r - soft, bottom_y]), arc([ax + boss_r, bottom_y + soft], center: [ax + boss_r - soft, bottom_y + soft], way: ccw), line([ax + boss_r, -17.78]), line([ax, -17.78])) }
+  bottom_boss = revolve(bottom_section, axis: y, at: ax)
+
+  // Round boss out to the side port, with a rounded rim.
+  sketch side_section on xy { half = path([side_x, side_y], line([side_x, side_y + boss_r - soft]), arc([side_x - soft, side_y + boss_r], center: [side_x - soft, side_y + boss_r - soft], way: ccw), line([2.54, side_y + boss_r]), line([2.54, side_y])) }
+  side_boss = revolve(side_section, axis: x, at: side_y)
+
+  // Neck under the hexagon, and the round spigot above it.
+  sketch neck_section on xy { half = polygon([[ax, -7.62], [ax + 7.8994, -7.62], [ax + 7.8994, -2.54], [ax + 8.636, -2.54], [ax + 8.636, 3.7465], [ax, 3.7465]]) }
+  neck = revolve(neck_section, axis: y, at: ax)
+
+  // Wrench hexagon, flats facing left and right, corners rounded.
+  let hex_low = -4.5085
+  let hex_high = -1.0795
+  sketch hex_outline on xz(-hex_low) { hexagon = move(polygon([[flat, -flat / sqrt(3)], [flat, flat / sqrt(3)], [0, 2 * flat / sqrt(3)], [-flat, flat / sqrt(3)], [-flat, -flat / sqrt(3)], [0, -2 * flat / sqrt(3)]], corner: 2.38125), by: [ax, 0]) }
+  hexagon = extrude(hex_outline, hex_high - hex_low, down: true)
+
+  // Corner chamfers, 30 degrees off each end of the hexagon.
+  sketch lower_corner on xy { ring = polygon([[ax + flat, hex_low - 0.254], [ax + flat, hex_low], [ax + flat + 1.778, hex_low + 1.778 / slope], [ax + flat + 1.778, hex_low - 0.254]]) }
+  lower_corners = cut(lower_corner, axis: y, at: ax)
+  sketch upper_corner on xy { ring = polygon([[ax + 8.636, hex_high], [ax + 10.668, hex_high - 2.032 / slope], [ax + 10.668, hex_high + 0.254], [ax + 8.636, hex_high + 0.254]]) }
+  upper_corners = cut(upper_corner, axis: y, at: ax)
+
+  // Counterbore for the sleeve, and the stem's bore below it.
+  sketch stem_section on xy { half = polygon([[ax, hex_high], [ax + stem_d / 2, hex_high], [ax + stem_d / 2, 1.3335], [ax + 5.55625, 1.3335], [ax + 5.55625, 4.064], [ax, 4.064]]) }
+  stem_bore = cut(stem_section, axis: y, at: ax)
+
+  // why: the source has this closed pocket at the stem's lower end, joined to nothing; the user's spec says to keep it.
+  sketch pocket_section on xy { half = rect(stem_d / 2, 0.8255, center: [ax + stem_d / 4, -4.92125]) }
+  stem_pocket = cut(pocket_section, axis: y, at: ax)
+
+  // Tapered pipe ports, threads T1 and T2. Both are blind, as in the source.
+  use bottom_tap = part("port_tap.part")
+  bottom_port = cut(import: bottom_tap, origin: place(origin: [-ax, 0, -bottom_y], z: [0, -1, 0], x: [1, 0, 0]))
+  use side_tap = part("port_tap.part", mouth_r: 7.210806, mouth_slope: 1, depth: 12.7, floor_r: 5.374132, floor_slope: 1, crest_a: 1.852168)
+  side_port = cut(import: side_tap, origin: place(origin: [0, -side_y, side_x], z: [1, 0, 0], x: [0, 0, -1]))
+
+  frame seat = place(origin: [ax, 0, 0], z: [0, 1, 0], x: [1, 0, 0])
+}
