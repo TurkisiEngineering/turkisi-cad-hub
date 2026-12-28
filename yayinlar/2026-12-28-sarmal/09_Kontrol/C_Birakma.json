@@ -1,0 +1,3438 @@
+[
+  {
+    "bodies": [
+      "Kovan"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Kovan"
+    ],
+    "feature": 1,
+    "ms": 4.5402000000000005,
+    "name": "Kovan",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 2,
+    "ms": 14.0361,
+    "name": "Kanal",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Arka"
+    ],
+    "feature": 3,
+    "ms": 3.4114,
+    "name": "Arka",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "On"
+    ],
+    "feature": 4,
+    "ms": 26.6505,
+    "name": "On",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On"
+    ],
+    "changed_bodies": [
+      "On"
+    ],
+    "created_bodies": [],
+    "feature": 5,
+    "ms": 386.0809,
+    "name": "Cikis",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Tampon"
+    ],
+    "feature": 6,
+    "ms": 76.3252,
+    "name": "Tampon",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon"
+    ],
+    "changed_bodies": [
+      "Tampon"
+    ],
+    "created_bodies": [],
+    "feature": 7,
+    "ms": 411.2944,
+    "name": "TamponDelik",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Surgulu"
+    ],
+    "feature": 8,
+    "ms": 56.457,
+    "name": "Surgulu",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu"
+    ],
+    "changed_bodies": [
+      "Surgulu"
+    ],
+    "created_bodies": [],
+    "feature": 9,
+    "ms": 246.57580000000002,
+    "name": "KapsulYatak",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu"
+    ],
+    "changed_bodies": [
+      "Surgulu"
+    ],
+    "created_bodies": [],
+    "feature": 10,
+    "ms": 301.0675,
+    "name": "TelGecis",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Kapsul"
+    ],
+    "feature": 11,
+    "ms": 78.0886,
+    "name": "Kapsul",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul"
+    ],
+    "changed_bodies": [
+      "Kapsul"
+    ],
+    "created_bodies": [],
+    "feature": 12,
+    "ms": 329.7213,
+    "name": "Krimp",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Tel"
+    ],
+    "feature": 13,
+    "ms": 53.599399999999996,
+    "name": "Tel",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Kopru"
+    ],
+    "feature": 14,
+    "ms": 32.3012,
+    "name": "Kopru",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Sap"
+    ],
+    "feature": 15,
+    "ms": 75.6975,
+    "name": "Sap",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Kulp"
+    ],
+    "feature": 16,
+    "ms": 35.1562,
+    "name": "Kulp",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 17,
+    "ms": 361.0049,
+    "name": "PimKilavuz0",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp"
+    ],
+    "changed_bodies": [
+      "Surgulu"
+    ],
+    "created_bodies": [],
+    "feature": 18,
+    "ms": 278.8716,
+    "name": "PimYatak0",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Kilit0"
+    ],
+    "feature": 19,
+    "ms": 66.87049999999999,
+    "name": "Kilit0",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 20,
+    "ms": 309.59839999999997,
+    "name": "SaplamaDelik0",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0"
+    ],
+    "changed_bodies": [
+      "Kopru"
+    ],
+    "created_bodies": [],
+    "feature": 21,
+    "ms": 373.127,
+    "name": "OmuzGecis0",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Saplama0"
+    ],
+    "feature": 22,
+    "ms": 81.06739999999999,
+    "name": "Saplama0",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Omuz0"
+    ],
+    "feature": 23,
+    "ms": 143.5789,
+    "name": "Omuz0",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Stoper0"
+    ],
+    "feature": 24,
+    "ms": 83.3839,
+    "name": "Stoper0",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 25,
+    "ms": 524.2767,
+    "name": "PimKilavuz1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0"
+    ],
+    "changed_bodies": [
+      "Surgulu"
+    ],
+    "created_bodies": [],
+    "feature": 26,
+    "ms": 299.15160000000003,
+    "name": "PimYatak1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Kilit1"
+    ],
+    "feature": 27,
+    "ms": 60.0026,
+    "name": "Kilit1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 28,
+    "ms": 275.7462,
+    "name": "SaplamaDelik1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1"
+    ],
+    "changed_bodies": [
+      "Kopru"
+    ],
+    "created_bodies": [],
+    "feature": 29,
+    "ms": 275.915,
+    "name": "OmuzGecis1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Saplama1"
+    ],
+    "feature": 30,
+    "ms": 56.4261,
+    "name": "Saplama1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Omuz1"
+    ],
+    "feature": 31,
+    "ms": 57.2616,
+    "name": "Omuz1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Stoper1"
+    ],
+    "feature": 32,
+    "ms": 66.613,
+    "name": "Stoper1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1"
+    ],
+    "changed_bodies": [
+      "Arka"
+    ],
+    "created_bodies": [],
+    "feature": 33,
+    "ms": 363.08590000000004,
+    "name": "KapakDelik00",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 34,
+    "ms": 298.6531,
+    "name": "VidaDelik00",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Vida00"
+    ],
+    "feature": 35,
+    "ms": 60.1152,
+    "name": "Vida00",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Bas00"
+    ],
+    "feature": 36,
+    "ms": 70.9892,
+    "name": "Bas00",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00"
+    ],
+    "changed_bodies": [
+      "On"
+    ],
+    "created_bodies": [],
+    "feature": 37,
+    "ms": 510.8187,
+    "name": "KapakDelik01",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 38,
+    "ms": 130.3665,
+    "name": "VidaDelik01",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Vida01"
+    ],
+    "feature": 39,
+    "ms": 94.748,
+    "name": "Vida01",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Bas01"
+    ],
+    "feature": 40,
+    "ms": 6.8668000000000005,
+    "name": "Bas01",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01"
+    ],
+    "changed_bodies": [
+      "Arka"
+    ],
+    "created_bodies": [],
+    "feature": 41,
+    "ms": 41.861599999999996,
+    "name": "KapakDelik10",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 42,
+    "ms": 164.7784,
+    "name": "VidaDelik10",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Vida10"
+    ],
+    "feature": 43,
+    "ms": 5.6226,
+    "name": "Vida10",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Bas10"
+    ],
+    "feature": 44,
+    "ms": 120.1161,
+    "name": "Bas10",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10"
+    ],
+    "changed_bodies": [
+      "On"
+    ],
+    "created_bodies": [],
+    "feature": 45,
+    "ms": 54.0293,
+    "name": "KapakDelik11",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 46,
+    "ms": 134.0171,
+    "name": "VidaDelik11",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Vida11"
+    ],
+    "feature": 47,
+    "ms": 84.8318,
+    "name": "Vida11",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Bas11"
+    ],
+    "feature": 48,
+    "ms": 13.630400000000002,
+    "name": "Bas11",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11"
+    ],
+    "changed_bodies": [
+      "Arka"
+    ],
+    "created_bodies": [],
+    "feature": 49,
+    "ms": 83.9409,
+    "name": "KapakDelik20",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 50,
+    "ms": 47.3907,
+    "name": "VidaDelik20",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Vida20"
+    ],
+    "feature": 51,
+    "ms": 68.9941,
+    "name": "Vida20",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Bas20"
+    ],
+    "feature": 52,
+    "ms": 5.743200000000001,
+    "name": "Bas20",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20"
+    ],
+    "changed_bodies": [
+      "On"
+    ],
+    "created_bodies": [],
+    "feature": 53,
+    "ms": 91.12689999999999,
+    "name": "KapakDelik21",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 54,
+    "ms": 30.869600000000002,
+    "name": "VidaDelik21",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20",
+      "Vida21"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Vida21"
+    ],
+    "feature": 55,
+    "ms": 13.4885,
+    "name": "Vida21",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20",
+      "Vida21",
+      "Bas21"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Bas21"
+    ],
+    "feature": 56,
+    "ms": 6.1484,
+    "name": "Bas21",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20",
+      "Vida21",
+      "Bas21"
+    ],
+    "changed_bodies": [
+      "Arka"
+    ],
+    "created_bodies": [],
+    "feature": 57,
+    "ms": 176.06140000000002,
+    "name": "KapakDelik30",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20",
+      "Vida21",
+      "Bas21"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 58,
+    "ms": 433.0438,
+    "name": "VidaDelik30",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20",
+      "Vida21",
+      "Bas21",
+      "Vida30"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Vida30"
+    ],
+    "feature": 59,
+    "ms": 76.06110000000001,
+    "name": "Vida30",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20",
+      "Vida21",
+      "Bas21",
+      "Vida30",
+      "Bas30"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Bas30"
+    ],
+    "feature": 60,
+    "ms": 63.3758,
+    "name": "Bas30",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20",
+      "Vida21",
+      "Bas21",
+      "Vida30",
+      "Bas30"
+    ],
+    "changed_bodies": [
+      "On"
+    ],
+    "created_bodies": [],
+    "feature": 61,
+    "ms": 295.8056,
+    "name": "KapakDelik31",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20",
+      "Vida21",
+      "Bas21",
+      "Vida30",
+      "Bas30"
+    ],
+    "changed_bodies": [
+      "Kovan"
+    ],
+    "created_bodies": [],
+    "feature": 62,
+    "ms": 406.3361,
+    "name": "VidaDelik31",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20",
+      "Vida21",
+      "Bas21",
+      "Vida30",
+      "Bas30",
+      "Vida31"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Vida31"
+    ],
+    "feature": 63,
+    "ms": 75.1158,
+    "name": "Vida31",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Kovan",
+      "Arka",
+      "On",
+      "Tampon",
+      "Surgulu",
+      "Kapsul",
+      "Tel",
+      "Kopru",
+      "Sap",
+      "Kulp",
+      "Kilit0",
+      "Saplama0",
+      "Omuz0",
+      "Stoper0",
+      "Kilit1",
+      "Saplama1",
+      "Omuz1",
+      "Stoper1",
+      "Vida00",
+      "Bas00",
+      "Vida01",
+      "Bas01",
+      "Vida10",
+      "Bas10",
+      "Vida11",
+      "Bas11",
+      "Vida20",
+      "Bas20",
+      "Vida21",
+      "Bas21",
+      "Vida30",
+      "Bas30",
+      "Vida31",
+      "Bas31"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Bas31"
+    ],
+    "feature": 64,
+    "ms": 42.2363,
+    "name": "Bas31",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "appearance": {
+      "color": "#699a92",
+      "name": "Custom",
+      "opacity": 0.36
+    },
+    "bodies": [
+      "Kovan"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#17494b",
+      "name": "Custom",
+      "opacity": 1.0
+    },
+    "bodies": [
+      "Arka",
+      "On"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#db583b",
+      "name": "Custom",
+      "opacity": 1.0
+    },
+    "bodies": [
+      "Kulp",
+      "Kopru",
+      "Sap",
+      "Kilit0",
+      "Kilit1"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#e99f31",
+      "name": "Custom",
+      "opacity": 1.0
+    },
+    "bodies": [
+      "Kapsul",
+      "Tel"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#1d3033",
+      "name": "Custom",
+      "opacity": 1.0
+    },
+    "bodies": [
+      "Tampon"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#cb9858",
+      "name": "Custom",
+      "opacity": 0.69
+    },
+    "bodies": [
+      "Surgulu"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "bodies": [
+      {
+        "area_mm2": 14773.100798929632,
+        "bbox": {
+          "max": [
+            80.0,
+            14.0,
+            12.000000000000004
+          ],
+          "min": [
+            0.0,
+            -14.0,
+            -12.000000000000002
+          ]
+        },
+        "center_of_mass": [
+          40.185062578190355,
+          1.5961076673128108e-16,
+          -0.024088848446513322
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 66,
+        "face_types": {
+          "cylinder": 14,
+          "plane": 20
+        },
+        "faces": 34,
+        "kernel": {
+          "edges": 66,
+          "faces": 34,
+          "shells": 1,
+          "vertices": 44
+        },
+        "mass_g": 48.452482286695755,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Kovan",
+        "notes": [],
+        "vertices": 44,
+        "volume_mm3": 37560.06378813624
+      },
+      {
+        "area_mm2": 2004.9946782931092,
+        "bbox": {
+          "max": [
+            0.0,
+            14.0,
+            12.0
+          ],
+          "min": [
+            -5.0,
+            -14.0,
+            -12.0
+          ]
+        },
+        "center_of_mass": [
+          -2.5000000000000004,
+          2.2195708724065642e-16,
+          -9.968304805570076e-17
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 24,
+        "face_types": {
+          "cylinder": 4,
+          "plane": 6
+        },
+        "faces": 10,
+        "kernel": {
+          "edges": 24,
+          "faces": 10,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 4.100156568563038,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Arka",
+        "notes": [],
+        "vertices": 16,
+        "volume_mm3": 3178.4159446225094
+      },
+      {
+        "area_mm2": 2039.1752063641663,
+        "bbox": {
+          "max": [
+            85.0,
+            14.0,
+            12.0
+          ],
+          "min": [
+            80.0,
+            -14.0,
+            -12.0
+          ]
+        },
+        "center_of_mass": [
+          82.5,
+          2.8817120184092753e-17,
+          1.6310048346500544e-17
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 27,
+        "face_types": {
+          "cylinder": 5,
+          "plane": 6
+        },
+        "faces": 11,
+        "kernel": {
+          "edges": 27,
+          "faces": 11,
+          "shells": 1,
+          "vertices": 18
+        },
+        "mass_g": 4.048282590666962,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "On",
+        "notes": [],
+        "vertices": 18,
+        "volume_mm3": 3138.20355865656
+      },
+      {
+        "area_mm2": 552.0516802635079,
+        "bbox": {
+          "max": [
+            80.0,
+            7.9,
+            5.9
+          ],
+          "min": [
+            77.0,
+            -7.9,
+            -5.9
+          ]
+        },
+        "center_of_mass": [
+          78.5,
+          1.6440160164483788e-16,
+          -4.806007454805954e-18
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 15,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 6
+        },
+        "faces": 7,
+        "kernel": {
+          "edges": 15,
+          "faces": 7,
+          "shells": 1,
+          "vertices": 10
+        },
+        "mass_g": 0.6821309980351682,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Tampon",
+        "notes": [],
+        "vertices": 10,
+        "volume_mm3": 528.7837194071071
+      },
+      {
+        "area_mm2": 2083.306600586768,
+        "bbox": {
+          "max": [
+            28.0,
+            7.75,
+            5.75
+          ],
+          "min": [
+            3.9999999999999982,
+            -7.75,
+            -5.750000000000001
+          ]
+        },
+        "center_of_mass": [
+          16.181632161341536,
+          -6.140790573697873e-16,
+          -4.649856321862109e-16
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 24,
+        "face_types": {
+          "cylinder": 4,
+          "plane": 7
+        },
+        "faces": 11,
+        "kernel": {
+          "edges": 24,
+          "faces": 11,
+          "shells": 1,
+          "vertices": 16
+        },
+        "mass_g": 4.96501726050402,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Surgulu",
+        "notes": [],
+        "vertices": 16,
+        "volume_mm3": 3848.850589538
+      },
+      {
+        "area_mm2": 178.38355786164544,
+        "bbox": {
+          "max": [
+            14.0,
+            2.3749999999999996,
+            2.375
+          ],
+          "min": [
+            6.0,
+            -2.375,
+            -2.375
+          ]
+        },
+        "center_of_mass": [
+          10.0,
+          1.9126515335588493e-17,
+          3.4352585894916933e-18
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 0.1747707263100172,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Kapsul",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 135.48118318605984
+      },
+      {
+        "area_mm2": 340.86280291449265,
+        "bbox": {
+          "max": [
+            114.00000000000001,
+            0.5,
+            0.49999999999999994
+          ],
+          "min": [
+            5.999999999999999,
+            -0.5,
+            -0.5
+          ]
+        },
+        "center_of_mass": [
+          60.0,
+          -1.4207021905598874e-17,
+          -1.228334105675864e-17
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.10942167212453249,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Tel",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 84.82300164692441
+      },
+      {
+        "area_mm2": 913.9827391186137,
+        "bbox": {
+          "max": [
+            24.0,
+            14.0,
+            16.0
+          ],
+          "min": [
+            14.0,
+            -14.0,
+            12.0
+          ]
+        },
+        "center_of_mass": [
+          19.0,
+          -8.499981469635482e-16,
+          14.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 18,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 6
+        },
+        "faces": 8,
+        "kernel": {
+          "edges": 18,
+          "faces": 8,
+          "shells": 1,
+          "vertices": 12
+        },
+        "mass_g": 1.294932835734622,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Kopru",
+        "notes": [],
+        "vertices": 12,
+        "volume_mm3": 1003.8239036702496
+      },
+      {
+        "area_mm2": 164.9336143134642,
+        "bbox": {
+          "max": [
+            21.500000000000004,
+            2.5000000000000004,
+            24.000000000000004
+          ],
+          "min": [
+            16.5,
+            -2.500000000000001,
+            16.0
+          ]
+        },
+        "center_of_mass": [
+          19.0,
+          -5.327667103863493e-19,
+          20.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.20263272615654174,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Sap",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 157.07963267948972
+      },
+      {
+        "area_mm2": 616.0,
+        "bbox": {
+          "max": [
+            26.0,
+            7.0,
+            28.0
+          ],
+          "min": [
+            12.0,
+            -7.0,
+            24.0
+          ]
+        },
+        "center_of_mass": [
+          19.0,
+          -2.3110765002401194e-16,
+          26.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "mass_g": 1.01136,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Kulp",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 784.0
+      },
+      {
+        "area_mm2": 221.48228207808052,
+        "bbox": {
+          "max": [
+            20.500000000000004,
+            -2.8999999999999995,
+            12.000000000000002
+          ],
+          "min": [
+            17.5,
+            -5.9,
+            -10.0
+          ]
+        },
+        "center_of_mass": [
+          19.0,
+          -4.4,
+          1.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.20060639889497636,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Kilit0",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 155.50883635269486
+      },
+      {
+        "area_mm2": 88.15560313385244,
+        "bbox": {
+          "max": [
+            20.48,
+            -9.52,
+            12.000000000000002
+          ],
+          "min": [
+            17.52,
+            -12.48,
+            4.0
+          ]
+        },
+        "center_of_mass": [
+          19.0,
+          -11.0,
+          8.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.07101547573972622,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Saplama0",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 55.05075638738466
+      },
+      {
+        "area_mm2": 305.6926731575549,
+        "bbox": {
+          "max": [
+            20.950000000000003,
+            -9.049999999999999,
+            35.0
+          ],
+          "min": [
+            17.049999999999997,
+            -12.950000000000001,
+            11.999999999999998
+          ]
+        },
+        "center_of_mass": [
+          19.0,
+          -11.0,
+          23.5
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.35443503295671497,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Omuz0",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 274.75583950132943
+      },
+      {
+        "area_mm2": 142.94246573833556,
+        "bbox": {
+          "max": [
+            22.500000000000004,
+            -7.499999999999999,
+            38.00000000000001
+          ],
+          "min": [
+            15.5,
+            -14.500000000000002,
+            34.99999999999999
+          ]
+        },
+        "center_of_mass": [
+          18.999999999999996,
+          -11.0,
+          36.5
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.14893505372505814,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Stoper0",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 115.4535300194249
+      },
+      {
+        "area_mm2": 221.48228207808052,
+        "bbox": {
+          "max": [
+            20.500000000000004,
+            5.900000000000001,
+            12.000000000000002
+          ],
+          "min": [
+            17.499999999999996,
+            2.9,
+            -10.0
+          ]
+        },
+        "center_of_mass": [
+          19.0,
+          4.4,
+          1.000000000000001
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.20060639889497636,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Kilit1",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 155.50883635269486
+      },
+      {
+        "area_mm2": 88.15560313385242,
+        "bbox": {
+          "max": [
+            20.48,
+            12.48,
+            12.000000000000002
+          ],
+          "min": [
+            17.52,
+            9.52,
+            4.0
+          ]
+        },
+        "center_of_mass": [
+          19.0,
+          11.0,
+          8.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.07101547573972616,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Saplama1",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 55.050756387384624
+      },
+      {
+        "area_mm2": 305.6926731575549,
+        "bbox": {
+          "max": [
+            20.950000000000003,
+            12.950000000000001,
+            35.0
+          ],
+          "min": [
+            17.049999999999997,
+            9.05,
+            12.0
+          ]
+        },
+        "center_of_mass": [
+          19.0,
+          11.0,
+          23.5
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.35443503295671497,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Omuz1",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 274.75583950132943
+      },
+      {
+        "area_mm2": 142.9424657383356,
+        "bbox": {
+          "max": [
+            22.500000000000004,
+            14.5,
+            38.00000000000001
+          ],
+          "min": [
+            15.5,
+            7.499999999999999,
+            34.99999999999999
+          ]
+        },
+        "center_of_mass": [
+          19.0,
+          11.0,
+          36.5
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.14893505372505803,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Stoper1",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 115.45353001942483
+      },
+      {
+        "area_mm2": 134.65117440698143,
+        "bbox": {
+          "max": [
+            8.0,
+            11.48,
+            10.48
+          ],
+          "min": [
+            -5.000000000000001,
+            8.52,
+            7.52
+          ]
+        },
+        "center_of_mass": [
+          1.4999999999999998,
+          10.0,
+          9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.11540014807705515,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Vida00",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 89.45747912950011
+      },
+      {
+        "area_mm2": 99.3528676697772,
+        "bbox": {
+          "max": [
+            -4.999999999999999,
+            12.750000000000002,
+            11.75
+          ],
+          "min": [
+            -8.0,
+            7.25,
+            6.249999999999999
+          ]
+        },
+        "center_of_mass": [
+          -6.5,
+          10.0,
+          9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.09194459949353077,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Bas00",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 71.27488332831842
+      },
+      {
+        "area_mm2": 134.65117440698143,
+        "bbox": {
+          "max": [
+            85.0,
+            11.48,
+            10.480000000000002
+          ],
+          "min": [
+            72.0,
+            8.52,
+            7.52
+          ]
+        },
+        "center_of_mass": [
+          78.5,
+          10.0,
+          9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.11540014807705516,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Vida01",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 89.45747912950013
+      },
+      {
+        "area_mm2": 99.3528676697772,
+        "bbox": {
+          "max": [
+            88.00000000000001,
+            12.750000000000002,
+            11.75
+          ],
+          "min": [
+            84.99999999999999,
+            7.25,
+            6.249999999999999
+          ]
+        },
+        "center_of_mass": [
+          86.5,
+          10.0,
+          9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.09194459949353079,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Bas01",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 71.27488332831844
+      },
+      {
+        "area_mm2": 134.65117440698143,
+        "bbox": {
+          "max": [
+            8.0,
+            -8.520000000000001,
+            10.48
+          ],
+          "min": [
+            -5.000000000000001,
+            -11.48,
+            7.52
+          ]
+        },
+        "center_of_mass": [
+          1.4999999999999998,
+          -10.0,
+          9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.11540014807705515,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Vida10",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 89.45747912950011
+      },
+      {
+        "area_mm2": 99.35286766977721,
+        "bbox": {
+          "max": [
+            -5.0,
+            -7.25,
+            11.75
+          ],
+          "min": [
+            -8.0,
+            -12.75,
+            6.249999999999999
+          ]
+        },
+        "center_of_mass": [
+          -6.5,
+          -10.0,
+          9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.0919445994935308,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Bas10",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 71.27488332831845
+      },
+      {
+        "area_mm2": 134.65117440698143,
+        "bbox": {
+          "max": [
+            85.0,
+            -8.52,
+            10.480000000000002
+          ],
+          "min": [
+            72.0,
+            -11.48,
+            7.52
+          ]
+        },
+        "center_of_mass": [
+          78.5,
+          -10.0,
+          9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.11540014807705513,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Vida11",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 89.4574791295001
+      },
+      {
+        "area_mm2": 99.35286766977723,
+        "bbox": {
+          "max": [
+            88.00000000000001,
+            -7.25,
+            11.75
+          ],
+          "min": [
+            84.99999999999999,
+            -12.75,
+            6.249999999999999
+          ]
+        },
+        "center_of_mass": [
+          86.5,
+          -10.0,
+          9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.09194459949353079,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Bas11",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 71.27488332831844
+      },
+      {
+        "area_mm2": 134.65117440698143,
+        "bbox": {
+          "max": [
+            8.0,
+            11.48,
+            -7.52
+          ],
+          "min": [
+            -5.000000000000001,
+            8.52,
+            -10.48
+          ]
+        },
+        "center_of_mass": [
+          1.4999999999999998,
+          10.0,
+          -9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.11540014807705515,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Vida20",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 89.45747912950011
+      },
+      {
+        "area_mm2": 99.35286766977727,
+        "bbox": {
+          "max": [
+            -4.999999999999999,
+            12.75,
+            -6.249999999999998
+          ],
+          "min": [
+            -8.0,
+            7.249999999999999,
+            -11.750000000000002
+          ]
+        },
+        "center_of_mass": [
+          -6.5,
+          10.0,
+          -9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.09194459949353084,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Bas20",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 71.27488332831848
+      },
+      {
+        "area_mm2": 134.65117440698145,
+        "bbox": {
+          "max": [
+            85.0,
+            11.48,
+            -7.52
+          ],
+          "min": [
+            72.0,
+            8.52,
+            -10.480000000000002
+          ]
+        },
+        "center_of_mass": [
+          78.5,
+          10.0,
+          -9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.11540014807705513,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Vida21",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 89.4574791295001
+      },
+      {
+        "area_mm2": 99.35286766977725,
+        "bbox": {
+          "max": [
+            88.00000000000001,
+            12.75,
+            -6.249999999999998
+          ],
+          "min": [
+            84.99999999999999,
+            7.249999999999999,
+            -11.750000000000002
+          ]
+        },
+        "center_of_mass": [
+          86.5,
+          10.0,
+          -9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.09194459949353084,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Bas21",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 71.27488332831848
+      },
+      {
+        "area_mm2": 134.65117440698145,
+        "bbox": {
+          "max": [
+            8.0,
+            -8.52,
+            -7.52
+          ],
+          "min": [
+            -5.000000000000001,
+            -11.48,
+            -10.48
+          ]
+        },
+        "center_of_mass": [
+          1.4999999999999996,
+          -10.0,
+          -9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.11540014807705515,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Vida30",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 89.45747912950011
+      },
+      {
+        "area_mm2": 99.35286766977727,
+        "bbox": {
+          "max": [
+            -4.999999999999999,
+            -7.249999999999999,
+            -6.249999999999998
+          ],
+          "min": [
+            -8.0,
+            -12.750000000000002,
+            -11.750000000000002
+          ]
+        },
+        "center_of_mass": [
+          -6.5,
+          -10.0,
+          -9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.09194459949353086,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Bas30",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 71.2748833283185
+      },
+      {
+        "area_mm2": 134.65117440698145,
+        "bbox": {
+          "max": [
+            85.00000000000001,
+            -8.52,
+            -7.52
+          ],
+          "min": [
+            72.0,
+            -11.48,
+            -10.480000000000002
+          ]
+        },
+        "center_of_mass": [
+          78.5,
+          -10.0,
+          -9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.11540014807705513,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Vida31",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 89.4574791295001
+      },
+      {
+        "area_mm2": 99.35286766977727,
+        "bbox": {
+          "max": [
+            88.00000000000001,
+            -7.249999999999999,
+            -6.249999999999998
+          ],
+          "min": [
+            84.99999999999999,
+            -12.750000000000002,
+            -11.750000000000002
+          ]
+        },
+        "center_of_mass": [
+          86.5,
+          -10.0,
+          -9.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.09194459949353086,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Bas31",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 71.2748833283185
+      }
+    ],
+    "body_count": 34,
+    "total": {
+      "area_mm2": 27055.370063475137,
+      "edges": 270,
+      "faces": 169,
+      "mass_g": 68.2499295679883,
+      "open_bodies_skipped": 0,
+      "vertices": 180,
+      "volume_mm3": 52906.92214572738
+    }
+  }
+]

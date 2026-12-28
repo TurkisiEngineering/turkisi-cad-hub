@@ -1,0 +1,104 @@
+[
+ {
+  "completed": 1,
+  "expectation": {
+   "expected": {
+    "bbox": {
+     "max": [
+      318,
+      454,
+      43
+     ],
+     "min": [
+      -318,
+      10,
+      -43
+     ]
+    },
+    "bodies": 24,
+    "tol": 0.05,
+    "volume_mm3": 266881.47939666663
+   },
+   "measured": {
+    "bbox": {
+     "max": [
+      318,
+      454,
+      43
+     ],
+     "min": [
+      -318,
+      9.999999999999998,
+      -43
+     ]
+    },
+    "bodies": 24,
+    "volume_mm3": 266881.4794030111
+   },
+   "mismatch": [],
+   "ok": true
+  },
+  "ok": true,
+  "results": [
+   {
+    "errors": [],
+    "expression": "37 mm",
+    "name": "Adim",
+    "recomputed": 0,
+    "restored": 6,
+    "value": 37
+   }
+  ]
+ },
+ {
+  "completed": 1,
+  "expectation": {
+   "expected": {
+    "bbox": {
+     "max": [
+      318,
+      442,
+      43
+     ],
+     "min": [
+      -318,
+      10,
+      -43
+     ]
+    },
+    "bodies": 24,
+    "tol": 0.05,
+    "volume_mm3": 259668.46644
+   },
+   "measured": {
+    "bbox": {
+     "max": [
+      318,
+      442,
+      43
+     ],
+     "min": [
+      -318,
+      9.999999999999998,
+      -43
+     ]
+    },
+    "bodies": 24,
+    "volume_mm3": 259668.46644617256
+   },
+   "mismatch": [],
+   "ok": true
+  },
+  "ok": true,
+  "results": [
+   {
+    "errors": [],
+    "expression": "36 mm",
+    "name": "Adim",
+    "recomputed": 0,
+    "restored": 6,
+    "value": 36
+   }
+  ]
+ }
+]

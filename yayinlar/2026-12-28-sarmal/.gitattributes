@@ -1,0 +1,9 @@
+# Preserve CAD checksums and the exact bytes in the downloadable package.
+* -text
+*.blend binary
+*.gif binary
+*.jpg binary
+*.mp4 binary
+*.pdf binary
+*.webm binary
+*.zip binary

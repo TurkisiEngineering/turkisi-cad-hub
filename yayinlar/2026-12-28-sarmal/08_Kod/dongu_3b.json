@@ -1,0 +1,26 @@
+[
+  {
+    "command": "motion.export_animation",
+    "params": {
+      "study": "SARMAL",
+      "width": 1056,
+      "height": 848,
+      "samples": 145,
+      "fps": 20,
+      "grid": false,
+      "axes": false,
+      "camera": {
+        "target": [
+          0,
+          145,
+          -35
+        ],
+        "yaw": 2.56,
+        "pitch": 0.97,
+        "distance": 1310,
+        "fov": 0
+      },
+      "path": "02_CAD/SARMAL_Sarilma_3B.gif"
+    }
+  }
+]

@@ -1,0 +1,7 @@
+.venv/
+*.lock
+*.log
+*.blend1
+__pycache__/
+06_Studio/RBS/yedek*/
+09_Kontrol/rapor-*.png

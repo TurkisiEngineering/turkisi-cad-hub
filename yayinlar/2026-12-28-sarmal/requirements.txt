@@ -1,0 +1,11 @@
+cadquery==2.8.0
+numpy
+scipy
+Pillow
+reportlab
+imageio-ffmpeg
+numba
+matplotlib
+ezdxf
+Markdown
+PyMuPDF

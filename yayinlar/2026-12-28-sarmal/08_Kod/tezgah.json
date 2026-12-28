@@ -1,0 +1,257 @@
+[
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "En",
+   "expression": "330 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Derinlik",
+   "expression": "300 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Kacis",
+   "expression": "40 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Mesafe",
+   "expression": "35 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "DisR",
+   "expression": "48 mm"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Elips",
+   "plane": "XY",
+   "offset": "-DisR"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    "Kacis",
+    "Mesafe+Derinlik/2"
+   ],
+   "major": [
+    "Kacis+En/2",
+    "Mesafe+Derinlik/2"
+   ],
+   "minor_radius": "Derinlik/2",
+   "axes": false
+  }
+ },
+ {
+  "command": "sketch.solve",
+  "params": {}
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Elips",
+   "distance": 152,
+   "name": "Test mankeni",
+   "body_name": "Manken",
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Test tablasi",
+   "body_name": "Testtablasi",
+   "corner": [
+    -352,
+    27,
+    "-DisR-12 mm"
+   ],
+   "length": 704,
+   "width": 488,
+   "height": 12,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Sag kilif",
+   "body_name": "SagKilif",
+   "base": [
+    275,
+    10,
+    0
+   ],
+   "radius": "DisR",
+   "height": 432,
+   "axis": "Y",
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Sag bosluk",
+   "targets": [
+    "SagKilif"
+   ],
+   "base": [
+    275,
+    9,
+    0
+   ],
+   "height": 434,
+   "radius": 43.5,
+   "axis": "Y",
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Sag ayak 60",
+   "body_name": "SagAyak60",
+   "base": [
+    314,
+    60,
+    -224
+   ],
+   "height": "212 mm - DisR",
+   "radius": 16,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Sag ayak 480",
+   "body_name": "SagAyak480",
+   "base": [
+    314,
+    480,
+    -224
+   ],
+   "height": "212 mm - DisR",
+   "radius": 16,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Sol kilif",
+   "body_name": "SolKilif",
+   "base": [
+    -275,
+    10,
+    0
+   ],
+   "radius": "DisR",
+   "height": 432,
+   "axis": "Y",
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Sol bosluk",
+   "targets": [
+    "SolKilif"
+   ],
+   "base": [
+    -275,
+    9,
+    0
+   ],
+   "height": 434,
+   "radius": 43.5,
+   "axis": "Y",
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Sol ayak 60",
+   "body_name": "SolAyak60",
+   "base": [
+    -314,
+    60,
+    -224
+   ],
+   "height": "212 mm - DisR",
+   "radius": 16,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Sol ayak 480",
+   "body_name": "SolAyak480",
+   "base": [
+    -314,
+    480,
+    -224
+   ],
+   "height": "212 mm - DisR",
+   "radius": 16,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Manken"
+   ],
+   "color": "#B18166",
+   "opacity": 0.55
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "SagKilif",
+    "SolKilif"
+   ],
+   "color": "#F9D99F",
+   "opacity": 0.32
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Testtablasi"
+   ],
+   "color": "#8CADAC",
+   "opacity": 0.35
+  }
+ },
+ {
+  "command": "inspect.measure",
+  "params": {}
+ }
+]

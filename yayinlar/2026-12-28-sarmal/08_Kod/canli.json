@@ -1,0 +1,10226 @@
+[
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "base",
+   "path": "03_STEP/Hareket/base.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "occurrence.ground",
+  "params": {
+   "occurrence": "base:1",
+   "grounded": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "fixedline",
+   "path": "03_STEP/Hareket/fixedline.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "occurrence.ground",
+  "params": {
+   "occurrence": "fixedline:1",
+   "grounded": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "top",
+   "path": "03_STEP/Hareket/top.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "occurrence.ground",
+  "params": {
+   "occurrence": "top:1",
+   "grounded": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R00",
+   "path": "03_STEP/Hareket/R00.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "occurrence.ground",
+  "params": {
+   "occurrence": "R00:1",
+   "grounded": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L00",
+   "path": "03_STEP/Hareket/L00.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "occurrence.ground",
+  "params": {
+   "occurrence": "L00:1",
+   "grounded": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "drum",
+   "path": "03_STEP/Hareket/drum.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "carriage",
+   "path": "03_STEP/Hareket/carriage.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "stopR",
+   "path": "03_STEP/Hareket/stopR.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "stopL",
+   "path": "03_STEP/Hareket/stopL.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "pul0",
+   "path": "03_STEP/Hareket/pul0.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "pul1",
+   "path": "03_STEP/Hareket/pul1.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "pul2",
+   "path": "03_STEP/Hareket/pul2.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "pul3",
+   "path": "03_STEP/Hareket/pul3.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "pul4",
+   "path": "03_STEP/Hareket/pul4.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R01",
+   "path": "03_STEP/Hareket/R01.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R02",
+   "path": "03_STEP/Hareket/R02.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R03",
+   "path": "03_STEP/Hareket/R03.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R04",
+   "path": "03_STEP/Hareket/R04.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R05",
+   "path": "03_STEP/Hareket/R05.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R06",
+   "path": "03_STEP/Hareket/R06.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R07",
+   "path": "03_STEP/Hareket/R07.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R08",
+   "path": "03_STEP/Hareket/R08.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R09",
+   "path": "03_STEP/Hareket/R09.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R10",
+   "path": "03_STEP/Hareket/R10.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R11",
+   "path": "03_STEP/Hareket/R11.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R12",
+   "path": "03_STEP/Hareket/R12.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "R13",
+   "path": "03_STEP/Hareket/R13.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L01",
+   "path": "03_STEP/Hareket/L01.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L02",
+   "path": "03_STEP/Hareket/L02.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L03",
+   "path": "03_STEP/Hareket/L03.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L04",
+   "path": "03_STEP/Hareket/L04.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L05",
+   "path": "03_STEP/Hareket/L05.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L06",
+   "path": "03_STEP/Hareket/L06.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L07",
+   "path": "03_STEP/Hareket/L07.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L08",
+   "path": "03_STEP/Hareket/L08.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L09",
+   "path": "03_STEP/Hareket/L09.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L10",
+   "path": "03_STEP/Hareket/L10.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L11",
+   "path": "03_STEP/Hareket/L11.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L12",
+   "path": "03_STEP/Hareket/L12.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "name": "L13",
+   "path": "03_STEP/Hareket/L13.step",
+   "flatten": true,
+   "names": "product"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "En",
+   "expression": "330 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Derinlik",
+   "expression": "300 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Kacis",
+   "expression": "40 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Mesafe",
+   "expression": "35 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "DisR",
+   "expression": "48 mm"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Elips",
+   "plane": "XY",
+   "offset": "-DisR"
+  }
+ },
+ {
+  "command": "sketch.ellipse",
+  "params": {
+   "center": [
+    "Kacis",
+    "Mesafe+Derinlik/2"
+   ],
+   "major": [
+    "Kacis+En/2",
+    "Mesafe+Derinlik/2"
+   ],
+   "minor_radius": "Derinlik/2",
+   "axes": false
+  }
+ },
+ {
+  "command": "sketch.solve",
+  "params": {}
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "sketch": "Elips",
+   "distance": 152,
+   "name": "Test mankeni",
+   "body_name": "Manken",
+   "operation": "new"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Manken"
+   ],
+   "color": "#D99D70",
+   "opacity": 0.43
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tel_Hat00",
+   "radius": 1.05,
+   "height": 22,
+   "base": [
+    18,
+    -76,
+    0
+   ],
+   "axis": "Y",
+   "operation": "new",
+   "body_name": "Hat00"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Hat00"
+   ],
+   "color": "#F28B12"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tel_Hat01",
+   "radius": 1.17,
+   "height": 22,
+   "base": [
+    18,
+    -79,
+    0
+   ],
+   "axis": "Y",
+   "operation": "new",
+   "body_name": "Hat01"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Hat01"
+   ],
+   "color": "#F28B12"
+  }
+ },
+ {
+  "command": "component.create",
+  "params": {
+   "name": "TelHat01",
+   "parent": "root",
+   "activate": false
+  }
+ },
+ {
+  "command": "component.move_bodies",
+  "params": {
+   "bodies": [
+    "Hat01"
+   ],
+   "component": "TelHat01"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tel_Hat02",
+   "radius": 1.29,
+   "height": 22,
+   "base": [
+    18,
+    -82,
+    0
+   ],
+   "axis": "Y",
+   "operation": "new",
+   "body_name": "Hat02"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Hat02"
+   ],
+   "color": "#F28B12"
+  }
+ },
+ {
+  "command": "component.create",
+  "params": {
+   "name": "TelHat02",
+   "parent": "root",
+   "activate": false
+  }
+ },
+ {
+  "command": "component.move_bodies",
+  "params": {
+   "bodies": [
+    "Hat02"
+   ],
+   "component": "TelHat02"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tel_Hat10",
+   "radius": 1.05,
+   "height": 22,
+   "base": [
+    -18,
+    -76,
+    0
+   ],
+   "axis": "Y",
+   "operation": "new",
+   "body_name": "Hat10"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Hat10"
+   ],
+   "color": "#F28B12"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tel_Hat11",
+   "radius": 1.17,
+   "height": 22,
+   "base": [
+    -18,
+    -79,
+    0
+   ],
+   "axis": "Y",
+   "operation": "new",
+   "body_name": "Hat11"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Hat11"
+   ],
+   "color": "#F28B12"
+  }
+ },
+ {
+  "command": "component.create",
+  "params": {
+   "name": "TelHat11",
+   "parent": "root",
+   "activate": false
+  }
+ },
+ {
+  "command": "component.move_bodies",
+  "params": {
+   "bodies": [
+    "Hat11"
+   ],
+   "component": "TelHat11"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tel_Hat12",
+   "radius": 1.29,
+   "height": 22,
+   "base": [
+    -18,
+    -82,
+    0
+   ],
+   "axis": "Y",
+   "operation": "new",
+   "body_name": "Hat12"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Hat12"
+   ],
+   "color": "#F28B12"
+  }
+ },
+ {
+  "command": "component.create",
+  "params": {
+   "name": "TelHat12",
+   "parent": "root",
+   "activate": false
+  }
+ },
+ {
+  "command": "component.move_bodies",
+  "params": {
+   "bodies": [
+    "Hat12"
+   ],
+   "component": "TelHat12"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tel_Hat20",
+   "radius": 1.05,
+   "height": 22,
+   "base": [
+    0,
+    -168,
+    0
+   ],
+   "axis": "Y",
+   "operation": "new",
+   "body_name": "Hat20"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Hat20"
+   ],
+   "color": "#F28B12"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tel_Hat21",
+   "radius": 1.17,
+   "height": 22,
+   "base": [
+    0,
+    -148,
+    0
+   ],
+   "axis": "Y",
+   "operation": "new",
+   "body_name": "Hat21"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Hat21"
+   ],
+   "color": "#F28B12"
+  }
+ },
+ {
+  "command": "component.create",
+  "params": {
+   "name": "TelHat21",
+   "parent": "root",
+   "activate": false
+  }
+ },
+ {
+  "command": "component.move_bodies",
+  "params": {
+   "bodies": [
+    "Hat21"
+   ],
+   "component": "TelHat21"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tel_Hat22",
+   "radius": 1.29,
+   "height": 22,
+   "base": [
+    0,
+    -128,
+    0
+   ],
+   "axis": "Y",
+   "operation": "new",
+   "body_name": "Hat22"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Hat22"
+   ],
+   "color": "#F28B12"
+  }
+ },
+ {
+  "command": "component.create",
+  "params": {
+   "name": "TelHat22",
+   "parent": "root",
+   "activate": false
+  }
+ },
+ {
+  "command": "component.move_bodies",
+  "params": {
+   "bodies": [
+    "Hat22"
+   ],
+   "component": "TelHat22"
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Tambur",
+   "a": "base",
+   "b": "drum",
+   "at": {
+    "point": [
+     -15,
+     -168,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "base"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     130
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Kizak",
+   "a": "base",
+   "b": "carriage",
+   "at": {
+    "point": [
+     0,
+     -82,
+     0
+    ],
+    "z": [
+     0,
+     -1,
+     0
+    ],
+    "occurrence": "base"
+   },
+   "type": "slider",
+   "limits": [
+    [
+     0,
+     34
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "Tambur",
+   "b": "Kizak",
+   "ratio": 0.2617993877991494
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Hat01",
+   "a": "base",
+   "b": "TelHat01",
+   "at": {
+    "point": [
+     0,
+     0,
+     0
+    ],
+    "z": [
+     0,
+     -1,
+     0
+    ],
+    "occurrence": "base"
+   },
+   "type": "slider",
+   "limits": [
+    [
+     0,
+     34
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "Kizak",
+   "b": "Hat01",
+   "ratio": 0.5
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Hat02",
+   "a": "base",
+   "b": "TelHat02",
+   "at": {
+    "point": [
+     0,
+     0,
+     0
+    ],
+    "z": [
+     0,
+     -1,
+     0
+    ],
+    "occurrence": "base"
+   },
+   "type": "slider",
+   "limits": [
+    [
+     0,
+     34
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "Kizak",
+   "b": "Hat02",
+   "ratio": 1.0
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Hat11",
+   "a": "base",
+   "b": "TelHat11",
+   "at": {
+    "point": [
+     0,
+     0,
+     0
+    ],
+    "z": [
+     0,
+     -1,
+     0
+    ],
+    "occurrence": "base"
+   },
+   "type": "slider",
+   "limits": [
+    [
+     0,
+     34
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "Kizak",
+   "b": "Hat11",
+   "ratio": 0.5
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Hat12",
+   "a": "base",
+   "b": "TelHat12",
+   "at": {
+    "point": [
+     0,
+     0,
+     0
+    ],
+    "z": [
+     0,
+     -1,
+     0
+    ],
+    "occurrence": "base"
+   },
+   "type": "slider",
+   "limits": [
+    [
+     0,
+     34
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "Kizak",
+   "b": "Hat12",
+   "ratio": 1.0
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Hat21",
+   "a": "base",
+   "b": "TelHat21",
+   "at": {
+    "point": [
+     0,
+     0,
+     0
+    ],
+    "z": [
+     0,
+     -1,
+     0
+    ],
+    "occurrence": "base"
+   },
+   "type": "slider",
+   "limits": [
+    [
+     0,
+     34
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "Kizak",
+   "b": "Hat21",
+   "ratio": 0.5
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Hat22",
+   "a": "base",
+   "b": "TelHat22",
+   "at": {
+    "point": [
+     0,
+     0,
+     0
+    ],
+    "z": [
+     0,
+     -1,
+     0
+    ],
+    "occurrence": "base"
+   },
+   "type": "slider",
+   "limits": [
+    [
+     0,
+     34
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "Kizak",
+   "b": "Hat22",
+   "ratio": 1.0
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Kasnak0",
+   "a": "base",
+   "b": "pul0",
+   "at": {
+    "point": [
+     235,
+     -18,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "base"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     115
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Kasnak1",
+   "a": "base",
+   "b": "pul1",
+   "at": {
+    "point": [
+     -235,
+     -18,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "base"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     115
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Kasnak2",
+   "a": "base",
+   "b": "pul2",
+   "at": {
+    "point": [
+     36,
+     -54,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "base"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     115
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Kasnak3",
+   "a": "base",
+   "b": "pul3",
+   "at": {
+    "point": [
+     -36,
+     -54,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "base"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     115
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Kasnak4",
+   "a": "carriage",
+   "b": "pul4",
+   "at": {
+    "point": [
+     0,
+     -82,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "carriage"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     -90,
+     90
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "BilezikR",
+   "a": "base",
+   "b": "stopR",
+   "at": {
+    "point": [
+     134,
+     -36,
+     0
+    ],
+    "z": [
+     -1,
+     0,
+     0
+    ],
+    "occurrence": "base"
+   },
+   "type": "slider",
+   "limits": [
+    [
+     0,
+     34
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "BilezikR",
+   "b": "Kasnak0",
+   "ratio": 3.183098861837907
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "BilezikR",
+   "b": "Kasnak2",
+   "ratio": 3.183098861837907
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R01",
+   "a": "R00",
+   "b": "R01",
+   "at": {
+    "point": [
+     275,
+     10,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R00"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R02",
+   "a": "R01",
+   "b": "R02",
+   "at": {
+    "point": [
+     275,
+     46,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R01"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R03",
+   "a": "R02",
+   "b": "R03",
+   "at": {
+    "point": [
+     275,
+     82,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R02"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R04",
+   "a": "R03",
+   "b": "R04",
+   "at": {
+    "point": [
+     275,
+     118,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R03"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R05",
+   "a": "R04",
+   "b": "R05",
+   "at": {
+    "point": [
+     275,
+     154,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R04"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R06",
+   "a": "R05",
+   "b": "R06",
+   "at": {
+    "point": [
+     275,
+     190,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R05"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R07",
+   "a": "R06",
+   "b": "R07",
+   "at": {
+    "point": [
+     275,
+     226,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R06"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R08",
+   "a": "R07",
+   "b": "R08",
+   "at": {
+    "point": [
+     275,
+     262,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R07"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R09",
+   "a": "R08",
+   "b": "R09",
+   "at": {
+    "point": [
+     275,
+     298,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R08"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R10",
+   "a": "R09",
+   "b": "R10",
+   "at": {
+    "point": [
+     275,
+     334,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R09"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R11",
+   "a": "R10",
+   "b": "R11",
+   "at": {
+    "point": [
+     275,
+     370,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R10"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R12",
+   "a": "R11",
+   "b": "R12",
+   "at": {
+    "point": [
+     275,
+     406,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R11"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_R13",
+   "a": "R12",
+   "b": "R13",
+   "at": {
+    "point": [
+     275,
+     442,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ],
+    "occurrence": "R12"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "BilezikL",
+   "a": "base",
+   "b": "stopL",
+   "at": {
+    "point": [
+     -134,
+     -36,
+     0
+    ],
+    "z": [
+     1,
+     0,
+     0
+    ],
+    "occurrence": "base"
+   },
+   "type": "slider",
+   "limits": [
+    [
+     0,
+     34
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "BilezikL",
+   "b": "Kasnak1",
+   "ratio": 3.183098861837907
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "BilezikL",
+   "b": "Kasnak3",
+   "ratio": 3.183098861837907
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L01",
+   "a": "L00",
+   "b": "L01",
+   "at": {
+    "point": [
+     -275,
+     10,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L00"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L02",
+   "a": "L01",
+   "b": "L02",
+   "at": {
+    "point": [
+     -275,
+     46,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L01"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L03",
+   "a": "L02",
+   "b": "L03",
+   "at": {
+    "point": [
+     -275,
+     82,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L02"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L04",
+   "a": "L03",
+   "b": "L04",
+   "at": {
+    "point": [
+     -275,
+     118,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L03"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L05",
+   "a": "L04",
+   "b": "L05",
+   "at": {
+    "point": [
+     -275,
+     154,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L04"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L06",
+   "a": "L05",
+   "b": "L06",
+   "at": {
+    "point": [
+     -275,
+     190,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L05"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L07",
+   "a": "L06",
+   "b": "L07",
+   "at": {
+    "point": [
+     -275,
+     226,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L06"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L08",
+   "a": "L07",
+   "b": "L08",
+   "at": {
+    "point": [
+     -275,
+     262,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L07"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L09",
+   "a": "L08",
+   "b": "L09",
+   "at": {
+    "point": [
+     -275,
+     298,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L08"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L10",
+   "a": "L09",
+   "b": "L10",
+   "at": {
+    "point": [
+     -275,
+     334,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L09"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L11",
+   "a": "L10",
+   "b": "L11",
+   "at": {
+    "point": [
+     -275,
+     370,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L10"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L12",
+   "a": "L11",
+   "b": "L12",
+   "at": {
+    "point": [
+     -275,
+     406,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L11"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "name": "Buk_L13",
+   "a": "L12",
+   "b": "L13",
+   "at": {
+    "point": [
+     -275,
+     442,
+     0
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ],
+    "occurrence": "L12"
+   },
+   "type": "revolute",
+   "limits": [
+    [
+     0,
+     17
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "browser.visibility",
+  "params": {
+   "folder": "joints",
+   "visible": false
+  }
+ },
+ {
+  "command": "browser.visibility",
+  "params": {
+   "features": [
+    "top"
+   ],
+   "visible": false
+  }
+ },
+ {
+  "command": "motion.study",
+  "params": {
+   "name": "SARMAL",
+   "steps": 144,
+   "keys": [
+    {
+     "joint": "Tambur",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       2.8442198
+      ],
+      [
+       4,
+       5.6884434
+      ],
+      [
+       6,
+       8.5326632
+      ],
+      [
+       8,
+       11.3768868
+      ],
+      [
+       10,
+       14.2211066
+      ],
+      [
+       12,
+       18.026994
+      ],
+      [
+       14,
+       22.7434871
+      ],
+      [
+       16,
+       27.4014583
+      ],
+      [
+       18,
+       32.0008541
+      ],
+      [
+       20,
+       36.5440159
+      ],
+      [
+       22,
+       41.0287208
+      ],
+      [
+       24,
+       46.2108223
+      ],
+      [
+       26,
+       54.3998598
+      ],
+      [
+       28,
+       59.8196242
+      ],
+      [
+       30,
+       65.029243
+      ],
+      [
+       32,
+       69.9906908
+      ],
+      [
+       34,
+       74.6953466
+      ],
+      [
+       36,
+       79.1025379
+      ],
+      [
+       38,
+       83.1981205
+      ],
+      [
+       40,
+       87.0649515
+      ],
+      [
+       42,
+       90.8648343
+      ],
+      [
+       44,
+       94.5971349
+      ],
+      [
+       46,
+       98.2026399
+      ],
+      [
+       48,
+       101.6641873
+      ],
+      [
+       50,
+       104.9086945
+      ],
+      [
+       52,
+       107.7518257
+      ],
+      [
+       54,
+       109.8997222
+      ],
+      [
+       56,
+       112.0534133
+      ],
+      [
+       58,
+       114.2196674
+      ],
+      [
+       60,
+       116.4000507
+      ],
+      [
+       62,
+       118.5975501
+      ],
+      [
+       64,
+       120.8163138
+      ],
+      [
+       80,
+       120.8163138
+      ],
+      [
+       82,
+       118.5975501
+      ],
+      [
+       84,
+       116.4000507
+      ],
+      [
+       86,
+       114.2196674
+      ],
+      [
+       88,
+       112.0534133
+      ],
+      [
+       90,
+       109.8997222
+      ],
+      [
+       92,
+       107.7518257
+      ],
+      [
+       94,
+       104.9086945
+      ],
+      [
+       96,
+       101.6641873
+      ],
+      [
+       98,
+       98.2026399
+      ],
+      [
+       100,
+       94.5971349
+      ],
+      [
+       102,
+       90.8648343
+      ],
+      [
+       104,
+       87.0649515
+      ],
+      [
+       106,
+       83.1981205
+      ],
+      [
+       108,
+       79.1025379
+      ],
+      [
+       110,
+       74.6953466
+      ],
+      [
+       112,
+       69.9906908
+      ],
+      [
+       114,
+       65.029243
+      ],
+      [
+       116,
+       59.8196242
+      ],
+      [
+       118,
+       54.3998598
+      ],
+      [
+       120,
+       46.2108223
+      ],
+      [
+       122,
+       41.0287208
+      ],
+      [
+       124,
+       36.5440159
+      ],
+      [
+       126,
+       32.0008541
+      ],
+      [
+       128,
+       27.4014583
+      ],
+      [
+       130,
+       22.7434871
+      ],
+      [
+       132,
+       18.026994
+      ],
+      [
+       134,
+       14.2211066
+      ],
+      [
+       136,
+       11.3768868
+      ],
+      [
+       138,
+       8.5326632
+      ],
+      [
+       140,
+       5.6884434
+      ],
+      [
+       142,
+       2.8442198
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Kasnak4",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.7841548
+      ],
+      [
+       14,
+       2.1307568
+      ],
+      [
+       16,
+       3.5261287
+      ],
+      [
+       18,
+       4.9703134
+      ],
+      [
+       20,
+       6.4613596
+      ],
+      [
+       22,
+       8.0011217
+      ],
+      [
+       24,
+       9.5963348
+      ],
+      [
+       26,
+       10.9318342
+      ],
+      [
+       28,
+       10.0886297
+      ],
+      [
+       30,
+       9.1939689
+      ],
+      [
+       32,
+       8.2423432
+      ],
+      [
+       34,
+       7.2385053
+      ],
+      [
+       36,
+       6.1781737
+      ],
+      [
+       38,
+       5.0166513
+      ],
+      [
+       40,
+       3.8333057
+      ],
+      [
+       42,
+       2.8105983
+      ],
+      [
+       44,
+       1.9346063
+      ],
+      [
+       46,
+       1.1934377
+      ],
+      [
+       48,
+       0.6166713
+      ],
+      [
+       50,
+       0.2229793
+      ],
+      [
+       52,
+       0.167996
+      ],
+      [
+       54,
+       0.6987236
+      ],
+      [
+       56,
+       1.2368583
+      ],
+      [
+       58,
+       1.7857487
+      ],
+      [
+       60,
+       2.3360954
+      ],
+      [
+       62,
+       2.888016
+      ],
+      [
+       64,
+       3.4408773
+      ],
+      [
+       80,
+       3.4408773
+      ],
+      [
+       82,
+       2.888016
+      ],
+      [
+       84,
+       2.3360954
+      ],
+      [
+       86,
+       1.7857487
+      ],
+      [
+       88,
+       1.2368583
+      ],
+      [
+       90,
+       0.6987236
+      ],
+      [
+       92,
+       0.167996
+      ],
+      [
+       94,
+       0.2229793
+      ],
+      [
+       96,
+       0.6166713
+      ],
+      [
+       98,
+       1.1934377
+      ],
+      [
+       100,
+       1.9346063
+      ],
+      [
+       102,
+       2.8105983
+      ],
+      [
+       104,
+       3.8333057
+      ],
+      [
+       106,
+       5.0166513
+      ],
+      [
+       108,
+       6.1781737
+      ],
+      [
+       110,
+       7.2385053
+      ],
+      [
+       112,
+       8.2423432
+      ],
+      [
+       114,
+       9.1939689
+      ],
+      [
+       116,
+       10.0886297
+      ],
+      [
+       118,
+       10.9318342
+      ],
+      [
+       120,
+       9.5963348
+      ],
+      [
+       122,
+       8.0011217
+      ],
+      [
+       124,
+       6.4613596
+      ],
+      [
+       126,
+       4.9703134
+      ],
+      [
+       128,
+       3.5261287
+      ],
+      [
+       130,
+       2.1307568
+      ],
+      [
+       132,
+       0.7841548
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "BilezikR",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.744615
+      ],
+      [
+       4,
+       1.489231
+      ],
+      [
+       6,
+       2.233846
+      ],
+      [
+       8,
+       2.978462
+      ],
+      [
+       10,
+       3.723077
+      ],
+      [
+       12,
+       4.473107
+      ],
+      [
+       14,
+       5.284834
+      ],
+      [
+       16,
+       6.065919
+      ],
+      [
+       18,
+       6.816334
+      ],
+      [
+       20,
+       7.537305
+      ],
+      [
+       22,
+       8.227667
+      ],
+      [
+       24,
+       9.083188
+      ],
+      [
+       26,
+       10.807513
+      ],
+      [
+       28,
+       12.491304
+      ],
+      [
+       30,
+       14.136246
+      ],
+      [
+       32,
+       15.734111
+      ],
+      [
+       34,
+       17.281152
+      ],
+      [
+       36,
+       18.768066
+      ],
+      [
+       38,
+       20.205189
+      ],
+      [
+       40,
+       21.589282
+      ],
+      [
+       42,
+       22.905382
+      ],
+      [
+       44,
+       24.157698
+      ],
+      [
+       46,
+       25.334461
+      ],
+      [
+       48,
+       26.421889
+      ],
+      [
+       50,
+       27.394981
+      ],
+      [
+       52,
+       28.156585
+      ],
+      [
+       54,
+       28.552169
+      ],
+      [
+       56,
+       28.946944
+      ],
+      [
+       58,
+       29.34163
+      ],
+      [
+       60,
+       29.739556
+      ],
+      [
+       62,
+       30.141469
+      ],
+      [
+       64,
+       30.548654
+      ],
+      [
+       80,
+       30.548654
+      ],
+      [
+       82,
+       30.141469
+      ],
+      [
+       84,
+       29.739556
+      ],
+      [
+       86,
+       29.34163
+      ],
+      [
+       88,
+       28.946944
+      ],
+      [
+       90,
+       28.552169
+      ],
+      [
+       92,
+       28.156585
+      ],
+      [
+       94,
+       27.394981
+      ],
+      [
+       96,
+       26.421889
+      ],
+      [
+       98,
+       25.334461
+      ],
+      [
+       100,
+       24.157698
+      ],
+      [
+       102,
+       22.905382
+      ],
+      [
+       104,
+       21.589282
+      ],
+      [
+       106,
+       20.205189
+      ],
+      [
+       108,
+       18.768066
+      ],
+      [
+       110,
+       17.281152
+      ],
+      [
+       112,
+       15.734111
+      ],
+      [
+       114,
+       14.136246
+      ],
+      [
+       116,
+       12.491304
+      ],
+      [
+       118,
+       10.807513
+      ],
+      [
+       120,
+       9.083188
+      ],
+      [
+       122,
+       8.227667
+      ],
+      [
+       124,
+       7.537305
+      ],
+      [
+       126,
+       6.816334
+      ],
+      [
+       128,
+       6.065919
+      ],
+      [
+       130,
+       5.284834
+      ],
+      [
+       132,
+       4.473107
+      ],
+      [
+       134,
+       3.723077
+      ],
+      [
+       136,
+       2.978462
+      ],
+      [
+       138,
+       2.233846
+      ],
+      [
+       140,
+       1.489231
+      ],
+      [
+       142,
+       0.744615
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R01",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.242405
+      ],
+      [
+       4,
+       0.4848105
+      ],
+      [
+       6,
+       0.7272155
+      ],
+      [
+       8,
+       0.969621
+      ],
+      [
+       10,
+       1.212026
+      ],
+      [
+       12,
+       1.2596955
+      ],
+      [
+       14,
+       1.1761325
+      ],
+      [
+       16,
+       1.0912955
+      ],
+      [
+       18,
+       1.007234
+      ],
+      [
+       20,
+       0.922459
+      ],
+      [
+       22,
+       0.8397475
+      ],
+      [
+       24,
+       0.7606815
+      ],
+      [
+       26,
+       0.681612
+      ],
+      [
+       28,
+       0.607319
+      ],
+      [
+       30,
+       0.5352885
+      ],
+      [
+       32,
+       0.468696
+      ],
+      [
+       34,
+       0.4057875
+      ],
+      [
+       36,
+       0.350522
+      ],
+      [
+       38,
+       0.299144
+      ],
+      [
+       40,
+       0.252773
+      ],
+      [
+       42,
+       0.2138945
+      ],
+      [
+       44,
+       0.1808725
+      ],
+      [
+       46,
+       0.1541475
+      ],
+      [
+       48,
+       0.135781
+      ],
+      [
+       50,
+       0.1277945
+      ],
+      [
+       52,
+       0.13418
+      ],
+      [
+       54,
+       0.1528695
+      ],
+      [
+       56,
+       0.171467
+      ],
+      [
+       58,
+       0.1899735
+      ],
+      [
+       60,
+       0.2088525
+      ],
+      [
+       62,
+       0.227736
+      ],
+      [
+       64,
+       0.247342
+      ],
+      [
+       80,
+       0.247342
+      ],
+      [
+       82,
+       0.227736
+      ],
+      [
+       84,
+       0.2088525
+      ],
+      [
+       86,
+       0.1899735
+      ],
+      [
+       88,
+       0.171467
+      ],
+      [
+       90,
+       0.1528695
+      ],
+      [
+       92,
+       0.13418
+      ],
+      [
+       94,
+       0.1277945
+      ],
+      [
+       96,
+       0.135781
+      ],
+      [
+       98,
+       0.1541475
+      ],
+      [
+       100,
+       0.1808725
+      ],
+      [
+       102,
+       0.2138945
+      ],
+      [
+       104,
+       0.252773
+      ],
+      [
+       106,
+       0.299144
+      ],
+      [
+       108,
+       0.350522
+      ],
+      [
+       110,
+       0.4057875
+      ],
+      [
+       112,
+       0.468696
+      ],
+      [
+       114,
+       0.5352885
+      ],
+      [
+       116,
+       0.607319
+      ],
+      [
+       118,
+       0.681612
+      ],
+      [
+       120,
+       0.7606815
+      ],
+      [
+       122,
+       0.8397475
+      ],
+      [
+       124,
+       0.922459
+      ],
+      [
+       126,
+       1.007234
+      ],
+      [
+       128,
+       1.0912955
+      ],
+      [
+       130,
+       1.1761325
+      ],
+      [
+       132,
+       1.2596955
+      ],
+      [
+       134,
+       1.212026
+      ],
+      [
+       136,
+       0.969621
+      ],
+      [
+       138,
+       0.7272155
+      ],
+      [
+       140,
+       0.4848105
+      ],
+      [
+       142,
+       0.242405
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R02",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.48481
+      ],
+      [
+       4,
+       0.969621
+      ],
+      [
+       6,
+       1.454431
+      ],
+      [
+       8,
+       1.939242
+      ],
+      [
+       10,
+       2.424052
+      ],
+      [
+       12,
+       2.555322
+      ],
+      [
+       14,
+       2.446607
+      ],
+      [
+       16,
+       2.333422
+      ],
+      [
+       18,
+       2.219185
+      ],
+      [
+       20,
+       2.101757
+      ],
+      [
+       22,
+       1.98565
+      ],
+      [
+       24,
+       1.8732745
+      ],
+      [
+       26,
+       1.7591625
+      ],
+      [
+       28,
+       1.650632
+      ],
+      [
+       30,
+       1.5439245
+      ],
+      [
+       32,
+       1.443981
+      ],
+      [
+       34,
+       1.348092
+      ],
+      [
+       36,
+       1.2625485
+      ],
+      [
+       38,
+       1.1819235
+      ],
+      [
+       40,
+       1.108099
+      ],
+      [
+       42,
+       1.045002
+      ],
+      [
+       44,
+       0.990346
+      ],
+      [
+       46,
+       0.9449105
+      ],
+      [
+       48,
+       0.912136
+      ],
+      [
+       50,
+       0.8954495
+      ],
+      [
+       52,
+       0.901657
+      ],
+      [
+       54,
+       0.9282205
+      ],
+      [
+       56,
+       0.954638
+      ],
+      [
+       58,
+       0.9809075
+      ],
+      [
+       60,
+       1.0077195
+      ],
+      [
+       62,
+       1.0344665
+      ],
+      [
+       64,
+       1.0622615
+      ],
+      [
+       80,
+       1.0622615
+      ],
+      [
+       82,
+       1.0344665
+      ],
+      [
+       84,
+       1.0077195
+      ],
+      [
+       86,
+       0.9809075
+      ],
+      [
+       88,
+       0.954638
+      ],
+      [
+       90,
+       0.9282205
+      ],
+      [
+       92,
+       0.901657
+      ],
+      [
+       94,
+       0.8954495
+      ],
+      [
+       96,
+       0.912136
+      ],
+      [
+       98,
+       0.9449105
+      ],
+      [
+       100,
+       0.990346
+      ],
+      [
+       102,
+       1.045002
+      ],
+      [
+       104,
+       1.108099
+      ],
+      [
+       106,
+       1.1819235
+      ],
+      [
+       108,
+       1.2625485
+      ],
+      [
+       110,
+       1.348092
+      ],
+      [
+       112,
+       1.443981
+      ],
+      [
+       114,
+       1.5439245
+      ],
+      [
+       116,
+       1.650632
+      ],
+      [
+       118,
+       1.7591625
+      ],
+      [
+       120,
+       1.8732745
+      ],
+      [
+       122,
+       1.98565
+      ],
+      [
+       124,
+       2.101757
+      ],
+      [
+       126,
+       2.219185
+      ],
+      [
+       128,
+       2.333422
+      ],
+      [
+       130,
+       2.446607
+      ],
+      [
+       132,
+       2.555322
+      ],
+      [
+       134,
+       2.424052
+      ],
+      [
+       136,
+       1.939242
+      ],
+      [
+       138,
+       1.454431
+      ],
+      [
+       140,
+       0.969621
+      ],
+      [
+       142,
+       0.48481
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R03",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.48481
+      ],
+      [
+       4,
+       0.969621
+      ],
+      [
+       6,
+       1.454431
+      ],
+      [
+       8,
+       1.939242
+      ],
+      [
+       10,
+       2.424052
+      ],
+      [
+       12,
+       2.6273845
+      ],
+      [
+       14,
+       2.635891
+      ],
+      [
+       16,
+       2.6361565
+      ],
+      [
+       18,
+       2.6302375
+      ],
+      [
+       20,
+       2.6176425
+      ],
+      [
+       22,
+       2.6008055
+      ],
+      [
+       24,
+       2.5806365
+      ],
+      [
+       26,
+       2.5552765
+      ],
+      [
+       28,
+       2.5275965
+      ],
+      [
+       30,
+       2.4963415
+      ],
+      [
+       32,
+       2.46365
+      ],
+      [
+       34,
+       2.4283875
+      ],
+      [
+       36,
+       2.393622
+      ],
+      [
+       38,
+       2.358046
+      ],
+      [
+       40,
+       2.322839
+      ],
+      [
+       42,
+       2.2898655
+      ],
+      [
+       44,
+       2.2587975
+      ],
+      [
+       46,
+       2.2302215
+      ],
+      [
+       48,
+       2.206247
+      ],
+      [
+       50,
+       2.18911
+      ],
+      [
+       52,
+       2.183332
+      ],
+      [
+       54,
+       2.189555
+      ],
+      [
+       56,
+       2.195731
+      ],
+      [
+       58,
+       2.20185
+      ],
+      [
+       60,
+       2.20814
+      ],
+      [
+       62,
+       2.214242
+      ],
+      [
+       64,
+       2.2206395
+      ],
+      [
+       80,
+       2.2206395
+      ],
+      [
+       82,
+       2.214242
+      ],
+      [
+       84,
+       2.20814
+      ],
+      [
+       86,
+       2.20185
+      ],
+      [
+       88,
+       2.195731
+      ],
+      [
+       90,
+       2.189555
+      ],
+      [
+       92,
+       2.183332
+      ],
+      [
+       94,
+       2.18911
+      ],
+      [
+       96,
+       2.206247
+      ],
+      [
+       98,
+       2.2302215
+      ],
+      [
+       100,
+       2.2587975
+      ],
+      [
+       102,
+       2.2898655
+      ],
+      [
+       104,
+       2.322839
+      ],
+      [
+       106,
+       2.358046
+      ],
+      [
+       108,
+       2.393622
+      ],
+      [
+       110,
+       2.4283875
+      ],
+      [
+       112,
+       2.46365
+      ],
+      [
+       114,
+       2.4963415
+      ],
+      [
+       116,
+       2.5275965
+      ],
+      [
+       118,
+       2.5552765
+      ],
+      [
+       120,
+       2.5806365
+      ],
+      [
+       122,
+       2.6008055
+      ],
+      [
+       124,
+       2.6176425
+      ],
+      [
+       126,
+       2.6302375
+      ],
+      [
+       128,
+       2.6361565
+      ],
+      [
+       130,
+       2.635891
+      ],
+      [
+       132,
+       2.6273845
+      ],
+      [
+       134,
+       2.424052
+      ],
+      [
+       136,
+       1.939242
+      ],
+      [
+       138,
+       1.454431
+      ],
+      [
+       140,
+       0.969621
+      ],
+      [
+       142,
+       0.48481
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R04",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.48481
+      ],
+      [
+       4,
+       0.969621
+      ],
+      [
+       6,
+       1.454431
+      ],
+      [
+       8,
+       1.939242
+      ],
+      [
+       10,
+       2.424052
+      ],
+      [
+       12,
+       2.699776
+      ],
+      [
+       14,
+       2.826211
+      ],
+      [
+       16,
+       2.940827
+      ],
+      [
+       18,
+       3.044333
+      ],
+      [
+       20,
+       3.137832
+      ],
+      [
+       22,
+       3.2217055
+      ],
+      [
+       24,
+       3.2953825
+      ],
+      [
+       26,
+       3.3605135
+      ],
+      [
+       28,
+       3.4156035
+      ],
+      [
+       30,
+       3.461827
+      ],
+      [
+       32,
+       3.4985605
+      ],
+      [
+       34,
+       3.5261915
+      ],
+      [
+       36,
+       3.544616
+      ],
+      [
+       38,
+       3.5565405
+      ],
+      [
+       40,
+       3.5624505
+      ],
+      [
+       42,
+       3.562188
+      ],
+      [
+       44,
+       3.5573405
+      ],
+      [
+       46,
+       3.548307
+      ],
+      [
+       48,
+       3.5359105
+      ],
+      [
+       50,
+       3.521252
+      ],
+      [
+       52,
+       3.506657
+      ],
+      [
+       54,
+       3.495883
+      ],
+      [
+       56,
+       3.4851815
+      ],
+      [
+       58,
+       3.4745365
+      ],
+      [
+       60,
+       3.463728
+      ],
+      [
+       62,
+       3.4526345
+      ],
+      [
+       64,
+       3.4411345
+      ],
+      [
+       80,
+       3.4411345
+      ],
+      [
+       82,
+       3.4526345
+      ],
+      [
+       84,
+       3.463728
+      ],
+      [
+       86,
+       3.4745365
+      ],
+      [
+       88,
+       3.4851815
+      ],
+      [
+       90,
+       3.495883
+      ],
+      [
+       92,
+       3.506657
+      ],
+      [
+       94,
+       3.521252
+      ],
+      [
+       96,
+       3.5359105
+      ],
+      [
+       98,
+       3.548307
+      ],
+      [
+       100,
+       3.5573405
+      ],
+      [
+       102,
+       3.562188
+      ],
+      [
+       104,
+       3.5624505
+      ],
+      [
+       106,
+       3.5565405
+      ],
+      [
+       108,
+       3.544616
+      ],
+      [
+       110,
+       3.5261915
+      ],
+      [
+       112,
+       3.4985605
+      ],
+      [
+       114,
+       3.461827
+      ],
+      [
+       116,
+       3.4156035
+      ],
+      [
+       118,
+       3.3605135
+      ],
+      [
+       120,
+       3.2953825
+      ],
+      [
+       122,
+       3.2217055
+      ],
+      [
+       124,
+       3.137832
+      ],
+      [
+       126,
+       3.044333
+      ],
+      [
+       128,
+       2.940827
+      ],
+      [
+       130,
+       2.826211
+      ],
+      [
+       132,
+       2.699776
+      ],
+      [
+       134,
+       2.424052
+      ],
+      [
+       136,
+       1.939242
+      ],
+      [
+       138,
+       1.454431
+      ],
+      [
+       140,
+       0.969621
+      ],
+      [
+       142,
+       0.48481
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R05",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.242405
+      ],
+      [
+       4,
+       0.4848105
+      ],
+      [
+       6,
+       0.7272155
+      ],
+      [
+       8,
+       0.969621
+      ],
+      [
+       10,
+       1.212026
+      ],
+      [
+       12,
+       1.468732
+      ],
+      [
+       14,
+       1.7480015
+      ],
+      [
+       16,
+       2.0102165
+      ],
+      [
+       18,
+       2.2546405
+      ],
+      [
+       20,
+       2.484331
+      ],
+      [
+       22,
+       2.6973745
+      ],
+      [
+       24,
+       2.891454
+      ],
+      [
+       26,
+       3.0723995
+      ],
+      [
+       28,
+       3.2335695
+      ],
+      [
+       30,
+       3.3790195
+      ],
+      [
+       32,
+       3.5048895
+      ],
+      [
+       34,
+       3.613319
+      ],
+      [
+       36,
+       3.700536
+      ],
+      [
+       38,
+       3.7740895
+      ],
+      [
+       40,
+       3.8336915
+      ],
+      [
+       42,
+       3.876822
+      ],
+      [
+       44,
+       3.9074
+      ],
+      [
+       46,
+       3.925621
+      ],
+      [
+       48,
+       3.930901
+      ],
+      [
+       50,
+       3.9231315
+      ],
+      [
+       52,
+       3.902319
+      ],
+      [
+       54,
+       3.876138
+      ],
+      [
+       56,
+       3.850145
+      ],
+      [
+       58,
+       3.8243175
+      ],
+      [
+       60,
+       3.7978985
+      ],
+      [
+       62,
+       3.771021
+      ],
+      [
+       64,
+       3.742856
+      ],
+      [
+       80,
+       3.742856
+      ],
+      [
+       82,
+       3.771021
+      ],
+      [
+       84,
+       3.7978985
+      ],
+      [
+       86,
+       3.8243175
+      ],
+      [
+       88,
+       3.850145
+      ],
+      [
+       90,
+       3.876138
+      ],
+      [
+       92,
+       3.902319
+      ],
+      [
+       94,
+       3.9231315
+      ],
+      [
+       96,
+       3.930901
+      ],
+      [
+       98,
+       3.925621
+      ],
+      [
+       100,
+       3.9074
+      ],
+      [
+       102,
+       3.876822
+      ],
+      [
+       104,
+       3.8336915
+      ],
+      [
+       106,
+       3.7740895
+      ],
+      [
+       108,
+       3.700536
+      ],
+      [
+       110,
+       3.613319
+      ],
+      [
+       112,
+       3.5048895
+      ],
+      [
+       114,
+       3.3790195
+      ],
+      [
+       116,
+       3.2335695
+      ],
+      [
+       118,
+       3.0723995
+      ],
+      [
+       120,
+       2.891454
+      ],
+      [
+       122,
+       2.6973745
+      ],
+      [
+       124,
+       2.484331
+      ],
+      [
+       126,
+       2.2546405
+      ],
+      [
+       128,
+       2.0102165
+      ],
+      [
+       130,
+       1.7480015
+      ],
+      [
+       132,
+       1.468732
+      ],
+      [
+       134,
+       1.212026
+      ],
+      [
+       136,
+       0.969621
+      ],
+      [
+       138,
+       0.7272155
+      ],
+      [
+       140,
+       0.4848105
+      ],
+      [
+       142,
+       0.242405
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R06",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.2453625
+      ],
+      [
+       14,
+       0.6906155
+      ],
+      [
+       16,
+       1.113945
+      ],
+      [
+       18,
+       1.5129575
+      ],
+      [
+       20,
+       1.8921785
+      ],
+      [
+       22,
+       2.247522
+      ],
+      [
+       24,
+       2.5749025
+      ],
+      [
+       26,
+       2.8843985
+      ],
+      [
+       28,
+       3.16406
+      ],
+      [
+       30,
+       3.421051
+      ],
+      [
+       32,
+       3.6480545
+      ],
+      [
+       34,
+       3.849068
+      ],
+      [
+       36,
+       4.01636
+      ],
+      [
+       38,
+       4.16259
+      ],
+      [
+       40,
+       4.286595
+      ],
+      [
+       42,
+       4.383263
+      ],
+      [
+       44,
+       4.4589415
+      ],
+      [
+       46,
+       4.513541
+      ],
+      [
+       48,
+       4.5448815
+      ],
+      [
+       50,
+       4.5514495
+      ],
+      [
+       52,
+       4.5305705
+      ],
+      [
+       54,
+       4.4939555
+      ],
+      [
+       56,
+       4.4575735
+      ],
+      [
+       58,
+       4.4213945
+      ],
+      [
+       60,
+       4.3840825
+      ],
+      [
+       62,
+       4.3460425
+      ],
+      [
+       64,
+       4.3056735
+      ],
+      [
+       80,
+       4.3056735
+      ],
+      [
+       82,
+       4.3460425
+      ],
+      [
+       84,
+       4.3840825
+      ],
+      [
+       86,
+       4.4213945
+      ],
+      [
+       88,
+       4.4575735
+      ],
+      [
+       90,
+       4.4939555
+      ],
+      [
+       92,
+       4.5305705
+      ],
+      [
+       94,
+       4.5514495
+      ],
+      [
+       96,
+       4.5448815
+      ],
+      [
+       98,
+       4.513541
+      ],
+      [
+       100,
+       4.4589415
+      ],
+      [
+       102,
+       4.383263
+      ],
+      [
+       104,
+       4.286595
+      ],
+      [
+       106,
+       4.16259
+      ],
+      [
+       108,
+       4.01636
+      ],
+      [
+       110,
+       3.849068
+      ],
+      [
+       112,
+       3.6480545
+      ],
+      [
+       114,
+       3.421051
+      ],
+      [
+       116,
+       3.16406
+      ],
+      [
+       118,
+       2.8843985
+      ],
+      [
+       120,
+       2.5749025
+      ],
+      [
+       122,
+       2.247522
+      ],
+      [
+       124,
+       1.8921785
+      ],
+      [
+       126,
+       1.5129575
+      ],
+      [
+       128,
+       1.113945
+      ],
+      [
+       130,
+       0.6906155
+      ],
+      [
+       132,
+       0.2453625
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R07",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.3068065
+      ],
+      [
+       14,
+       0.8623155
+      ],
+      [
+       16,
+       1.404493
+      ],
+      [
+       18,
+       1.929934
+      ],
+      [
+       20,
+       2.4391545
+      ],
+      [
+       22,
+       2.927345
+      ],
+      [
+       24,
+       3.3888145
+      ],
+      [
+       26,
+       3.828335
+      ],
+      [
+       28,
+       4.2338785
+      ],
+      [
+       30,
+       4.6095125
+      ],
+      [
+       32,
+       4.9465085
+      ],
+      [
+       34,
+       5.246893
+      ],
+      [
+       36,
+       5.5020425
+      ],
+      [
+       38,
+       5.726888
+      ],
+      [
+       40,
+       5.921071
+      ],
+      [
+       42,
+       6.0776125
+      ],
+      [
+       44,
+       6.20517
+      ],
+      [
+       46,
+       6.3038855
+      ],
+      [
+       48,
+       6.370161
+      ],
+      [
+       50,
+       6.4009285
+      ],
+      [
+       52,
+       6.390491
+      ],
+      [
+       54,
+       6.353627
+      ],
+      [
+       56,
+       6.316906
+      ],
+      [
+       58,
+       6.2802935
+      ],
+      [
+       60,
+       6.24193
+      ],
+      [
+       62,
+       6.202486
+      ],
+      [
+       64,
+       6.1596315
+      ],
+      [
+       80,
+       6.1596315
+      ],
+      [
+       82,
+       6.202486
+      ],
+      [
+       84,
+       6.24193
+      ],
+      [
+       86,
+       6.2802935
+      ],
+      [
+       88,
+       6.316906
+      ],
+      [
+       90,
+       6.353627
+      ],
+      [
+       92,
+       6.390491
+      ],
+      [
+       94,
+       6.4009285
+      ],
+      [
+       96,
+       6.370161
+      ],
+      [
+       98,
+       6.3038855
+      ],
+      [
+       100,
+       6.20517
+      ],
+      [
+       102,
+       6.0776125
+      ],
+      [
+       104,
+       5.921071
+      ],
+      [
+       106,
+       5.726888
+      ],
+      [
+       108,
+       5.5020425
+      ],
+      [
+       110,
+       5.246893
+      ],
+      [
+       112,
+       4.9465085
+      ],
+      [
+       114,
+       4.6095125
+      ],
+      [
+       116,
+       4.2338785
+      ],
+      [
+       118,
+       3.828335
+      ],
+      [
+       120,
+       3.3888145
+      ],
+      [
+       122,
+       2.927345
+      ],
+      [
+       124,
+       2.4391545
+      ],
+      [
+       126,
+       1.929934
+      ],
+      [
+       128,
+       1.404493
+      ],
+      [
+       130,
+       0.8623155
+      ],
+      [
+       132,
+       0.3068065
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R08",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.324316
+      ],
+      [
+       14,
+       0.9183545
+      ],
+      [
+       16,
+       1.510704
+      ],
+      [
+       18,
+       2.0995965
+      ],
+      [
+       20,
+       2.683135
+      ],
+      [
+       22,
+       3.259
+      ],
+      [
+       24,
+       3.8239215
+      ],
+      [
+       26,
+       4.3763885
+      ],
+      [
+       28,
+       4.910367
+      ],
+      [
+       30,
+       5.423471
+      ],
+      [
+       32,
+       5.9079855
+      ],
+      [
+       34,
+       6.357357
+      ],
+      [
+       36,
+       6.761256
+      ],
+      [
+       38,
+       7.1248775
+      ],
+      [
+       40,
+       7.4463305
+      ],
+      [
+       42,
+       7.715439
+      ],
+      [
+       44,
+       7.939381
+      ],
+      [
+       46,
+       8.116359
+      ],
+      [
+       48,
+       8.244209
+      ],
+      [
+       50,
+       8.3196715
+      ],
+      [
+       52,
+       8.3347925
+      ],
+      [
+       54,
+       8.308114
+      ],
+      [
+       56,
+       8.2813675
+      ],
+      [
+       58,
+       8.2545235
+      ],
+      [
+       60,
+       8.224966
+      ],
+      [
+       62,
+       8.1931805
+      ],
+      [
+       64,
+       8.1569655
+      ],
+      [
+       80,
+       8.1569655
+      ],
+      [
+       82,
+       8.1931805
+      ],
+      [
+       84,
+       8.224966
+      ],
+      [
+       86,
+       8.2545235
+      ],
+      [
+       88,
+       8.2813675
+      ],
+      [
+       90,
+       8.308114
+      ],
+      [
+       92,
+       8.3347925
+      ],
+      [
+       94,
+       8.3196715
+      ],
+      [
+       96,
+       8.244209
+      ],
+      [
+       98,
+       8.116359
+      ],
+      [
+       100,
+       7.939381
+      ],
+      [
+       102,
+       7.715439
+      ],
+      [
+       104,
+       7.4463305
+      ],
+      [
+       106,
+       7.1248775
+      ],
+      [
+       108,
+       6.761256
+      ],
+      [
+       110,
+       6.357357
+      ],
+      [
+       112,
+       5.9079855
+      ],
+      [
+       114,
+       5.423471
+      ],
+      [
+       116,
+       4.910367
+      ],
+      [
+       118,
+       4.3763885
+      ],
+      [
+       120,
+       3.8239215
+      ],
+      [
+       122,
+       3.259
+      ],
+      [
+       124,
+       2.683135
+      ],
+      [
+       126,
+       2.0995965
+      ],
+      [
+       128,
+       1.510704
+      ],
+      [
+       130,
+       0.9183545
+      ],
+      [
+       132,
+       0.324316
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R09",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.162158
+      ],
+      [
+       14,
+       0.4594475
+      ],
+      [
+       16,
+       0.7567365
+      ],
+      [
+       18,
+       1.054026
+      ],
+      [
+       20,
+       1.3513155
+      ],
+      [
+       22,
+       1.648605
+      ],
+      [
+       24,
+       2.0110035
+      ],
+      [
+       26,
+       2.6660475
+      ],
+      [
+       28,
+       3.319605
+      ],
+      [
+       30,
+       3.969516
+      ],
+      [
+       32,
+       4.6123405
+      ],
+      [
+       34,
+       5.2419235
+      ],
+      [
+       36,
+       5.8515145
+      ],
+      [
+       38,
+       6.437164
+      ],
+      [
+       40,
+       6.9929945
+      ],
+      [
+       42,
+       7.504674
+      ],
+      [
+       44,
+       7.967068
+      ],
+      [
+       46,
+       8.3647865
+      ],
+      [
+       48,
+       8.686671
+      ],
+      [
+       50,
+       8.91818
+      ],
+      [
+       52,
+       9.029043
+      ],
+      [
+       54,
+       9.0255905
+      ],
+      [
+       56,
+       9.0217075
+      ],
+      [
+       58,
+       9.017486
+      ],
+      [
+       60,
+       9.0093475
+      ],
+      [
+       62,
+       8.9974765
+      ],
+      [
+       64,
+       8.9823065
+      ],
+      [
+       80,
+       8.9823065
+      ],
+      [
+       82,
+       8.9974765
+      ],
+      [
+       84,
+       9.0093475
+      ],
+      [
+       86,
+       9.017486
+      ],
+      [
+       88,
+       9.0217075
+      ],
+      [
+       90,
+       9.0255905
+      ],
+      [
+       92,
+       9.029043
+      ],
+      [
+       94,
+       8.91818
+      ],
+      [
+       96,
+       8.686671
+      ],
+      [
+       98,
+       8.3647865
+      ],
+      [
+       100,
+       7.967068
+      ],
+      [
+       102,
+       7.504674
+      ],
+      [
+       104,
+       6.9929945
+      ],
+      [
+       106,
+       6.437164
+      ],
+      [
+       108,
+       5.8515145
+      ],
+      [
+       110,
+       5.2419235
+      ],
+      [
+       112,
+       4.6123405
+      ],
+      [
+       114,
+       3.969516
+      ],
+      [
+       116,
+       3.319605
+      ],
+      [
+       118,
+       2.6660475
+      ],
+      [
+       120,
+       2.0110035
+      ],
+      [
+       122,
+       1.648605
+      ],
+      [
+       124,
+       1.3513155
+      ],
+      [
+       126,
+       1.054026
+      ],
+      [
+       128,
+       0.7567365
+      ],
+      [
+       130,
+       0.4594475
+      ],
+      [
+       132,
+       0.162158
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R10",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.0
+      ],
+      [
+       14,
+       0.0
+      ],
+      [
+       16,
+       0.0
+      ],
+      [
+       18,
+       0.0
+      ],
+      [
+       20,
+       0.0
+      ],
+      [
+       22,
+       0.0
+      ],
+      [
+       24,
+       0.130218
+      ],
+      [
+       26,
+       0.846415
+      ],
+      [
+       28,
+       1.562612
+      ],
+      [
+       30,
+       2.278809
+      ],
+      [
+       32,
+       2.995006
+      ],
+      [
+       34,
+       3.711204
+      ],
+      [
+       36,
+       4.4271575
+      ],
+      [
+       38,
+       5.141199
+      ],
+      [
+       40,
+       5.8497915
+      ],
+      [
+       42,
+       6.544973
+      ],
+      [
+       44,
+       7.2193945
+      ],
+      [
+       46,
+       7.858442
+      ],
+      [
+       48,
+       8.44425
+      ],
+      [
+       50,
+       8.944532
+      ],
+      [
+       52,
+       9.2672445
+      ],
+      [
+       54,
+       9.3335625
+      ],
+      [
+       56,
+       9.399018
+      ],
+      [
+       58,
+       9.4640995
+      ],
+      [
+       60,
+       9.5287095
+      ],
+      [
+       62,
+       9.5950415
+      ],
+      [
+       64,
+       9.6678055
+      ],
+      [
+       80,
+       9.6678055
+      ],
+      [
+       82,
+       9.5950415
+      ],
+      [
+       84,
+       9.5287095
+      ],
+      [
+       86,
+       9.4640995
+      ],
+      [
+       88,
+       9.399018
+      ],
+      [
+       90,
+       9.3335625
+      ],
+      [
+       92,
+       9.2672445
+      ],
+      [
+       94,
+       8.944532
+      ],
+      [
+       96,
+       8.44425
+      ],
+      [
+       98,
+       7.858442
+      ],
+      [
+       100,
+       7.2193945
+      ],
+      [
+       102,
+       6.544973
+      ],
+      [
+       104,
+       5.8497915
+      ],
+      [
+       106,
+       5.141199
+      ],
+      [
+       108,
+       4.4271575
+      ],
+      [
+       110,
+       3.711204
+      ],
+      [
+       112,
+       2.995006
+      ],
+      [
+       114,
+       2.278809
+      ],
+      [
+       116,
+       1.562612
+      ],
+      [
+       118,
+       0.846415
+      ],
+      [
+       120,
+       0.130218
+      ],
+      [
+       122,
+       0.0
+      ],
+      [
+       124,
+       0.0
+      ],
+      [
+       126,
+       0.0
+      ],
+      [
+       128,
+       0.0
+      ],
+      [
+       130,
+       0.0
+      ],
+      [
+       132,
+       0.0
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R11",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.0
+      ],
+      [
+       14,
+       0.0
+      ],
+      [
+       16,
+       0.0
+      ],
+      [
+       18,
+       0.0
+      ],
+      [
+       20,
+       0.0
+      ],
+      [
+       22,
+       0.0
+      ],
+      [
+       24,
+       0.130218
+      ],
+      [
+       26,
+       0.846415
+      ],
+      [
+       28,
+       1.562612
+      ],
+      [
+       30,
+       2.278809
+      ],
+      [
+       32,
+       2.995006
+      ],
+      [
+       34,
+       3.711204
+      ],
+      [
+       36,
+       4.427402
+      ],
+      [
+       38,
+       5.143598
+      ],
+      [
+       40,
+       5.859795
+      ],
+      [
+       42,
+       6.575993
+      ],
+      [
+       44,
+       7.292191
+      ],
+      [
+       46,
+       8.007091
+      ],
+      [
+       48,
+       8.7139185
+      ],
+      [
+       50,
+       9.3935725
+      ],
+      [
+       52,
+       9.9523035
+      ],
+      [
+       54,
+       10.190963
+      ],
+      [
+       56,
+       10.4287035
+      ],
+      [
+       58,
+       10.6664775
+      ],
+      [
+       60,
+       10.9129885
+      ],
+      [
+       62,
+       11.169316
+      ],
+      [
+       64,
+       11.4386975
+      ],
+      [
+       80,
+       11.4386975
+      ],
+      [
+       82,
+       11.169316
+      ],
+      [
+       84,
+       10.9129885
+      ],
+      [
+       86,
+       10.6664775
+      ],
+      [
+       88,
+       10.4287035
+      ],
+      [
+       90,
+       10.190963
+      ],
+      [
+       92,
+       9.9523035
+      ],
+      [
+       94,
+       9.3935725
+      ],
+      [
+       96,
+       8.7139185
+      ],
+      [
+       98,
+       8.007091
+      ],
+      [
+       100,
+       7.292191
+      ],
+      [
+       102,
+       6.575993
+      ],
+      [
+       104,
+       5.859795
+      ],
+      [
+       106,
+       5.143598
+      ],
+      [
+       108,
+       4.427402
+      ],
+      [
+       110,
+       3.711204
+      ],
+      [
+       112,
+       2.995006
+      ],
+      [
+       114,
+       2.278809
+      ],
+      [
+       116,
+       1.562612
+      ],
+      [
+       118,
+       0.846415
+      ],
+      [
+       120,
+       0.130218
+      ],
+      [
+       122,
+       0.0
+      ],
+      [
+       124,
+       0.0
+      ],
+      [
+       126,
+       0.0
+      ],
+      [
+       128,
+       0.0
+      ],
+      [
+       130,
+       0.0
+      ],
+      [
+       132,
+       0.0
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R12",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.0
+      ],
+      [
+       14,
+       0.0
+      ],
+      [
+       16,
+       0.0
+      ],
+      [
+       18,
+       0.0
+      ],
+      [
+       20,
+       0.0
+      ],
+      [
+       22,
+       0.0
+      ],
+      [
+       24,
+       0.130218
+      ],
+      [
+       26,
+       0.846415
+      ],
+      [
+       28,
+       1.562612
+      ],
+      [
+       30,
+       2.278809
+      ],
+      [
+       32,
+       2.995006
+      ],
+      [
+       34,
+       3.711204
+      ],
+      [
+       36,
+       4.427402
+      ],
+      [
+       38,
+       5.143598
+      ],
+      [
+       40,
+       5.859795
+      ],
+      [
+       42,
+       6.575993
+      ],
+      [
+       44,
+       7.292191
+      ],
+      [
+       46,
+       8.008387
+      ],
+      [
+       48,
+       8.724585
+      ],
+      [
+       50,
+       9.440754
+      ],
+      [
+       52,
+       10.1239305
+      ],
+      [
+       54,
+       10.620237
+      ],
+      [
+       56,
+       11.1162605
+      ],
+      [
+       58,
+       11.6125285
+      ],
+      [
+       60,
+       12.1169555
+      ],
+      [
+       62,
+       12.628156
+      ],
+      [
+       64,
+       13.1459085
+      ],
+      [
+       80,
+       13.1459085
+      ],
+      [
+       82,
+       12.628156
+      ],
+      [
+       84,
+       12.1169555
+      ],
+      [
+       86,
+       11.6125285
+      ],
+      [
+       88,
+       11.1162605
+      ],
+      [
+       90,
+       10.620237
+      ],
+      [
+       92,
+       10.1239305
+      ],
+      [
+       94,
+       9.440754
+      ],
+      [
+       96,
+       8.724585
+      ],
+      [
+       98,
+       8.008387
+      ],
+      [
+       100,
+       7.292191
+      ],
+      [
+       102,
+       6.575993
+      ],
+      [
+       104,
+       5.859795
+      ],
+      [
+       106,
+       5.143598
+      ],
+      [
+       108,
+       4.427402
+      ],
+      [
+       110,
+       3.711204
+      ],
+      [
+       112,
+       2.995006
+      ],
+      [
+       114,
+       2.278809
+      ],
+      [
+       116,
+       1.562612
+      ],
+      [
+       118,
+       0.846415
+      ],
+      [
+       120,
+       0.130218
+      ],
+      [
+       122,
+       0.0
+      ],
+      [
+       124,
+       0.0
+      ],
+      [
+       126,
+       0.0
+      ],
+      [
+       128,
+       0.0
+      ],
+      [
+       130,
+       0.0
+      ],
+      [
+       132,
+       0.0
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_R13",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.0
+      ],
+      [
+       14,
+       0.0
+      ],
+      [
+       16,
+       0.0
+      ],
+      [
+       18,
+       0.0
+      ],
+      [
+       20,
+       0.0
+      ],
+      [
+       22,
+       0.0
+      ],
+      [
+       24,
+       0.065109
+      ],
+      [
+       26,
+       0.4232075
+      ],
+      [
+       28,
+       0.781306
+      ],
+      [
+       30,
+       1.1394045
+      ],
+      [
+       32,
+       1.497503
+      ],
+      [
+       34,
+       1.855602
+      ],
+      [
+       36,
+       2.213701
+      ],
+      [
+       38,
+       2.571799
+      ],
+      [
+       40,
+       2.9298975
+      ],
+      [
+       42,
+       3.2879965
+      ],
+      [
+       44,
+       3.6460955
+      ],
+      [
+       46,
+       4.0041935
+      ],
+      [
+       48,
+       4.3622925
+      ],
+      [
+       50,
+       4.7203915
+      ],
+      [
+       52,
+       5.0731835
+      ],
+      [
+       54,
+       5.3912295
+      ],
+      [
+       56,
+       5.709379
+      ],
+      [
+       58,
+       6.027592
+      ],
+      [
+       60,
+       6.347004
+      ],
+      [
+       62,
+       6.667244
+      ],
+      [
+       64,
+       6.988276
+      ],
+      [
+       80,
+       6.988276
+      ],
+      [
+       82,
+       6.667244
+      ],
+      [
+       84,
+       6.347004
+      ],
+      [
+       86,
+       6.027592
+      ],
+      [
+       88,
+       5.709379
+      ],
+      [
+       90,
+       5.3912295
+      ],
+      [
+       92,
+       5.0731835
+      ],
+      [
+       94,
+       4.7203915
+      ],
+      [
+       96,
+       4.3622925
+      ],
+      [
+       98,
+       4.0041935
+      ],
+      [
+       100,
+       3.6460955
+      ],
+      [
+       102,
+       3.2879965
+      ],
+      [
+       104,
+       2.9298975
+      ],
+      [
+       106,
+       2.571799
+      ],
+      [
+       108,
+       2.213701
+      ],
+      [
+       110,
+       1.855602
+      ],
+      [
+       112,
+       1.497503
+      ],
+      [
+       114,
+       1.1394045
+      ],
+      [
+       116,
+       0.781306
+      ],
+      [
+       118,
+       0.4232075
+      ],
+      [
+       120,
+       0.065109
+      ],
+      [
+       122,
+       0.0
+      ],
+      [
+       124,
+       0.0
+      ],
+      [
+       126,
+       0.0
+      ],
+      [
+       128,
+       0.0
+      ],
+      [
+       130,
+       0.0
+      ],
+      [
+       132,
+       0.0
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "BilezikL",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.744615
+      ],
+      [
+       4,
+       1.489231
+      ],
+      [
+       6,
+       2.233846
+      ],
+      [
+       8,
+       2.978462
+      ],
+      [
+       10,
+       3.723077
+      ],
+      [
+       12,
+       4.965806
+      ],
+      [
+       14,
+       6.623628
+      ],
+      [
+       16,
+       8.281451
+      ],
+      [
+       18,
+       9.939274
+      ],
+      [
+       20,
+       11.597097
+      ],
+      [
+       22,
+       13.25492
+      ],
+      [
+       24,
+       15.112743
+      ],
+      [
+       26,
+       17.676187
+      ],
+      [
+       28,
+       18.830177
+      ],
+      [
+       30,
+       19.912987
+      ],
+      [
+       32,
+       20.912928
+      ],
+      [
+       34,
+       21.829239
+      ],
+      [
+       36,
+       22.649927
+      ],
+      [
+       38,
+       23.357244
+      ],
+      [
+       40,
+       23.997819
+      ],
+      [
+       42,
+       24.671333
+      ],
+      [
+       44,
+       25.373247
+      ],
+      [
+       46,
+       26.08432
+      ],
+      [
+       48,
+       26.809355
+      ],
+      [
+       50,
+       27.535083
+      ],
+      [
+       52,
+       28.26214
+      ],
+      [
+       54,
+       28.99119
+      ],
+      [
+       56,
+       29.724085
+      ],
+      [
+       58,
+       30.463649
+      ],
+      [
+       60,
+       31.207368
+      ],
+      [
+       62,
+       31.956063
+      ],
+      [
+       64,
+       32.710621
+      ],
+      [
+       80,
+       32.710621
+      ],
+      [
+       82,
+       31.956063
+      ],
+      [
+       84,
+       31.207368
+      ],
+      [
+       86,
+       30.463649
+      ],
+      [
+       88,
+       29.724085
+      ],
+      [
+       90,
+       28.99119
+      ],
+      [
+       92,
+       28.26214
+      ],
+      [
+       94,
+       27.535083
+      ],
+      [
+       96,
+       26.809355
+      ],
+      [
+       98,
+       26.08432
+      ],
+      [
+       100,
+       25.373247
+      ],
+      [
+       102,
+       24.671333
+      ],
+      [
+       104,
+       23.997819
+      ],
+      [
+       106,
+       23.357244
+      ],
+      [
+       108,
+       22.649927
+      ],
+      [
+       110,
+       21.829239
+      ],
+      [
+       112,
+       20.912928
+      ],
+      [
+       114,
+       19.912987
+      ],
+      [
+       116,
+       18.830177
+      ],
+      [
+       118,
+       17.676187
+      ],
+      [
+       120,
+       15.112743
+      ],
+      [
+       122,
+       13.25492
+      ],
+      [
+       124,
+       11.597097
+      ],
+      [
+       126,
+       9.939274
+      ],
+      [
+       128,
+       8.281451
+      ],
+      [
+       130,
+       6.623628
+      ],
+      [
+       132,
+       4.965806
+      ],
+      [
+       134,
+       3.723077
+      ],
+      [
+       136,
+       2.978462
+      ],
+      [
+       138,
+       2.233846
+      ],
+      [
+       140,
+       1.489231
+      ],
+      [
+       142,
+       0.744615
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L01",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.242405
+      ],
+      [
+       4,
+       0.4848105
+      ],
+      [
+       6,
+       0.7272155
+      ],
+      [
+       8,
+       0.969621
+      ],
+      [
+       10,
+       1.212026
+      ],
+      [
+       12,
+       1.4544315
+      ],
+      [
+       14,
+       1.6968365
+      ],
+      [
+       16,
+       1.939242
+      ],
+      [
+       18,
+       2.181647
+      ],
+      [
+       20,
+       2.424052
+      ],
+      [
+       22,
+       2.6664575
+      ],
+      [
+       24,
+       2.9088625
+      ],
+      [
+       26,
+       3.1082005
+      ],
+      [
+       28,
+       3.0059035
+      ],
+      [
+       30,
+       2.907159
+      ],
+      [
+       32,
+       2.81466
+      ],
+      [
+       34,
+       2.7285785
+      ],
+      [
+       36,
+       2.6505185
+      ],
+      [
+       38,
+       2.5831285
+      ],
+      [
+       40,
+       2.5178355
+      ],
+      [
+       42,
+       2.4409655
+      ],
+      [
+       44,
+       2.3549225
+      ],
+      [
+       46,
+       2.2657045
+      ],
+      [
+       48,
+       2.1709435
+      ],
+      [
+       50,
+       2.075961
+      ],
+      [
+       52,
+       1.9806495
+      ],
+      [
+       54,
+       1.884894
+      ],
+      [
+       56,
+       1.787842
+      ],
+      [
+       58,
+       1.6880375
+      ],
+      [
+       60,
+       1.587418
+      ],
+      [
+       62,
+       1.4858475
+      ],
+      [
+       64,
+       1.383177
+      ],
+      [
+       80,
+       1.383177
+      ],
+      [
+       82,
+       1.4858475
+      ],
+      [
+       84,
+       1.587418
+      ],
+      [
+       86,
+       1.6880375
+      ],
+      [
+       88,
+       1.787842
+      ],
+      [
+       90,
+       1.884894
+      ],
+      [
+       92,
+       1.9806495
+      ],
+      [
+       94,
+       2.075961
+      ],
+      [
+       96,
+       2.1709435
+      ],
+      [
+       98,
+       2.2657045
+      ],
+      [
+       100,
+       2.3549225
+      ],
+      [
+       102,
+       2.4409655
+      ],
+      [
+       104,
+       2.5178355
+      ],
+      [
+       106,
+       2.5831285
+      ],
+      [
+       108,
+       2.6505185
+      ],
+      [
+       110,
+       2.7285785
+      ],
+      [
+       112,
+       2.81466
+      ],
+      [
+       114,
+       2.907159
+      ],
+      [
+       116,
+       3.0059035
+      ],
+      [
+       118,
+       3.1082005
+      ],
+      [
+       120,
+       2.9088625
+      ],
+      [
+       122,
+       2.6664575
+      ],
+      [
+       124,
+       2.424052
+      ],
+      [
+       126,
+       2.181647
+      ],
+      [
+       128,
+       1.939242
+      ],
+      [
+       130,
+       1.6968365
+      ],
+      [
+       132,
+       1.4544315
+      ],
+      [
+       134,
+       1.212026
+      ],
+      [
+       136,
+       0.969621
+      ],
+      [
+       138,
+       0.7272155
+      ],
+      [
+       140,
+       0.4848105
+      ],
+      [
+       142,
+       0.242405
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L02",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.48481
+      ],
+      [
+       4,
+       0.969621
+      ],
+      [
+       6,
+       1.454431
+      ],
+      [
+       8,
+       1.939242
+      ],
+      [
+       10,
+       2.424052
+      ],
+      [
+       12,
+       2.908863
+      ],
+      [
+       14,
+       3.393673
+      ],
+      [
+       16,
+       3.878484
+      ],
+      [
+       18,
+       4.363294
+      ],
+      [
+       20,
+       4.848104
+      ],
+      [
+       22,
+       5.332915
+      ],
+      [
+       24,
+       5.817725
+      ],
+      [
+       26,
+       6.220259
+      ],
+      [
+       28,
+       6.045184
+      ],
+      [
+       30,
+       5.874543
+      ],
+      [
+       32,
+       5.7130415
+      ],
+      [
+       34,
+       5.5612005
+      ],
+      [
+       36,
+       5.421856
+      ],
+      [
+       38,
+       5.299668
+      ],
+      [
+       40,
+       5.1803335
+      ],
+      [
+       42,
+       5.0409975
+      ],
+      [
+       44,
+       4.885835
+      ],
+      [
+       46,
+       4.7252815
+      ],
+      [
+       48,
+       4.5551475
+      ],
+      [
+       50,
+       4.3847975
+      ],
+      [
+       52,
+       4.2140485
+      ],
+      [
+       54,
+       4.0427085
+      ],
+      [
+       56,
+       3.8692755
+      ],
+      [
+       58,
+       3.691179
+      ],
+      [
+       60,
+       3.511872
+      ],
+      [
+       62,
+       3.331127
+      ],
+      [
+       64,
+       3.148694
+      ],
+      [
+       80,
+       3.148694
+      ],
+      [
+       82,
+       3.331127
+      ],
+      [
+       84,
+       3.511872
+      ],
+      [
+       86,
+       3.691179
+      ],
+      [
+       88,
+       3.8692755
+      ],
+      [
+       90,
+       4.0427085
+      ],
+      [
+       92,
+       4.2140485
+      ],
+      [
+       94,
+       4.3847975
+      ],
+      [
+       96,
+       4.5551475
+      ],
+      [
+       98,
+       4.7252815
+      ],
+      [
+       100,
+       4.885835
+      ],
+      [
+       102,
+       5.0409975
+      ],
+      [
+       104,
+       5.1803335
+      ],
+      [
+       106,
+       5.299668
+      ],
+      [
+       108,
+       5.421856
+      ],
+      [
+       110,
+       5.5612005
+      ],
+      [
+       112,
+       5.7130415
+      ],
+      [
+       114,
+       5.874543
+      ],
+      [
+       116,
+       6.045184
+      ],
+      [
+       118,
+       6.220259
+      ],
+      [
+       120,
+       5.817725
+      ],
+      [
+       122,
+       5.332915
+      ],
+      [
+       124,
+       4.848104
+      ],
+      [
+       126,
+       4.363294
+      ],
+      [
+       128,
+       3.878484
+      ],
+      [
+       130,
+       3.393673
+      ],
+      [
+       132,
+       2.908863
+      ],
+      [
+       134,
+       2.424052
+      ],
+      [
+       136,
+       1.939242
+      ],
+      [
+       138,
+       1.454431
+      ],
+      [
+       140,
+       0.969621
+      ],
+      [
+       142,
+       0.48481
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L03",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.48481
+      ],
+      [
+       4,
+       0.969621
+      ],
+      [
+       6,
+       1.454431
+      ],
+      [
+       8,
+       1.939242
+      ],
+      [
+       10,
+       2.424052
+      ],
+      [
+       12,
+       2.908863
+      ],
+      [
+       14,
+       3.393673
+      ],
+      [
+       16,
+       3.878484
+      ],
+      [
+       18,
+       4.363294
+      ],
+      [
+       20,
+       4.848104
+      ],
+      [
+       22,
+       5.332915
+      ],
+      [
+       24,
+       5.817725
+      ],
+      [
+       26,
+       6.228278
+      ],
+      [
+       28,
+       6.114713
+      ],
+      [
+       30,
+       6.000277
+      ],
+      [
+       32,
+       5.888317
+      ],
+      [
+       34,
+       5.779684
+      ],
+      [
+       36,
+       5.67647
+      ],
+      [
+       38,
+       5.5820795
+      ],
+      [
+       40,
+       5.487799
+      ],
+      [
+       42,
+       5.379597
+      ],
+      [
+       44,
+       5.260385
+      ],
+      [
+       46,
+       5.1375235
+      ],
+      [
+       48,
+       5.00789
+      ],
+      [
+       50,
+       4.878335
+      ],
+      [
+       52,
+       4.7487415
+      ],
+      [
+       54,
+       4.6189895
+      ],
+      [
+       56,
+       4.487974
+      ],
+      [
+       58,
+       4.353787
+      ],
+      [
+       60,
+       4.219059
+      ],
+      [
+       62,
+       4.0836475
+      ],
+      [
+       64,
+       3.9473965
+      ],
+      [
+       80,
+       3.9473965
+      ],
+      [
+       82,
+       4.0836475
+      ],
+      [
+       84,
+       4.219059
+      ],
+      [
+       86,
+       4.353787
+      ],
+      [
+       88,
+       4.487974
+      ],
+      [
+       90,
+       4.6189895
+      ],
+      [
+       92,
+       4.7487415
+      ],
+      [
+       94,
+       4.878335
+      ],
+      [
+       96,
+       5.00789
+      ],
+      [
+       98,
+       5.1375235
+      ],
+      [
+       100,
+       5.260385
+      ],
+      [
+       102,
+       5.379597
+      ],
+      [
+       104,
+       5.487799
+      ],
+      [
+       106,
+       5.5820795
+      ],
+      [
+       108,
+       5.67647
+      ],
+      [
+       110,
+       5.779684
+      ],
+      [
+       112,
+       5.888317
+      ],
+      [
+       114,
+       6.000277
+      ],
+      [
+       116,
+       6.114713
+      ],
+      [
+       118,
+       6.228278
+      ],
+      [
+       120,
+       5.817725
+      ],
+      [
+       122,
+       5.332915
+      ],
+      [
+       124,
+       4.848104
+      ],
+      [
+       126,
+       4.363294
+      ],
+      [
+       128,
+       3.878484
+      ],
+      [
+       130,
+       3.393673
+      ],
+      [
+       132,
+       2.908863
+      ],
+      [
+       134,
+       2.424052
+      ],
+      [
+       136,
+       1.939242
+      ],
+      [
+       138,
+       1.454431
+      ],
+      [
+       140,
+       0.969621
+      ],
+      [
+       142,
+       0.48481
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L04",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.48481
+      ],
+      [
+       4,
+       0.969621
+      ],
+      [
+       6,
+       1.454431
+      ],
+      [
+       8,
+       1.939242
+      ],
+      [
+       10,
+       2.424052
+      ],
+      [
+       12,
+       2.908863
+      ],
+      [
+       14,
+       3.393673
+      ],
+      [
+       16,
+       3.878484
+      ],
+      [
+       18,
+       4.363294
+      ],
+      [
+       20,
+       4.848104
+      ],
+      [
+       22,
+       5.332915
+      ],
+      [
+       24,
+       5.817725
+      ],
+      [
+       26,
+       6.236855
+      ],
+      [
+       28,
+       6.1894105
+      ],
+      [
+       30,
+       6.1359695
+      ],
+      [
+       32,
+       6.07852
+      ],
+      [
+       34,
+       6.0181875
+      ],
+      [
+       36,
+       5.9563115
+      ],
+      [
+       38,
+       5.895063
+      ],
+      [
+       40,
+       5.831104
+      ],
+      [
+       42,
+       5.7588915
+      ],
+      [
+       44,
+       5.6800905
+      ],
+      [
+       46,
+       5.5990825
+      ],
+      [
+       48,
+       5.513766
+      ],
+      [
+       50,
+       5.428562
+      ],
+      [
+       52,
+       5.3434215
+      ],
+      [
+       54,
+       5.258291
+      ],
+      [
+       56,
+       5.1724455
+      ],
+      [
+       58,
+       5.0846045
+      ],
+      [
+       60,
+       4.996614
+      ],
+      [
+       62,
+       4.9084105
+      ],
+      [
+       64,
+       4.8199275
+      ],
+      [
+       80,
+       4.8199275
+      ],
+      [
+       82,
+       4.9084105
+      ],
+      [
+       84,
+       4.996614
+      ],
+      [
+       86,
+       5.0846045
+      ],
+      [
+       88,
+       5.1724455
+      ],
+      [
+       90,
+       5.258291
+      ],
+      [
+       92,
+       5.3434215
+      ],
+      [
+       94,
+       5.428562
+      ],
+      [
+       96,
+       5.513766
+      ],
+      [
+       98,
+       5.5990825
+      ],
+      [
+       100,
+       5.6800905
+      ],
+      [
+       102,
+       5.7588915
+      ],
+      [
+       104,
+       5.831104
+      ],
+      [
+       106,
+       5.895063
+      ],
+      [
+       108,
+       5.9563115
+      ],
+      [
+       110,
+       6.0181875
+      ],
+      [
+       112,
+       6.07852
+      ],
+      [
+       114,
+       6.1359695
+      ],
+      [
+       116,
+       6.1894105
+      ],
+      [
+       118,
+       6.236855
+      ],
+      [
+       120,
+       5.817725
+      ],
+      [
+       122,
+       5.332915
+      ],
+      [
+       124,
+       4.848104
+      ],
+      [
+       126,
+       4.363294
+      ],
+      [
+       128,
+       3.878484
+      ],
+      [
+       130,
+       3.393673
+      ],
+      [
+       132,
+       2.908863
+      ],
+      [
+       134,
+       2.424052
+      ],
+      [
+       136,
+       1.939242
+      ],
+      [
+       138,
+       1.454431
+      ],
+      [
+       140,
+       0.969621
+      ],
+      [
+       142,
+       0.48481
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L05",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.242405
+      ],
+      [
+       4,
+       0.4848105
+      ],
+      [
+       6,
+       0.7272155
+      ],
+      [
+       8,
+       0.969621
+      ],
+      [
+       10,
+       1.212026
+      ],
+      [
+       12,
+       1.6165895
+      ],
+      [
+       14,
+       2.156284
+      ],
+      [
+       16,
+       2.6959785
+      ],
+      [
+       18,
+       3.235673
+      ],
+      [
+       20,
+       3.7753675
+      ],
+      [
+       22,
+       4.3150625
+      ],
+      [
+       24,
+       4.854757
+      ],
+      [
+       26,
+       5.3319065
+      ],
+      [
+       28,
+       5.3610265
+      ],
+      [
+       30,
+       5.377906
+      ],
+      [
+       32,
+       5.383174
+      ],
+      [
+       34,
+       5.378318
+      ],
+      [
+       36,
+       5.3639315
+      ],
+      [
+       38,
+       5.340987
+      ],
+      [
+       40,
+       5.311751
+      ],
+      [
+       42,
+       5.279553
+      ],
+      [
+       44,
+       5.244839
+      ],
+      [
+       46,
+       5.209128
+      ],
+      [
+       48,
+       5.171227
+      ],
+      [
+       50,
+       5.133321
+      ],
+      [
+       52,
+       5.095429
+      ],
+      [
+       54,
+       5.0575705
+      ],
+      [
+       56,
+       5.0193605
+      ],
+      [
+       58,
+       4.980084
+      ],
+      [
+       60,
+       4.9409075
+      ],
+      [
+       62,
+       4.9018555
+      ],
+      [
+       64,
+       4.862954
+      ],
+      [
+       80,
+       4.862954
+      ],
+      [
+       82,
+       4.9018555
+      ],
+      [
+       84,
+       4.9409075
+      ],
+      [
+       86,
+       4.980084
+      ],
+      [
+       88,
+       5.0193605
+      ],
+      [
+       90,
+       5.0575705
+      ],
+      [
+       92,
+       5.095429
+      ],
+      [
+       94,
+       5.133321
+      ],
+      [
+       96,
+       5.171227
+      ],
+      [
+       98,
+       5.209128
+      ],
+      [
+       100,
+       5.244839
+      ],
+      [
+       102,
+       5.279553
+      ],
+      [
+       104,
+       5.311751
+      ],
+      [
+       106,
+       5.340987
+      ],
+      [
+       108,
+       5.3639315
+      ],
+      [
+       110,
+       5.378318
+      ],
+      [
+       112,
+       5.383174
+      ],
+      [
+       114,
+       5.377906
+      ],
+      [
+       116,
+       5.3610265
+      ],
+      [
+       118,
+       5.3319065
+      ],
+      [
+       120,
+       4.854757
+      ],
+      [
+       122,
+       4.3150625
+      ],
+      [
+       124,
+       3.7753675
+      ],
+      [
+       126,
+       3.235673
+      ],
+      [
+       128,
+       2.6959785
+      ],
+      [
+       130,
+       2.156284
+      ],
+      [
+       132,
+       1.6165895
+      ],
+      [
+       134,
+       1.212026
+      ],
+      [
+       136,
+       0.969621
+      ],
+      [
+       138,
+       0.7272155
+      ],
+      [
+       140,
+       0.4848105
+      ],
+      [
+       142,
+       0.242405
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L06",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.324316
+      ],
+      [
+       14,
+       0.918895
+      ],
+      [
+       16,
+       1.513473
+      ],
+      [
+       18,
+       2.108052
+      ],
+      [
+       20,
+       2.702631
+      ],
+      [
+       22,
+       3.29721
+      ],
+      [
+       24,
+       3.891789
+      ],
+      [
+       26,
+       4.428344
+      ],
+      [
+       28,
+       4.5451945
+      ],
+      [
+       30,
+       4.64354
+      ],
+      [
+       32,
+       4.722524
+      ],
+      [
+       34,
+       4.783938
+      ],
+      [
+       36,
+       4.8275255
+      ],
+      [
+       38,
+       4.8529135
+      ],
+      [
+       40,
+       4.868236
+      ],
+      [
+       42,
+       4.886196
+      ],
+      [
+       44,
+       4.9059515
+      ],
+      [
+       46,
+       4.925959
+      ],
+      [
+       48,
+       4.946013
+      ],
+      [
+       50,
+       4.9658875
+      ],
+      [
+       52,
+       4.9856745
+      ],
+      [
+       54,
+       5.005472
+      ],
+      [
+       56,
+       5.025265
+      ],
+      [
+       58,
+       5.044952
+      ],
+      [
+       60,
+       5.0649635
+      ],
+      [
+       62,
+       5.0854215
+      ],
+      [
+       64,
+       5.1064525
+      ],
+      [
+       80,
+       5.1064525
+      ],
+      [
+       82,
+       5.0854215
+      ],
+      [
+       84,
+       5.0649635
+      ],
+      [
+       86,
+       5.044952
+      ],
+      [
+       88,
+       5.025265
+      ],
+      [
+       90,
+       5.005472
+      ],
+      [
+       92,
+       4.9856745
+      ],
+      [
+       94,
+       4.9658875
+      ],
+      [
+       96,
+       4.946013
+      ],
+      [
+       98,
+       4.925959
+      ],
+      [
+       100,
+       4.9059515
+      ],
+      [
+       102,
+       4.886196
+      ],
+      [
+       104,
+       4.868236
+      ],
+      [
+       106,
+       4.8529135
+      ],
+      [
+       108,
+       4.8275255
+      ],
+      [
+       110,
+       4.783938
+      ],
+      [
+       112,
+       4.722524
+      ],
+      [
+       114,
+       4.64354
+      ],
+      [
+       116,
+       4.5451945
+      ],
+      [
+       118,
+       4.428344
+      ],
+      [
+       120,
+       3.891789
+      ],
+      [
+       122,
+       3.29721
+      ],
+      [
+       124,
+       2.702631
+      ],
+      [
+       126,
+       2.108052
+      ],
+      [
+       128,
+       1.513473
+      ],
+      [
+       130,
+       0.918895
+      ],
+      [
+       132,
+       0.324316
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L07",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.324316
+      ],
+      [
+       14,
+       0.918895
+      ],
+      [
+       16,
+       1.513473
+      ],
+      [
+       18,
+       2.108052
+      ],
+      [
+       20,
+       2.702631
+      ],
+      [
+       22,
+       3.29721
+      ],
+      [
+       24,
+       3.891789
+      ],
+      [
+       26,
+       4.4400495
+      ],
+      [
+       28,
+       4.648477
+      ],
+      [
+       30,
+       4.833683
+      ],
+      [
+       32,
+       4.993236
+      ],
+      [
+       34,
+       5.129032
+      ],
+      [
+       36,
+       5.2398485
+      ],
+      [
+       38,
+       5.3237945
+      ],
+      [
+       40,
+       5.394605
+      ],
+      [
+       42,
+       5.474065
+      ],
+      [
+       44,
+       5.5600035
+      ],
+      [
+       46,
+       5.647621
+      ],
+      [
+       48,
+       5.7378595
+      ],
+      [
+       50,
+       5.8278025
+      ],
+      [
+       52,
+       5.9176195
+      ],
+      [
+       54,
+       6.0074855
+      ],
+      [
+       56,
+       6.0978115
+      ],
+      [
+       58,
+       6.1892005
+      ],
+      [
+       60,
+       6.2812145
+      ],
+      [
+       62,
+       6.3740715
+      ],
+      [
+       64,
+       6.468004
+      ],
+      [
+       80,
+       6.468004
+      ],
+      [
+       82,
+       6.3740715
+      ],
+      [
+       84,
+       6.2812145
+      ],
+      [
+       86,
+       6.1892005
+      ],
+      [
+       88,
+       6.0978115
+      ],
+      [
+       90,
+       6.0074855
+      ],
+      [
+       92,
+       5.9176195
+      ],
+      [
+       94,
+       5.8278025
+      ],
+      [
+       96,
+       5.7378595
+      ],
+      [
+       98,
+       5.647621
+      ],
+      [
+       100,
+       5.5600035
+      ],
+      [
+       102,
+       5.474065
+      ],
+      [
+       104,
+       5.394605
+      ],
+      [
+       106,
+       5.3237945
+      ],
+      [
+       108,
+       5.2398485
+      ],
+      [
+       110,
+       5.129032
+      ],
+      [
+       112,
+       4.993236
+      ],
+      [
+       114,
+       4.833683
+      ],
+      [
+       116,
+       4.648477
+      ],
+      [
+       118,
+       4.4400495
+      ],
+      [
+       120,
+       3.891789
+      ],
+      [
+       122,
+       3.29721
+      ],
+      [
+       124,
+       2.702631
+      ],
+      [
+       126,
+       2.108052
+      ],
+      [
+       128,
+       1.513473
+      ],
+      [
+       130,
+       0.918895
+      ],
+      [
+       132,
+       0.324316
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L08",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.324316
+      ],
+      [
+       14,
+       0.918895
+      ],
+      [
+       16,
+       1.513473
+      ],
+      [
+       18,
+       2.108052
+      ],
+      [
+       20,
+       2.702631
+      ],
+      [
+       22,
+       3.29721
+      ],
+      [
+       24,
+       3.891789
+      ],
+      [
+       26,
+       4.4519225
+      ],
+      [
+       28,
+       4.7536125
+      ],
+      [
+       30,
+       5.0279855
+      ],
+      [
+       32,
+       5.2711465
+      ],
+      [
+       34,
+       5.485068
+      ],
+      [
+       36,
+       5.667592
+      ],
+      [
+       38,
+       5.8153455
+      ],
+      [
+       40,
+       5.947267
+      ],
+      [
+       42,
+       6.093683
+      ],
+      [
+       44,
+       6.2511845
+      ],
+      [
+       46,
+       6.411881
+      ],
+      [
+       48,
+       6.57783
+      ],
+      [
+       50,
+       6.7435365
+      ],
+      [
+       52,
+       6.9092455
+      ],
+      [
+       54,
+       7.075208
+      ],
+      [
+       56,
+       7.2422505
+      ],
+      [
+       58,
+       7.411663
+      ],
+      [
+       60,
+       7.58217
+      ],
+      [
+       62,
+       7.754084
+      ],
+      [
+       64,
+       7.927747
+      ],
+      [
+       80,
+       7.927747
+      ],
+      [
+       82,
+       7.754084
+      ],
+      [
+       84,
+       7.58217
+      ],
+      [
+       86,
+       7.411663
+      ],
+      [
+       88,
+       7.2422505
+      ],
+      [
+       90,
+       7.075208
+      ],
+      [
+       92,
+       6.9092455
+      ],
+      [
+       94,
+       6.7435365
+      ],
+      [
+       96,
+       6.57783
+      ],
+      [
+       98,
+       6.411881
+      ],
+      [
+       100,
+       6.2511845
+      ],
+      [
+       102,
+       6.093683
+      ],
+      [
+       104,
+       5.947267
+      ],
+      [
+       106,
+       5.8153455
+      ],
+      [
+       108,
+       5.667592
+      ],
+      [
+       110,
+       5.485068
+      ],
+      [
+       112,
+       5.2711465
+      ],
+      [
+       114,
+       5.0279855
+      ],
+      [
+       116,
+       4.7536125
+      ],
+      [
+       118,
+       4.4519225
+      ],
+      [
+       120,
+       3.891789
+      ],
+      [
+       122,
+       3.29721
+      ],
+      [
+       124,
+       2.702631
+      ],
+      [
+       126,
+       2.108052
+      ],
+      [
+       128,
+       1.513473
+      ],
+      [
+       130,
+       0.918895
+      ],
+      [
+       132,
+       0.324316
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L09",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.162158
+      ],
+      [
+       14,
+       0.4594475
+      ],
+      [
+       16,
+       0.7567365
+      ],
+      [
+       18,
+       1.054026
+      ],
+      [
+       20,
+       1.3513155
+      ],
+      [
+       22,
+       1.648605
+      ],
+      [
+       24,
+       2.0110035
+      ],
+      [
+       26,
+       2.642231
+      ],
+      [
+       28,
+       3.083597
+      ],
+      [
+       30,
+       3.4908075
+      ],
+      [
+       32,
+       3.85807
+      ],
+      [
+       34,
+       4.187669
+      ],
+      [
+       36,
+       4.476249
+      ],
+      [
+       38,
+       4.718483
+      ],
+      [
+       40,
+       4.940736
+      ],
+      [
+       42,
+       5.185512
+      ],
+      [
+       44,
+       5.447731
+      ],
+      [
+       46,
+       5.7153655
+      ],
+      [
+       48,
+       5.991894
+      ],
+      [
+       50,
+       6.268465
+      ],
+      [
+       52,
+       6.545423
+      ],
+      [
+       54,
+       6.823128
+      ],
+      [
+       56,
+       7.1029385
+      ],
+      [
+       58,
+       7.3870365
+      ],
+      [
+       60,
+       7.6730885
+      ],
+      [
+       62,
+       7.961544
+      ],
+      [
+       64,
+       8.252895
+      ],
+      [
+       80,
+       8.252895
+      ],
+      [
+       82,
+       7.961544
+      ],
+      [
+       84,
+       7.6730885
+      ],
+      [
+       86,
+       7.3870365
+      ],
+      [
+       88,
+       7.1029385
+      ],
+      [
+       90,
+       6.823128
+      ],
+      [
+       92,
+       6.545423
+      ],
+      [
+       94,
+       6.268465
+      ],
+      [
+       96,
+       5.991894
+      ],
+      [
+       98,
+       5.7153655
+      ],
+      [
+       100,
+       5.447731
+      ],
+      [
+       102,
+       5.185512
+      ],
+      [
+       104,
+       4.940736
+      ],
+      [
+       106,
+       4.718483
+      ],
+      [
+       108,
+       4.476249
+      ],
+      [
+       110,
+       4.187669
+      ],
+      [
+       112,
+       3.85807
+      ],
+      [
+       114,
+       3.4908075
+      ],
+      [
+       116,
+       3.083597
+      ],
+      [
+       118,
+       2.642231
+      ],
+      [
+       120,
+       2.0110035
+      ],
+      [
+       122,
+       1.648605
+      ],
+      [
+       124,
+       1.3513155
+      ],
+      [
+       126,
+       1.054026
+      ],
+      [
+       128,
+       0.7567365
+      ],
+      [
+       130,
+       0.4594475
+      ],
+      [
+       132,
+       0.162158
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L10",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.0
+      ],
+      [
+       14,
+       0.0
+      ],
+      [
+       16,
+       0.0
+      ],
+      [
+       18,
+       0.0
+      ],
+      [
+       20,
+       0.0
+      ],
+      [
+       22,
+       0.0
+      ],
+      [
+       24,
+       0.130218
+      ],
+      [
+       26,
+       0.833725
+      ],
+      [
+       28,
+       1.424874
+      ],
+      [
+       30,
+       1.975295
+      ],
+      [
+       32,
+       2.4770505
+      ],
+      [
+       34,
+       2.9329645
+      ],
+      [
+       36,
+       3.3385405
+      ],
+      [
+       38,
+       3.686518
+      ],
+      [
+       40,
+       4.0107515
+      ],
+      [
+       42,
+       4.365994
+      ],
+      [
+       44,
+       4.7454325
+      ],
+      [
+       46,
+       5.132802
+      ],
+      [
+       48,
+       5.533008
+      ],
+      [
+       50,
+       5.933754
+      ],
+      [
+       52,
+       6.335468
+      ],
+      [
+       54,
+       6.7386035
+      ],
+      [
+       56,
+       7.1450385
+      ],
+      [
+       58,
+       7.557843
+      ],
+      [
+       60,
+       7.9735735
+      ],
+      [
+       62,
+       8.3927945
+      ],
+      [
+       64,
+       8.8161205
+      ],
+      [
+       80,
+       8.8161205
+      ],
+      [
+       82,
+       8.3927945
+      ],
+      [
+       84,
+       7.9735735
+      ],
+      [
+       86,
+       7.557843
+      ],
+      [
+       88,
+       7.1450385
+      ],
+      [
+       90,
+       6.7386035
+      ],
+      [
+       92,
+       6.335468
+      ],
+      [
+       94,
+       5.933754
+      ],
+      [
+       96,
+       5.533008
+      ],
+      [
+       98,
+       5.132802
+      ],
+      [
+       100,
+       4.7454325
+      ],
+      [
+       102,
+       4.365994
+      ],
+      [
+       104,
+       4.0107515
+      ],
+      [
+       106,
+       3.686518
+      ],
+      [
+       108,
+       3.3385405
+      ],
+      [
+       110,
+       2.9329645
+      ],
+      [
+       112,
+       2.4770505
+      ],
+      [
+       114,
+       1.975295
+      ],
+      [
+       116,
+       1.424874
+      ],
+      [
+       118,
+       0.833725
+      ],
+      [
+       120,
+       0.130218
+      ],
+      [
+       122,
+       0.0
+      ],
+      [
+       124,
+       0.0
+      ],
+      [
+       126,
+       0.0
+      ],
+      [
+       128,
+       0.0
+      ],
+      [
+       130,
+       0.0
+      ],
+      [
+       132,
+       0.0
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L11",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.0
+      ],
+      [
+       14,
+       0.0
+      ],
+      [
+       16,
+       0.0
+      ],
+      [
+       18,
+       0.0
+      ],
+      [
+       20,
+       0.0
+      ],
+      [
+       22,
+       0.0
+      ],
+      [
+       24,
+       0.130218
+      ],
+      [
+       26,
+       0.843648
+      ],
+      [
+       28,
+       1.5251975
+      ],
+      [
+       30,
+       2.180992
+      ],
+      [
+       32,
+       2.79737
+      ],
+      [
+       34,
+       3.36685
+      ],
+      [
+       36,
+       3.8779045
+      ],
+      [
+       38,
+       4.320185
+      ],
+      [
+       40,
+       4.733859
+      ],
+      [
+       42,
+       5.184565
+      ],
+      [
+       44,
+       5.6646735
+      ],
+      [
+       46,
+       6.1547945
+      ],
+      [
+       48,
+       6.6608255
+      ],
+      [
+       50,
+       7.1678615
+      ],
+      [
+       52,
+       7.676329
+      ],
+      [
+       54,
+       8.186679
+      ],
+      [
+       56,
+       8.7011035
+      ],
+      [
+       58,
+       9.2232315
+      ],
+      [
+       60,
+       9.7486995
+      ],
+      [
+       62,
+       10.278059
+      ],
+      [
+       64,
+       10.811906
+      ],
+      [
+       80,
+       10.811906
+      ],
+      [
+       82,
+       10.278059
+      ],
+      [
+       84,
+       9.7486995
+      ],
+      [
+       86,
+       9.2232315
+      ],
+      [
+       88,
+       8.7011035
+      ],
+      [
+       90,
+       8.186679
+      ],
+      [
+       92,
+       7.676329
+      ],
+      [
+       94,
+       7.1678615
+      ],
+      [
+       96,
+       6.6608255
+      ],
+      [
+       98,
+       6.1547945
+      ],
+      [
+       100,
+       5.6646735
+      ],
+      [
+       102,
+       5.184565
+      ],
+      [
+       104,
+       4.733859
+      ],
+      [
+       106,
+       4.320185
+      ],
+      [
+       108,
+       3.8779045
+      ],
+      [
+       110,
+       3.36685
+      ],
+      [
+       112,
+       2.79737
+      ],
+      [
+       114,
+       2.180992
+      ],
+      [
+       116,
+       1.5251975
+      ],
+      [
+       118,
+       0.843648
+      ],
+      [
+       120,
+       0.130218
+      ],
+      [
+       122,
+       0.0
+      ],
+      [
+       124,
+       0.0
+      ],
+      [
+       126,
+       0.0
+      ],
+      [
+       128,
+       0.0
+      ],
+      [
+       130,
+       0.0
+      ],
+      [
+       132,
+       0.0
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L12",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.0
+      ],
+      [
+       14,
+       0.0
+      ],
+      [
+       16,
+       0.0
+      ],
+      [
+       18,
+       0.0
+      ],
+      [
+       20,
+       0.0
+      ],
+      [
+       22,
+       0.0
+      ],
+      [
+       24,
+       0.130218
+      ],
+      [
+       26,
+       0.846416
+      ],
+      [
+       28,
+       1.561945
+      ],
+      [
+       30,
+       2.272896
+      ],
+      [
+       32,
+       2.970048
+      ],
+      [
+       34,
+       3.6441695
+      ],
+      [
+       36,
+       4.2823835
+      ],
+      [
+       38,
+       4.865754
+      ],
+      [
+       40,
+       5.4117115
+      ],
+      [
+       42,
+       5.9806755
+      ],
+      [
+       44,
+       6.5719595
+      ],
+      [
+       46,
+       7.1713905
+      ],
+      [
+       48,
+       7.7847555
+      ],
+      [
+       50,
+       8.399009
+      ],
+      [
+       52,
+       9.014445
+      ],
+      [
+       54,
+       9.6313725
+      ],
+      [
+       56,
+       10.251739
+      ],
+      [
+       58,
+       10.878815
+      ],
+      [
+       60,
+       11.508317
+      ],
+      [
+       62,
+       12.1406065
+      ],
+      [
+       64,
+       12.7760705
+      ],
+      [
+       80,
+       12.7760705
+      ],
+      [
+       82,
+       12.1406065
+      ],
+      [
+       84,
+       11.508317
+      ],
+      [
+       86,
+       10.878815
+      ],
+      [
+       88,
+       10.251739
+      ],
+      [
+       90,
+       9.6313725
+      ],
+      [
+       92,
+       9.014445
+      ],
+      [
+       94,
+       8.399009
+      ],
+      [
+       96,
+       7.7847555
+      ],
+      [
+       98,
+       7.1713905
+      ],
+      [
+       100,
+       6.5719595
+      ],
+      [
+       102,
+       5.9806755
+      ],
+      [
+       104,
+       5.4117115
+      ],
+      [
+       106,
+       4.865754
+      ],
+      [
+       108,
+       4.2823835
+      ],
+      [
+       110,
+       3.6441695
+      ],
+      [
+       112,
+       2.970048
+      ],
+      [
+       114,
+       2.272896
+      ],
+      [
+       116,
+       1.561945
+      ],
+      [
+       118,
+       0.846416
+      ],
+      [
+       120,
+       0.130218
+      ],
+      [
+       122,
+       0.0
+      ],
+      [
+       124,
+       0.0
+      ],
+      [
+       126,
+       0.0
+      ],
+      [
+       128,
+       0.0
+      ],
+      [
+       130,
+       0.0
+      ],
+      [
+       132,
+       0.0
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    },
+    {
+     "joint": "Buk_L13",
+     "points": [
+      [
+       0,
+       0.0
+      ],
+      [
+       2,
+       0.0
+      ],
+      [
+       4,
+       0.0
+      ],
+      [
+       6,
+       0.0
+      ],
+      [
+       8,
+       0.0
+      ],
+      [
+       10,
+       0.0
+      ],
+      [
+       12,
+       0.0
+      ],
+      [
+       14,
+       0.0
+      ],
+      [
+       16,
+       0.0
+      ],
+      [
+       18,
+       0.0
+      ],
+      [
+       20,
+       0.0
+      ],
+      [
+       22,
+       0.0
+      ],
+      [
+       24,
+       0.065109
+      ],
+      [
+       26,
+       0.423208
+      ],
+      [
+       28,
+       0.781306
+      ],
+      [
+       30,
+       1.1394045
+      ],
+      [
+       32,
+       1.4975035
+      ],
+      [
+       34,
+       1.8553965
+      ],
+      [
+       36,
+       2.209287
+      ],
+      [
+       38,
+       2.5466045
+      ],
+      [
+       40,
+       2.862818
+      ],
+      [
+       42,
+       3.18218
+      ],
+      [
+       44,
+       3.507899
+      ],
+      [
+       46,
+       3.8362595
+      ],
+      [
+       48,
+       4.1698805
+      ],
+      [
+       50,
+       4.5038005
+      ],
+      [
+       52,
+       4.8381115
+      ],
+      [
+       54,
+       5.172909
+      ],
+      [
+       56,
+       5.508984
+      ],
+      [
+       58,
+       5.8476795
+      ],
+      [
+       60,
+       6.187123
+      ],
+      [
+       62,
+       6.527419
+      ],
+      [
+       64,
+       6.8686795
+      ],
+      [
+       80,
+       6.8686795
+      ],
+      [
+       82,
+       6.527419
+      ],
+      [
+       84,
+       6.187123
+      ],
+      [
+       86,
+       5.8476795
+      ],
+      [
+       88,
+       5.508984
+      ],
+      [
+       90,
+       5.172909
+      ],
+      [
+       92,
+       4.8381115
+      ],
+      [
+       94,
+       4.5038005
+      ],
+      [
+       96,
+       4.1698805
+      ],
+      [
+       98,
+       3.8362595
+      ],
+      [
+       100,
+       3.507899
+      ],
+      [
+       102,
+       3.18218
+      ],
+      [
+       104,
+       2.862818
+      ],
+      [
+       106,
+       2.5466045
+      ],
+      [
+       108,
+       2.209287
+      ],
+      [
+       110,
+       1.8553965
+      ],
+      [
+       112,
+       1.4975035
+      ],
+      [
+       114,
+       1.1394045
+      ],
+      [
+       116,
+       0.781306
+      ],
+      [
+       118,
+       0.423208
+      ],
+      [
+       120,
+       0.065109
+      ],
+      [
+       122,
+       0.0
+      ],
+      [
+       124,
+       0.0
+      ],
+      [
+       126,
+       0.0
+      ],
+      [
+       128,
+       0.0
+      ],
+      [
+       130,
+       0.0
+      ],
+      [
+       132,
+       0.0
+      ],
+      [
+       134,
+       0.0
+      ],
+      [
+       136,
+       0.0
+      ],
+      [
+       138,
+       0.0
+      ],
+      [
+       140,
+       0.0
+      ],
+      [
+       142,
+       0.0
+      ],
+      [
+       144,
+       0.0
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "command": "motion.play",
+  "params": {
+   "study": "SARMAL",
+   "step": 0
+  }
+ },
+ {
+  "command": "joint.list",
+  "params": {}
+ },
+ {
+  "command": "motion.play",
+  "params": {
+   "study": "SARMAL",
+   "step": 24
+  }
+ },
+ {
+  "command": "joint.list",
+  "params": {}
+ },
+ {
+  "command": "motion.play",
+  "params": {
+   "study": "SARMAL",
+   "step": 64
+  }
+ },
+ {
+  "command": "joint.list",
+  "params": {}
+ },
+ {
+  "command": "motion.play",
+  "params": {
+   "study": "SARMAL",
+   "step": 144
+  }
+ },
+ {
+  "command": "joint.list",
+  "params": {}
+ }
+]

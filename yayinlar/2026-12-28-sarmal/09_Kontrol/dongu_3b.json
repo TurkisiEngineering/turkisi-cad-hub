@@ -1,0 +1,15 @@
+[
+  {
+    "bytes": 6189665,
+    "format": "gif",
+    "fps": 20.0,
+    "frames": 145,
+    "height": 848,
+    "path": "02_CAD/SARMAL_Sarilma_3B.gif",
+    "renderer": "gpu",
+    "stopped_at": null,
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "width": 1056
+  }
+]
