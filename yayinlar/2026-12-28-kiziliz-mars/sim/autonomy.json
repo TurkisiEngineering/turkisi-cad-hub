@@ -1,0 +1,1311 @@
+{
+  "tests": [
+    {
+      "case": "1,15 m yarıçaplı kayada geçiş",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "İlk rota yeni kaya ile kesiliyor",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "İkinci rota hedefe erişiyor",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "İkinci rota engel sınırını ihlal ediyor",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Koridor kapanınca geçiş",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Sürüş hazırlığı",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Askı bağlı",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Kol açık",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Patinaj",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Eski harita",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Boş rota",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / legacy",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / clean",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / pulse",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / early",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / single",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / loaded",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / negative",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / stale",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / short",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / common",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Kesme izni / common_guard",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Damga aralığı 450 ms",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "İki yalancı yük sinyaline karşı gecikme",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Ortak nedenli erken kesme zafiyeti yeniden üretildi",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Bağımsız mekanik izin varsayımıyla erken kesme",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Örnekleme",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Hedef dışında",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Fren kapalı",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Aşırı tork",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Kap hazır değil",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Tanık kirli",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Hedef kütle ve koşullu kumanda",
+      "observed": true,
+      "expected": true,
+      "pass_test": true
+    },
+    {
+      "case": "Yoğunluk düşük",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Nominal kütle tahmini",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Mevcut kumanda açığı",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Araç yakın",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Vinç takılı",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "Dönüş enerjisi yetersiz",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    },
+    {
+      "case": "İniş alanı belirsiz",
+      "observed": false,
+      "expected": false,
+      "pass_test": true
+    }
+  ],
+  "release_s": {
+    "legacy": 52.33,
+    "clean": 52.34,
+    "pulse": 52.34,
+    "early": 52.34,
+    "single": null,
+    "loaded": null,
+    "negative": null,
+    "stale": null,
+    "short": null,
+    "common": 45.45,
+    "common_guard": 52.34
+  },
+  "launch": [
+    {
+      "case": "Hedef kütle ve koşullu kumanda",
+      "mass_kg": 1.95,
+      "density_gm3": 16,
+      "margin_pct": 35.7,
+      "permission": true
+    },
+    {
+      "case": "Yoğunluk düşük",
+      "mass_kg": 1.95,
+      "density_gm3": 12,
+      "margin_pct": 1.8,
+      "permission": false
+    },
+    {
+      "case": "Nominal kütle tahmini",
+      "mass_kg": 2.41,
+      "density_gm3": 16,
+      "margin_pct": 9.8,
+      "permission": false
+    },
+    {
+      "case": "Mevcut kumanda açığı",
+      "mass_kg": 1.95,
+      "density_gm3": 16,
+      "margin_pct": 35.7,
+      "permission": false
+    },
+    {
+      "case": "Araç yakın",
+      "mass_kg": 1.95,
+      "density_gm3": 16,
+      "margin_pct": 35.7,
+      "permission": false
+    },
+    {
+      "case": "Vinç takılı",
+      "mass_kg": 1.95,
+      "density_gm3": 16,
+      "margin_pct": 35.7,
+      "permission": false
+    },
+    {
+      "case": "Dönüş enerjisi yetersiz",
+      "mass_kg": 1.95,
+      "density_gm3": 16,
+      "margin_pct": 35.7,
+      "permission": false
+    },
+    {
+      "case": "İniş alanı belirsiz",
+      "mass_kg": 1.95,
+      "density_gm3": 16,
+      "margin_pct": 35.7,
+      "permission": false
+    }
+  ],
+  "route": {
+    "grid_m": 0.25,
+    "start": [
+      3.0,
+      11.0
+    ],
+    "goal": [
+      33.0,
+      11.0
+    ],
+    "detected_at": [
+      10.0,
+      11.0
+    ],
+    "obstacle": [
+      17.0,
+      11.0,
+      0.8
+    ],
+    "old_m": 30.21,
+    "new_m": 32.69,
+    "min_hazard_distance_m": 2.5,
+    "max_slope_deg": 8.22,
+    "old_xy_m": [
+      [
+        3.0,
+        11.0
+      ],
+      [
+        3.25,
+        11.0
+      ],
+      [
+        3.5,
+        11.0
+      ],
+      [
+        3.75,
+        11.0
+      ],
+      [
+        4.0,
+        11.0
+      ],
+      [
+        4.25,
+        11.0
+      ],
+      [
+        4.5,
+        11.0
+      ],
+      [
+        4.75,
+        11.0
+      ],
+      [
+        5.0,
+        11.0
+      ],
+      [
+        5.25,
+        11.0
+      ],
+      [
+        5.5,
+        11.0
+      ],
+      [
+        5.75,
+        11.0
+      ],
+      [
+        6.0,
+        11.0
+      ],
+      [
+        6.25,
+        11.0
+      ],
+      [
+        6.5,
+        11.0
+      ],
+      [
+        6.75,
+        11.0
+      ],
+      [
+        7.0,
+        11.0
+      ],
+      [
+        7.25,
+        11.0
+      ],
+      [
+        7.5,
+        11.0
+      ],
+      [
+        7.75,
+        11.0
+      ],
+      [
+        8.0,
+        11.0
+      ],
+      [
+        8.25,
+        11.0
+      ],
+      [
+        8.5,
+        11.0
+      ],
+      [
+        8.75,
+        11.0
+      ],
+      [
+        9.0,
+        11.0
+      ],
+      [
+        9.25,
+        11.0
+      ],
+      [
+        9.5,
+        11.0
+      ],
+      [
+        9.75,
+        11.0
+      ],
+      [
+        10.0,
+        11.0
+      ],
+      [
+        10.25,
+        11.0
+      ],
+      [
+        10.5,
+        11.0
+      ],
+      [
+        10.75,
+        11.0
+      ],
+      [
+        11.0,
+        11.0
+      ],
+      [
+        11.25,
+        11.0
+      ],
+      [
+        11.5,
+        11.0
+      ],
+      [
+        11.75,
+        11.0
+      ],
+      [
+        12.0,
+        11.0
+      ],
+      [
+        12.25,
+        11.0
+      ],
+      [
+        12.5,
+        11.0
+      ],
+      [
+        12.75,
+        11.0
+      ],
+      [
+        13.0,
+        11.0
+      ],
+      [
+        13.25,
+        11.0
+      ],
+      [
+        13.5,
+        11.0
+      ],
+      [
+        13.75,
+        11.0
+      ],
+      [
+        14.0,
+        11.0
+      ],
+      [
+        14.25,
+        11.0
+      ],
+      [
+        14.5,
+        11.0
+      ],
+      [
+        14.75,
+        11.0
+      ],
+      [
+        15.0,
+        11.0
+      ],
+      [
+        15.25,
+        11.0
+      ],
+      [
+        15.5,
+        11.0
+      ],
+      [
+        15.75,
+        11.0
+      ],
+      [
+        16.0,
+        11.0
+      ],
+      [
+        16.25,
+        11.0
+      ],
+      [
+        16.5,
+        11.0
+      ],
+      [
+        16.75,
+        11.0
+      ],
+      [
+        17.0,
+        11.0
+      ],
+      [
+        17.25,
+        11.0
+      ],
+      [
+        17.5,
+        11.0
+      ],
+      [
+        17.75,
+        11.0
+      ],
+      [
+        18.0,
+        11.0
+      ],
+      [
+        18.25,
+        11.0
+      ],
+      [
+        18.5,
+        11.0
+      ],
+      [
+        18.75,
+        11.0
+      ],
+      [
+        19.0,
+        11.0
+      ],
+      [
+        19.25,
+        11.0
+      ],
+      [
+        19.5,
+        11.0
+      ],
+      [
+        19.75,
+        11.25
+      ],
+      [
+        20.0,
+        11.25
+      ],
+      [
+        20.25,
+        11.25
+      ],
+      [
+        20.5,
+        11.25
+      ],
+      [
+        20.75,
+        11.25
+      ],
+      [
+        21.0,
+        11.25
+      ],
+      [
+        21.25,
+        11.25
+      ],
+      [
+        21.5,
+        11.25
+      ],
+      [
+        21.75,
+        11.25
+      ],
+      [
+        22.0,
+        11.25
+      ],
+      [
+        22.25,
+        11.25
+      ],
+      [
+        22.5,
+        11.25
+      ],
+      [
+        22.75,
+        11.25
+      ],
+      [
+        23.0,
+        11.25
+      ],
+      [
+        23.25,
+        11.25
+      ],
+      [
+        23.5,
+        11.25
+      ],
+      [
+        23.75,
+        11.25
+      ],
+      [
+        24.0,
+        11.25
+      ],
+      [
+        24.25,
+        11.25
+      ],
+      [
+        24.5,
+        11.25
+      ],
+      [
+        24.75,
+        11.25
+      ],
+      [
+        25.0,
+        11.25
+      ],
+      [
+        25.25,
+        11.25
+      ],
+      [
+        25.5,
+        11.25
+      ],
+      [
+        25.75,
+        11.25
+      ],
+      [
+        26.0,
+        11.25
+      ],
+      [
+        26.25,
+        11.25
+      ],
+      [
+        26.5,
+        11.25
+      ],
+      [
+        26.75,
+        11.25
+      ],
+      [
+        27.0,
+        11.25
+      ],
+      [
+        27.25,
+        11.25
+      ],
+      [
+        27.5,
+        11.25
+      ],
+      [
+        27.75,
+        11.25
+      ],
+      [
+        28.0,
+        11.25
+      ],
+      [
+        28.25,
+        11.25
+      ],
+      [
+        28.5,
+        11.25
+      ],
+      [
+        28.75,
+        11.25
+      ],
+      [
+        29.0,
+        11.25
+      ],
+      [
+        29.25,
+        11.25
+      ],
+      [
+        29.5,
+        11.25
+      ],
+      [
+        29.75,
+        11.25
+      ],
+      [
+        30.0,
+        11.25
+      ],
+      [
+        30.25,
+        11.25
+      ],
+      [
+        30.5,
+        11.25
+      ],
+      [
+        30.75,
+        11.25
+      ],
+      [
+        31.0,
+        11.25
+      ],
+      [
+        31.25,
+        11.25
+      ],
+      [
+        31.5,
+        11.0
+      ],
+      [
+        31.75,
+        11.0
+      ],
+      [
+        32.0,
+        11.0
+      ],
+      [
+        32.25,
+        11.0
+      ],
+      [
+        32.5,
+        11.0
+      ],
+      [
+        32.75,
+        11.0
+      ],
+      [
+        33.0,
+        11.0
+      ]
+    ],
+    "new_xy_m": [
+      [
+        3.0,
+        11.0
+      ],
+      [
+        3.25,
+        11.0
+      ],
+      [
+        3.5,
+        11.0
+      ],
+      [
+        3.75,
+        11.0
+      ],
+      [
+        4.0,
+        11.0
+      ],
+      [
+        4.25,
+        11.0
+      ],
+      [
+        4.5,
+        11.0
+      ],
+      [
+        4.75,
+        11.0
+      ],
+      [
+        5.0,
+        11.0
+      ],
+      [
+        5.25,
+        11.0
+      ],
+      [
+        5.5,
+        11.0
+      ],
+      [
+        5.75,
+        11.0
+      ],
+      [
+        6.0,
+        11.0
+      ],
+      [
+        6.25,
+        11.0
+      ],
+      [
+        6.5,
+        11.0
+      ],
+      [
+        6.75,
+        11.0
+      ],
+      [
+        7.0,
+        11.0
+      ],
+      [
+        7.25,
+        11.0
+      ],
+      [
+        7.5,
+        11.0
+      ],
+      [
+        7.75,
+        11.0
+      ],
+      [
+        8.0,
+        11.0
+      ],
+      [
+        8.25,
+        11.0
+      ],
+      [
+        8.5,
+        11.0
+      ],
+      [
+        8.75,
+        11.0
+      ],
+      [
+        9.0,
+        11.0
+      ],
+      [
+        9.25,
+        11.0
+      ],
+      [
+        9.5,
+        11.0
+      ],
+      [
+        9.75,
+        11.0
+      ],
+      [
+        10.0,
+        11.0
+      ],
+      [
+        10.25,
+        11.0
+      ],
+      [
+        10.5,
+        11.0
+      ],
+      [
+        10.75,
+        11.0
+      ],
+      [
+        11.0,
+        11.0
+      ],
+      [
+        11.25,
+        11.0
+      ],
+      [
+        11.5,
+        11.0
+      ],
+      [
+        11.75,
+        11.0
+      ],
+      [
+        12.0,
+        11.0
+      ],
+      [
+        12.25,
+        11.25
+      ],
+      [
+        12.5,
+        11.5
+      ],
+      [
+        12.75,
+        11.75
+      ],
+      [
+        13.0,
+        12.0
+      ],
+      [
+        13.25,
+        12.25
+      ],
+      [
+        13.5,
+        12.5
+      ],
+      [
+        13.75,
+        12.75
+      ],
+      [
+        14.0,
+        13.0
+      ],
+      [
+        14.25,
+        13.25
+      ],
+      [
+        14.5,
+        13.25
+      ],
+      [
+        14.75,
+        13.5
+      ],
+      [
+        15.0,
+        13.75
+      ],
+      [
+        15.25,
+        14.0
+      ],
+      [
+        15.5,
+        14.25
+      ],
+      [
+        15.75,
+        14.25
+      ],
+      [
+        16.0,
+        14.25
+      ],
+      [
+        16.25,
+        14.25
+      ],
+      [
+        16.5,
+        14.25
+      ],
+      [
+        16.75,
+        14.25
+      ],
+      [
+        17.0,
+        14.25
+      ],
+      [
+        17.25,
+        14.25
+      ],
+      [
+        17.5,
+        14.25
+      ],
+      [
+        17.75,
+        14.25
+      ],
+      [
+        18.0,
+        14.25
+      ],
+      [
+        18.25,
+        14.25
+      ],
+      [
+        18.5,
+        14.25
+      ],
+      [
+        18.75,
+        14.25
+      ],
+      [
+        19.0,
+        14.25
+      ],
+      [
+        19.25,
+        14.25
+      ],
+      [
+        19.5,
+        14.25
+      ],
+      [
+        19.75,
+        14.25
+      ],
+      [
+        20.0,
+        14.25
+      ],
+      [
+        20.25,
+        14.25
+      ],
+      [
+        20.5,
+        14.0
+      ],
+      [
+        20.75,
+        14.0
+      ],
+      [
+        21.0,
+        13.75
+      ],
+      [
+        21.25,
+        13.5
+      ],
+      [
+        21.5,
+        13.25
+      ],
+      [
+        21.75,
+        13.0
+      ],
+      [
+        22.0,
+        13.0
+      ],
+      [
+        22.25,
+        13.0
+      ],
+      [
+        22.5,
+        13.0
+      ],
+      [
+        22.75,
+        13.0
+      ],
+      [
+        23.0,
+        13.0
+      ],
+      [
+        23.25,
+        13.0
+      ],
+      [
+        23.5,
+        13.0
+      ],
+      [
+        23.75,
+        13.0
+      ],
+      [
+        24.0,
+        13.0
+      ],
+      [
+        24.25,
+        13.0
+      ],
+      [
+        24.5,
+        13.0
+      ],
+      [
+        24.75,
+        13.0
+      ],
+      [
+        25.0,
+        13.0
+      ],
+      [
+        25.25,
+        13.0
+      ],
+      [
+        25.5,
+        13.0
+      ],
+      [
+        25.75,
+        13.0
+      ],
+      [
+        26.0,
+        13.0
+      ],
+      [
+        26.25,
+        13.0
+      ],
+      [
+        26.5,
+        13.0
+      ],
+      [
+        26.75,
+        13.0
+      ],
+      [
+        27.0,
+        13.0
+      ],
+      [
+        27.25,
+        12.75
+      ],
+      [
+        27.5,
+        12.5
+      ],
+      [
+        27.75,
+        12.25
+      ],
+      [
+        28.0,
+        12.25
+      ],
+      [
+        28.25,
+        12.0
+      ],
+      [
+        28.5,
+        12.0
+      ],
+      [
+        28.75,
+        11.75
+      ],
+      [
+        29.0,
+        11.75
+      ],
+      [
+        29.25,
+        11.5
+      ],
+      [
+        29.5,
+        11.5
+      ],
+      [
+        29.75,
+        11.25
+      ],
+      [
+        30.0,
+        11.25
+      ],
+      [
+        30.25,
+        11.25
+      ],
+      [
+        30.5,
+        11.25
+      ],
+      [
+        30.75,
+        11.25
+      ],
+      [
+        31.0,
+        11.25
+      ],
+      [
+        31.25,
+        11.25
+      ],
+      [
+        31.5,
+        11.0
+      ],
+      [
+        31.75,
+        11.0
+      ],
+      [
+        32.0,
+        11.0
+      ],
+      [
+        32.25,
+        11.0
+      ],
+      [
+        32.5,
+        11.0
+      ],
+      [
+        32.75,
+        11.0
+      ],
+      [
+        33.0,
+        11.0
+      ]
+    ]
+  }
+}

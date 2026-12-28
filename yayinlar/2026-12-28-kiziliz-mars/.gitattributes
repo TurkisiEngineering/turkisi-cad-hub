@@ -1,0 +1,11 @@
+# SHA-256 değerleri Windows ve Linux üzerinde aynı kalır.
+* -text
+*.step binary
+*.pdf binary
+*.wav binary
+*.sc binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.zip binary
+*.npz binary

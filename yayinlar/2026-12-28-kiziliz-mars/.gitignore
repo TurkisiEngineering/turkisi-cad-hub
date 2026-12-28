@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.py[cod]
+/KIZILIZ_R21.zip
+/KIZILIZ_R21.zip.sha256

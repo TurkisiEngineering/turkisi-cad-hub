@@ -1,0 +1,37 @@
+{
+  "docs": {
+    "files": 75,
+    "local_links": 617,
+    "sources": 107,
+    "research": 30,
+    "design": 30
+  },
+  "cad": {
+    "BOM": 1342,
+    "joints": 49,
+    "native": 7,
+    "main_groups": 50,
+    "R2E_groups": 19
+  },
+  "contact": {
+    "clear": 1086,
+    "negative": {
+      "negative_mast_before_separation": 30,
+      "negative_drone_on_shield": 6
+    }
+  },
+  "simulation": {
+    "road": 501,
+    "arm": 361,
+    "wheel_nodes": 43620,
+    "thermal": 31059,
+    "flight": 1101,
+    "landing": 1646,
+    "limit20_kg": 2.2898984934521103
+  },
+  "media": {
+    "identical_files": 20,
+    "chapters": 14,
+    "frames": 9152
+  }
+}

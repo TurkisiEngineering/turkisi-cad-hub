@@ -1,0 +1,1232 @@
+{
+ "conflicts": [],
+ "dof": [
+  {
+   "dof": 0,
+   "occurrence": 0
+  },
+  {
+   "dof": 0,
+   "occurrence": 2
+  },
+  {
+   "dof": 1,
+   "occurrence": 5
+  },
+  {
+   "dof": 1,
+   "occurrence": 8
+  },
+  {
+   "dof": 2,
+   "occurrence": 11
+  },
+  {
+   "dof": 3,
+   "occurrence": 14
+  },
+  {
+   "dof": 2,
+   "occurrence": 17
+  },
+  {
+   "dof": 2,
+   "occurrence": 20
+  },
+  {
+   "dof": 2,
+   "occurrence": 23
+  },
+  {
+   "dof": 2,
+   "occurrence": 26
+  },
+  {
+   "dof": 3,
+   "occurrence": 29
+  },
+  {
+   "dof": 3,
+   "occurrence": 32
+  },
+  {
+   "dof": 2,
+   "occurrence": 35
+  },
+  {
+   "dof": 3,
+   "occurrence": 38
+  },
+  {
+   "dof": 2,
+   "occurrence": 41
+  },
+  {
+   "dof": 2,
+   "occurrence": 44
+  },
+  {
+   "dof": 2,
+   "occurrence": 47
+  },
+  {
+   "dof": 2,
+   "occurrence": 50
+  },
+  {
+   "dof": 3,
+   "occurrence": 53
+  },
+  {
+   "dof": 3,
+   "occurrence": 56
+  }
+ ],
+ "errors": [],
+ "fixed": [
+  0,
+  2
+ ],
+ "floating": [],
+ "joints": [
+  {
+   "a": 2,
+   "b": 8,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     0,
+     0,
+     625
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     0,
+     0,
+     625
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "id": 58,
+   "name": "J_UAV",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    -1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "slider",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      0,
+      295
+     ],
+     "name": "distance",
+     "unit": "mm",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 2,
+   "b": 5,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     0,
+     0,
+     287
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     0,
+     0,
+     287
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "id": 59,
+   "name": "J_SHIELD",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    -1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "slider",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      0,
+      245
+     ],
+     "name": "distance",
+     "unit": "mm",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 8,
+   "b": 11,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     0,
+     0,
+     489
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     0,
+     0,
+     489
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 60,
+   "name": "J_ROT1",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -3600,
+      3600
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 8,
+   "b": 17,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     0,
+     0,
+     475
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     0,
+     0,
+     475
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 61,
+   "name": "J_R1S",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "slider",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -0.8,
+      0.8
+     ],
+     "name": "distance",
+     "unit": "mm",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 17,
+   "b": 14,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     0,
+     0,
+     475
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     0,
+     0,
+     475
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 62,
+   "name": "J_R1T",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -3600,
+      3600
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 8,
+   "b": 20,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     20,
+     0,
+     469
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     20,
+     0,
+     469
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 63,
+   "name": "J_R1P0",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "slider",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -0.8,
+      0.8
+     ],
+     "name": "distance",
+     "unit": "mm",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 8,
+   "b": 23,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -9.999999999999996,
+     17.320508075688775,
+     469
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -9.999999999999996,
+     17.320508075688775,
+     469
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 64,
+   "name": "J_R1P1",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "slider",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -0.8,
+      0.8
+     ],
+     "name": "distance",
+     "unit": "mm",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 8,
+   "b": 26,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -10.000000000000009,
+     -17.32050807568877,
+     469
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -10.000000000000009,
+     -17.32050807568877,
+     469
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 65,
+   "name": "J_R1P2",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "slider",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -0.8,
+      0.8
+     ],
+     "name": "distance",
+     "unit": "mm",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 11,
+   "b": 29,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     13.5,
+     0,
+     489
+    ],
+    "z": [
+     1,
+     0,
+     0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     13.5,
+     0,
+     489
+    ],
+    "z": [
+     1,
+     0,
+     0
+    ]
+   },
+   "id": 66,
+   "name": "J_R1A",
+   "offset": 0,
+   "offset_axis_world": [
+    1,
+    0,
+    0
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -3,
+      3
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 11,
+   "b": 32,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -13.5,
+     0,
+     489
+    ],
+    "z": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -13.5,
+     0,
+     489
+    ],
+    "z": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "id": 67,
+   "name": "J_R1B",
+   "offset": 0,
+   "offset_axis_world": [
+    -1,
+    0,
+    0
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -3,
+      3
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 8,
+   "b": 35,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     0,
+     0,
+     565
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     0,
+     0,
+     565
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 68,
+   "name": "J_ROT2",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -3600,
+      3600
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 8,
+   "b": 41,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     0,
+     0,
+     551
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     0,
+     0,
+     551
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 69,
+   "name": "J_R2S",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "slider",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -0.8,
+      0.8
+     ],
+     "name": "distance",
+     "unit": "mm",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 41,
+   "b": 38,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     0,
+     0,
+     551
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     0,
+     0,
+     551
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 70,
+   "name": "J_R2T",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -3600,
+      3600
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 8,
+   "b": 44,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     20,
+     0,
+     545
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     20,
+     0,
+     545
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 71,
+   "name": "J_R2P0",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "slider",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -0.8,
+      0.8
+     ],
+     "name": "distance",
+     "unit": "mm",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 8,
+   "b": 47,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -9.999999999999996,
+     17.320508075688775,
+     545
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -9.999999999999996,
+     17.320508075688775,
+     545
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 72,
+   "name": "J_R2P1",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "slider",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -0.8,
+      0.8
+     ],
+     "name": "distance",
+     "unit": "mm",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 8,
+   "b": 50,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -10.000000000000009,
+     -17.32050807568877,
+     545
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -10.000000000000009,
+     -17.32050807568877,
+     545
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "id": 73,
+   "name": "J_R2P2",
+   "offset": 0,
+   "offset_axis_world": [
+    0,
+    0,
+    1
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "slider",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -0.8,
+      0.8
+     ],
+     "name": "distance",
+     "unit": "mm",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 35,
+   "b": 53,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     13.5,
+     0,
+     565
+    ],
+    "z": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     13.5,
+     0,
+     565
+    ],
+    "z": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "id": 74,
+   "name": "J_R2A",
+   "offset": 0,
+   "offset_axis_world": [
+    -1,
+    0,
+    0
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -3,
+      3
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 35,
+   "b": 56,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -13.5,
+     0,
+     565
+    ],
+    "z": [
+     1,
+     0,
+     0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -13.5,
+     0,
+     565
+    ],
+    "z": [
+     1,
+     0,
+     0
+    ]
+   },
+   "id": 75,
+   "name": "J_R2B",
+   "offset": 0,
+   "offset_axis_world": [
+    1,
+    0,
+    0
+   ],
+   "offset_xy": [
+    0,
+    0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -3,
+      3
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0
+    }
+   ],
+   "visible": true
+  }
+ ],
+ "links": [
+  {
+   "a": 60,
+   "b": 68,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": -1,
+   "unit": "deg"
+  },
+  {
+   "a": 60,
+   "b": 62,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 1,
+   "unit": "deg"
+  },
+  {
+   "a": 68,
+   "b": 70,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 1,
+   "unit": "deg"
+  },
+  {
+   "a": 66,
+   "b": 67,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 1,
+   "unit": "deg"
+  },
+  {
+   "a": 66,
+   "b": 74,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 1,
+   "unit": "deg"
+  },
+  {
+   "a": 66,
+   "b": 75,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 1,
+   "unit": "deg"
+  },
+  {
+   "a": 66,
+   "b": 61,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 0.13962634015954636,
+   "unit": "mm"
+  },
+  {
+   "a": 66,
+   "b": 63,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 0.13962634015954636,
+   "unit": "mm"
+  },
+  {
+   "a": 66,
+   "b": 64,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 0.13962634015954636,
+   "unit": "mm"
+  },
+  {
+   "a": 66,
+   "b": 65,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 0.13962634015954636,
+   "unit": "mm"
+  },
+  {
+   "a": 66,
+   "b": 69,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 0.13962634015954636,
+   "unit": "mm"
+  },
+  {
+   "a": 66,
+   "b": 71,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 0.13962634015954636,
+   "unit": "mm"
+  },
+  {
+   "a": 66,
+   "b": 72,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 0.13962634015954636,
+   "unit": "mm"
+  },
+  {
+   "a": 66,
+   "b": 73,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0,
+   "ratio": 0.13962634015954636,
+   "unit": "mm"
+  }
+ ],
+ "origins": [],
+ "document": "KIZILIZ-R21-kit_sc",
+ "closed": 229
+}

@@ -1,0 +1,140 @@
+{
+  "body": {
+    "sha256": "d1a45b65c07ec8c1f1464a316b63b18f2e287fb9f0b84f06bf62094f28fd4890",
+    "closed": 215,
+    "families": 86,
+    "groups": 3,
+    "joints": 2,
+    "links": 0,
+    "max_bbox_mm": 4.333742253948003e-10,
+    "max_volume_mm3": 1.7075799405574799e-06,
+    "exercise": {
+      "HGA_AZ": 10,
+      "HGA_EL": 9
+    }
+  },
+  "arm": {
+    "sha256": "0a8bddc70d1529065d217322589825e048403724ca5ecd5d3b9234ebe3545886",
+    "closed": 139,
+    "families": 94,
+    "groups": 6,
+    "joints": 5,
+    "links": 0,
+    "max_bbox_mm": 4.964704203302972e-10,
+    "max_volume_mm3": 6.689515430480242e-08,
+    "exercise": {
+      "A1": -8,
+      "A2": 10,
+      "A3": 8,
+      "A4": -5,
+      "A5": 30
+    }
+  },
+  "mast": {
+    "sha256": "bfb7e17b701d7401694f475aca478b009eaac9863af3a73f1797ad6ea26324ad",
+    "closed": 100,
+    "families": 58,
+    "groups": 4,
+    "joints": 3,
+    "links": 0,
+    "max_bbox_mm": 0.0,
+    "max_volume_mm3": 1.862645149230957e-09,
+    "exercise": {
+      "MAST": -45,
+      "PAN": 8,
+      "TILT": 10
+    }
+  },
+  "sky": {
+    "sha256": "76dc5d9825861fc5b282601309b428ff7ffd2f95bc3e0bda86c81c3688cb9f7d",
+    "closed": 196,
+    "families": 51,
+    "groups": 5,
+    "joints": 4,
+    "links": 3,
+    "max_bbox_mm": 4.5861270336899906e-10,
+    "max_volume_mm3": 5.718320608139038e-07,
+    "exercise": {
+      "SKY": 620,
+      "DR0": 473.645110641,
+      "DR1": 473.645110641,
+      "DR2": 473.645110641
+    }
+  },
+  "drone": {
+    "sha256": "736866a0723197d6e033b9344f24ea7258cd38c4b4a737ab34880242f735bd1b",
+    "closed": 211,
+    "families": 85,
+    "groups": 19,
+    "joints": 18,
+    "links": 14,
+    "max_bbox_mm": 9.160672220787092e-12,
+    "max_volume_mm3": 8.010829333215952e-09,
+    "exercise": {
+      "UAV": 10,
+      "SHIELD": 90,
+      "ROT1": 32,
+      "R1S": 0.279252680319,
+      "R1T": 32,
+      "R1P0": 0.279252680319,
+      "R1P1": 0.279252680319,
+      "R1P2": 0.279252680319,
+      "R1A": 2,
+      "R1B": 2,
+      "ROT2": -32,
+      "R2S": 0.279252680319,
+      "R2T": -32,
+      "R2P0": 0.279252680319,
+      "R2P1": 0.279252680319,
+      "R2P2": 0.279252680319,
+      "R2A": 2,
+      "R2B": 2
+    }
+  },
+  "mobility": {
+    "sha256": "608c3839f5bebc3c597ef193896c2d3769185b4dd23f85d371559206a70e95f4",
+    "closed": 205,
+    "families": 70,
+    "groups": 17,
+    "joints": 16,
+    "links": 2,
+    "max_bbox_mm": 3.3310243452433497e-11,
+    "max_volume_mm3": 3.593042492866516e-06,
+    "exercise": {
+      "LIFT": 10,
+      "D_PIN": -7,
+      "L": 7,
+      "B_L": -3,
+      "STL0": 2,
+      "STL2": 0,
+      "R": -7,
+      "B_R": 0,
+      "STR0": 0,
+      "STR2": 0,
+      "WL0": 0,
+      "WL1": 0,
+      "WL2": 0,
+      "WR0": 0,
+      "WR1": 0,
+      "WR2": 0
+    }
+  },
+  "wheels": {
+    "sha256": "623b7f81eb7e782a147a3fe34918ebf3be3efc72da6763f5d2ef1cf151fbee17",
+    "closed": 276,
+    "families": 54,
+    "groups": 6,
+    "joints": 6,
+    "links": 0,
+    "max_bbox_mm": 4.736193659482524e-10,
+    "max_volume_mm3": 2.0139850676059723e-08,
+    "exercise": {
+      "WL0": 10,
+      "WL1": 11,
+      "WL2": 12,
+      "WR0": 13,
+      "WR1": 14,
+      "WR2": 15
+    }
+  }
+}

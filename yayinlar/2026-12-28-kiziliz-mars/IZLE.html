@@ -1,0 +1,19 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>KIZILİZ · Görev panosu</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:3vw;background:#10171d;color:#edeae2;font:clamp(13px,1.08vw,21px)/1.4 "Segoe UI",sans-serif}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}header{font-size:.91em;letter-spacing:.16em;color:#ff8552;font-weight:bold}a{text-decoration:none;color:inherit}header a,footer{color:#9eafbc}h1{font-size:clamp(26px,3.2vw,68px);margin:.55em 0 .15em;letter-spacing:-.03em}main{display:grid;grid-template-columns:1.24fr 1fr;gap:2.5vw;margin:1.6em 0}button{background:#22323b;color:#bccbd0;border:none;padding:.7em 1em;font:inherit;cursor:pointer}button.on{background:#ff8d58;color:#121619;font-weight:600}figure{margin:0}img{display:block;width:100%;height:auto;object-fit:contain;aspect-ratio:16/9;background:#18242e}#people{display:grid;grid-template-columns:1fr 1fr;gap:.3em .6em;font-size:.87em}#people a{padding:.67em .65em;border:1px solid #2e424c;background:#15242c}#people a:hover{border-color:#ff894f}b{color:#89dbc9;margin-right:.55em}p{color:#b6c3ca}hr{border:0;background:#30434b;height:1px;margin:1.4em 0}h2{font-size:1.14em}nav{justify-content:start}footer{font-size:.85em}@media(max-width:850px){main{display:flex;flex-direction:column}#people{order:2}}
+</style><header>TÜRKİŞİ ENGINEERING　 /　 KIZILİZ　 R2<a href="KIZILIZ.html">GÖREV DOSYASI ↗</a></header>
+<h1>Araştırma ve tasarım günlüğü</h1><p>Yerel kayıt　 /　 30 araştırma notu　 /　 30 tasarım ve denetim görevi　 /　 107 kaynak bağlantısı</p>
+<nav><button id="design" class="on">Tasarım ekibi</button><button id="research">Araştırma ekibi</button><a href="CANLI.html">Durum panosu ↗</a></nav>
+<main><div id="people"></div><figure><a id="full"><img id="render" alt="Proje görseli"></a><h2 id="caption"></h2><nav><button id="prev">←</button><button id="hold">Duraklat</button><button id="next">→</button><a href="film/KIZILIZ.mp4">Filmi izle ↗</a></nav><hr><div id="entries"></div></figure></main>
+<footer>Bu pano kayıtlı çalışmaları yerel dosyalardan gösterir.<a href="rapor/Muhendislik.html">Mühendislik raporu ↗</a></footer>
+<script src="pano.js"></script><script src="ekip.js"></script><script>
+const by=id=>document.getElementById(id),[jobs,shots]=handoff
+function crew(d){by('people').replaceChildren();by('design').classList.toggle('on',d);by('research').classList.toggle('on',!d)
+const rows=d?jobs:feed[0].map((v,i)=>['R'+String(i+1).padStart(2,'0'),v[0],'rapor/Arastirma.html#s'+i])
+for(const [k,v,link] of rows){let a=document.createElement('a'),b=document.createElement('b');a.href=link;b.textContent=k;a.append(b,v);by('people').append(a)}}
+by('design').onclick=()=>crew(true);by('research').onclick=()=>crew(false);crew(true)
+let i=0,play=true
+function show(s){i=(s+shots.length)%shots.length;by('full').href=by('render').src=shots[i][1];by('caption').textContent=(i+1)+' / '+shots.length+'　'+shots[i][0]}
+show(0);by('next').onclick=()=>show(i+1);by('prev').onclick=()=>show(i-1);by('hold').onclick=()=>{play=!play;by('hold').textContent=play?'Duraklat':'Oynat'};setInterval(()=>{if(play)show(i+1)},7500)
+for(const item of feed[1].slice(1)){let p=document.createElement('p');p.textContent=item;by('entries').append(p)}
+</script></html>

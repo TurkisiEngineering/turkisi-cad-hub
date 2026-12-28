@@ -1,0 +1,790 @@
+[
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/BODY.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/SHIELD.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/UAV.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/ROT1.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R1T.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R1S.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R1P0.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R1P1.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R1P2.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R1A.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R1B.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/ROT2.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R2T.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R2S.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R2P0.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R2P1.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R2P2.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R2A.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "file.insert_step",
+  "params": {
+   "path": "cad/variant/R2E/groups/R2B.step",
+   "flatten": true
+  }
+ },
+ {
+  "command": "occurrence.ground",
+  "params": {
+   "occurrence": "BODY",
+   "grounded": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "slider",
+   "a": "BODY",
+   "b": "UAV",
+   "name": "J_UAV",
+   "at": {
+    "occurrence": "BODY",
+    "point": [
+     0,
+     0,
+     625
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "limits": [
+    [
+     0,
+     295
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "slider",
+   "a": "BODY",
+   "b": "SHIELD",
+   "name": "J_SHIELD",
+   "at": {
+    "occurrence": "BODY",
+    "point": [
+     0,
+     0,
+     287
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "limits": [
+    [
+     0,
+     245
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "revolute",
+   "a": "UAV",
+   "b": "ROT1",
+   "name": "J_ROT1",
+   "at": {
+    "occurrence": "UAV",
+    "point": [
+     0,
+     0,
+     489
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -3600,
+     3600
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "slider",
+   "a": "UAV",
+   "b": "R1S",
+   "name": "J_R1S",
+   "at": {
+    "occurrence": "UAV",
+    "point": [
+     0,
+     0,
+     475
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -0.8,
+     0.8
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "revolute",
+   "a": "R1S",
+   "b": "R1T",
+   "name": "J_R1T",
+   "at": {
+    "occurrence": "R1S",
+    "point": [
+     0,
+     0,
+     475
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -3600,
+     3600
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "slider",
+   "a": "UAV",
+   "b": "R1P0",
+   "name": "J_R1P0",
+   "at": {
+    "occurrence": "UAV",
+    "point": [
+     20,
+     0,
+     469
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -0.8,
+     0.8
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "slider",
+   "a": "UAV",
+   "b": "R1P1",
+   "name": "J_R1P1",
+   "at": {
+    "occurrence": "UAV",
+    "point": [
+     -9.999999999999996,
+     17.320508075688775,
+     469
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -0.8,
+     0.8
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "slider",
+   "a": "UAV",
+   "b": "R1P2",
+   "name": "J_R1P2",
+   "at": {
+    "occurrence": "UAV",
+    "point": [
+     -10.000000000000009,
+     -17.32050807568877,
+     469
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -0.8,
+     0.8
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "revolute",
+   "a": "ROT1",
+   "b": "R1A",
+   "name": "J_R1A",
+   "at": {
+    "occurrence": "ROT1",
+    "point": [
+     13.5,
+     0,
+     489
+    ],
+    "z": [
+     1,
+     0,
+     0
+    ]
+   },
+   "limits": [
+    [
+     -3,
+     3
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "revolute",
+   "a": "ROT1",
+   "b": "R1B",
+   "name": "J_R1B",
+   "at": {
+    "occurrence": "ROT1",
+    "point": [
+     -13.5,
+     0,
+     489
+    ],
+    "z": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "limits": [
+    [
+     -3,
+     3
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "revolute",
+   "a": "UAV",
+   "b": "ROT2",
+   "name": "J_ROT2",
+   "at": {
+    "occurrence": "UAV",
+    "point": [
+     0,
+     0,
+     565
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -3600,
+     3600
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "slider",
+   "a": "UAV",
+   "b": "R2S",
+   "name": "J_R2S",
+   "at": {
+    "occurrence": "UAV",
+    "point": [
+     0,
+     0,
+     551
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -0.8,
+     0.8
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "revolute",
+   "a": "R2S",
+   "b": "R2T",
+   "name": "J_R2T",
+   "at": {
+    "occurrence": "R2S",
+    "point": [
+     0,
+     0,
+     551
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -3600,
+     3600
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "slider",
+   "a": "UAV",
+   "b": "R2P0",
+   "name": "J_R2P0",
+   "at": {
+    "occurrence": "UAV",
+    "point": [
+     20,
+     0,
+     545
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -0.8,
+     0.8
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "slider",
+   "a": "UAV",
+   "b": "R2P1",
+   "name": "J_R2P1",
+   "at": {
+    "occurrence": "UAV",
+    "point": [
+     -9.999999999999996,
+     17.320508075688775,
+     545
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -0.8,
+     0.8
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "slider",
+   "a": "UAV",
+   "b": "R2P2",
+   "name": "J_R2P2",
+   "at": {
+    "occurrence": "UAV",
+    "point": [
+     -10.000000000000009,
+     -17.32050807568877,
+     545
+    ],
+    "z": [
+     0,
+     0,
+     1
+    ]
+   },
+   "limits": [
+    [
+     -0.8,
+     0.8
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "revolute",
+   "a": "ROT2",
+   "b": "R2A",
+   "name": "J_R2A",
+   "at": {
+    "occurrence": "ROT2",
+    "point": [
+     13.5,
+     0,
+     565
+    ],
+    "z": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "limits": [
+    [
+     -3,
+     3
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "type": "revolute",
+   "a": "ROT2",
+   "b": "R2B",
+   "name": "J_R2B",
+   "at": {
+    "occurrence": "ROT2",
+    "point": [
+     -13.5,
+     0,
+     565
+    ],
+    "z": [
+     1,
+     0,
+     0
+    ]
+   },
+   "limits": [
+    [
+     -3,
+     3
+    ]
+   ],
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_ROT1",
+   "b": "J_ROT2",
+   "ratio": -1,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_ROT1",
+   "b": "J_R1T",
+   "ratio": 1,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_ROT2",
+   "b": "J_R2T",
+   "ratio": 1,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R1B",
+   "ratio": 1,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R2A",
+   "ratio": 1,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R2B",
+   "ratio": 1,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R1S",
+   "ratio": 0.13962634015954636,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R1P0",
+   "ratio": 0.13962634015954636,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R1P1",
+   "ratio": 0.13962634015954636,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R1P2",
+   "ratio": 0.13962634015954636,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R2S",
+   "ratio": 0.13962634015954636,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R2P0",
+   "ratio": 0.13962634015954636,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R2P1",
+   "ratio": 0.13962634015954636,
+   "quiet": true
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "J_R1A",
+   "b": "J_R2P2",
+   "ratio": 0.13962634015954636,
+   "quiet": true
+  }
+ }
+]

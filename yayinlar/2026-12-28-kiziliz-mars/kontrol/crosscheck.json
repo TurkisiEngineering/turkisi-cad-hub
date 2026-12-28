@@ -1,0 +1,4638 @@
+{
+ "scene_hash": "f8f2bb4883d17dfb0a13f1e58c06f213b92658e74ec63297047658ca02de6562",
+ "hashes": {
+  "cad/scene.json": "f8f2bb4883d17dfb0a13f1e58c06f213b92658e74ec63297047658ca02de6562",
+  "sim/arm.json": "fdeaffd269444571f8d1b783dc5a598f11c627135caa9e3aca99e7b3ba02b24f",
+  "sim/terrain.json": "cc71301ab1a54d86c2b4d917462a6e2770eec5edd43cdeb854e2e1395eedc252",
+  "sim/flight.json": "6ae04c3afc58c8a9e449074f084def3cf5dde8845731df372c9608065fee3df6",
+  "sim/descent.json": "a991832f302aa24475df849e3947456384ab8cd8591f7dad5cec2a5690c57e1e",
+  "src/crosscheck.py": "de972652cc4f78c5ea579c32414897a0b5b531f8a464be902bb11ac091e439d6"
+ },
+ "results": {
+  "arrival": {
+   "candidates": 235,
+   "overlaps": []
+  },
+  "packed": {
+   "candidates": 231,
+   "overlaps": []
+  },
+  "negative_mast_before_separation": {
+   "candidates": 263,
+   "overlaps": [
+    [
+     "890 mast/TILT Ortak optik tabla",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     458205.0
+    ],
+    [
+     "891 mast/TILT Optik siperlik",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     23760.0
+    ],
+    [
+     "895 mast/TILT Isıl arka taşıyıcı",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     20790.0
+    ],
+    [
+     "896 mast/TILT Radyatör çıkıntısı",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     3520.0
+    ],
+    [
+     "897 mast/TILT Radyatör çıkıntısı",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     3520.0
+    ],
+    [
+     "898 mast/TILT Radyatör çıkıntısı",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     3520.0
+    ],
+    [
+     "899 mast/TILT Radyatör çıkıntısı",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     3520.0
+    ],
+    [
+     "900 mast/TILT Radyatör çıkıntısı",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     3520.0
+    ],
+    [
+     "911 mast/TILT Yardımcı spektral kamera",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     5008.660608
+    ],
+    [
+     "912 mast/TILT Filtre yuvası",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     1175.140555
+    ],
+    [
+     "917 mast/TILT Odak grubu",
+     "1298 sky/SKY Askı ana mesnedi",
+     80045.531207
+    ],
+    [
+     "918 mast/TILT Tanı halkası",
+     "1298 sky/SKY Askı ana mesnedi",
+     13071.455457
+    ],
+    [
+     "919 mast/TILT Optik başlık",
+     "1298 sky/SKY Askı ana mesnedi",
+     27533.727374
+    ],
+    [
+     "920 mast/TILT Stereo odak camı",
+     "1298 sky/SKY Askı ana mesnedi",
+     30046.753072
+    ],
+    [
+     "921 mast/TILT Koruyucu silis",
+     "1298 sky/SKY Askı ana mesnedi",
+     1969.133894
+    ],
+    [
+     "924 mast/TILT Yardımcı spektral kamera",
+     "1298 sky/SKY Askı ana mesnedi",
+     27507.860769
+    ],
+    [
+     "925 mast/TILT Filtre yuvası",
+     "1298 sky/SKY Askı ana mesnedi",
+     7271.922676
+    ],
+    [
+     "926 mast/TILT Spektral filtre",
+     "1298 sky/SKY Askı ana mesnedi",
+     9072.919584
+    ],
+    [
+     "929 mast/TILT Lidar tarama motoru",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     32838.774546
+    ],
+    [
+     "929 mast/TILT Lidar tarama motoru",
+     "1298 sky/SKY Askı ana mesnedi",
+     34189.464403
+    ],
+    [
+     "930 mast/TILT Döner ayna muhafazası",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     23978.445338
+    ],
+    [
+     "930 mast/TILT Döner ayna muhafazası",
+     "1298 sky/SKY Askı ana mesnedi",
+     67225.561018
+    ],
+    [
+     "931 mast/TILT Alıcı çerçevesi",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     3590.688481
+    ],
+    [
+     "931 mast/TILT Alıcı çerçevesi",
+     "1298 sky/SKY Askı ana mesnedi",
+     5624.23555
+    ],
+    [
+     "932 mast/TILT Toz siperi",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     6006.697392
+    ],
+    [
+     "932 mast/TILT Toz siperi",
+     "1298 sky/SKY Askı ana mesnedi",
+     9499.544143
+    ],
+    [
+     "933 mast/TILT Alıcı açıklığı",
+     "1217 sky/SKY Tank yatağı iç boyuna kiriş",
+     8231.601235
+    ],
+    [
+     "933 mast/TILT Alıcı açıklığı",
+     "1298 sky/SKY Askı ana mesnedi",
+     23304.764033
+    ],
+    [
+     "934 mast/TILT Verici izolasyonu",
+     "1298 sky/SKY Askı ana mesnedi",
+     4222.300526
+    ],
+    [
+     "935 mast/TILT Lidar çıkış penceresi",
+     "1298 sky/SKY Askı ana mesnedi",
+     5026.548246
+    ]
+   ]
+  },
+  "surface": {
+   "candidates": 228,
+   "overlaps": []
+  },
+  "negative_drone_on_shield": {
+   "candidates": 6,
+   "overlaps": [
+    [
+     "963 drone/UAV Akış kamerası",
+     "936 drone/SHIELD Taş kalkanı",
+     5629.734035
+    ],
+    [
+     "965 drone/UAV İrtifa optiği",
+     "936 drone/SHIELD Taş kalkanı",
+     3166.725395
+    ],
+    [
+     "971 drone/UAV İniş ayağı",
+     "936 drone/SHIELD Taş kalkanı",
+     298.095088
+    ],
+    [
+     "976 drone/UAV İniş ayağı",
+     "936 drone/SHIELD Taş kalkanı",
+     298.095088
+    ],
+    [
+     "984 drone/UAV İniş ayağı",
+     "936 drone/SHIELD Taş kalkanı",
+     298.095088
+    ],
+    [
+     "989 drone/UAV İniş ayağı",
+     "936 drone/SHIELD Taş kalkanı",
+     298.095088
+    ]
+   ]
+  },
+  "lift_10": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "lift_20": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "lift_30": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "lift_40": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "lift_50": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "lift_60": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "lift_70": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "lift_80": {
+   "candidates": 2,
+   "overlaps": []
+  },
+  "lift_90": {
+   "candidates": 2,
+   "overlaps": []
+  },
+  "mast_-90": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-89": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-88": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-87": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-86": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-85": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-84": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-83": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-82": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-81": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-80": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-79": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-78": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-77": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-76": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-75": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-74": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-73": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-72": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-71": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-70": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-69": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-68": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-67": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-66": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-65": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-64": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-63": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-62": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-61": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-60": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-59": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-58": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-57": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-56": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-55": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-54": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-53": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-52": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-51": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-50": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-49": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-48": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-47": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-46": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-45": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-44": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-43": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-42": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-41": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-40": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-39": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-38": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-37": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-36": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-35": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-34": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-33": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-32": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-31": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-30": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-29": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-28": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-27": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-26": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-25": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-24": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-23": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-22": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-21": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-20": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-19": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-18": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-17": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-16": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-15": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-14": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-13": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-12": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-11": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-10": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-9": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-8": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-7": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-6": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-5": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-4": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-3": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-2": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_-1": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "mast_0": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_0": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_1": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_2": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_3": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_4": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_5": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_6": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_7": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_8": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_9": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_10": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_11": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_12": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_13": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_14": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_15": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_16": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_17": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_18": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_19": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_20": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_21": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_22": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_23": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_24": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_25": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_26": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_27": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_28": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_29": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_30": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_31": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_32": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_33": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_34": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_35": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_36": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_37": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_38": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_39": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_40": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_41": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_42": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_43": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_44": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_45": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_46": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_47": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_48": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_49": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_50": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_51": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_52": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_53": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_54": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_55": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_56": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_57": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_58": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_59": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_60": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_61": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_62": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_63": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_64": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_65": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_66": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_67": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_68": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_69": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_70": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_71": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_72": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_73": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_74": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_75": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_76": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_77": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_78": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_79": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_80": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_81": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_82": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_83": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_84": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_85": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_86": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_87": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_88": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_89": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_90": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_91": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_92": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_93": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_94": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_95": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_96": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_97": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_98": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_99": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_100": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_101": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_102": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_103": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_104": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_105": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_106": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_107": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_108": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_109": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_110": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_111": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_112": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_113": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_114": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_115": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_116": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_117": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_118": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_119": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "scan_120": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_0": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_1": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_2": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_3": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_4": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_5": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_6": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_7": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_8": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_9": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_10": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_11": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_12": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_13": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_14": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_15": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_16": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_17": {
+   "candidates": 1,
+   "overlaps": []
+  },
+  "arm_18": {
+   "candidates": 1,
+   "overlaps": []
+  },
+  "arm_19": {
+   "candidates": 2,
+   "overlaps": []
+  },
+  "arm_20": {
+   "candidates": 2,
+   "overlaps": []
+  },
+  "arm_21": {
+   "candidates": 2,
+   "overlaps": []
+  },
+  "arm_22": {
+   "candidates": 3,
+   "overlaps": []
+  },
+  "arm_23": {
+   "candidates": 5,
+   "overlaps": []
+  },
+  "arm_24": {
+   "candidates": 5,
+   "overlaps": []
+  },
+  "arm_25": {
+   "candidates": 4,
+   "overlaps": []
+  },
+  "arm_26": {
+   "candidates": 5,
+   "overlaps": []
+  },
+  "arm_27": {
+   "candidates": 5,
+   "overlaps": []
+  },
+  "arm_28": {
+   "candidates": 5,
+   "overlaps": []
+  },
+  "arm_29": {
+   "candidates": 4,
+   "overlaps": []
+  },
+  "arm_30": {
+   "candidates": 4,
+   "overlaps": []
+  },
+  "arm_31": {
+   "candidates": 4,
+   "overlaps": []
+  },
+  "arm_32": {
+   "candidates": 3,
+   "overlaps": []
+  },
+  "arm_33": {
+   "candidates": 3,
+   "overlaps": []
+  },
+  "arm_34": {
+   "candidates": 3,
+   "overlaps": []
+  },
+  "arm_35": {
+   "candidates": 2,
+   "overlaps": []
+  },
+  "arm_36": {
+   "candidates": 1,
+   "overlaps": []
+  },
+  "arm_37": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_38": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_39": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_40": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_41": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_42": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_43": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_44": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_45": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_46": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_47": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_48": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_49": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_50": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_51": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_52": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_53": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_54": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_55": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_56": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_57": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_58": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_59": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_60": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_61": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_62": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_63": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_64": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_65": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_66": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_67": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_68": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_69": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_70": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_71": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_72": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_73": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_74": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_75": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_76": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_77": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_78": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_79": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_80": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_81": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_82": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_83": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_84": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_85": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_86": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_87": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_88": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_89": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_90": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_91": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_92": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_93": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_94": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_95": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_96": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_97": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_98": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_99": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_100": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_101": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_102": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_103": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_104": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_105": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_106": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_107": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_108": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_109": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_110": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_111": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_112": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_113": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_114": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_115": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_116": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_117": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_118": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_119": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_120": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_121": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_122": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_123": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_124": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_125": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_126": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_127": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_128": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_129": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_130": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_131": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_132": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_133": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_134": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_135": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_136": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_137": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_138": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_139": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_140": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_141": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_142": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_143": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_144": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_145": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_146": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_147": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_148": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_149": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_150": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_151": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_152": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_153": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_154": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_155": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_156": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_157": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_158": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_159": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_160": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_161": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_162": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_163": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_164": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_165": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_166": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_167": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_168": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_169": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_170": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_171": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_172": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_173": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_174": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_175": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_176": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_177": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_178": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_179": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_180": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_181": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_182": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_183": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_184": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_185": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_186": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_187": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_188": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_189": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_190": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_191": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_192": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_193": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_194": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_195": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_196": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_197": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_198": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_199": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_200": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_201": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_202": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_203": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_204": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_205": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_206": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_207": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_208": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_209": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_210": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_211": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_212": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_213": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_214": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_215": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_216": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_217": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_218": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_219": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_220": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_221": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_222": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_223": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_224": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_225": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_226": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_227": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_228": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_229": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_230": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_231": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_232": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_233": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_234": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_235": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_236": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_237": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_238": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_239": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_240": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_241": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_242": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_243": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_244": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_245": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_246": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_247": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_248": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_249": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_250": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_251": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_252": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_253": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_254": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_255": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_256": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_257": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_258": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_259": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_260": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_261": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_262": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_263": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_264": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_265": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_266": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_267": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_268": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_269": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_270": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_271": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_272": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_273": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_274": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_275": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_276": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_277": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_278": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_279": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_280": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_281": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_282": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_283": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_284": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_285": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_286": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_287": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_288": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_289": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_290": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_291": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_292": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_293": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_294": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_295": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_296": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_297": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_298": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_299": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_300": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_301": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_302": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_303": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_304": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_305": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_306": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_307": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_308": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_309": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_310": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_311": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_312": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_313": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_314": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_315": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_316": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_317": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_318": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_319": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_320": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_321": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_322": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_323": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_324": {
+   "candidates": 1,
+   "overlaps": []
+  },
+  "arm_325": {
+   "candidates": 2,
+   "overlaps": []
+  },
+  "arm_326": {
+   "candidates": 3,
+   "overlaps": []
+  },
+  "arm_327": {
+   "candidates": 3,
+   "overlaps": []
+  },
+  "arm_328": {
+   "candidates": 3,
+   "overlaps": []
+  },
+  "arm_329": {
+   "candidates": 4,
+   "overlaps": []
+  },
+  "arm_330": {
+   "candidates": 4,
+   "overlaps": []
+  },
+  "arm_331": {
+   "candidates": 4,
+   "overlaps": []
+  },
+  "arm_332": {
+   "candidates": 5,
+   "overlaps": []
+  },
+  "arm_333": {
+   "candidates": 5,
+   "overlaps": []
+  },
+  "arm_334": {
+   "candidates": 5,
+   "overlaps": []
+  },
+  "arm_335": {
+   "candidates": 4,
+   "overlaps": []
+  },
+  "arm_336": {
+   "candidates": 5,
+   "overlaps": []
+  },
+  "arm_337": {
+   "candidates": 5,
+   "overlaps": []
+  },
+  "arm_338": {
+   "candidates": 3,
+   "overlaps": []
+  },
+  "arm_339": {
+   "candidates": 2,
+   "overlaps": []
+  },
+  "arm_340": {
+   "candidates": 2,
+   "overlaps": []
+  },
+  "arm_341": {
+   "candidates": 2,
+   "overlaps": []
+  },
+  "arm_342": {
+   "candidates": 1,
+   "overlaps": []
+  },
+  "arm_343": {
+   "candidates": 1,
+   "overlaps": []
+  },
+  "arm_344": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_345": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_346": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_347": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_348": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_349": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_350": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_351": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_352": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_353": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_354": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_355": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_356": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_357": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_358": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_359": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "arm_360": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_0": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_1": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_2": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_3": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_4": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_5": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_6": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_7": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_8": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_9": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_10": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_11": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_12": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_13": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_14": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_15": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_16": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_17": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_18": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_19": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_20": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_21": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_22": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_23": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_24": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_25": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_26": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_27": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_28": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_29": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_30": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_31": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_32": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_33": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_34": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_35": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_36": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_37": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_38": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_39": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_40": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_41": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_42": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_43": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_44": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_45": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_46": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_47": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_48": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_49": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_50": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_51": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_52": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_53": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_54": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_55": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_56": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_57": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_58": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_59": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_60": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_61": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_62": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_63": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_64": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_65": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_66": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_67": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_68": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_69": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_70": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_71": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_72": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_73": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_74": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_75": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_76": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_77": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_78": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_79": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_80": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_81": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_82": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_83": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_84": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_85": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_86": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_87": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_88": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_89": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_90": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_91": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_92": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_93": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_94": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_95": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_96": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_97": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_98": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_99": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_100": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_101": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_102": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_103": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_104": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_105": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_106": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_107": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_108": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_109": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_110": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_111": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_112": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_113": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_114": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_115": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_116": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_117": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_118": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_119": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_120": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_121": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_122": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_123": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_124": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_125": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_126": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_127": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_128": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_129": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_130": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_131": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_132": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_133": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_134": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_135": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_136": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_137": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_138": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_139": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_140": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_141": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_142": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_143": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_144": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_145": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_146": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_147": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_148": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_149": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_150": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_151": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_152": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_153": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_154": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_155": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_156": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_157": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_158": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_159": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_160": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_161": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_162": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_163": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_164": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_165": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_166": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_167": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_168": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_169": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_170": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_171": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_172": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_173": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_174": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_175": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_176": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_177": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_178": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_179": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_180": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_181": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_182": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_183": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_184": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_185": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_186": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_187": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_188": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_189": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_190": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_191": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_192": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_193": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_194": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_195": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_196": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_197": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_198": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_199": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_200": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_201": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_202": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_203": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_204": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_205": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_206": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_207": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_208": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_209": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_210": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_211": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_212": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_213": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_214": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_215": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_216": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_217": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_218": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_219": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_220": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_221": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_222": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_223": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_224": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_225": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_226": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_227": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_228": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_229": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_230": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_231": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_232": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_233": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_234": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_235": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_236": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_237": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_238": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_239": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_240": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_241": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_242": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_243": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_244": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_245": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_246": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_247": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_248": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_249": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_250": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_251": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_252": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_253": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_254": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_255": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_256": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_257": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_258": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_259": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_260": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_261": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_262": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_263": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_264": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_265": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_266": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_267": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_268": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_269": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_270": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_271": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_272": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_273": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_274": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_275": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_276": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_277": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_278": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_279": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_280": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_281": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_282": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_283": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_284": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_285": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_286": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_287": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_288": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_289": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_290": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_291": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_292": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_293": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_294": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_295": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_296": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_297": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_298": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_299": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_300": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_301": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_302": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_303": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_304": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_305": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_306": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_307": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_308": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_309": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_310": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_311": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_312": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_313": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_314": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_315": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_316": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_317": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_318": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_319": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_320": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_321": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_322": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_323": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_324": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_325": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_326": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_327": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_328": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_329": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_330": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_331": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_332": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_333": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_334": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_335": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_336": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_337": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_338": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_339": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_340": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_341": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_342": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_343": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_344": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_345": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_346": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_347": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_348": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_349": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_350": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_351": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_352": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_353": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_354": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_355": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_356": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_357": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_358": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_359": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_360": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_361": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_362": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_363": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_364": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_365": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_366": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_367": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_368": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_369": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_370": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_371": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_372": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_373": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_374": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_375": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_376": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_377": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_378": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_379": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_380": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_381": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_382": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_383": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_384": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_385": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_386": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_387": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_388": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_389": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_390": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_391": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_392": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_393": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_394": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_395": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_396": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_397": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_398": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_399": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_400": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_401": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_402": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_403": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_404": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_405": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_406": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_407": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_408": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_409": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_410": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_411": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_412": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_413": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_414": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_415": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_416": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_417": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_418": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_419": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_420": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_421": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_422": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_423": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_424": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_425": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_426": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_427": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_428": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_429": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_430": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_431": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_432": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_433": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_434": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_435": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_436": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_437": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_438": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_439": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_440": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_441": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_442": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_443": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_444": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_445": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_446": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_447": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_448": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_449": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_450": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_451": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_452": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_453": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_454": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_455": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_456": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_457": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_458": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_459": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_460": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_461": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_462": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_463": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_464": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_465": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_466": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_467": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_468": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_469": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_470": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_471": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_472": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_473": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_474": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_475": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_476": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_477": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_478": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_479": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_480": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_481": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_482": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_483": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_484": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_485": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_486": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_487": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_488": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_489": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_490": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_491": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_492": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_493": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_494": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_495": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_496": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_497": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_498": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_499": {
+   "candidates": 0,
+   "overlaps": []
+  },
+  "road_500": {
+   "candidates": 0,
+   "overlaps": []
+  }
+ },
+ "common_calls": 569,
+ "errors": [],
+ "sweeps": {
+  "shield_down": {
+   "n": 10233,
+   "candidates": 0,
+   "lower_bound_mm": 0.0,
+   "closest": [
+    "939 drone/SHIELD Kalkan oturma burcu",
+    "940 drone/BODY Ayırma kartuşu"
+   ],
+   "pairs": []
+  },
+  "shield_exit": {
+   "n": 10233,
+   "candidates": 0,
+   "lower_bound_mm": 245.0,
+   "closest": [
+    "939 drone/SHIELD Kalkan oturma burcu",
+    "940 drone/BODY Ayırma kartuşu"
+   ],
+   "pairs": []
+  },
+  "drone_down": {
+   "n": 178412,
+   "candidates": 0,
+   "lower_bound_mm": 0.0,
+   "closest": [
+    "959 drone/UAV Taşıma başlığı",
+    "958 drone/BODY Ayırma çenesi"
+   ],
+   "pairs": []
+  },
+  "drone_exit": {
+   "n": 178412,
+   "candidates": 0,
+   "lower_bound_mm": 194.139125,
+   "closest": [
+    "971 drone/UAV İniş ayağı",
+    "940 drone/BODY Ayırma kartuşu"
+   ],
+   "pairs": []
+  }
+ },
+ "envelope": {
+  "rotors": [
+   {
+    "radius_mm": 640.6427066322566,
+    "z0_mm": 475.90761472979005,
+    "z1_mm": 503.69028769854776,
+    "carrier_mm": 78.46576919041092,
+    "nearest": "941 drone/BODY Kalkan askı çubuğu"
+   },
+   {
+    "radius_mm": 640.6427066322566,
+    "z0_mm": 551.9076147297901,
+    "z1_mm": 579.6902876985478,
+    "carrier_mm": 45.30971230145224,
+    "nearest": "958 drone/BODY Ayırma çenesi"
+   }
+  ],
+  "axial_gap_mm": 48.21732703124235,
+  "uav_radius_mm": 646.5484654262997,
+  "flight_rover_mm": 253.01415457370024,
+  "flight_shield_mm": 2335.0141545737006,
+  "flight_samples": 1101,
+  "sky_folded_mm": 242.7534479034157,
+  "sky_departure_mm": 7166.48,
+  "sky_samples": 409
+ },
+ "drone_groups": [
+  "UAV",
+  "ROT1",
+  "R1A",
+  "R1B",
+  "R1S",
+  "R1T",
+  "R1P0",
+  "R1P1",
+  "R1P2",
+  "ROT2",
+  "R2A",
+  "R2B",
+  "R2S",
+  "R2T",
+  "R2P0",
+  "R2P1",
+  "R2P2"
+ ],
+ "drone_solids": 188,
+ "normal_count": 1086
+}

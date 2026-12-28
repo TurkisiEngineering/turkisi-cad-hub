@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KIZILİZ • Montaj kütüphanesi</title><style>
+:root{color-scheme:dark;--bg:#0e151c;--sub:#a7bbc5;--ink:#f3f3eb;--accent:#ff8a58;--line:#2b3b46;--teal:#8cd9ca}
+*{box-sizing:border-box}body{margin:0 auto;padding:0 4vw 4vh;max-width:1640px;font:16px/1.48 'Segoe UI',sans-serif;background:var(--bg);color:var(--ink)}
+header,nav,.actions,.tabs,.stats,.panel,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.panel,footer{justify-content:space-between}header{padding:25px 0;border-bottom:1px solid var(--line)}
+header b,small{font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700}
+a,button{color:var(--ink);text-decoration:none;cursor:pointer}a:hover,button:hover{color:var(--teal)}
+button{font:inherit;border:0;background:none;padding:0}nav{font-size:14px}h1{font-size:clamp(32px,3vw,52px);margin:.67em 0;line-height:1.13;letter-spacing:-.035em}
+main{display:grid;grid-template-columns:minmax(210px,22%) 1fr;gap:2.5vw}
+aside{border-top:1px solid var(--line)}
+aside a{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding:20px 12px}
+aside a[aria-current=true]{background:#23343e;border-left:3px solid var(--accent);padding-left:9px}
+aside span{color:var(--teal);font:14px Consolas,monospace}article{min-width:0}
+#view{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px}
+video,#drawing{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#121e29}
+#drawing{background:#fff} [hidden]{display:none!important}
+.panel{border-bottom:1px solid var(--line);font-size:14px;margin-bottom:14px}
+.tabs button{padding:12px 6px;color:var(--sub);border-bottom:2px solid transparent}
+.tabs button[aria-pressed=true]{border-color:var(--accent);color:white}
+#file{color:var(--teal)}.stats{justify-content:space-between;margin-top:18px;gap:5px}
+.stats div{width:31%}.stats b{font-size:28px;font-weight:500}.stats span{display:block;color:var(--sub);font-size:14px}
+h2{font-size:28px;line-height:1.13;margin:6px 0 12px}p{color:var(--sub);font-size:15px}
+.actions a{border:1px solid #536675;border-radius:4px;padding:10px 14px;font-size:14px;font-weight:600}
+.actions a.primary{background:var(--accent);border-color:var(--accent);color:#182028}
+.actions a.primary:hover{background:#ffad85}#note{padding:12px 14px;border-left:2px solid var(--teal);background:#17252e;font-size:14px}
+#case{font-family:Consolas,monospace;font-size:13px;color:#cfe7ee;letter-spacing:.015em;line-height:1.65;overflow-wrap:anywhere}
+footer{margin-top:26px;border-top:1px solid var(--line);padding:17px 0;color:var(--sub);font-size:13px}
+@media(max-width:1200px){#view{grid-template-columns:1fr}main{grid-template-columns:215px minmax(0,1fr)}.stats{justify-content:flex-start}.stats div{width:25%}}
+@media(max-width:720px){body{font-size:14px}main{display:block}aside{display:flex;overflow:auto}aside a{flex:none;padding:13px 12px}.panel{padding:7px 0;gap:5px}.tabs{gap:6px}.tabs button{padding:7px 4px}.stats div{width:31%}#view{gap:20px}h2{font-size:26px}header{padding:17px 0}.actions a{padding:9px 12px}}
+</style></head><body>
+<header><b>TÜRKİŞİ ENGINEERING　 /　 KIZILİZ R2.1</b><nav><a href="KIZILIZ.html">Görev dosyası</a><a href="rapor/Muhendislik.html">Rapor</a><a href="cad/KIZILIZ.sc">Ana montaj ↗</a></nav></header>
+<h1>Montaj kütüphanesi</h1>
+<main><aside id="pick" aria-label="Alt sistemler"></aside>
+<article><div class="panel"><div class="tabs"><button data-mode="hareket">Hareket</button><button data-mode="patlatma">Patlatma</button><button data-mode="kesit">Kesit</button></div><a id="file">Dosyayı aç ↗</a></div>
+<div id="view"><div><video muted loop playsinline controls preload="metadata"></video><a id="sheet" hidden><img id="drawing" alt="Teknik pafta ve kesit"></a><div class="stats"></div></div>
+<div><small id="code"></small><h2 id="title"></h2><p id="info"></p>
+<div class="actions"><a class="primary" id="sc">SolidCraft ↗</a><a id="step">STEP ↗</a><a id="web">3B incele ↗</a><a id="pdf">A3 pafta ↗</a><a id="dxf">DXF ↗</a></div>
+<p id="note"></p></div></div><div class="panel"><small>SOLIDCRAFT HAREKET TESTİ</small><a id="proof">Ölçüm kaydı ↗</a></div><div id="case"></div>
+</article></main>
+<footer><span>Yedi bağımsız belge · R2 ana montajıyla aynı 1.342 katı</span><a href="cad/variant/ONCU_R2E.sc">R2E geniş motor ve servo seçeneği ↗</a></footer>
+<script src="montaj.js"></script><script>
+const el=s=>document.querySelector(s),v=el('video'),pick=el('#pick')
+let current,mode='hareket'
+for(const [k,o] of Object.entries(lib)){
+ const a=document.createElement('a');a.href='#'+k;a.innerHTML='<span>'+o.num+'</span>'+o.title;pick.append(a)
+}
+function draw(){
+ let key=location.hash.slice(1);if(!Object.hasOwn(lib,key))key='mobility'
+ const o=lib[key];current=key
+ for(const a of pick.children)a.setAttribute('aria-current',a.hash==='#'+key)
+ for(const b of document.querySelectorAll('button[data-mode]'))b.setAttribute('aria-pressed',b.dataset.mode===mode)
+ el('#title').textContent=o.title;el('#code').textContent='KIZ–0'+o.page+'　/　'+o.num;el('#info').textContent=o.info;el('#note').textContent=o.note
+ const root='cad/systems/'+key
+ el('#sc').href=root+'.sc';el('#step').href=root+'.step';el('#proof').href='kontrol/sc_'+key+'.json'
+ el('#web').href='app/index.html#part-'+key;el('#pdf').href='cad/drawings/KIZILIZ_Teknik.pdf#page='+(o.page+1)
+ el('#dxf').href='cad/drawings/KIZ-0'+o.page+'_AA.dxf'
+ const sheet=mode==='kesit';el('#sheet').hidden=!sheet;v.hidden=sheet
+ v.pause()
+ if(sheet){el('#drawing').src=el('#sheet').href=el('#file').href='cad/drawings/pafta-'+(o.page+1)+'.png'}
+ else{v.poster='gorsel/patlatma_'+o.num+'.png';v.src=el('#file').href='film/bolumler/'+o.clip+'_'+mode+'.mp4';v.play().catch(()=>{})}
+ el('.stats').innerHTML=[[o.closed,'kapalı katı'],[o.joints,'mafsal'],[o.links,'hareket bağı']].map(([n,s])=>'<div><b>'+n+'</b><span>'+s+'</span></div>').join('')
+ el('#case').textContent=o.test
+}
+for(const b of document.querySelectorAll('button[data-mode]'))b.onclick=()=>{mode=b.dataset.mode;draw()}
+addEventListener('hashchange',draw);draw()
+</script></body></html>

@@ -1,0 +1,79 @@
+{
+  "cuts": {
+    "clean": 49.45,
+    "common": 49.45,
+    "welded": 45.45,
+    "open": null,
+    "stale": null,
+    "gap": null,
+    "left": null,
+    "loaded": null,
+    "range": null,
+    "fold": null,
+    "cable": null,
+    "shock": 49.45,
+    "unprotected": 45.45
+  },
+  "gate_cases": {
+    "transport": [
+      false,
+      false,
+      false
+    ],
+    "shield": [
+      true,
+      false,
+      false
+    ],
+    "near": [
+      true,
+      false,
+      false
+    ],
+    "under": [
+      true,
+      true,
+      false
+    ],
+    "arm": [
+      false,
+      false,
+      false
+    ],
+    "bench": [
+      true,
+      true,
+      false
+    ],
+    "cyclic": [
+      true,
+      true,
+      false
+    ],
+    "peak": [
+      true,
+      true,
+      false
+    ],
+    "battery": [
+      true,
+      true,
+      false
+    ],
+    "margin": [
+      true,
+      true,
+      false
+    ],
+    "ideal": [
+      true,
+      true,
+      true
+    ]
+  },
+  "current": [
+    true,
+    true,
+    false
+  ]
+}

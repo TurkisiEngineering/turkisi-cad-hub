@@ -1,0 +1,25 @@
+{
+  "version": "2.1",
+  "solidcraft_sha256": "a7c70082de1ecb24923cbfd398dde201399dec9ac0d1bd9884381cd30e81a321",
+  "closed": 1342,
+  "max_volume_delta_mm3": 3.5874545574188232e-06,
+  "step_readback": 507,
+  "tech_clips": 16,
+  "movie_frames": 2496,
+  "research_notes": 30,
+  "engineering_agents": 30,
+  "documents": [
+    "MONTAJ.html",
+    "IZLE.html",
+    "KIZILIZ.html",
+    "app/index.html",
+    "rapor/Muhendislik.html",
+    "rapor/Arastirma.html"
+  ],
+  "joints": 49,
+  "links": 19,
+  "drive_kit": 229,
+  "kit_tests": 453,
+  "native_systems": 7,
+  "library_tests": 21
+}

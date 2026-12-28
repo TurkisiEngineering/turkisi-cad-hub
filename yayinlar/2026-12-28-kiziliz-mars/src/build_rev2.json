@@ -1,0 +1,1953 @@
+[
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/BODY.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/HGA_AZ.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/HGA_EL.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/D_PIN.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/LIFT.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/L.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/B_L.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/STL0.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/WL0.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/WL1.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/STL2.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/WL2.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/B_R.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/STR0.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/WR0.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/WR1.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/STR2.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/WR2.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/A1.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/A2.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/A3.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/A4.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/A5.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/MAST.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/PAN.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/TILT.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/SHIELD.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/UAV.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/ROT1.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R1T.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R1S.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R1P0.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R1P1.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R1P2.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R1A.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R1B.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/ROT2.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R2T.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R2S.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R2P0.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R2P1.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R2P2.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R2A.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/R2B.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/SKY.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/DR0.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/LINES.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/DR1.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "file.insert_step",
+    "params": {
+      "path": "cad/groups/DR2.step",
+      "flatten": true
+    }
+  },
+  {
+    "command": "occurrence.ground",
+    "params": {
+      "occurrence": "BODY",
+      "grounded": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "BODY",
+      "b": "HGA_AZ",
+      "name": "J_HGA_AZ",
+      "at": {
+        "occurrence": "BODY",
+        "point": [
+          -670,
+          -370,
+          1130
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -160,
+          160
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "HGA_AZ",
+      "b": "HGA_EL",
+      "name": "J_HGA_EL",
+      "at": {
+        "occurrence": "HGA_AZ",
+        "point": [
+          -670,
+          -370,
+          1240
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -21,
+          21
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "BODY",
+      "b": "LIFT",
+      "name": "J_LIFT",
+      "at": {
+        "occurrence": "BODY",
+        "point": [
+          0,
+          0,
+          850
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          0,
+          100
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "LIFT",
+      "b": "D_PIN",
+      "name": "J_D_PIN",
+      "at": {
+        "occurrence": "LIFT",
+        "point": [
+          0,
+          0,
+          850
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -20,
+          20
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "LIFT",
+      "b": "L",
+      "name": "J_L",
+      "at": {
+        "occurrence": "LIFT",
+        "point": [
+          0,
+          835,
+          850
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -20,
+          20
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "L",
+      "b": "B_L",
+      "name": "J_B_L",
+      "at": {
+        "occurrence": "L",
+        "point": [
+          -550,
+          867,
+          610
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -25,
+          25
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "L",
+      "b": "STL0",
+      "name": "J_STL0",
+      "at": {
+        "occurrence": "L",
+        "point": [
+          1100,
+          823,
+          510
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -12,
+          12
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "B_L",
+      "b": "STL2",
+      "name": "J_STL2",
+      "at": {
+        "occurrence": "B_L",
+        "point": [
+          -1100,
+          885,
+          510
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -12,
+          12
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "LIFT",
+      "b": "R",
+      "name": "J_R",
+      "at": {
+        "occurrence": "LIFT",
+        "point": [
+          0,
+          -835,
+          850
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -20,
+          20
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "R",
+      "b": "B_R",
+      "name": "J_B_R",
+      "at": {
+        "occurrence": "R",
+        "point": [
+          -550,
+          -867,
+          610
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -25,
+          25
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "R",
+      "b": "STR0",
+      "name": "J_STR0",
+      "at": {
+        "occurrence": "R",
+        "point": [
+          1100,
+          -823,
+          510
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -12,
+          12
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "B_R",
+      "b": "STR2",
+      "name": "J_STR2",
+      "at": {
+        "occurrence": "B_R",
+        "point": [
+          -1100,
+          -885,
+          510
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -12,
+          12
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "STL0",
+      "b": "WL0",
+      "name": "J_WL0",
+      "at": {
+        "occurrence": "STL0",
+        "point": [
+          1100,
+          1110,
+          300
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -3600,
+          3600
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "B_L",
+      "b": "WL1",
+      "name": "J_WL1",
+      "at": {
+        "occurrence": "B_L",
+        "point": [
+          0,
+          1110,
+          300
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -3600,
+          3600
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "STL2",
+      "b": "WL2",
+      "name": "J_WL2",
+      "at": {
+        "occurrence": "STL2",
+        "point": [
+          -1100,
+          1110,
+          300
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -3600,
+          3600
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "STR0",
+      "b": "WR0",
+      "name": "J_WR0",
+      "at": {
+        "occurrence": "STR0",
+        "point": [
+          1100,
+          -1110,
+          300
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -3600,
+          3600
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "B_R",
+      "b": "WR1",
+      "name": "J_WR1",
+      "at": {
+        "occurrence": "B_R",
+        "point": [
+          0,
+          -1110,
+          300
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -3600,
+          3600
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "STR2",
+      "b": "WR2",
+      "name": "J_WR2",
+      "at": {
+        "occurrence": "STR2",
+        "point": [
+          -1100,
+          -1110,
+          300
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -3600,
+          3600
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "BODY",
+      "b": "A1",
+      "name": "J_A1",
+      "at": {
+        "occurrence": "BODY",
+        "point": [
+          1160,
+          -400,
+          930
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -205,
+          25
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "A1",
+      "b": "A2",
+      "name": "J_A2",
+      "at": {
+        "occurrence": "A1",
+        "point": [
+          1160,
+          -400,
+          930
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -98,
+          82
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "A2",
+      "b": "A3",
+      "name": "J_A3",
+      "at": {
+        "occurrence": "A2",
+        "point": [
+          1160,
+          389.37690852497747,
+          1186.4841053312064
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -2,
+          154
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "A3",
+      "b": "A4",
+      "name": "J_A4",
+      "at": {
+        "occurrence": "A3",
+        "point": [
+          1160,
+          -221.43092222810776,
+          742.706239850389
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -179,
+          71
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "A4",
+      "b": "A5",
+      "name": "J_A5",
+      "at": {
+        "occurrence": "A4",
+        "point": [
+          1160,
+          -221.43092222810776,
+          742.706239850389
+        ],
+        "z": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "limits": [
+        [
+          -175,
+          175
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "BODY",
+      "b": "MAST",
+      "name": "J_MAST",
+      "at": {
+        "occurrence": "BODY",
+        "point": [
+          650,
+          330,
+          1230
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -90,
+          0
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "MAST",
+      "b": "PAN",
+      "name": "J_PAN",
+      "at": {
+        "occurrence": "MAST",
+        "point": [
+          650,
+          330,
+          1980
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -175,
+          175
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "PAN",
+      "b": "TILT",
+      "name": "J_TILT",
+      "at": {
+        "occurrence": "PAN",
+        "point": [
+          650,
+          330,
+          2180
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -40,
+          65
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "BODY",
+      "b": "UAV",
+      "name": "J_UAV",
+      "at": {
+        "occurrence": "BODY",
+        "point": [
+          0,
+          0,
+          625
+        ],
+        "z": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "limits": [
+        [
+          0,
+          295
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "BODY",
+      "b": "SHIELD",
+      "name": "J_SHIELD",
+      "at": {
+        "occurrence": "BODY",
+        "point": [
+          0,
+          0,
+          287
+        ],
+        "z": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "limits": [
+        [
+          0,
+          245
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "UAV",
+      "b": "ROT1",
+      "name": "J_ROT1",
+      "at": {
+        "occurrence": "UAV",
+        "point": [
+          0,
+          0,
+          489
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -3600,
+          3600
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "UAV",
+      "b": "R1S",
+      "name": "J_R1S",
+      "at": {
+        "occurrence": "UAV",
+        "point": [
+          0,
+          0,
+          475
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -0.8,
+          0.8
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "R1S",
+      "b": "R1T",
+      "name": "J_R1T",
+      "at": {
+        "occurrence": "R1S",
+        "point": [
+          0,
+          0,
+          475
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -3600,
+          3600
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "UAV",
+      "b": "R1P0",
+      "name": "J_R1P0",
+      "at": {
+        "occurrence": "UAV",
+        "point": [
+          20,
+          0,
+          469
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -0.8,
+          0.8
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "UAV",
+      "b": "R1P1",
+      "name": "J_R1P1",
+      "at": {
+        "occurrence": "UAV",
+        "point": [
+          -9.999999999999996,
+          17.320508075688775,
+          469
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -0.8,
+          0.8
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "UAV",
+      "b": "R1P2",
+      "name": "J_R1P2",
+      "at": {
+        "occurrence": "UAV",
+        "point": [
+          -10.000000000000009,
+          -17.32050807568877,
+          469
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -0.8,
+          0.8
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "ROT1",
+      "b": "R1A",
+      "name": "J_R1A",
+      "at": {
+        "occurrence": "ROT1",
+        "point": [
+          13.5,
+          0,
+          489
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -3,
+          3
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "ROT1",
+      "b": "R1B",
+      "name": "J_R1B",
+      "at": {
+        "occurrence": "ROT1",
+        "point": [
+          -13.5,
+          0,
+          489
+        ],
+        "z": [
+          -1,
+          0,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -3,
+          3
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "UAV",
+      "b": "ROT2",
+      "name": "J_ROT2",
+      "at": {
+        "occurrence": "UAV",
+        "point": [
+          0,
+          0,
+          565
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -3600,
+          3600
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "UAV",
+      "b": "R2S",
+      "name": "J_R2S",
+      "at": {
+        "occurrence": "UAV",
+        "point": [
+          0,
+          0,
+          551
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -0.8,
+          0.8
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "R2S",
+      "b": "R2T",
+      "name": "J_R2T",
+      "at": {
+        "occurrence": "R2S",
+        "point": [
+          0,
+          0,
+          551
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -3600,
+          3600
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "UAV",
+      "b": "R2P0",
+      "name": "J_R2P0",
+      "at": {
+        "occurrence": "UAV",
+        "point": [
+          20,
+          0,
+          545
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -0.8,
+          0.8
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "UAV",
+      "b": "R2P1",
+      "name": "J_R2P1",
+      "at": {
+        "occurrence": "UAV",
+        "point": [
+          -9.999999999999996,
+          17.320508075688775,
+          545
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -0.8,
+          0.8
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "UAV",
+      "b": "R2P2",
+      "name": "J_R2P2",
+      "at": {
+        "occurrence": "UAV",
+        "point": [
+          -10.000000000000009,
+          -17.32050807568877,
+          545
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          -0.8,
+          0.8
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "ROT2",
+      "b": "R2A",
+      "name": "J_R2A",
+      "at": {
+        "occurrence": "ROT2",
+        "point": [
+          13.5,
+          0,
+          565
+        ],
+        "z": [
+          -1,
+          0,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -3,
+          3
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "ROT2",
+      "b": "R2B",
+      "name": "J_R2B",
+      "at": {
+        "occurrence": "ROT2",
+        "point": [
+          -13.5,
+          0,
+          565
+        ],
+        "z": [
+          1,
+          0,
+          0
+        ]
+      },
+      "limits": [
+        [
+          -3,
+          3
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "slider",
+      "a": "BODY",
+      "b": "SKY",
+      "name": "J_SKY",
+      "at": {
+        "occurrence": "BODY",
+        "point": [
+          0,
+          0,
+          2150
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "limits": [
+        [
+          0,
+          7000
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "rigid",
+      "a": "BODY",
+      "b": "LINES",
+      "name": "J_LINES",
+      "at": {
+        "occurrence": "BODY",
+        "point": [
+          0,
+          0,
+          1180
+        ],
+        "z": [
+          0,
+          0,
+          1
+        ]
+      },
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "SKY",
+      "b": "DR0",
+      "name": "J_DR0",
+      "at": {
+        "occurrence": "SKY",
+        "point": [
+          835,
+          -620,
+          1960
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          0,
+          5347.606087887683
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "SKY",
+      "b": "DR1",
+      "name": "J_DR1",
+      "at": {
+        "occurrence": "SKY",
+        "point": [
+          835,
+          620,
+          1960
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          0,
+          5347.606087887683
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.as_built",
+    "params": {
+      "type": "revolute",
+      "a": "SKY",
+      "b": "DR2",
+      "name": "J_DR2",
+      "at": {
+        "occurrence": "SKY",
+        "point": [
+          -775,
+          0,
+          1960
+        ],
+        "z": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "limits": [
+        [
+          0,
+          5347.606087887683
+        ]
+      ],
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_L",
+      "b": "J_R",
+      "ratio": -1,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_L",
+      "b": "J_D_PIN",
+      "ratio": -1,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_ROT1",
+      "b": "J_ROT2",
+      "ratio": -1,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_SKY",
+      "b": "J_DR0",
+      "ratio": 0.7639437268410977,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_SKY",
+      "b": "J_DR1",
+      "ratio": 0.7639437268410977,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_SKY",
+      "b": "J_DR2",
+      "ratio": 0.7639437268410977,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_ROT1",
+      "b": "J_R1T",
+      "ratio": 1,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_ROT2",
+      "b": "J_R2T",
+      "ratio": 1,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R1B",
+      "ratio": 1,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R2A",
+      "ratio": 1,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R2B",
+      "ratio": 1,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R1S",
+      "ratio": 0.13962634015954636,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R1P0",
+      "ratio": 0.13962634015954636,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R1P1",
+      "ratio": 0.13962634015954636,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R1P2",
+      "ratio": 0.13962634015954636,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R2S",
+      "ratio": 0.13962634015954636,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R2P0",
+      "ratio": 0.13962634015954636,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R2P1",
+      "ratio": 0.13962634015954636,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.motion_link",
+    "params": {
+      "a": "J_R1A",
+      "b": "J_R2P2",
+      "ratio": 0.13962634015954636,
+      "quiet": true
+    }
+  },
+  {
+    "command": "joint.drive",
+    "params": {
+      "joint": "J_MAST",
+      "value": -90,
+      "quiet": true
+    }
+  }
+]

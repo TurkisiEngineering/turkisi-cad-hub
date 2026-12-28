@@ -1,0 +1,232 @@
+{
+  "demos": {
+    "arm": [
+      [
+        500,
+        "150 s",
+        "",
+        "-10,0°",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ]
+    ],
+    "mast": [
+      [
+        500,
+        "95°",
+        "",
+        "0,0°",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ]
+    ],
+    "road": [
+      [
+        500,
+        "2,50 m",
+        "",
+        "1,3°",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ]
+    ],
+    "descent": [
+      [
+        0,
+        "0,0 s",
+        "FRENLEME　/　8 MOTOR\nAraç 1.400,00 m　X -66,9 m\nMotor başına 1.477 N　340,0 kg yakıt\nAskı 0,00 m　Eğim -0,0°",
+        "0,0 mm",
+        "1.342 / 1.342 parça  ·  7 alt sistem"
+      ],
+      [
+        150,
+        "9,9 s",
+        "FRENLEME　/　8 MOTOR\nAraç 671,80 m　X -10,9 m\nMotor başına 1.437 N　284,2 kg yakıt\nAskı 0,00 m　Eğim -5,5°",
+        "0,0 mm",
+        "1.342 / 1.342 parça  ·  7 alt sistem"
+      ],
+      [
+        540,
+        "35,5 s",
+        "ASKI AÇILIMI　/　4 MOTOR\nAraç 9,59 m　X 0,0 m\nMotor başına 1.727 N　157,1 kg yakıt\nAskı 5,86 m　Eğim 0,0°",
+        "5.861,1 mm",
+        "1.342 / 1.342 parça  ·  7 alt sistem"
+      ],
+      [
+        620,
+        "40,8 s",
+        "ALÇALMA　/　4 MOTOR\nAraç 4,50 m　X 0,0 m\nMotor başına 1.501 N　141,1 kg yakıt\nAskı 7,00 m　Eğim 0,0°",
+        "7.000,0 mm",
+        "1.342 / 1.342 parça  ·  7 alt sistem"
+      ],
+      [
+        744,
+        "49,0 s",
+        "TEMAS DENETİMİ　/　4 MOTOR\nAraç 0,00 m　X 0,0 m\nMotor başına 863 N　117,2 kg yakıt\nAskı 7,00 m　Eğim 0,0°",
+        "7.000,0 mm",
+        "1.342 / 1.342 parça  ·  7 alt sistem"
+      ],
+      [
+        780,
+        "51,3 s",
+        "AYRILMA　/　4 MOTOR\nKademe 11,14 m　X 0,0 m\nMotor başına 979 N　112,5 kg yakıt\nHalatlar kesildi",
+        "7.000,0 mm",
+        "1.338 / 1.342 parça  ·  7 alt sistem"
+      ],
+      [
+        1000,
+        "65,8 s",
+        "AYRILMA　/　4 MOTOR\nKademe 80,38 m　X 300,3 m\nMotor başına 851 N　88,3 kg yakıt\nHalatlar kesildi",
+        "7.000,0 mm",
+        "1.338 / 1.342 parça  ·  7 alt sistem"
+      ]
+    ],
+    "release": [
+      [
+        0,
+        "0,0 s",
+        "KALKAN İNDİRME\nKalkan 0 mm　Askı 0 mm\nİlerleme 0,00 m",
+        "0,0 mm",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ],
+      [
+        600,
+        "6,6 s",
+        "ASKI İNDİRME\nKalkan 245 mm　Askı 127 mm\nİlerleme 4,15 m",
+        "127,4 mm",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ],
+      [
+        1000,
+        "11,0 s",
+        "ARAÇ UZAKLAŞIYOR\nKalkan 245 mm　Askı 295 mm\nİlerleme 7,15 m",
+        "295,0 mm",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ]
+    ],
+    "flight": [
+      [
+        0,
+        "0,0 s",
+        "KOŞULLU UÇUŞ / DEVİRLENME\n0,00 m　0 dev/dak　25 W\nHatve -0,077°　Δz -0,011 mm\n2,242 kg　/　18,5 g/m³",
+        "-0,077°",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ],
+      [
+        230,
+        "10,1 s",
+        "KOŞULLU UÇUŞ / YÜKSELİŞ\n0,00 m　2.600 dev/dak　346 W\nHatve 0,056°　Δz 0,008 mm\n2,242 kg　/　18,5 g/m³",
+        "0,056°",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ],
+      [
+        500,
+        "22,0 s",
+        "KOŞULLU UÇUŞ / KEŞİF\n4,20 m　2.600 dev/dak　345 W\nHatve 0,019°　Δz 0,003 mm\n2,242 kg　/　18,5 g/m³",
+        "0,019°",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ],
+      [
+        720,
+        "31,7 s",
+        "KOŞULLU UÇUŞ / İNİŞ\n4,05 m　2.600 dev/dak　322 W\nHatve -0,690°　Δz -0,096 mm\n2,242 kg　/　18,5 g/m³",
+        "-0,690°",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ],
+      [
+        1000,
+        "44,0 s",
+        "KOŞULLU UÇUŞ / YAVAŞLAMA\n0,00 m　0 dev/dak　25 W\nHatve -0,077°　Δz -0,011 mm\n2,242 kg　/　18,5 g/m³",
+        "-0,077°",
+        "1.146 / 1.342 parça  ·  6 alt sistem"
+      ]
+    ],
+    "hub": [
+      [
+        250,
+        "3,0 s",
+        "YAVAŞ GÖSTERİM　/　SAF KOLEKTİF\nHatve 3,000°　Δz 0,419 mm\nAlt 90,0°　Üst -90,0°",
+        "3,000°",
+        "211 / 1.342 parça  ·  1 alt sistem"
+      ],
+      [
+        750,
+        "9,0 s",
+        "YAVAŞ GÖSTERİM　/　SAF KOLEKTİF\nHatve -3,000°　Δz -0,419 mm\nAlt 270,0°　Üst -270,0°",
+        "-3,000°",
+        "211 / 1.342 parça  ·  1 alt sistem"
+      ]
+    ]
+  },
+  "hashes": {
+    "cad/mesh.npz": "9c4a3f98317773a39a289f9a1328fadc55a8a8030d91b8a19bcbf40d73e95d96",
+    "cad/scene.json": "f8f2bb4883d17dfb0a13f1e58c06f213b92658e74ec63297047658ca02de6562",
+    "sim/flight.json": "6ae04c3afc58c8a9e449074f084def3cf5dde8845731df372c9608065fee3df6",
+    "sim/descent.json": "a991832f302aa24475df849e3947456384ab8cd8591f7dad5cec2a5690c57e1e",
+    "app/model.js": "f34dfec299d3184d69e42badc10cb7fe17aa94918b9db0446073cbfa48810293",
+    "app/viewer.js": "698334df117e0ac89adf184da374f569c4f8c86edd3d2554b80750dea77181cc",
+    "app/index.html": "6ba0e871df8f1dfcd7784eda66edc0f5a4df5d4d9d65445143856d24518c2cf6"
+  },
+  "count": "1.342 / 1.342 parça  ·  7 alt sistem",
+  "joints": 48,
+  "parts": {
+    "#part-body": {
+      "name": "Taşıyıcı gövde",
+      "parts": 215,
+      "joint": "HGA_AZ"
+    },
+    "#part-arm": {
+      "name": "Robot kol",
+      "parts": 139,
+      "joint": "A1"
+    },
+    "#part-mobility": {
+      "name": "Rocker-bogie",
+      "parts": 205,
+      "joint": "L"
+    },
+    "#part-wheels": {
+      "name": "Petek tekerlekler",
+      "parts": 276,
+      "joint": "WL0"
+    },
+    "#part-drone": {
+      "name": "Mini hava aracı",
+      "parts": 211,
+      "joint": "SHIELD"
+    },
+    "#part-sky": {
+      "name": "Sky Crane",
+      "parts": 196,
+      "joint": "SKY"
+    },
+    "#part-mast": {
+      "name": "Keşif direği",
+      "parts": 100,
+      "joint": "MAST"
+    }
+  },
+  "manual_limits_mm": [
+    42.5,
+    287.5,
+    42.5
+  ],
+  "stroke": {
+    "R1S": "0,419 mm",
+    "R1P0": "0,419 mm",
+    "R1P1": "0,419 mm",
+    "R1P2": "0,419 mm",
+    "R2S": "0,419 mm",
+    "R2P0": "0,419 mm",
+    "R2P1": "0,419 mm",
+    "R2P2": "0,419 mm"
+  },
+  "offline": true,
+  "requests": 8,
+  "errors": [],
+  "playback": true,
+  "mobile": true,
+  "cut": true,
+  "explode": true,
+  "coupling": true,
+  "selection": true,
+  "lock": true,
+  "browser": "159.0.4402.78"
+}

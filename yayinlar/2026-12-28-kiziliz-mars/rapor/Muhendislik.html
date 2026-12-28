@@ -1,0 +1,2723 @@
+<!doctype html><html lang=tr><meta charset=utf-8><title>KIZILİZ | Mühendislik raporu</title><meta name=viewport content="width=device-width,initial-scale=1">
+<style>body{margin:0;color:#1d2c36;background:#eff0ec;font:17px/1.58 'Segoe UI',sans-serif}h1,h2,h3{line-height:1.22}header{padding:5vw 7vw;background:#14232c;color:#ff9060;font-weight:700;letter-spacing:.1em}header h1{color:white;letter-spacing:-.04em;font-size:clamp(40px,6vw,90px);margin:12px 0}header p{font-weight:400;letter-spacing:0;color:#a5d8d1;max-width:75ch}main{margin:3vw auto;width:min(90%,1000px)}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:.5em 2em;margin-bottom:50px}a{color:#006968;overflow-wrap:anywhere;text-underline-offset:3px}nav a{text-decoration:none;border-bottom:1px solid #c6d1cf;padding:8px 0}article{padding:3vw 4vw;background:white;margin:2em 0;border-top:4px solid #e2693c;overflow:auto}article h1{font-size:30px}h2{font-size:21px;margin-top:1.7em}td,th{font-size:14px;border-bottom:1px solid #c3cece;padding:7px;text-align:left}table{border-collapse:collapse;width:100%}img,video{max-width:100%}code,pre{white-space:pre-wrap;overflow-wrap:anywhere}@media print{article{break-before:page;overflow:visible;padding:0}body{font-size:10pt}h2{break-after:avoid}table,img{break-inside:avoid}main{width:100%}}</style>
+<header>TÜRKİŞİ ENGINEERING　 /　 KIZILİZ　 /　 PDR 02<h1>Mühendislik raporu</h1><p>R2.1 ön tasarım incelemesi. İlk on bir bölüm son kararları ve denetimleri içerir. Ardından alt sistem hesapları ve önceki tasarım seçenekleri gelir. D24–D30 güncellemeleri önceki kabullerin yerini alır.</p></header>
+<main><nav><a href="#s0">KIZILİZ R2.1 · Sistem kararı</a><a href="#s1">Dosya ve hareket kılavuzu</a><a href="#s2">D30 · R2 kütle ve yerleşim incelemesi</a><a href="#s3">R2E · Genişletilmiş motor ve servo yatağı</a><a href="#s4">KIZILİZ R2 · Eş eksenli hatve kumandası</a><a href="#s5">D25 · Öncü R2 kısa uçuş çözümü</a><a href="#s6">D26 · İki eksenli devir hesabı</a><a href="#s7">R2 · Olay sırası ve hata deneyi</a><a href="#s8">D29 · Manyetik mikroörnek için kuvvet eşiği</a><a href="#s9">D28 · R2 hareket ve ayrılma denetimi</a><a href="#s10">Bağımsız STEP yeniden okuma denetimi</a><a href="#s11">Şasi, ekipman erişimi ve haberleşme</a><a href="#s12">D05 · Askıdan zemine hareket zinciri</a><a href="#s13">D01 · Kaya geçişi ve rocker-bogie yükleri</a><a href="#s14">10 · Petek tekerin rijitliği ve kaya yükü</a><a href="#s15">D21 · Enine kuşak ve pabuç seçimi</a><a href="#s16">D09 · AÇI hareketli algılayıcı direği</a><a href="#s17">KIZILİZ 5R · Eklem ve takım kesiti</a><a href="#s18">Beş eksenli kol ve eğimli yüzeyden numune alma</a><a href="#s19">D07 · İniş kademesi ve yük yolları</a><a href="#s20">D20 · Atmosferik giriş ve paraşütten motorlu inişe geçiş</a><a href="#s21">D11 · Kütle, yük yolları ve sol boyunca enerji</a><a href="#s22">D16 · Otonom geçişler ve yanlış karar denemeleri</a><a href="#s23">D17 · Kütle artışının bağımsız incelemesi</a><a href="#s24">D22 · Paraşütten motorlu inişe devir</a><a href="#s25">Sky Crane • motorlu iniş ve ayrılma</a><a href="#s26">D08 · Karın altı hava aracı ve bırakma · R1.1 arşivi</a><a href="#s27">D12 · Karın altı helikopterin uçuş penceresi</a><a href="#s28">D19 · Karşı dönüşlü rotorlar için R2 kumanda kafası</a><a href="#s29">D23 · R2 kısa uçuş deneyi</a><a href="#s30">R2 · Ön tasarımın deney planı</a><a href="#s31">Araştırma ve tasarım kayıtları</a><a href="#s32">R2.1 · Bağımsız SolidCraft montajları</a></nav><article id="s0"><h1>KIZILİZ R2.1 · Sistem kararı</h1>
+<p><strong>Yer prototipi ve bağlı deney için bir aday.</strong> Serbest drone uçuşu, bağımsız iniş ve uçuşa kabul için gerekli kanıtlar henüz yok. Model ve mekanizma çıktıları, bir görev ön tasarımına aittir.</p>
+<p><img alt="KIZILİZ görev duruşu" src="../gorsel/Mars.png" /></p>
+<h2>Bilim hedefi ve görev sırası</h2>
+<p>Damarların kaya yüzeyleri boyunca devamlılığı, geçmiş su hareketini incelemek için aday seçme ölçütüdür. Stereo başlık ve lazer tarayıcıyla farklı bakışlardan doğrulanan damarlarda yakın görüntü ve Raman taraması planlanır. Aynı konuma ait sıcaklık, açı, konum belirsizliği, kaya ve tanık görüntüleri saklanır. Manyetik toz örneği bazı mineralleri seçerek topladığı için tüm kayayı temsil etmez. Uçuş mümkün olmazsa farklı bir açıdan ikinci tarama için gezicinin konumu değiştirilir.</p>
+<ol>
+<li>Ø20 m kanopinin ardından 1.400 m yükseklikte motorlu frenleme başlar. İlk 20 s içinde yatay hız söndürülür. Başlangıç hızları 87,433 m/s düşey ve 6,690 m/s yataydır.</li>
+<li>Sekiz motorla frenleme, ardından dört etkin motorla askıda indirme uygulanır. 7 m açılım ve süspansiyon açılması sonrasında ancak çoklu izin koşulları karşılanırsa hatlar bırakılır. Temas 48,859 s ve kesme 49,45 s bulunmuştur. Bunlar motorlu fazın süreleridir.</li>
+<li>Kademe uzaklaşınca direk açılır. Altı tekerlek, gövde diferansiyeli ve iki bogie, 5 m sayısal iz boyunca 501 konumda çözülür. Beş eksenli kolun 361 duruşu, kaya temasındaki uç konumu ile sınanır.</li>
+<li>Taş kalkanı ayrı bir alanda bırakılır, gezici 4,15 m ilerler, hava aracı 295 mm aşağı iner. Gezici 3 m daha uzaklaşır. Rotorlar ancak iniş alanı, konum hatası ve donanım denetimleri izin verdiğinde döndürülebilir.</li>
+</ol>
+<h2>Karara yön veren hesaplar</h2>
+<table>
+<thead>
+<tr>
+<th>Konu</th>
+<th>Güncel değerlendirme</th>
+<th>Sonraki denetim</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kütle</td>
+<td>820 kg hedef. D26 referansı 831,41 kg gezici ve 590,37 kg kuru kademe. D30 nominal hava aracıyla gezici 831,496 kg.</td>
+<td>Donanım tartımı, kablo ve taşıyıcı payları, bağlı sistemin atalet ölçümü</td>
+</tr>
+<tr>
+<td>İniş</td>
+<td>340 kg ilk yakıttan temasta 117,33 kg, 300 m uzaklaşmada 88,31 kg kalır. D30 kütle farkıyla son değer 88,30 kg.</td>
+<td>Altı serbestlik dereceli dağılım deneyi, aktüatör gecikmesi, sensör arızası ve egzoz etkisi</td>
+</tr>
+<tr>
+<td>Hareket</td>
+<td>165 mm engelde sürtünme talebi yaklaşık 0,865. Bu, zeminin sağlayabildiği çekişi göstermez.</td>
+<td>Tek teker ve çapraz engele giriş deneyleri, deformasyon ve patinaj</td>
+</tr>
+<tr>
+<td>Örnekleme</td>
+<td>Mıknatıslanmış 4 mm uçla seçici mikroörnek incelendi. Kılavuz köprüsü tam karot geçişini engelliyor.</td>
+<td>Kirlenme tanığı, ayırma ve tutunma kuvvetleri, geri dönüşte kayıp ölçümü</td>
+</tr>
+<tr>
+<td>Hava aracı</td>
+<td>2,496 kg ile kısa turda yaklaşık 594 W ve dönüş payıyla 5,199 Wh gerekir. Sınırlar 530 W ve 5,14 Wh.</td>
+<td>Ayrı R2E motor ve servo düzeninin tartımı, basınç odası ve bağlı deney</td>
+</tr>
+<tr>
+<td>Filmdeki uçuş</td>
+<td>2,24216 kg hafif aday, 18,5 g/m³ ve 44 s için 465 W ve dönüş payıyla 4,596 Wh.</td>
+<td>İniş günündeki 16 g/m³ yoğunluktan farklı bir hava penceresi ve hafifletme gerekir.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Yörünge boyunca itki payı.</strong> 18,5 g/m³ koşulunda 751 hava örneğinin her birinde düşey hıza bağlı azami itkiyi o andaki yükle karşılaştırdık. En küçük pay 11,88 s'de hafif aday için %22,55 ve nominal aday için %10,09 bulundu. En az %20 pay için kütle sınırı 2,28990 kg. Hafif tasarımın yalnızca 47,7 g büyüme payı var. Önceki 2,31407 kg sınırı statik itki kıyasına ait. <a href="#s2">Hesap ayrıntıları</a></p>
+<h2>Nominal kütle için daha kısa deney</h2>
+<p>D30 sonucunun ardından 2,496 kg ve 276 g pala takımı için <strong>yalnız düşey, bağlı bir deneme</strong> hesaplandı. 14 s devirlenme, 9 s yükseliş, 4 s gözlem, 9 s iniş ve 4 s duruş öneriliyor. 18,5 g/m³ yoğunlukta 0,8 m yüksekliğe kadar olan 40 s deneyde hesaplanan tepe güç 499 W, %25 payla enerji 4,341 Wh ve düşey akış dahil en düşük itki fazlası %20,54. 2,54 kg'da aynı ölçüt %18,46'ya düşüyor. Yalnız 44 g fark, önerilen sınırın aşılmasına yetiyor.</p>
+<p>D25 pala elemanı hesabı ve 25 Hz örnekleme kullanıldı. Askı düzeneğinin kuvveti, duvar ve yer etkisi, asimetrik rotor etkileşimi, kontrol gecikmeleri ve soğuk batarya bu yaklaşıma dahil değil. Deney düzeneğinde Dünya ağırlığı ile Mars ağırlığı arasındaki fark ayrıca alınmalıdır. Bu, kısa bir yer deneyi için başlangıç hesabıdır. <a href="../sim/vertical.csv">Düşey profil</a> · <a href="../sim/vertical_sweep.csv">18 koşul</a> · <a href="../src/vertical.py">Kod</a></p>
+<h2>Teslim kapsamı</h2>
+<p><a href="../MONTAJ.html">Yedi bağımsız SolidCraft belgesini aç</a> · <a href="#s32">Hareket ve ölçüm tutanağı</a></p>
+<ul>
+<li><a href="../film/KIZILIZ.mp4">Görev filmi</a> ve <a href="../app/index.html">3B hareket inceleyicisi</a> aynı R2 bileşenleriyle çalışır. Filmdeki yörünge ve kuvvetler farklı hızlarda görselleştirilir. Parlak tarama ışığı, gaz izleri, toz, mikroörnek tutunması ve ses efektleri açıklayıcıdır.</li>
+<li><a href="../cad/KIZILIZ.sc">Ana SolidCraft belgesi</a>, <a href="../cad/KIZILIZ.step">tek STEP</a> ve <a href="../cad/variant/ONCU_R2E.sc">R2E seçeneği</a> düzenleme ve karşılaştırma içindir. <a href="#s3">R2E</a> daha geniş motor yerleşimini sınar. Ana montaj ve film R2 tabanını kullanır.</li>
+<li>PDR kapsamındaki motorlar, rulman kartuşları, elektronikler ve bazı bağlantılar sadeleştirilmiş hacimlerdir. Katı modellerdeki hacimlerden araç ağırlığı çıkarılmamalıdır. Parametrik aileler kaynak kodunda, yerel katı düzenleme ve hareketler SolidCraft'tadır. Giriş kabuğu ve kanopi görev görselleştirmesine aittir.</li>
+<li>Son güncel kabul sırası D30 kütlesi, D28 hareket kontrolü, D26 inişi, D25 hafif turu ve D24 göbek geometrisidir. Önceki uçuş ve iniş hesapları karşılaştırma içindir. <a href="#s31">İş bölümü</a> ve <a href="Arastirma.html">araştırma notları</a> yöntemlerin nereden geldiğini gösterir.</li>
+</ul></article><article id="s1"><h1>Dosya ve hareket kılavuzu</h1>
+<h2>Ana teslim</h2>
+<ul>
+<li><a href="../cad/KIZILIZ.sc">SolidCraft KIZILIZ.sc</a> kendi sekmesinde hazırlanmış 50 hareket grubu ve 1.342 katı içerir. 49 bağlantının biri sabit, diğerleri döner veya prizmatiktir. 19 oran ilişkisi vardır. Grubun her parçası içe aktarılmış temel katıdır. SolidCraft mafsalları ve doğrudan katı düzenleme kullanılabilir. Parametrik şekil geçmişi Python modüllerindedir.</li>
+<li><a href="../cad/KIZILIZ.step">Tam STEP</a> katlı direk ve bağlı kademeyle, <a href="../cad/KIZILIZ_Yuzey.step">yüzey STEP</a> açık direk ve ayrılmış kademeyle kaydedildi. Her ikisi de 100 mm toplama kızağının açık durumunu gösterir. STEP dosyaları sabit duruşludur. Standart dosyaların içinde hareket denetleyicisi yoktur.</li>
+<li><a href="../cad/systems/">Alt sistemler</a>, <a href="../cad/groups/">50 hareket grubu</a>, <a href="../cad/parts/">tekil STEP parçaları</a>, <a href="../cad/BOM.csv">parça listesi</a>, <a href="../cad/variant/PITCH_R2.step">aday rotor kafası</a>. Aynı şekil birden çok malzemede ve farklı montaj konumlarında tekrarlanabilir. P kodu yerel geometriyi, sıra numarası takılı örneği tanımlar. CAD koordinatları mm, dönüşler sağ el kuralı ile derecedir.</li>
+<li><a href="../cad/drawings/KIZILIZ_Teknik.pdf">A3 teknik paftalar</a> ve <a href="../cad/drawings/">DXF dizini</a>. Kesitler üçgenleştirilmiş sınırdan çıkarıldı. Yüzey işleme, kaynak, cıvata ön yükleri ve GD&amp;T imalat resimlerinde kesinleştirilmelidir.</li>
+</ul>
+<h2>Hareketler</h2>
+<p><a href="../app/index.html">İnceleyici</a> yerel dosyadan çalışır. Sol sürüş kolunu 7° hareket ettirerek sağ kolun karşı dönüşünü sınayın. Önce yüzey görünümünü seçin, ardından kolun numune ve direğin tarama demolarını oynatın. Sky Crane görünürken başlık ve kol serbest bırakılmaz. SolidCraft içinde otomatik çarpışma önleme veya kesme emniyeti varsaymayın.</p>
+<table>
+<thead>
+<tr>
+<th>SolidCraft sürücüsü</th>
+<th>İşlev</th>
+<th>Örnek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>J_L</td>
+<td>Sol rocker</td>
+<td>+7° → J_R ve J_D_PIN −7°</td>
+</tr>
+<tr>
+<td>J_B_L, J_B_R</td>
+<td>Bogie eklemleri</td>
+<td>Yerel mafsal açıları</td>
+</tr>
+<tr>
+<td>J_LIFT</td>
+<td>Toplama kızağı</td>
+<td>0 açık, +100 mm toplanmış</td>
+</tr>
+<tr>
+<td>J_SKY</td>
+<td>Platformun göreli konumu</td>
+<td>+620 mm → üç tambur +473,645°</td>
+</tr>
+<tr>
+<td>J_MAST</td>
+<td>Direk</td>
+<td>−90° taşıma, 0° görev</td>
+</tr>
+<tr>
+<td>J_A1–J_A5</td>
+<td>Kol</td>
+<td>Katlı açıya eklenen beş değer</td>
+</tr>
+<tr>
+<td>J_UAV, J_SHIELD</td>
+<td>Aşağı yönde kızaklar</td>
+<td>295 mm ve 245 mm</td>
+</tr>
+<tr>
+<td>J_ROT1</td>
+<td>Alt rotor</td>
+<td>+40° → J_ROT2 −40°, R1T ve R2T ilgili göbeği izler</td>
+</tr>
+<tr>
+<td>J_R1A</td>
+<td>Ortak hatve</td>
+<td>+2° → dört pala +2°, iki tabla ile altı piston +0,27925 mm</td>
+</tr>
+</tbody>
+</table>
+<p>Bütün halatlar, örgülü kablolar, çark diş profilleri ve hortumlar için fiziksel esneklik çözülmedi. SolidCraft'taki hatlar başlangıç boyunu temsil eder. Görsel askı boyu filmde ve uygulamada değiştirilir. Kademenin bağımsız uzaklaşması film çözücüsünde gerçekleşir. Bir sacın kalınlığı veya yerleşim değiştiğinde Python kaynakları, hareket bağlantıları, paftalar ve çarpışma denetimi birlikte yenilenmelidir.</p>
+<h2>Görev filmi ve hareket arşivi</h2>
+<p><a href="../film/KIZILIZ.mp4">Görev filmi</a> 104 s, 24 kare/s ve 1.600 × 900 piksel. 14 bölüm, orijinal 3B sahneler ve temsili mekanik sesler içerir. Atmosfer, egzoz, toz, kabuk ve paraşüt biçimi görsel anlatımdır. Giriş kabuğu ile kanopi, araç ve Sky Crane STEP kapsamından ayrıdır. <a href="../film/Mekanizmalar.mp4">Teknik çalışma</a> ve <a href="../film/Patlatilmis.mp4">patlatılmış montaj</a> filmleri sekizer bölümden oluşur. <a href="../film/bolumler/">Ayrı videolar</a> da bulunur.</p>
+<p>Film, D26'nın 87,433 m/s düşey ve 6,690 m/s yatay başlangıç hızlarını ve D25'in 44 saniyelik kısa turunu kullanır. Simülasyon süreleri, 104 saniyelik filmde farklı oranlarda hızlandırıldı. Manyetik uçtaki taneler, gerçek bir tutunma deneyi yapılırsa gözlenebilecek durumu temsil eder. Hareketlerdeki kısa geçişler ve görsel efektler ölçüm için kullanılamaz.</p>
+<h2>Denetim</h2>
+<p><a href="../kontrol/rev2.json">SolidCraft tutanağı</a> ve <a href="../kontrol/rev2.csv">katı hacimleri</a> ana montaja aittir. <a href="../kontrol/test2.json">Hareket testi</a>, <a href="../kontrol/checkstep.json">STEP denetimi</a>, <a href="../kontrol/crosscheck.json">çakışma denetimi</a>, <a href="../kontrol/viewer_r2.json">tarayıcı günlüğü</a> ve <a href="../kontrol/video.json">video kontrolü</a> ayrı kayıtlardır.</p></article><article id="s2"><h1>D30 · R2 kütle ve yerleşim incelemesi</h1>
+<p><strong>Serbest uçuş kilidi korunmalı.</strong> <a href="#s5">D25’in</a> hafif adayı 2,24216 kg. Güncellenmiş çalışma tahmini 2,496 kg. Aynı 44 saniyelik turda bu tahmin hem 530 W güç hem 5,14 Wh enerji sınırını aşıyor. 18,5 g/m³ koşulunda düşey hızın etkisiyle birlikte uçuş boyunca en az %20 itki fazlası için üst sınır <strong>2,28990 kg</strong>. Bu sınır yalnızca D25 yörüngesine ve rotor modeline ait. Hiçbir satır tartım sonucu değil.</p>
+<h2>211 CAD bileşeninin hesabı</h2>
+<p>UAV ve 16 alt grubundaki 188 parça uçuyor. 9 kalkan parçası yüzeyde, 14 bağlantı parçası gezicide kalıyor. D11'deki 7 ve 13 kg tutucu sistemi tahsisleri uçan araca eklenmedi.</p>
+<table>
+<thead>
+<tr>
+<th>Modül</th>
+<th style="text-align: right;">CAD adedi</th>
+<th style="text-align: right;">Hafif, g</th>
+<th style="text-align: right;">Nominal, g</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pala</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">189,00</td>
+<td style="text-align: right;">276,00</td>
+</tr>
+<tr>
+<td>Batarya</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">360,00</td>
+<td style="text-align: right;">360,00</td>
+</tr>
+<tr>
+<td>Motor</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">260,00</td>
+<td style="text-align: right;">260,00</td>
+</tr>
+<tr>
+<td>Mekanik</td>
+<td style="text-align: right;">107</td>
+<td style="text-align: right;">100,00</td>
+<td style="text-align: right;">100,00</td>
+</tr>
+<tr>
+<td>Tahrik arayüzü</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">110,00</td>
+<td style="text-align: right;">200,00</td>
+</tr>
+<tr>
+<td>Servo</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">90,00</td>
+<td style="text-align: right;">90,00</td>
+</tr>
+<tr>
+<td>Sürücü</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">60,00</td>
+<td style="text-align: right;">60,00</td>
+</tr>
+<tr>
+<td>Elektronik</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">280,00</td>
+<td style="text-align: right;">370,00</td>
+</tr>
+<tr>
+<td>İskelet</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">310,00</td>
+<td style="text-align: right;">400,00</td>
+</tr>
+<tr>
+<td>Panel</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">180,00</td>
+<td style="text-align: right;">180,00</td>
+</tr>
+<tr>
+<td>Isı ve kablo</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">200,00</td>
+<td style="text-align: right;">200,00</td>
+</tr>
+<tr>
+<td>Dağıtılmamış</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">103,16</td>
+<td style="text-align: right;">0,00</td>
+</tr>
+<tr>
+<td><strong>Toplam</strong></td>
+<td style="text-align: right;"><strong>188</strong></td>
+<td style="text-align: right;"><strong>2242,16</strong></td>
+<td style="text-align: right;"><strong>2496,00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><a href="#s21">D11</a> nominal bileşenlerinin yuvarlak gram değerleri 2.406 g ediyor. <a href="#s23">D17</a> 2.410 g başlangıç değerinden 87 g pala, 90 g gövde ve 90 g elektronik tasarrufu öngörüyor. <a href="#s29">D23</a> bağımsız kafa zarfı için 99,16 g ekliyor. Oysa <a href="#s28">D19</a> zarfına motor ve servo da dahil. Yeni kafa eskisinin yerini aldı. Bu nedenle hafif senaryoda 620 g tahrik tahsisinin içine servo da yerleştirildi. D25 ile karşılaştırma için 99,16 g ve 4 g yuvarlama farkı dağıtılmamış 103,16 g olarak kütle merkezine dahil edildi. Bu tutar yeni donanımın ölçülen artışı ya da kullanılabilir boş kapasite sayılamaz.</p>
+<p>Nominal senaryoda eski tahrik ve kafa için D11'in 620 g değeri korunup ayrıca altı servoya D19'dan 90 g ayrıldı. Varsayım, eski sabit hatveli düzenin bu servoları içermediğidir. Eski tahrik tahsisinin içinde servo zaten kapsanıyorsa 2,406 kg çıkar. İki senaryoda da D19’un motor, kafa, servo ve sürücü dağılımı izleniyor. Tahrik arayüzü satırı bu modüllerden sonra kalan tahrik tutarıdır. Tasarıma özgü destek, soğutma ve uç bağlantıları için konum varsayımıdır.</p>
+<p><a href="../sim/reconcile.csv">Parça kaydı</a> sahne sırası, kimlik, koordinatlar, hacim ve her iki tahsisi içerir. Pala kütleleri veter × açıklık, diğer CAD bileşenleri kendi modülü içindeki D11 zarf eşdeğeri oranında bölüştürüldü. Tahsis toplamları geometri hacminden türetilmedi. Sahne numarası 0 olan beş sanal kalemde batarya, sürücü, ısıl tesisat, tahrik arayüzü ve dağıtılmamış kütle gövde merkez hattında sırasıyla 380, 430, 403,5, 440 ve 403,5 mm kotlarına yerleştirildi. Hesap parça yerleşim orijinlerini yaklaşık merkez alır. İnceleme, iç parçalar modellenince yenilenmelidir.</p>
+<h2>Motor ve servonun hacim sorunu</h2>
+<p>İki stator ve iki tahrik çanının toplam katı zarfı 9,422 cm³. Altı doğrusal servo kutusu 2,226 cm³. D19 kütlelerini yalnızca bu parçalara sığdırmak sırasıyla <strong>27,6 ve 40,4 g/cm³</strong> gerektirir. Bu değerler tüm hacmi D11 çeliğiyle dolduran 7,8 g/cm³ varsayımını dahi aşıyor. Sonuç, geometrik yer tutucularla tahsislerin uyuşmadığını gösterir. Daha hafif motor seçimi, kütlenin önemli bölümünün uzak bir sürücüde taşınması veya yerleşimin büyütülmesi gerekir.</p>
+<p>Örnek boyutlandırmada etkin 5 g/cm³ varsayılırsa her motor 26 cm³, her servo 3 cm³ ister. Bir motorda iç yarıçap 4 mm ve eksenel uzunluk 12 mm kabulüyle dış çap 53,1 mm olur. Mevcut 20 mm servo dairesi bu değişikliği engeller. Bir seçenek, motoru alt gövdeye alıp çift mil ve rulman kütleleriyle tekrar bütçelemektir. İkinci seçenek, rotor aralığını ve servo dairesini beraber büyütüp sabit panel ve bırakma hacmini yeniden çözmektir. Kutu hacimleri yalnızca ölçek denemesidir. Motor başına eşit tork bölüşümüyle hafif adayda askıda yaklaşık 0,500 N·m gerekir. İki motorun karşı tork farkı ve mil kaybı ayrıca ölçülmelidir.</p>
+<h2>Kütle merkezi ve iniş duyarlılığı</h2>
+<p>Koordinatlar mm, X / Y / Z sırasındadır. Nötr CAD'de hafif ve nominal uçan araç merkezleri 0,025 / 0 / 450,522 ve 0,032 / 0 / 451,628. 295 mm indirme sonrası ayak düzlemi üzerinde tahmini yükseklikler 155,5 ve 156,6 mm. Bunlar nötr yük dağılımı tahmini. Uçuş canlandırmasındaki gövde döndürme noktası bir ölçüm değildir.</p>
+<p><a href="#s6">D26</a> için 831,41 kg araç ve 590,37 kg kuru kademe referans alınmıştır. Diğer modüller sabitken yalnızca referans 2,41 kg çıkarılıp ilgili aday eklenmiştir. Direk dikken D11'in (0, 0, 820) mm kalibrasyonu ve drone için (0, 0, 460) mm başlangıç konumu kullanıldı. Önce başlangıç momentinden eski uçan araç momenti çıkarılıp yeni moment eklendi, sonra toplam kütleye bölündü. Katlamada 23 kg hareketli direk hem X hem Z'de 630 mm yer değiştiriyor. Tekerler açık.</p>
+<table>
+<thead>
+<tr>
+<th>Durum</th>
+<th style="text-align: right;">Araç, kg</th>
+<th>Direk dik</th>
+<th>Direk katlı</th>
+<th style="text-align: right;">300 m sonrası yakıt, kg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hafif</td>
+<td style="text-align: right;">831,24216</td>
+<td>0 / 0 / 820,047</td>
+<td>-17,432 / 0 / 802,615</td>
+<td style="text-align: right;">88,328</td>
+</tr>
+<tr>
+<td>Nominal</td>
+<td style="text-align: right;">831,49600</td>
+<td>0 / 0 / 819,938</td>
+<td>-17,426 / 0 / 802,511</td>
+<td style="text-align: right;">88,297</td>
+</tr>
+</tbody>
+</table>
+<p>Kalkan ve hava aracı ayrılınca her iki durumda 822 kg, merkez 0 / 0 / 825,782 mm. Yakıt, D26'nın 16 g/m³ giriş aktarımı, 340 kg yakıtı, sabit fren profili ve sabit %48,3 arka hat bölüşümü ile yeniden hesaplandı. Referans 88,308 kg. Düşük değişim aynı yörüngeyi korumak için gereken itkiye aittir. Kontrol hataları, atmosferik girişte kütle etkisi ve yönelim geribeslemesi bu fark hesabına dahil edilmedi. D11'in 45 kg sistem büyüme payı bu tabloda yoktur. İki aday da yüzey aracı için 820 kg hedefini geçiyor.</p>
+<h2>Aynı turu izleme gereksinimi</h2>
+<p>D25'ten 25 Hz konumlar tekrar türevlendirildi ve D23 kesitleriyle gerekli kolektif, güç ve enerji çözüldü. Rampada 10 s, havada 30 s, duruşta 4 s. İki rotorda pala ataletleri dahil, göbek ataleti dışarıda. Hesap, yörüngeyi izlemek için gerekenleri gösterir. Denetleyicinin izleyeceği gerçek sapmayı tahmin etmez.</p>
+<table>
+<thead>
+<tr>
+<th>18,5 g/m³</th>
+<th style="text-align: right;">Hafif</th>
+<th style="text-align: right;">Nominal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pala ataleti, kg·m²</td>
+<td style="text-align: right;">0,02597</td>
+<td style="text-align: right;">0,03793</td>
+</tr>
+<tr>
+<td>Askı payı, %</td>
+<td style="text-align: right;">36,49</td>
+<td style="text-align: right;">22,61</td>
+</tr>
+<tr>
+<td>Statik itkinin en yüksek talebe göre payı, %</td>
+<td style="text-align: right;">23,85</td>
+<td style="text-align: right;">11,25</td>
+</tr>
+<tr>
+<td>Düşey akışla en düşük anlık pay, %</td>
+<td style="text-align: right;">22,555</td>
+<td style="text-align: right;">10,091</td>
+</tr>
+<tr>
+<td>En düşük payın zamanı, s</td>
+<td style="text-align: right;">11,88</td>
+<td style="text-align: right;">11,88</td>
+</tr>
+<tr>
+<td>En yüksek kolektif, °</td>
+<td style="text-align: right;">0,923</td>
+<td style="text-align: right;">1,975</td>
+</tr>
+<tr>
+<td>Tepe elektrik gücü, W</td>
+<td style="text-align: right;">465,04</td>
+<td style="text-align: right;">594,28</td>
+</tr>
+<tr>
+<td>%25 ek dönüş payıyla enerji, Wh</td>
+<td style="text-align: right;">4,596</td>
+<td style="text-align: right;">5,199</td>
+</tr>
+<tr>
+<td><strong>16 g/m³ karşılaştırması</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>Statik itkinin en yüksek talebe göre payı, %</td>
+<td style="text-align: right;">7,11</td>
+<td style="text-align: right;">-3,78</td>
+</tr>
+<tr>
+<td>Düşey akışla en düşük anlık pay, %</td>
+<td style="text-align: right;">5,994</td>
+<td style="text-align: right;">-4,786</td>
+</tr>
+<tr>
+<td>Gerekli en yüksek kolektif, °</td>
+<td style="text-align: right;">2,370</td>
+<td style="text-align: right;">3,554</td>
+</tr>
+</tbody>
+</table>
+<p><strong>İtki payının hesabı.</strong> +3° kolektifte sıfır düşey hız için çözülen statik itkiyle en büyük talebi kıyaslamak, 18,5 g/m³ için 2,31407 kg sınırı verir. Kalkıştan inişe kadarki 751 örnekte ise kendi düşey hızıyla çözülen azami itkiyi o andaki talebe böldük. Bu oranın en düşük değerini 1,20 yapan kütle 2,28990 kg. Hafif adayın bu ölçüte göre yalnızca 47,7 g payı var. Hesap düşey hızın indüklenmiş akışa etkisini içeriyor. Yanal akış, gerçek rotor etkileşimi ve kumanda hataları ölçülmeli. Yerdeki devirlenme ve duruş örnekleri itki payına katılmadı.</p>
+<p>16 g/m³'te nominal için +3° mekanik sınır aşılıyor. 18,5 g/m³'te nominal adayın rampasını 14 saniyeye uzatmak tepeyi 499,04 W'a düşürürken dönüş paylı enerjiyi 5,399 Wh'a çıkarıyor. Dolayısıyla yalnızca rampayı değiştirmek görevi kurtarmıyor.</p>
+<p><strong>Kabul öncesinde</strong> uçan seti tartın, iki eksende askı ile merkezi bulun ve pala ile göbek ataletini birlikte ölçün. Donanım hacimlerini gerçek sargı, mıknatıs, dişli ve kablo büküm yarıçaplarıyla değiştirip D28'in süpürme kontrolünü yenileyin. Yük hücresiyle soğuk düşük basınçta azami hatve, karşı tork, akım ve ısıl davranışı ölçün. Gerçek konum belirsizliği, rüzgâr ve pervane esnemesi dahil açıklık kapanmadan serbest kalkışa geçilmemeli.</p>
+<p><a href="../src/reconcile.py">Hesap</a> · <a href="../kontrol/reconcile.json">Sayısal denetim</a></p></article><article id="s3"><h1>R2E · Genişletilmiş motor ve servo yatağı</h1>
+<p><img alt="Daha geniş alt motor ve köprü" src="../gorsel/R2E.png" /></p>
+<p>D30, R2'nin 260 g motor ve 90 g servo bütçesi ile ayrılmış hacimler arasında tutarsızlık buldu. Motorlar için gereken ortalama yoğunluk yaklaşık 27,6 g/cm³, servolar için 40,4 g/cm³ çıkıyordu. Bu yüzden <strong>iki motorun ve altı servonun yerleşimini ayrı bir belgede yeniden kurduk</strong>. Seçenek, ana modelin kendi hacim testleriyle karışmaması için R2E adıyla izleniyor.</p>
+<table>
+<thead>
+<tr>
+<th>Aday boyut veya sınama</th>
+<th>R2E sonucu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>İki motorun stator, çan ve kapak hacmi</td>
+<td>66,393 cm³</td>
+</tr>
+<tr>
+<td>Motor başına kütle tahsisi</td>
+<td>130 g, ortalama 3,916 g/cm³</td>
+</tr>
+<tr>
+<td>Servo kutusu</td>
+<td>20 × 24 × 11 mm, eksenden 43 mm</td>
+</tr>
+<tr>
+<td>Altı servo kutusunun toplam hacmi</td>
+<td>31,680 cm³, ortalama 2,841 g/cm³</td>
+</tr>
+<tr>
+<td>Yeni yük yolu</td>
+<td>43 mm'deki iticiden 20 mm yarıçaptaki tabla ucuna radyal köprü</td>
+</tr>
+<tr>
+<td>Bağımsız montaj</td>
+<td>229 kapalı katı, 87 geometri, 19 grup, 18 mafsal, 14 hareket ilişkisi</td>
+</tr>
+</tbody>
+</table>
+<p>Önceki hatve eksenleri, iki rotor merkezi ve taşınma bağlantıları korundu. 60 mm dış çaplı çan, 112 mm taşıyıcı ve 23 mm ötelenmiş servo köprüsü eklendi. Kütleye karşılık gelen hacim artık daha makul. Boşluk oranı, sarım, mıknatıs, sargı soğutma yüzeyi, dişli yerleşimi ve yatak ömrü için donanım seçilmedi.</p>
+<p>OpenCascade ile yedi açıda 453 aday parça çifti kesiştirildi. 0,0001 mm³ üzerinde ortak hacim bulunmadı. Nötr durumda aynı gruptaki katılar da karşılaştırıldı. STEP yeniden okundu ve 229 katı ayrı ayrı geçerli çıktı. SolidCraft'ta aynı sayıda kapalı katı ölçüldü. Hareketli köprülerin sehimleri, titreşim, üretim toleransı, sürekli süpürülen hacim ve tam araçla bütünleşmiş deneme bu sonuca dahil değildir.</p>
+<p><strong>Karar.</strong> Hacim değişikliği 530 W elektrik sınırını değiştirmez. Yeni taşıyıcı ve köprülerin gerçek kütlesi tartılıp bütçeye işlenmeden R2E ile serbest uçuş önerilmez. Önce sabit tezgâhta sıcaklık, akım, ivme, hatve ve iki rotorun tork farkı ölçülmelidir.</p>
+<p><a href="../cad/variant/ONCU_R2E.sc">SolidCraft belgesi</a> · <a href="../cad/variant/ONCU_R2E.step">STEP</a> · <a href="../cad/variant/R2E/parts/">Parçalar</a> · <a href="../kontrol/drive_kit.json">Geometrik denetim</a> · <a href="../src/drive_kit.py">Yerleşim kaynağı</a></p></article><article id="s4"><h1>KIZILİZ R2 · Eş eksenli hatve kumandası</h1>
+<h2>Mekanik düzen</h2>
+<p>D19'un bağımsız göbek modeli, iki rotorun yük yolu motor tablasından panel adaptörüne uzanan ortak sabit boruya bağlanacak şekilde yeniden düzenlendi. Eski sabit pala taşıyıcısı kaldırıldı. Çapı 1.280 mm olan iki rotorun düzlemleri gövde koordinatlarında 489 ve 565 mm yüksekliğinde. Her bir pala, 25,5–40 mm arasındaki kök tutucusuna ve 10–25,5 mm arasındaki içi boş mile bağlı. Mil iki rulmanla yataklanıyor. İlk profil 40 mm, son profil 640 mm yarıçapta. Beş kesitin 17°, 15°, 12°, 10° ve 8° başlangıç açılarına toplu hatve ekleniyor. Kesit geçişleri basamaklı. Aerodinamik üretim yüzeyi için yumuşatılmaları gerekiyor.</p>
+<p><strong>CAD kapsamı.</strong> Drone, kalkış kalkanı ve gövde tarafında kalan kilitler dahil 85 farklı geometri, 211 bileşen ve 18 hareketli bağlantı var. D19'un bağımsız göbek kütlesi bu sürüme doğrudan eklenemez. Ortak boru ve panel adaptörü değişti. Motor, rulman, servo, mafsal ve cıvata iç detayları hacim zarflarıyla temsil ediliyor. Kök cıvatalarının başları ve somunları yerleştirildi. Vida dişleri, ön sıkma ve kilitleme doğrulanmadı.</p>
+<h2>İşaretler ve kinematik</h2>
+<p>Sağ el kuralıyla, alt rotora +ψ ve üst rotora −ψ azimut komutu verilir. Tablaların döner yarısı kendi rotorunu izler. A palası nötrde +X, B palası −X tarafındadır. Pozitif toplu hatve θ, her iki rotorda da hücum kenarını kaldırır.</p>
+<table>
+<thead>
+<tr>
+<th>Rotor</th>
+<th>Göbek ve döner tabla</th>
+<th>A / B pozitif hatve ekseni</th>
+<th>Sabit tabla ve üç piston</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alt</td>
+<td>ROT1 = R1T = +ψ</td>
+<td>R1A +X / R1B −X</td>
+<td>R1S, R1P0…2 = +h</td>
+</tr>
+<tr>
+<td>Üst</td>
+<td>ROT2 = R2T = −ψ</td>
+<td>R2A −X / R2B +X</td>
+<td>R2S, R2P0…2 = +h</td>
+</tr>
+</tbody>
+</table>
+<p>Üst hatve kollarının Y yönü alt kulaklara göre ters. Böylece iki tabla da pozitif komutta +Z'ye gider. Hatve kolu yarıçapı 8 mm için <strong>h = 8 sin(θ)</strong> mm. ±3° sınırında h = ±0,41869 mm ve kızak limiti ±0,8 mm. Doğrusal bağlantı gereken yazılımlarda 0,13962634 mm/° yaklaşımı kullanılırsa uçtaki fark 0,192 µm'den küçük. Kinematik bağıntılar <code>hub.command(θ, ψ)</code> ile uygulanır. Tek başına bir mafsala komut vermek diğer eklemleri sürmez.</p>
+<p>CAD ağacında çubuklar döner tablayla taşınır. Üst mafsalda nötr durumda 0,11 mm gösterim açıklığı bulunur. ±3°'de kol ucunun yatay hareketi 0,011 mm. Fiziksel küresel mafsal, boşluk, sürtünme ve çift taraflı yük aktarımı üretim tasarımında çözülmeli. Modellemede çubuk esnemesi veya temas kuvveti hesaplanmadı.</p>
+<h2>Geometri kontrolü</h2>
+<p><code>R2/src</code> dizininde <code>../.venv/Scripts/python.exe -X utf8 -B hub.py</code> ile tekrarlanır. Kayıtlı CAD dosyalarına yazmaz. Tüm 85 geometri Open Cascade geçerlilik denetiminden geçti. Eksenlere paralel sınır kutusu ön elemesinden sonra kalan çiftlerin ortak hacmi denetlendi. Eşik 0,0001 mm³. Nötr konumda grup içleri de tarandı. Aynı grupta birbirine sabit parçalar diğer konumlarda yeniden sayılmadı.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Toplu hatve</th>
+<th style="text-align: right;">Alt azimut</th>
+<th style="text-align: right;">Ortak hacmi hesaplanan çift</th>
+<th style="text-align: right;">Eşiği aşan çift</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0°</td>
+<td style="text-align: right;">0°</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">−3°</td>
+<td style="text-align: right;">23°</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">+3°</td>
+<td style="text-align: right;">86°</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">+1,5°</td>
+<td style="text-align: right;">167°</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>İlk taramada −3° konumunda altı pistonun her biri, iç deliği gösterilmeyen servo kutusuna 0,41869 mm girdi. Her çakışma 1,1871 mm³ idi. Pistonların kovan içindeki gösterimi 0,82 mm kısaltıldı. Servo içindeki tahrik bölümü modellenmedi. Tekrar taramasında 271 çift değerlendirmesinin hiçbirinde eşik aşılmadı. Tarama kalkan ve araç bağlıyken örneklenmiştir. Taşıma kilidi çözülmeden rotor döndürme izni anlamı taşımaz. Sürekli süpürülen hacim, gövde çevresi, termal genleşme ve palaların yük altında eğilmesi bu taramanın dışında.</p>
+<h2>Çevrimsel komut deneyi</h2>
+<p>Tablayı 20 mm yarıçapta, 120° aralıklı üç piston destekler. <code>hub.pose</code> fonksiyonunda 13,5 mm mil konumu, 8 mm kol ve ideal 11,9 mm mafsal aralığı kullanıldı. İki rotor için aynı 2° toplu, 0,76° kosinüs ve 0,50° sinüs komutu verildi. 0–360° arasında 1° adımla sabit çubuk uzunluğu denklemi sayısal olarak çözüldü. İstenen sinüzoidal hatveye göre en büyük sapma her iki rotor için 0,000259°'nin altında kaldı. Piston yer değiştirmeleri altta (0,35014 / 0,36965 / 0,11780) mm, üstte (0,44081 / 0,20497 / 0,19181) mm.</p>
+<p>Bu sonuç ideal bağ geometrisinin sayısal kontrolüdür. CAD'deki dış tabla yalnız eksenel kayar. Çevrimsel kumandada gerekli tabla eğimi, eğilebilir mesnet, servo kuvveti, dinamik izleme ve uçuş kararlılığı bu modelle doğrulanmadı.</p></article><article id="s5"><h1>D25 · Öncü R2 kısa uçuş çözümü</h1>
+<p><strong>Sonuç.</strong> Sayısal kısa tur, hedef sınırlar içinde kaldı. İniş sonrası serbest uçuş kararı için gerçek rotor deneyi ve kumanda doğrulaması gerekir. 2,24216 kg, 189 g pala takımı dahil bir hesap girdisidir. Kütle ölçülmedi. D23 ile aynı 18,5 g/m³ yoğunlukta devirlenme 8 saniyeden 10 saniyeye uzatıldı.</p>
+<p><img alt="R2 kısa tur" src="../gorsel/sortie.png" /></p>
+<h2>Hareket ve güç</h2>
+<table>
+<thead>
+<tr>
+<th>Evre</th>
+<th>Süre aralığı</th>
+<th>Durum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Devirlenme</td>
+<td>0–10 s</td>
+<td>Zeminde, 0–2.600 dev/dak</td>
+</tr>
+<tr>
+<td>Yükseliş</td>
+<td>10–18 s</td>
+<td>Ayak düzlemi 4,2 m’ye çıkar</td>
+</tr>
+<tr>
+<td>Keşif</td>
+<td>18–28 s</td>
+<td>Yanal en uzak nokta 1,333 m. X yarıçapı 0,444 m</td>
+</tr>
+<tr>
+<td>Sabit konum</td>
+<td>28–30 s</td>
+<td>Başlangıç noktasının üstü</td>
+</tr>
+<tr>
+<td>İniş</td>
+<td>30–40 s</td>
+<td>Düz zemine dik iniş</td>
+</tr>
+<tr>
+<td>Yavaşlama</td>
+<td>40–44 s</td>
+<td>Zeminde, geri kazanım yok</td>
+</tr>
+</tbody>
+</table>
+<p>D23’ün 200 radyal örnekli dört pala modeli kullanıldı. T = ‖m(a + g ez) + ρ CdA ‖v‖ v / 2‖. Her havadaki örnekte düşey hıza göre indüklenmiş akışla kolektif hatve sayısal olarak çözüldü. İki rotorun toplam pala ataleti 0,02597 kg·m². Devirlenmede şaft gücüne Jωω′ eklendi. Profil gücü devir oranının küpüyle ölçeklendi. Elektrik verimi %86, aviyonik yükü 25 W. Dururken askı hatvesi hazır bekletiliyor. Zemindeki kuvvet, askı kuvvetinin devir oranının karesiyle ölçeklenmiş temsili değeridir.</p>
+<table>
+<thead>
+<tr>
+<th>Ölçüt</th>
+<th>Hesap</th>
+<th>Ön eleme</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tepe elektrik gücü</td>
+<td>465,0 W</td>
+<td>530 W</td>
+</tr>
+<tr>
+<td>Enerji</td>
+<td>3,677 Wh</td>
+<td>%25 dönüş payıyla 4,596 / 5,14 Wh</td>
+</tr>
+<tr>
+<td>Statik +3° itkisinin askı ve en yüksek talebe göre payı</td>
+<td>%36,49 ve %23,85</td>
+<td>%20 hedefi. Düşey hızla değişen pay için <a href="#s2">D30</a></td>
+</tr>
+<tr>
+<td>Askı kolektifi</td>
+<td>-0,077°</td>
+<td>Sıfır çevrimsel komut</td>
+</tr>
+<tr>
+<td>Kolektif aralık</td>
+<td>-0,873° … 0,923°</td>
+<td>±3°</td>
+</tr>
+<tr>
+<td>En yüksek saf kolektif tabla hareketi</td>
+<td>0,129 mm</td>
+<td>±0,8 mm mekanik varsayım</td>
+</tr>
+</tbody>
+</table>
+<p>D12 eksenleriyle Rz(yaw) Ry(pitch) Rx(roll) kullanılır. Eğimin en büyük değeri 13,99°. Bu gövde eğimi, palaya aynı açıda çevrimsel kumanda uygulanacağı anlamına gelmez. R2’de 8 mm hatve kolları birbirinin aynasıdır. Her iki tabla +8 sin θ mm ötelenir. Hatve komutları, rotorlar arası faz ve tork farkı ile yanal kumanda otoritesini kanıtlamaz. Rotorların birbirinin akışını değiştirmesi, servo gücü ve ataletleri, irtifaya göre yoğunluk değişimi, soğuk batarya ve rüzgâr modellenmedi. Yalnız askı ve yörünge kuvvetlerine dayalı ön elemedir.</p>
+<h2>Kontrol</h2>
+<p>25 Hz’de iki uç dahil 1.101 örnek üretildi. Devirlenme ve duruş için D23’teki sık zaman ızgarasına göre enerji farkı 0,000007 Wh, tepe güç farkı 0,0012 W. Düşey yükle açıların tutarlılığı ve pala kök çözümü denetlendi. Düşük basınçta bağlı testte güç ve kuvveti birlikte ölçmek, ardından yanal hareket, rüzgâr ve yönelim kontrolünü sınamak gerekir.</p>
+<p><a href="../sim/flight.csv">Uçuş verisi</a> · <a href="../sim/flight.json">Kareler</a> · <a href="../src/sortie.py">Kod</a> · <a href="../sim/r2sortie.csv">D23 taraması</a></p></article><article id="s6"><h1>D26 · İki eksenli devir hesabı</h1>
+<p><strong>Sonuç.</strong> 20 m kanopi ve 16 g/m³ yüzey yoğunluğu için 1.400 m irtifadaki düşey 87.433 m/s ve yatay 6.690 m/s hızlarını aynı itki vektörü ile frenledik. 831,41 kg araç, 590,37 kg kuru kademe, 340 kg ilk yakıt ve 0,483 arka yük payı kullanıldı. Kütleler modül tahminidir. D20 atmosfer kabulü iniş gününe aittir. Hava aracının 18,5 g/m³ koşulu için ayrı bir uçuş penceresi aranır.</p>
+<p><img alt="Fren, itki ve yakıt" src="../gorsel/terminal.png" /></p>
+<h2>Model ve sonuçlar</h2>
+<p>Motorlu fazın ilk 20 saniyesinde yatay hız, başlangıç değerinden sıfıra beşinci derece yumuşak bir geçişle azalır. Konum bu hızın tümlevi, ivme türevidir. Başlangıç ötelemesi -66.898 m, tepe fren ivmesi 0.627 m/s² ve en büyük eğim -5.531° oldu. Düşey yavaşlama 18,6 m irtifada sonlanır. İlk evrede birleşik kütle ile yatay kuvvet M·aₓ, düşey kuvvet M·(3,71+a_z) hesaplanır. Eğim bu iki bileşenin açısıdır. Motor başı itki bileşke kuvvetin etkin motor sayısına ve 15° sabit dış açının kosinüsüne bölünmesinden gelir. 210 s özgül itki ve 9,80665 m/s² Dünya referansı ile anlık yakıt akışı bulunur.</p>
+<table>
+<thead>
+<tr>
+<th>Olay veya büyüklük</th>
+<th style="text-align: right;">Sayısal sonuç</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Askı açılışı ve sonu</td>
+<td style="text-align: right;">31.330 / 37.330 s</td>
+</tr>
+<tr>
+<td>Temas ve kesme</td>
+<td style="text-align: right;">48.859 / 49.450 s</td>
+</tr>
+<tr>
+<td>Etkin motor başına itki</td>
+<td style="text-align: right;">678.7 – 1756.0 N</td>
+</tr>
+<tr>
+<td>Arka hat tepe yükü</td>
+<td style="text-align: right;">1940.6 N</td>
+</tr>
+<tr>
+<td>Temasta kalan yakıt</td>
+<td style="text-align: right;">117.327 kg</td>
+</tr>
+<tr>
+<td>300 m uzaklaşma sonunda kalan</td>
+<td style="text-align: right;">88.308 kg</td>
+</tr>
+<tr>
+<td>Düşey çözümle karşılaştırılan ek sarf</td>
+<td style="text-align: right;">0.183 kg</td>
+</tr>
+</tbody>
+</table>
+<p>D22’deki ayrı yatay impuls karşılığı 5,92 kg idi. Burada düşey fren sürerken aynı anda küçük bir yatay bileşen istendiği için ek maliyet düşer. İki hesabın payları üst üste çıkarılmamalıdır. Düşük yoğunlukta 12 g/m³ için ilk yatay hız 31.59 m/s, eğim -23.28° ve son yakıt 85.85 kg bulundu. Bu durumda yatay hareket alanının ve yönelim yetkisinin yeterli olup olmadığı ayrıca sınanmalıdır.</p>
+<h2>Sayısal denetim ve sınırlar</h2>
+<p>İlk itki aralığında yön ve kuvvet denklemleri her adımda kontrol edildi. 10 ms kayıtların yatay kuvvetinden tekrar tümlemede artık hız 4.16e-13 m/s, konum farkı 33.4 mm bulundu. 5 ms ile 10 ms çözümlerin toplam yakıt farkı 0.0171 kg. Yatay hız ve öteleme, askıdan önce sıfıra iner. Kesme için 100 Hz'de ilk geçerli damgadan itibaren en az 450 ms beklenir. İki yan teker yükleri ideal ve simetrik kabul edildi.</p>
+<p>Bu bir ters dinamik senaryodur. Rüzgâr, kapalı çevrim hedefleme, ağırlık merkezi hareketi, motor geçiş süreleri, eğim momentleri, çalkantı, egzoz etkisi, engebe ve arıza durumlarıyla uçuşa uygunluk kanıtlanmadı. Sayısal 400–3.000 N bandı referans performanstır. Donanım ve kalıntı yakıt marjı deneyle belirlenmelidir.</p>
+<p>CSV ve JSON içindeki dx, frenlemede rover ile kademenin ortak yatay konumudur. Uzaklaşma sırasında yalnızca kademenin konumu değişir. pitch, +Y etrafında derece olarak aynı kuralı izler. z açık teker referansının düşey ötelemesi, stage ise kademe referansının 2,15 m üzerinden düşey ötelemesidir. JSON olay zamanları tam çözümden gelir. Görsel kareler 25 Hz örnekli, son kayıt 300 m geçişine yuvarlanır.</p>
+<p><a href="../sim/descent.csv">Ana seri</a> · <a href="../sim/descent.json">Kareler</a> · <a href="../src/terminal.py">Kaynak</a> · <a href="#s20">D20</a> · <a href="#s24">D22</a> · <a href="#s25">D02</a></p></article><article id="s7"><h1>R2 · Olay sırası ve hata deneyi</h1>
+<p>İniş kaydı 100 Hz hızla tekrar okundu. Hesap, arka halat yükünü 0,483'e bölerek toplam askı yükü tahmini yapıyor. İki yanın ideal teker yükleri ve ayrı bir mekanik izin anahtarı zemin temasından üretiliyor. Bu anahtar fiziksel olarak uygulanıp test edilmedi. Uçuş bilgisayarı için bağımsız kanala ihtiyaç var.</p>
+<table>
+<thead>
+<tr>
+<th>Olay</th>
+<th>Önkoşul ve deney</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Halatları bırak</td>
+<td>6,99 m açılım, kızak kilidi, sağ ve sol yüklerin ayrı ayrı %25'i geçmesi, toplam gerilimin %15'in altına inmesi, 0–80 mm arası radar, düşey hızın mutlak değerinin 0,06 m/s altında kalması ve geçerli veri. Koşulların hepsi kesintisiz 450 ms ve bağımsız temas izni gerektirir.</td>
+</tr>
+<tr>
+<td>Kademe engeli</td>
+<td>Kademenin ayrıldığı doğrulanana kadar direk ve kol katlı kalır. Denetim dışı açmada 30 çakışma gözlendi.</td>
+</tr>
+<tr>
+<td>Hava aracını indir</td>
+<td>Kalkan bırakılır ve gezici 4,15 m ilerler. Kalkan taşınırken 43 mm düşey harekette ayak teması vardır. Manuel inceleyici 0,5 mm pay korur. 295 mm tam indirme için bırakma senaryosu kullanılır.</td>
+</tr>
+<tr>
+<td>Rotoru başlat</td>
+<td>Araç merkezleri yerde 3 m ayrılır. Hareket zarfı, kumanda yeterliliği, güç, enerjinin dönüş payı, en yüksek yükte %20 itki fazlası ve fiziksel yeterlilik aranır. Güncel çalışma tahmini geçemez.</td>
+</tr>
+</tbody>
+</table>
+<p>13 kesme deneyi ve 11 durum geçişi, olumlu ve hatalı örnekleri birlikte değerlendirir. Olağan temas 48,859 s ve kesme 49,45 s oldu. Kısa veri boşluğu, tek yandan kayıp, açık kalmış anahtar, geçersiz ölçüm ve aşırı askı yükü kesmeyi engelledi. Çoklu sensör arızasında bağımsız anahtar olmazsa 45,45 s'de hatalı kesme komutu çıktı. Mekanik izin bu örneği engelliyor. Aynı arıza anahtarın kapalı takılmasıyla birleşirse erken kesme tekrar oluşuyor. Gerçek donanımda ortak nedenlerin ayrıştırılması gerekir.</p>
+<p>Bu deneyler hareket yöneticisi için çalıştırılabilir koşullardır. SolidCraft'taki elle sürülen mafsalların tüm komutlarına uygulanan bir güvenlik sistemi yoktur. Görselleştirme senaryosu, henüz izin verilmeyen uçuşu da gösterebilir.</p>
+<p><a href="../src/events.py">Deney kodu</a> · <a href="../kontrol/events.json">Sonuçlar</a> · <a href="../sim/descent.csv">R2 iniş verisi</a> · <a href="#s22">Önceki arıza incelemesi</a></p></article><article id="s8"><h1>D29 · Manyetik mikroörnek için kuvvet eşiği</h1>
+<p><strong>Öneri.</strong> Kılavuz köprüsü yerindeyken merkezleme ucunun düz yüzünü seçici bir toz toplayıcısı olarak kullanmak. Bu başlıkla içi boş oyucudan tam karot alınamaz. P0300 kodlu 4 mm çaplı, 4 mm uzunluklu 17-4 PH çelik pimin önceden mıknatıslandığı varsayıldı. Malzeme kodu tek başına kalıcı alanı veya alan gradyanını belirlemez. CAD değişmedi. Uçta kalan malzeme yalnızca kısa süreli, açıkta taşınan manyetik bir alt örnektir. Kapsülleme ve iç laboratuvara aktarım bu hesaba dahil değildir.</p>
+<h2>CAD ile hareketin eşleştirilmesi</h2>
+<p>Beş seri mafsal için gerçek pivotlar ve eksenler <code>cad/scene.json</code> dosyasından alındı. Yüz merkezini parça ekseninde 2 mm ilerleterek <code>sim/arm.json</code> içindeki 361 duruşta yeniden hesapladık. En büyük konum farkı 0,00000182 mm. İlk ve son temas, sıfır tabanlı 158 ve 202. kayıtlar arasında, 131,667–168,333 s aralığında gerçekleşir. Küresel kaya yarıçapı 205 mm'dir.</p>
+<table>
+<thead>
+<tr>
+<th>Koordinat</th>
+<th>X / Y / Z</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Araç referansında temas, mm</td>
+<td>2485,143 / -94,067 / 195,000</td>
+</tr>
+<tr>
+<td>Film sahnesinde temas, mm</td>
+<td>7485,143 / -94,067 / 195,000</td>
+</tr>
+<tr>
+<td>Uçtan kayaya birim normal</td>
+<td>0,169 / 0,039 / -0,985</td>
+</tr>
+<tr>
+<td>Kaya merkezi, araç referansı, mm</td>
+<td>2519,829 / -86,059 / -6,886</td>
+</tr>
+</tbody>
+</table>
+<p>A5 temas sırasında 0° → 165° → 0° hareket eder. Bu bir bilek taramasıdır. Basınç altında ezilme ve tane yuvarlanmasını modellemedik. Bu yüzden tanelerin geri çekilmenin başında, yüz ile kaya arasında 0,718 mm açıklık olduğunda bağlandığı varsayıldı. Başlangıç kaydı 205, kol zamanı 170,833 s ve film zamanı 68,264 s. 300 saniye süren fiziksel hareket filmde 11 saniyeye sıkıştırılmıştır. Film ivmesi hesaba alınmadı. Kolun 0,5 kg taşıma yükü senaryosu, toplanmış numunenin kütlesi olarak kullanılamaz.</p>
+<h2>Uçta tutma</h2>
+<p>Uç yüzünde merkez ve 1,8 mm yarıçaplı çember üzerinde 24 konum örneklendi. Her tanenin merkezi yüzeyden yarıçapı kadar dışarıdadır. Konumların 5/6 s aralıklı ikinci farkı, yön değiştirme ve dönme etkilerini içerir. Sınır noktalarında komşu ikinci fark kullanıldı. Dönüşteki en yüksek tanecik merkezi ivmesi 0,00249 m/s² çıktı. Bu örnekleme hızlı titreşimleri çözmez.</p>
+<p>Uçtan dışarı birim normal <strong>n</strong>, etkin ivme <strong>b = g − a</strong>, normal bileşen bₙ = b · n ve teğetsel büyüklük bₜ = ‖b − bₙn‖ olsun. Manyetik ivme yüzeye doğrudur. Normal tepki m(aᴮ − bₙ) olur. Coulomb kayma koşulu için <strong>aᴮ ≥ en büyük(0, bₙ + bₜ/μ)</strong> gerekir. Yönü belirsiz ek ivmenin büyüklüğü en fazla j ise sağ tarafta bₙ + bₜ/μ terimine j√(1 + 1/μ²) eklenir. Bu ifade her yöndeki ek ivme için üst sınır verir. Hesap yuvarlanma momentini, darbeyle sıçramayı, parçacıklar arası yük aktarımını, gaz sürüklemesini ve elektrostatik etkileri içermez.</p>
+<p>Tabloda tane çapı 200 µm, yoğunluk 3.000 kg/m³ ve tane başına kütle 12,566 µg varsayıldı. Her satır, çekilmeden katlanma sonuna kadar 25 konumdaki en zor anı gösterir. Son iki sütun, ön eleme için seçilen 2 kat yük katsayısını içerir. Bunlar hesaplanan gereksinimlerdir. Gerçek mıknatısın kuvveti ölçülmedi.</p>
+<table>
+<thead>
+<tr>
+<th>Ortam</th>
+<th style="text-align: right;">μ</th>
+<th style="text-align: right;">j, m/s²</th>
+<th style="text-align: right;">En az m/s²</th>
+<th style="text-align: right;">En az nN</th>
+<th style="text-align: right;">2× m/s²</th>
+<th style="text-align: right;">2× nN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mars</td>
+<td style="text-align: right;">0,20</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">6,88</td>
+<td style="text-align: right;">86,40</td>
+<td style="text-align: right;">13,75</td>
+<td style="text-align: right;">172,81</td>
+</tr>
+<tr>
+<td>Mars</td>
+<td style="text-align: right;">0,40</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">5,27</td>
+<td style="text-align: right;">66,16</td>
+<td style="text-align: right;">10,53</td>
+<td style="text-align: right;">132,33</td>
+</tr>
+<tr>
+<td>Mars</td>
+<td style="text-align: right;">0,60</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">4,73</td>
+<td style="text-align: right;">59,42</td>
+<td style="text-align: right;">9,46</td>
+<td style="text-align: right;">118,84</td>
+</tr>
+<tr>
+<td>Mars</td>
+<td style="text-align: right;">0,40</td>
+<td style="text-align: right;">1,00</td>
+<td style="text-align: right;">7,96</td>
+<td style="text-align: right;">100,00</td>
+<td style="text-align: right;">15,92</td>
+<td style="text-align: right;">200,00</td>
+</tr>
+<tr>
+<td>Mars</td>
+<td style="text-align: right;">0,40</td>
+<td style="text-align: right;">5,00</td>
+<td style="text-align: right;">18,73</td>
+<td style="text-align: right;">235,34</td>
+<td style="text-align: right;">37,46</td>
+<td style="text-align: right;">470,69</td>
+</tr>
+<tr>
+<td>Mars</td>
+<td style="text-align: right;">0,40</td>
+<td style="text-align: right;">20,00</td>
+<td style="text-align: right;">59,12</td>
+<td style="text-align: right;">742,88</td>
+<td style="text-align: right;">118,23</td>
+<td style="text-align: right;">1485,77</td>
+</tr>
+<tr>
+<td>Dünya</td>
+<td style="text-align: right;">0,40</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">13,92</td>
+<td style="text-align: right;">174,87</td>
+<td style="text-align: right;">27,83</td>
+<td style="text-align: right;">349,75</td>
+</tr>
+</tbody>
+</table>
+<p>Mars'ta μ = 0,4 ve j = 0 için en yüksek gereksinim 175,833 s anındadır. Temas sırasındaki bilek dönüşünde sırf yerçekimi ve atalet nedeniyle hesaplanan eşik 5,265 m/s² olur. Kayaya bastırılmış tozun kesme kuvveti ve ezilmesi bu sayıya dahil değildir.</p>
+<h2>Yüzeyden ayırma</h2>
+<p>Alanla hizalı tek tanenin birim kütle başına manyetik momenti σ, tanedeki yerel normal alan gradyanı G ise <strong>aᴮ ≈ σG</strong>. Yataktan çekip koparmanın yalnızca normal yöndeki alt sınırı g cos(10°) + Fᵧ/m olarak alındı. Fᵧ zemine tutunma kuvvetidir. Her tanenin serbestçe ulaşılabilir olduğu varsayılır. 200 µm tanede 2 kat katsayıyla, Fᵧ = 0 için 7,307 m/s², Fᵧ = 100 nN için 23,223 m/s² gerekir. Aynı 100 nN değerini 20 µm taneye uygulamak 15922,802 m/s² verir. Bu karşılaştırma boyut duyarlılığını gösterir. Yapışmanın çaptan bağımsız kaldığına ilişkin ölçüm yoktur.</p>
+<p>Örnek olarak σ = 0,5 A·m²/kg, G = 50 T/m seçilirse 25 m/s² elde edilir. Bu değerin bütün yörünge ve yakalama aralığında korunması şarttır. Mars, μ = 0,4, j = 0 ve 100 nN yatak kuvveti ile birleşik 2 kat eşik 23,223 m/s² olur. j = 5 m/s² senaryosunda tutma gereksinimi 25 m/s²'yi geçer. σ = 0 olan tane için bu yöntem çekim sağlamaz. 25 alan ve mıknatıslanma çifti, 72 tutma senaryosu ve 24 kopma senaryosu <code>sim/grains.json</code> içindedir. Buradan toplanan miktar ya da başarı olasılığı çıkarılamaz.</p>
+<h2>Görev deneyimi ve doğrulama</h2>
+<p><a href="https://science.nasa.gov/mission/mars-exploration-rovers-spirit-and-opportunity/science-instruments/">NASA'nın Spirit ve Opportunity bilim yükü özeti</a> dört ayrı mıknatısın kaya aşındırma takımına takıldığını açıklar. <a href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006JE002819">Goetz ve çalışma arkadaşları, JGR Planets, 2008, §5–9 ve Ek E</a> güçlü RAT mıknatısındaki 1–2 mm birikim içinde en az 0,05 T alan ve 50 T/m gradyan bildirdi. Çalışmada samaryum-kobalt mıknatıslar kullanıldı. Bu değerler KIZILİZ çelik piminin performansına aktarılamaz. Aynı çalışmadaki birikimlerin farklı kayaç ve atmosfer tozlarıyla karışması, seçicilik ve kirlenme riski açısından önemlidir.</p>
+<ol>
+<li>Montajdan sonra uç, çelik köprü ve çevresindeki geri dönüş yolları birlikte ölçülmeli. Üç eksenli manyetik alan haritası yüzeyden 0–1 mm aralıkta ve sıcaklık çevriminden sonra yeniden alınmalı. Her tane sınıfında σ(B,T), sürtünme ve kopma dağılımları ayrıca ölçülmeli.</li>
+<li>Düşük basınçlı CO₂ haznesinde manyetik ve manyetik olmayan bilinen karışımlarla kör deney yapılmalı. Mıknatıslanmamış kontrol ucu ve temas etmeyen tanık yüzey kullanılmalı. Dünya'daki ağırlık farkı için uygun çekim koşullarında ek ölçüm gerekli.</li>
+<li>Aynı A5 hareketi tekrarlanıp titreşim, durma darbesi ve rüzgâr altında tane kaybı mikroskop ve mikroterazi ile ölçülmeli. A5 yuvarlanma deneyi ve çevresel optiklere dökülme testi başarısızsa toplama modu devre dışı bırakılmalı.</li>
+<li>Demir içeren takım aşınması yalancı pozitif oluşturabilir. Her temas öncesi ve sonrası boş alan görüntüsü, tanık yüzey ve uç aşınma kaydı tutulmalı. Temas öncesi kayanın Raman gözlemi bağımsız saklanmalı. Birikim, bütün kayaçtaki mineral oranını veya hidratasyon derecesini temsil etmez. Önceki numune giderilmeden yeni hedefe geçilirse karışım etiketi zorunlu tutulmalı.</li>
+</ol>
+<p>Fiziksel ayırma, toplama verimi, örneğin uçta korunması, numuneyi geri bırakma ve bilimsel saflık henüz doğrulanmadı. Bu çalışma bir ön tasarım hesabıdır.</p></article><article id="s9"><h1>D28 · R2 hareket ve ayrılma denetimi</h1>
+<p><strong>İki komut fiziksel olarak kilitlenmeli.</strong> Yük hatlarının gerçekten ayrıldığı ve kademe hacminin boşaldığı doğrulanana kadar direk katlı kalmalı. Kalkanın indiği ve rover’ın kalkanı geçtiği doğrulanana kadar hava aracı mandreni bırakmamalı. Sistem, kilit bilgisini yitirdiğinde de bu iki komutu reddetmeli.</p>
+<h2>Görev sırasında katı cisimler</h2>
+<p>Olağan 1.086 duruşta incelenen sistem çiftlerinin hiçbirinde 0,01 mm³ üzerinde katı kesişimi çıkmadı. İki hatalı sırada toplam 36 çakışan çift bulundu. <a href="../kontrol/crosscheck.json">Sayısal kayıt</a> her konumu ayrı saklar. <a href="../src/crosscheck.py">Denetim kodu</a> parça dizisinden analitik sınır kutularını ve OpenCascade katılarını yeniden kurar. Üç doğrultuda da 0,000001 mm üzerinde giriş olan kutu çiftlerine ortak hacim hesabı uygular. Aynı katıların tekrarlanan aynı dönüşümlerinde önceki sonuç kullanıldı. 569 farklı ortak hacim sorgusunun tamamı sonuç verdi.</p>
+<table>
+<thead>
+<tr>
+<th>Kontrol</th>
+<th style="text-align: right;">Konum</th>
+<th style="text-align: right;">Aday çift sayısı</th>
+<th style="text-align: right;">Eşik üstü çift</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direk katlı, süspansiyon kızağı +100 mm</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Direk katlı, kızak 0 mm</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">231</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Kızak +10 ile +90 mm arası, 10 mm adım</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Kademe ve hatları ayrılmış yüzey aracı</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">228</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Direk −90° ile 0° arası, 1° adım</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Lazer tarama, azimut −28° ile +35° ve eşzamanlı eğim</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Beş eksenli kol, tüm örnekler</td>
+<td style="text-align: right;">361</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>5 m sürüş, her 10 mm</td>
+<td style="text-align: right;">501</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><strong>Hata</strong> · kademe bağlı, direk dik</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">263</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr>
+<td><strong>Hata</strong> · kalkan yerinde, hava aracı 100 mm aşağı</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+</tr>
+</tbody>
+</table>
+<p>İlk, ikinci ve yüzey duruşlarında yedi sistemin mevcut olanları karşılıklı denetlendi. Hareket satırlarında yalnız hareket eden mekanizma ile diğer sistemler karşılaştırıldı. Yürüyüş ve tekerler tek hareket kümesidir. Son satır ise aynı sistem içindeki özel bir karşılaştırmadır.</p>
+<ul>
+<li>Kademe bağlıyken dik direğin ortak optik tablası ile tank yatağının iç boyuna kirişi 458,205 cm³ kesişir. Katlı konumda kademe donanımının alt sınırı ile rover üst sınırı arasındaki düşey fark 242,75 mm. Ayrılma sonrasındaki 409 uçuş örneğinde eğilen kademenin alt sınırı ile katlı araç arasındaki en küçük düşey fark 7166,48 mm. Bağlantı hatları bu düşey açıklık hesabının dışında tutuldu.</li>
+<li>Kalkanın üst yüzeyi 252 mm, kum pabuçlarının alt yüzeyi 295 mm kotunda. İlk temas 43 mm açılımda başlar. Hatalı 100 mm konumunda dört ayak, akış kamerası ve irtifa optiği plakaya girer. Kameranın ortak hacmi 5,630 cm³.</li>
+</ul>
+<h2>Kalkan, mandren ve çıkış</h2>
+<p>UAV mafsalı ve bütün alt mafsalları birlikte hareket ettirildi. Uçan 17 grupta 188 katı var. Her hareketli parçanın başlangıç ve bitiş kutularını içine alan kutu, saf ötelemenin tümünü kapsar. Tekerlerin XZ düzlemindeki tam turu, Y yönündeki izdüşümü korunarak çevreleyen bir çemberle kapsandı. Yüzey düz, rover seyri düz, süspansiyon sabit ve rotorlar kilitli kabul edildi. Dört geçişte 377.290 çift tarandı.</p>
+<table>
+<thead>
+<tr>
+<th>Hareket</th>
+<th style="text-align: right;">Çift</th>
+<th style="text-align: right;">Örtüşen kutu</th>
+<th style="text-align: right;">Açıklık alt sınırı (mm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kalkan 245 mm aşağı</td>
+<td style="text-align: right;">10.233</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0,00</td>
+</tr>
+<tr>
+<td>Rover kalkandan 4.150 mm ileri</td>
+<td style="text-align: right;">10.233</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">245,00</td>
+</tr>
+<tr>
+<td>Hava aracı 295 mm aşağı</td>
+<td style="text-align: right;">178.412</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0,00</td>
+</tr>
+<tr>
+<td>Rover hava aracından 3.000 mm ileri</td>
+<td style="text-align: right;">178.412</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">194,14</td>
+</tr>
+</tbody>
+</table>
+<p>Düşey iki harekette sıfır açıklık, oturma burcu ile kartuşun ve taşıma başlığı ile çenenin başlangıç temasından kaynaklanır. Son satırdaki kritik çift, iniş ayağı ile kalkan ayırma kartuşudur. Alt sınırlar nominal rijit modele aittir.</p>
+<h2>Hatve, dönme ve uçuş</h2>
+<p>Her pala kesiminin kutu köşeleri ile hatve ekseni arasındaki en büyük uzaklık r alındı. ±3° hareketin yer değiştirmesi en çok 2r sin(1,5°) olur. Bu kadar genişletilen kutuların tam azimuttaki süpürme hacmi disk biçiminde silindirlere sığdırıldı. Böylece yalnızca birkaç açıda bakmanın kaçırabileceği ara konumlar da kapsanır.</p>
+<table>
+<thead>
+<tr>
+<th>Rotor</th>
+<th style="text-align: right;">Dış yarıçap (mm)</th>
+<th style="text-align: right;">Düşey aralık (mm)</th>
+<th style="text-align: right;">Taşıyıcıya alt sınır (mm)</th>
+<th>Kritik parça</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alt</td>
+<td style="text-align: right;">640,64</td>
+<td style="text-align: right;">475,91 – 503,69</td>
+<td style="text-align: right;">78,47</td>
+<td>Kalkan askı çubuğu</td>
+</tr>
+<tr>
+<td>Üst</td>
+<td style="text-align: right;">640,64</td>
+<td style="text-align: right;">551,91 – 579,69</td>
+<td style="text-align: right;">45,31</td>
+<td>Ayırma çenesi</td>
+</tr>
+</tbody>
+</table>
+<p>Rijit pala zarflarının düşey ayrımı en az 48,22 mm. Bu açıklık rotorların araç altındayken dönmesine izin vermez. Başlatma ön koşulları mandrenin ayrılması, rover’ın çıkması ve alanın boş olmasıdır. Gerçek esneme, yatak yalpası ve titreşim payı bu hesabı azaltabilir.</p>
+<p>Uçan parçaların tamamı, merkez kotu 485 mm olan ve her gövde yöneliminde geçerli 646,55 mm yarıçaplı bir küreye sığdırıldı. Tabla ve pistonlar için ±0,8 mm hareket dahil edildi. <a href="#s5">44 s koşullu uçuş</a> içindeki 1.101 konumda, 9,15 m çıkış noktasına göre rover 3 m ileride ve kalkan 4,15 m geride kabul edildi. Boyuna açıklık alt sınırı rover’a 253,01 mm, kalkana 2335,01 mm çıktı. Uçuş sapması, rüzgâr ya da konum belirsizliği bu sayılara dahil değildir. Yatay sapma bütçesi kapanmadan sahadaki uçuş için daha fazla uzaklaşma gerekebilir.</p>
+<h2>Kapsam</h2>
+<p>Bu tarama mafsal hareketlerini CAD ile aynı kinematik ağaçtan alır. Kol, direk, sürüş ve uçuş yolları yalnızca kayıtlı örneklerde denetlendi. Ayrı doğrusal çıkış taramaları ve tam azimut zarfı kendi varsayımlarında aradaki konumları da kapsar. İç mekanizma boşlukları, esnek kablo ve halatlar, zemin bozulması, takımın kayaya kesme etkisi, dönel kanat aeroelastiği, üretim sapmaları ve ısıl genleşme prototip deneyi gerektirir. Bu denetim uçuş onayı sağlamaz.</p>
+<p>Yeniden çalıştırmak için R2 klasöründe <code>../.venv/Scripts/python.exe -B -X utf8 src/crosscheck.py</code> komutunu kullanın. Kaynak ve veri SHA-256 özetleri sayısal kayıttadır.</p></article><article id="s10"><h1>Bağımsız STEP yeniden okuma denetimi</h1>
+<p>İki montaj, yedi alt sistem ve 498 tekil geometri olmak üzere <strong>507 dosyanın 507 adedi</strong> tüm denetimleri geçti. Tekil parçalarda 498/498 dosya geçti. Dosya başına SHA-256 özeti, sınır kutusu, hacim toplamı ve hata listesi <code>kontrol/checkstep.json</code> içinde yer alır.</p>
+<table>
+<thead>
+<tr>
+<th>Dosya</th>
+<th style="text-align: right;">Beklenen</th>
+<th style="text-align: right;">Okunan</th>
+<th>X × Y × Z (mm)</th>
+<th>Sonuç</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KIZILIZ.step</td>
+<td style="text-align: right;">1342</td>
+<td style="text-align: right;">1342</td>
+<td>3055,99 × 2818,30 × 2725,99</td>
+<td>Geçti</td>
+</tr>
+<tr>
+<td>KIZILIZ_Yuzey.step</td>
+<td style="text-align: right;">1146</td>
+<td style="text-align: right;">1146</td>
+<td>3055,99 × 2450,00 × 2251,99</td>
+<td>Geçti</td>
+</tr>
+<tr>
+<td>systems/body.step</td>
+<td style="text-align: right;">215</td>
+<td style="text-align: right;">215</td>
+<td>2912,00 × 1400,00 × 806,95</td>
+<td>Geçti</td>
+</tr>
+<tr>
+<td>systems/mobility.step</td>
+<td style="text-align: right;">205</td>
+<td style="text-align: right;">205</td>
+<td>2326,00 × 2398,00 × 790,00</td>
+<td>Geçti</td>
+</tr>
+<tr>
+<td>systems/wheels.step</td>
+<td style="text-align: right;">276</td>
+<td style="text-align: right;">276</td>
+<td>2799,98 × 2450,00 × 599,98</td>
+<td>Geçti</td>
+</tr>
+<tr>
+<td>systems/arm.step</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">139</td>
+<td>178,00 × 937,38 × 782,78</td>
+<td>Geçti</td>
+</tr>
+<tr>
+<td>systems/mast.step</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+<td>191,00 × 564,00 × 1152,00</td>
+<td>Geçti</td>
+</tr>
+<tr>
+<td>systems/drone.step</td>
+<td style="text-align: right;">211</td>
+<td style="text-align: right;">211</td>
+<td>1448,00 × 738,00 × 405,00</td>
+<td>Geçti</td>
+</tr>
+<tr>
+<td>systems/sky.step</td>
+<td style="text-align: right;">196</td>
+<td style="text-align: right;">196</td>
+<td>2644,00 × 2818,30 × 1626,00</td>
+<td>Geçti</td>
+</tr>
+</tbody>
+</table>
+<h2>Yöntem ve sınırlamalar</h2>
+<p>Kaynak modüller <code>model.Model</code> ile bellekte tekrar üretildi. Ana montajda direk −90° katlı, yüzey sürümünde dik ve Sky Crane ayrılmıştır. Alt sistemler nominal konumda, tekil parça dosyaları yerel eksenlerdedir. Kutu, silindir, koni ve delikli prizma için altı koordinat sınırı ve hacim bağımsız analitik bağıntılarla çıkarıldı. Bir prizmanın hacmi, dış ve iç poligon alan vektörleri ile öteleme vektörünün skaler çarpım farklarından bulunur.</p>
+<p>OpenCascade 8.0.1.2 STEP okuyucu bütün dosya köklerini aktardıktan sonra her katı <code>BRepCheck_Analyzer</code> ile sınandı. Her ölçülen katı, sınır kutusu ve hacim farklarına göre tam bir referans parçaya atanır. Kabul sınırları her koordinat için 0,001 mm ve her hacim için bağıl 10⁻⁶ düzeyindedir. Eşleşmelerde en büyük koordinat sapması 4.96e-10 mm, en büyük bağıl hacim sapması 5.95e-12 olarak ölçüldü.</p>
+<p>Bu eşikler dosya aktarımına özgüdür. İmalat toleransı ya da uçuş onayı oluşturmaz. Aynı kutu ve hacmi veren farklı iç ayrıntılar, temaslar, mafsal hareketi, malzeme, renk ve ürün ağacındaki adlar bu testle doğrulanmaz. Yazıcı ve okuyucu aynı geometrik çekirdek ailesindendir. Farklı CAD çekirdeğinde yeniden açma ve ölçüm ayrıca önerilir. Hacimler olası örtüşmeler çıkarılmadan parça bazında toplanır.</p>
+<p>Yeniden denetim için proje kökünde <code>.venv/Scripts/python.exe -B -X utf8 src/checkstep.py</code> çalıştırılır.</p></article><article id="s11"><h1>Şasi, ekipman erişimi ve haberleşme</h1>
+<h2>Yük yolu</h2>
+<p>2000 × 1400 mm ana tablanın alt ve üst kotları 650 ve 1100 mm. Üst ve alt düzlemdeki 100 × 58 × 4 mm kutu profiller yandaki yükleri taşır. 86 × 58 × 4 mm enine profiller iki yanı bağlar. Ön askılar, x = 760 mm dikmelerine oturur. Arka askı x = −850 mm enine kirişini ortadan yükler. Diferansiyel geçişinde x = ±100 mm ve z = 750–950 mm bölgesini şasi parçalarından arındırdık. Kızak yükleri dış yan ankrajlardan kirişlere geçer. Kolun ön konsolunda iki üçgen payanda ve merkezleme bileziği var. Kol arayüzünün merkezi (1160, −400, 800) mm, dış yarıçapı 90 mm.</p>
+<h2>Askı ön hesabı</h2>
+<p>Üç çatalın pim ekseni Y doğrultusunda. Nominal Ø36 mm geçişi modelde 32 kenarlı çevrel çokgen temsil ediyor. Ø35 mm pim iki adet 16 mm kalınlığındaki kulaktan geçer. Montaj aralığı 64 mm. Üretim için yuvaları raybalanmış silindirik delik olarak tanımlamak gerekir.</p>
+<p>820 kg, 3,71 m/s², merkezde kütle izdüşümü ve düşey askılar varsayımıyla statik ağırlık 3042 N. Ön bağlantı başına 3042 × 850 / (2 × 1610) = 803 N, arkaya 1436 N düşer. Arka pimin çift kesmedeki ortalama gerilmesi 1436 / (2 × π × 17,5²) = 0,75 MPa. Arka kulakların ortalama yatak basıncı 1436 / (2 × 16 × 35) = 1,28 MPa. Aynı kütleyle Dünya'da karşılıkları 1,98 ve 3,39 MPa. Bu değerler ivme, pim eğilmesi, ip açısı, eksantrik yük, kabin burulması veya bağlantıların yerel gerilmesini içermez. Askı bırakma darbesi altında fiziksel yük ölçümü ve cıvatalı birleşimlerin ayrıntılı hesabı gerekir.</p>
+<h2>Erişim ve ısıl düzen</h2>
+<p>İki batarya modülü, yedekli uçuş bilgisayarları, dağıtım birimleri ve güç regülatörleri iki yanda yer alır. Güç ve veri kabloları z = 979 mm düzleminde ayrık hat çiftleri olarak gösterildi. Gerçek kablo demetlerinin bükülme yarıçapı, ekranlama ve kuvvetten kurtarma parçaları sonraki tasarımda boyutlandırılmalı.</p>
+<p>Dört üst servis penceresinin her biri 416 × 422 mm. Yerde bakım için önce güç ve ısıl bağlantıları emniyete alın, direği çalışma alanından uzaklaştırın, flanşlı kapağı kaldırın. Demet köprüsünü iki dirsek fişinden ayırın. Modül kayışları ve ısı yayıcı pabuç söküldükten sonra kaset dikey çıkar. 388 × 368 mm tabanın yatay açıklığı merkezdeyken yanda 14 ve 27 mm. Ön kasetin 8 mm merkez kaçıklığı dar kenar payını 6 mm'ye indirir. Bu açıklık için eldivenli erişim ve servis aparatı deneyi gerekir. Üst kapaklar yerde sökülen bağlantılardır.</p>
+<p>Arkadaki jeneratörün harici mekanik zarfı sekiz radyal kanat içerir. En alçak nokta z ≈ 581 mm. Gerçek ısı boruları, güç kaynağı iç yapısı ve ısıl emniyet mesafeleri bu ön modelin dışında. Karın altında hava aracı bırakılırken jeneratörün geçtiği bölge ayrıca ölçülmeli.</p>
+<h2>Haberleşme ve kontrol</h2>
+<p>X bandı düzlemsel dizinin park yönü +Z. Azimut sınırı ±160°, yükseliş mafsalı zenit çevresinde ±21°. Bu sınırlı açıklıkla Dünya'ya doğrudan erişim yalnız uygun görüş pencerelerinde mümkün. Yörünge rölesi ana kanal. 188 mm UHF monopolu, yaklaşık 400 MHz için serbest uzay çeyrek dalga boyutu. Yer düzlemi, uyumlama ve gölgelenme ayrıca sınanmalı. Hesap bağlamı araştırma notları 21–26'da.</p>
+<h2>Sayısal doğrulama</h2>
+<p>Bellekte 215 parça yerleşimi ve 86 farklı katı geometri üretildi. OpenCascade geçerlilik denetiminde 86 katının hacmi pozitif çıktı. İlk kesişim taramasında kablolar ve köşe çıtalarında bulunan hataları düzelttik. Son taramada park durumundaki gövde alt montajı içinde sınırlayıcı kutuları üç eksende 0,0001 mm'den fazla örtüşen çiftlere hacimsel kesişim uygulandı. 0,0001 mm³ üzerinde kesişim görülmedi. Bu tarama diğer alt sistemlerin hareketlerini veya gerçek üretim toleranslarını kapsamaz. Kutu modülleri ekipman hacimlerini gösterir, kütleleri bütçeden alınmalıdır.</p></article><article id="s12"><h1>D05 · Askıdan zemine hareket zinciri</h1>
+<p><strong>Yerleşim kararı.</strong> İki yandaki rocker kollarını ve aralarındaki diferansiyeli tek köprüyle 100 mm aşağı taşıyoruz. Birbirinden bağımsız altı açılma hareketine gerek kalmıyor. Zemine temasın ardından kızak durdurucularına oturuyor. Hareketli köprü, kendi içinde altı tekerin pasif arazi uyumunu koruyor. İki vida somununun senkronu bozulursa köprünün sıkışma riski var. Kilit ve iki uçtaki konum sensörü doğrulanmadan iniş askısı ayrılmamalı.</p>
+<h2>Mafsallar ve yük yolu</h2>
+<table>
+<thead>
+<tr>
+<th>Montaj</th>
+<th>İşlev</th>
+<th>Sınır veya ölçü</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BODY → LIFT</td>
+<td>İki kılavuz takımı ve iki döner somunlu kartuş, ortak düşey hareket</td>
+<td>Z boyunca 100 mm seyir, açık konum 0 mm</td>
+</tr>
+<tr>
+<td>LIFT → L ve R</td>
+<td>Her yanda iki yatak ve içi boş tork mili</td>
+<td>+Y çevresinde ±20°, mil Ø46/32 mm</td>
+</tr>
+<tr>
+<td>LIFT → D_PIN</td>
+<td>Sabit eksenli ara konik pinyon</td>
+<td>+X çevresinde ±20°</td>
+</tr>
+<tr>
+<td>L/R → B_L/B_R</td>
+<td>Çift açılı temas yatağı ve ara bilezikli boji</td>
+<td>+Y çevresinde ±25°, mil Ø36/20 mm</td>
+</tr>
+<tr>
+<td>Dört köşe</td>
+<td>Kral pim, redüktör ve konum halkası</td>
+<td>Yerel +Z çevresinde ±12°</td>
+</tr>
+<tr>
+<td>Altı poyra</td>
+<td>Sabit muylu içinden geçen tork şaftı ve iki yatak</td>
+<td>Ø84 mm teker yuvası, tahrik şaftı Ø28 mm</td>
+</tr>
+</tbody>
+</table>
+<p>Ön teker kuvveti dümen çatalından ana kola, diğer iki yük boji üzerinden ana kola geçer. Ana milde ön tekerin yatay moment kolu 1,10 m, boji merkezinin 0,55 m. Boji iki eş koluyla orta ve arka teker arasında yükü böler. Düz zeminde dengeli yük paylaşımı için 820 × 3,71 / 6 ≈ 507 N elde edilir. <a href="#s13">D01 arazi çözümü</a> 501 duruşta gövde ve teker yüklerini inceler. Bağıl en büyük rocker açısı 2,84°, boji açısı 10,48°. İkisi de nominal durdurucu açıları içindedir.</p>
+<p>Dişliler aynı hatve açısına ve 1 oranına sahip. Sol ana milin gövdeye göre hareketi q ise sağ ana mil ve ara pinyon −q döner. Böylece gövdenin yunuslaması iki mutlak rocker açısının ortalamasına eşittir. <a href="../arastirma/07.md">R07 araştırma notu</a> diferansiyel ilkesinin kaynağını ve ölçüm önerilerini içerir. CAD'de konik dişliler diş dibi zarfıyla gösterilir. Diş profili, yuvarlanma elemanları, sargı içi ve vidaların helisi sonraki üretim tasarımına kalır. Hareketi açısal oran bağıntısı sağlar.</p>
+<h2>Boyutlandırma kontrolü</h2>
+<p>Nominal düz sürüş için varsayımsal çekiş katsayısı 0,5 seçildiğinde teker başına üst tork 0,5 × 507 × 0,3 = 76,1 N·m olur. Bu koşulda 28 mm dolu dairesel tahrik şaftında ideal burulma gerilmesi 16 T / (π d³) ≈ 17,6 MPa. Dünya'da aynı kütle ve katsayıyla yaklaşık 201 N·m ve 46,7 MPa elde edilir. Tahrik, zemin ve malzeme sınırlarının en düşüğü gerçek torku belirler. Redüktör verimi, uç yükleri, darbe büyütmesi, çentik ve sıcaklık etkisi ayrıca ölçülmelidir.</p>
+<p>Köşeler ±12° dümen açısı ve 1,10 m boyuna mesafe ile düz zeminde eşmerkezli dönüşte yaklaşık 1,11 + 1,10 / tan(12°) ≈ 6,29 m en düşük gövde merkez yarıçapı verir. İç ve dış açıların ayrı sürülmesi ve altı tekerin iz yarıçaplarına göre hızlandırılması gerekir. Yerinde dönüş için yeterli açı yoktur. Büyük kaya çevresinde geri manevra ve çok noktalı dönüş planlanmalıdır.</p>
+<h2>Doğrulama kapsamı</h2>
+<p>Süspansiyon modülü 205 parça örneği, 70 farklı geometri ve 10 hareket tanımı üretir. Teker dönüşleri ayrıca teker modülünde tanımlıdır. İlk ortak hacim taramasında dört ray dudağı ana kolla 3 mm çakıştı. Dudak boyunu 36 mm'den 29 mm'ye düşürdük. Yanal boşluk 4 mm'ye çıktı.</p>
+<p>Açık konumda gövde, teker ve süspansiyon modelinde süspansiyona ait 422 aday katı çifti ortak hacim taramasından geçti. Toplanmış konumda 426 adayın dördü iki güç ve veri demetinin mil ile boruya girdiğini gösterdi. BODY modülünde yalnız iki demetin güzergâhı değişti. Orta hat yüksekliği 979 mm'den 1017 mm'ye çıktı. 16 × 16 mm yassı kılıfın alt yüzü 1009 mm, tam yukarıdaki boru üstü 993 mm. Bu kesitte hesaplanan düşey açıklık 16 mm. Özgün konnektör merkezleri yerinde kaldı.</p>
+<p>Değişiklikten sonra OpenCascade ile iç bölgedeki 21 süspansiyon katısı ve iki kılıf yeniden kontrol edildi. Açık konumda sınırlayıcı kutular kesişmedi. Toplanmış konumdaki dört aday çiftin ortak hacmi sıfırdı. Bu uç konum denetimi sürekli hareket boyunca tam bir çarpışma testi değildir.</p>
+<p>Hareketli durumlarda geçme toleransı, bükülme, toz sıkışması, vida kilitlenmesi ve açılma darbesi için termal vakumda tam ölçekli çevrim gerekir. Mil ve conta kalifikasyonu için <a href="../arastirma/26.md">R26 toz ve yağlama notu</a> esas alınabilir.</p></article><article id="s13"><h1>D01 · Kaya geçişi ve rocker-bogie yükleri</h1>
+<p><strong>Karar.</strong> Dört kaya üzerindeki 5 m geçişte altı teker aynı anda geometrik temas sağlayabildi. İlk kayaya çıkışta seçilen yük paylaşımının gerektirdiği yerel sürtünme katsayısı 0,865'e ulaştı. Kaymayı ölçmeden bu rotayı araç için güvenli ilan edemeyiz.</p>
+<p><img alt="Dört kaya geçişinde gövde ve teker yükleri" src="../gorsel/terrain.png" /></p>
+<h2>Çözüm ve geometri</h2>
+<p>Yavaş, doğrusal sürüşü 10 mm aralıklı 501 konumda çözdük. Gövde dönüşü önce yerel X etrafında yatış, sonra Y etrafında yunuslamadır. Her rocker ana mil merkezi (0, ±835, 850) mm, arka bogie mili (−550, ±867, 610) mm'dir. Teker merkezleri düz zeminde x = 1100, 0, −1100 mm, y = ±1110 mm, z = 300 mm'dir. Ön kolun yatay moment kolu bogie kolunun iki katıdır. Diferansiyel, gövdeye göre iki rocker açısının toplamını sıfıra bağlar. Bu seçim <a href="../arastirma/07.md">R07</a> ve <a href="https://patents.google.com/patent/US4840394A/en">Bickler patentindeki</a> ortalama alma ilkesini uygular.</p>
+<p>Teker zarfı 300 mm yarıçaplı, 230 mm genişliğinde rijit silindirdir. Her kaya üst yarım elipsoiddir. Solda 165 ve 115 mm, sağda 130 ve 95 mm yükseklik seçildi. Silindir üzerindeki her çevre açısı için eksen boyunca elipsoid denklemini en küçük yapan noktayı teker genişliğiyle sınırladık. Alt yayda bu değerin en küçüğünü aradık ve yatay zeminin temasını da denedik. Altı teker için boşlukları birlikte sıfırlayan altı bilinmeyen gövde yükselmesi, yatış, yunuslama, sol rocker ve iki göreli bogie açısıdır. Teker dönüşü, taşıyıcının dönüşü de hesaba katılarak temasın ileri teğetindeki hızı sıfırlayacak biçimde sayısal olarak tümleştirildi. Yanal kayma serbesttir.</p>
+<h2>Benzetim sonucu</h2>
+<table>
+<thead>
+<tr>
+<th>Büyüklük</th>
+<th style="text-align: right;">En düşük</th>
+<th style="text-align: right;">En yüksek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gövde referansı yükselmesi</td>
+<td style="text-align: right;">0 mm</td>
+<td style="text-align: right;">64,15 mm</td>
+</tr>
+<tr>
+<td>Yatış</td>
+<td style="text-align: right;">−1,81°</td>
+<td style="text-align: right;">+2,17°</td>
+</tr>
+<tr>
+<td>Yunuslama</td>
+<td style="text-align: right;">−3,72°</td>
+<td style="text-align: right;">+3,27°</td>
+</tr>
+<tr>
+<td>Sol rocker</td>
+<td style="text-align: right;">−2,80°</td>
+<td style="text-align: right;">+2,84°</td>
+</tr>
+<tr>
+<td>Sol bogie</td>
+<td style="text-align: right;">−10,48°</td>
+<td style="text-align: right;">+5,60°</td>
+</tr>
+<tr>
+<td>Sağ bogie</td>
+<td style="text-align: right;">−5,80°</td>
+<td style="text-align: right;">+4,42°</td>
+</tr>
+<tr>
+<td>Düşey bileşke</td>
+<td style="text-align: right;">341,3 N</td>
+<td style="text-align: right;">661,9 N</td>
+</tr>
+<tr>
+<td>Zemine dik kuvvet</td>
+<td style="text-align: right;">281,4 N</td>
+<td style="text-align: right;">619,3 N</td>
+</tr>
+</tbody>
+</table>
+<h2>Kuvvet hesabı ve sınırlar</h2>
+<p>Bu alt model 820 kg kütleyi gövdede (0, 0, 850) mm noktasında toplar. Sabitlenmiş kol ve hareketsiz yük varsayımı geçerlidir. Düz zeminde teker başına 820 × 3,71 / 6 = 507,0 N düşer. Dünya'da aynı kütleyle yaklaşık 1341 N elde edilir. Altı temas bileşkesini düşey seçtik. Ağırlık, iki devrilme momenti, diferansiyelin karşılıklı hareketi ve iki bogie ekseni için altı denge denklemini çözdük. Tahrik torkunu sağlayan motorlar ideal kabul edildi. Teker darbesi, yerel ezilme, bağlantı ataleti, zemin batması ve direksiyon dönüşü bu çözümün dışındadır.</p>
+<p>Temas normali n için kuvvetin yüzeye dik bileşeni Fz × nz, sürtünme talebi ise √(nx² + ny²) / nz olur. En yüksek oran x = 130 mm'de oluştu. Farklı motor torku dağılımları bu talebi değiştirebilir. Sert silindirin kenar temasına geçişi grafikteki keskin yük değişimlerinin bir nedenidir. Bunlar gerçek darbe kuvveti ölçümü olarak kullanılmamalıdır.</p>
+<h2>Sayısal sınama ve fiziksel test</h2>
+<p>Tüm adımlarda teker tepkileri pozitiftir. Çözümün ölçeklenmiş temas kalıntısı 10⁻⁶ mm'nin altındadır. CSV yeniden açılarak 51 konumda, her teker için 3001 açıyla ayrı bir yay taraması yapıldı. En büyük yükseklik eşdeğeri farkı 0,000054 mm'nin altında kaldı. Bu sonuç sayısal tutarlılığı gösterir. İmalat hassasiyeti, fiziksel temas veya hareket güvenliği için bir tahmin vermez.</p>
+<p>Fiziksel sınama için kütleyi koruyup ağırlığı azaltan askı, altı eksen yük ölçümü ve hareket takibi kullanılmalı. Kaya üstündeki kayma ve komut torkları ölçülmeli. Eşit teker hızını, temas yönünden türetilen ayrı hızlarla karşılaştırın. Ardından deneyi gevşek zeminde yineleyin. Dünya'daki askı zeminin kendi ağırlığını azaltmaz. <a href="../arastirma/08.md">R08 zemin araştırması</a> ve <a href="../arastirma/11.md">R11 teker hasarı</a> bu ayrımın nedenlerini ele alır.</p>
+<h2>Yeniden üretim</h2>
+<p>Proje kökünde <code>.venv/Scripts/python.exe src/terrain.py</code> çalıştırın. Yalnız teslim verilerini denetlemek için <code>--check</code> ekleyin. <a href="../sim/terrain.csv">CSV</a> uzunlukları mm, açıları derece, kuvvetleri N cinsinden verir. <a href="../sim/terrain.json">Film verisinde</a> <code>L</code> ve <code>R</code> gövdeye göre, <code>B_L</code> ve <code>B_R</code> rocker'a göre +Y dönüşüdür. <code>spin</code> taşıyıcıya göre sol ön, orta, arka ve ardından sağ ön, orta, arka sırasındadır. Konum örnekleri belirli bir sürüş süresini dayatmaz.</p></article><article id="s14"><h1>10 · Petek tekerin rijitliği ve kaya yükü</h1>
+<p><strong>Tasarım kararı.</strong> İki petek levha, yükü düzlemlerinde taşırken oldukça rijit kaldı. Genişliğin ortasına gelen tek kaya, levhalar arasındaki ince kuşağı enine eğebilir. İlk prototipte kuvveti iki levhaya taşıyacak içi boş, enine nervürlü pabucu mevcut dolu pabuçla karşılaştırın. Tekerin engeli sarma kabiliyeti henüz gösterilmedi.</p>
+<p><img alt="Yük altında enine kesit" src="../gorsel/flex.png" /></p>
+<h2>Model ve dayanaklar</h2>
+<p><a href="../src/flex.py">Hesap kodu</a> boşlukları doğrudan <a href="../src/wheels.py">CAD kaynağından</a> okur. Her biri 8 mm kalınlıktaki iki NiTi levhada 20'şer hücreli iki sıra vardır. Dış sıra yarım adım kaydırılmıştır. Tek levhanın 151 mm iç yarıçapı sabit kabul edildi. 285–287 mm kuşak, 230 mm genişliğin tamamı yük taşır varsayımıyla 120 kenarlı halka olarak bağlandı. Her iki levhanın aynı hareketi yaptığı kabul edildi. Hareketi poyraya göre ölçüyoruz.</p>
+<p>Düzlem gerilme çözümü ikinci dereceden altı düğümlü üçgenler ve üç noktalı alan integrasyonu kullanır. Her iki malzemede Poisson oranı 0,33 varsayıldı. <a href="https://www.lidsen.com/journals/rpm/rpm-03-01-009">NiTi tel verilerinden</a> örnek doğrusal modül olarak 40 GPa, duyarlılık hesabı için 75 GPa ve yoğunluk için 6,45 g/cm³ seçildi. <a href="https://maher.com/media/pdfs/ti-6al-4v-datasheet-rev-01.pdf#page=2">Ti-6Al-4V veri sayfası</a> oda sıcaklığında 114 GPa ve 4,43 g/cm³ verir. Levha stoğunun Mars sıcaklığındaki dönüşüm eğrileri ölçülmelidir.</p>
+<p>Kaya ve geniş iz senaryolarında sırasıyla 22 ve 95 mm boyunca kosinüs biçimli düşey yük dağıtıldı. Genişlikler varsayımdır. Yükün tek pabuçtan kuşağa nasıl aktarıldığı ayrıca modellenmelidir. Sonuçlar Δ = Fᵀu / ΣF ile bulunan, temas yükleriyle ağırlıklandırılmış sehimdir.</p>
+<h2>Hesaplanan duyarlılık</h2>
+<table>
+<thead>
+<tr>
+<th>Tek teker yükü</th>
+<th style="text-align: right;">Dar iz, mm</th>
+<th style="text-align: right;">Geniş iz, mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>281 N, rota alt değeri</td>
+<td style="text-align: right;">0,0314</td>
+<td style="text-align: right;">0,0305</td>
+</tr>
+<tr>
+<td>507 N, 820 kg Mars eşit dağılım</td>
+<td style="text-align: right;">0,0566</td>
+<td style="text-align: right;">0,0550</td>
+</tr>
+<tr>
+<td>619 N, rota üst değeri</td>
+<td style="text-align: right;">0,0691</td>
+<td style="text-align: right;">0,0672</td>
+</tr>
+<tr>
+<td>1.340 N, Dünya eşit dağılım</td>
+<td style="text-align: right;">0,1496</td>
+<td style="text-align: right;">0,1455</td>
+</tr>
+</tbody>
+</table>
+<p>Sabit iz biçiminde doğrusal ölçekleme kullanıldı. 619 N altında dar izde 75 GPa kabulü sehimi 0,0381 mm'ye indiriyor. 20.804 düğümden 43.620 düğüme geçişte dar iz sehimi %1,86 arttı. Reaksiyon dengesi 0,0001 N içinde sağlandı. Aynı karşılaştırmada NiTi'nin en yüksek eleman merkezi eşdeğer gerilmesi 9,59 MPa’dan 17,07 MPa’ya çıktı. Keskin köşe tepe değerleri yakınsamadı. Bu gerilmeyle yorulma ömrü veya emniyet katsayısı verilemez.</p>
+<table>
+<thead>
+<tr>
+<th>Altıgen boyut katsayısı</th>
+<th style="text-align: right;">İki levha, kg</th>
+<th style="text-align: right;">Teker, kg</th>
+<th style="text-align: right;">Dar izde 619 N, mm</th>
+<th style="text-align: right;">Geniş izde 619 N, mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0,900</td>
+<td style="text-align: right;">6,61</td>
+<td style="text-align: right;">17,18</td>
+<td style="text-align: right;">0,0329</td>
+<td style="text-align: right;">0,0314</td>
+</tr>
+<tr>
+<td><strong>0,932 · CAD</strong></td>
+<td style="text-align: right;"><strong>5,72</strong></td>
+<td style="text-align: right;"><strong>16,29</strong></td>
+<td style="text-align: right;"><strong>0,0691</strong></td>
+<td style="text-align: right;"><strong>0,0672</strong></td>
+</tr>
+<tr>
+<td>0,950</td>
+<td style="text-align: right;">5,21</td>
+<td style="text-align: right;">15,78</td>
+<td style="text-align: right;">0,1252</td>
+<td style="text-align: right;">0,1228</td>
+</tr>
+</tbody>
+</table>
+<p>Hücre merkezleri sabitken radyal ve açısal boyut birlikte değişir. Kütleler wheels modülündeki parça hacimlerinin toplamıdır. Alüminyum 2,70 ve çelik 7,75 g/cm³ kabul edildi. Motor, mil, yataklar ve mobility modülündeki tahrik flanşı hariç altı teker yaklaşık 97,74 kg gelir. En ince aday yalnız 0,51 kg kazandırıyor ve dar iz sehimini %81 artırıyor. Soğukta yorulma verisi gelene kadar 0,932 başlangıç kesiti korundu.</p>
+<h2>İki ayrı kararsızlık incelemesi</h2>
+<ol>
+<li>İç sıradaki iki komşu boşluk arasında seçilen yaklaşık 3,72 × 8 mm kesitli 33,55 mm boydaki tek bağ için mafsallı Euler yükü π²EI/L² ≈ 12,05 kN. Bağ, narin bir kolon olmayabilir ve iç eksenel kuvveti teker tepkisinden farklıdır. Bu ideal değer tüm tekerin burkulma kapasitesini vermez. Faz dönüşümü, eksantriklik, yerel levha burkulması ve kusurlar dikkate alınmalıdır.</li>
+<li>Enine eğilmenin önemini görmek için kuşağın 95 mm genişlikte bir şeridini 180 mm açıklıkta basit mesnetli düz kiriş kabul ettik. Ortada 619 N ile PL³/(48EI) yaklaşık 10,4 mm, PL/(4I) × 1 mm yaklaşık 440 MPa çıkar. 22 mm şerit varsayımı 45 mm sehim verir ve küçük yer değiştirme yaklaşımını zorlar. Bu hesap pabuç desteğini, eğriliği ve çevresel yük yayılımını ihmal eder. Sonuçlar kuşak modelinin hassasiyetini gösterir ve düzlem çözümüne eklenemez.</li>
+</ol>
+<h2>Sonraki deney</h2>
+<p>NiTi levhaları tel erozyonla kesip yeniden katılaşan yüzey tabakasını kaldırın. Köşe yarıçapını ve ısıl işlemden sonra dönüşüm sıcaklıklarını ölçün. Isı döngülü mekanik tutucuları, Ti kuşak ve pabuç bağlantısını birlikte sınayın. 281, 507 ve 619 N altında düz plaka, pabuç merkezi ve iki pabuç arası kaya konumlarında iki levhayı ve kuşak ortasını ayrı izleyin. Elektrikli sürüşte toz, kayma, sıcaklık ve kalıcı şekil değişimini kaydedin. <a href="../arastirma/08.md">R08</a> ve <a href="../arastirma/11.md">R11</a> uyarınca ağırlık telafisi gevşek zeminin yerçekimi duyarlılığını gidermez.</p>
+<p><a href="../sim/flex.json">Deformasyon alanı</a> milimetre cinsinden X–Z düğümleri, üçgen bağlantıları ve 619 N altındaki iki yer değiştirme alanını içerir. Yalnız çizimde hareket 101 kat büyütüldü.</p></article><article id="s15"><h1>D21 · Enine kuşak ve pabuç seçimi</h1>
+<p><strong>Öneri.</strong> Dolu pabucu, 13 mm ve 7 mm yükseklikte iki sıra içi boş şapka kesitli titanyum nervürle karşılaştırın. 619 N yükte temas konumuna göre en yüksek sehim yaklaşık %39 azalırken doğrudan ana pabuç üstünde sehim yaklaşık %9 artıyor. Bu aday yalnızca hesaplandı. Mevcut <a href="../src/wheels.py">CAD geometrisi</a> dolu pabuç taşıyor.</p>
+<p><img alt="Çevresel konuma göre kuşak esnemesi" src="../gorsel/bridge.png" /></p>
+<h2>Gerçek kesitten sınır modeline</h2>
+<p><a href="#s14">Petek hesabı</a> iki levhanın kendi düzlemlerindeki hareketi inceliyor. Burada 8 mm NiTi levhaların orta düzlemlerini 180 mm aralıklı basit mesnet kabul ettim. Kuşağı çevresi 2π × 286 mm, kalınlığı 2 mm olan açılmış periyodik bir plakayla temsil ettim. Kavis kaynaklı membran etkisi, 25 mm kenar taşmaları ve levha hareketi bu çözümde yok. D10'a doğrudan eklenemez. <a href="https://maher.com/media/pdfs/ti-6al-4v-datasheet-rev-01.pdf#page=2">Ti-6Al-4V verisi</a> için 114 GPa ve 4,43 g/cm³, Poisson oranı için 0,33 varsayıldı.</p>
+<p>İki levhanın ortasındaki 5 × 22 mm eş basınçlı iz, çevrede bir adım boyunca 101 konuma taşındı. 619 N üst yük <a href="#s13">arazi hesabından</a> geliyor. 89,85 mm aralıklı enine kirişler, kuşağa tam bağlı çizgisel rijitliklerdir. Dolu pabucun 8,04 ve 5,40 mm uç genişlikleri ile 13 mm yüksekliği CAD'den yaklaşık düzleştirildi. Adayda iki nervürün her biri 8 mm genişlikte ve 1,2 mm cidarlı. Kuşak alt yüzü kapatıyor. Ana pabuçların ortasına birer kısa nervür ekleniyor.</p>
+<p>Kirchhoff plakasının D = Et³/[12(1−ν²)] rijitliği çevrede Fourier, eksende sinüs açılımıyla çözüldü. Her kirişte ek enerji EI × ∫(∂²w/∂y²)²dy/2 olarak eklendi. Birlikte eğilen kuşak genişliğinin 20 mm olduğu kabulünde, kuşağın kendi eğilme payı düşüldükten sonra ek I değerleri sırasıyla 2.587, 2.054 ve 530 mm⁴. Çevresel harmonik sınırı 240'tan 420'ye, enine sınır 25'ten 45'e çıkarılınca temas sehmi eğrileri arasındaki en büyük fark kaba ağ tepesinin %0,02'sinden küçük kaldı. Bu yakınsama yerel gerilme veya bağ rijitliğini doğrulamaz.</p>
+<h2>619 N altında karşılaştırma</h2>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">Ana pabuç, mm</th>
+<th style="text-align: right;">Adım ortası, mm</th>
+<th style="text-align: right;">En yüksek, mm</th>
+<th style="text-align: right;">Kuşak eksenel eğilme tepe değeri, MPa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dolu pabuç</td>
+<td style="text-align: right;">0,225</td>
+<td style="text-align: right;">0,771</td>
+<td style="text-align: right;">0,771</td>
+<td style="text-align: right;">184</td>
+</tr>
+<tr>
+<td>İki şapka</td>
+<td style="text-align: right;">0,246</td>
+<td style="text-align: right;">0,443</td>
+<td style="text-align: right;">0,470</td>
+<td style="text-align: right;">132</td>
+</tr>
+<tr>
+<td>Kiriş katkısı kaldırılmış</td>
+<td style="text-align: right;">3,938</td>
+<td style="text-align: right;">3,938</td>
+<td style="text-align: right;">3,938</td>
+<td style="text-align: right;">320</td>
+</tr>
+</tbody>
+</table>
+<p>Kirişsiz son satırda sehim kalınlığı aştığı için doğrusal yaklaşım yalnızca hassasiyet göstergesidir. Tek noktalı sert kaya, darbe ve kayma dahil edilmedi. Birlikte çalışan flanş genişliği 10–35 mm arasında değiştirilince dolu model tepe sehmi 0,810–0,744 mm, adayınki 0,530–0,437 mm arasında değişti. Nervür dış lifi gerilmesi nominal 20 mm flanşta 93 MPa'dan 128 MPa'a yükseliyor. Dünya'da 820 kg eşit dağılımlı araç için 1.340 N altında aynı doğrusal model sırasıyla 1,67 ve 1,02 mm tepe sehmi verir.</p>
+<h2>Kararsızlık ve kütle</h2>
+<p><a href="https://ocw.mit.edu/courses/2-081j-plates-and-shells-spring-2007/1bd32d641a2b41ca518591d981405393_lecturenote.pdf#page=80">MIT plaka kararlılığı notundaki</a> dört kenarı basit mesnetli, düzgün basınçlı panel için σcr = kπ²D/(tb²) ve k = minₘ(mb/L + L/mb)² kullanıldı. Açık panel eni b yaklaşık 81,8 mm'den 36,9 mm'ye düşünce ideal eksenel basınç eşiği 254 MPa'dan 1.236 MPa'a çıkıyor. Bu ikinci sayı malzeme akmadan gerçekleşmeyebilir. Gerçek gerilme düzensiz ve eğilme ağırlıklıdır. Burkulma eşiğinin tablodaki yüzey gerilmesine oranı emniyet katsayısı olarak kullanılamaz.</p>
+<p>228 mm uzunlukta 20 dolu trapez pabuç 1,764 kg, 20 yüksek ve 20 alçak şapka toplamı 1,241 kg hesaplandı. Bağlantılar hariç tasarruf teker başına 0,523 kg, altı tekerde 3,14 kg. Yeni kaynak boyu, kısmi ayrılma, boşlukta taş birikmesi ve çekiş değişimi test edilmeli. İlk deneyde sıcak ve soğuk çevrim sonrası levha ortasında ve kenar taşmasında kaya yükü uygulayın. Kuşak sehim haritası ile kaynak kökü gerinimini birlikte ölçün.</p>
+<p><a href="../src/bridge.py">Çözüm kaynağı</a> · <a href="../sim/bridge.csv">Dört yük ve konum taraması</a></p></article><article id="s16"><h1>D09 · AÇI hareketli algılayıcı direği</h1>
+<h2>Mekanik düzen</h2>
+<p>Kolonun tabanı ön sol güverteye oturur. Menteşe merkezinin yüksekliği, katlandığında optik başlık ile servis kapakları arasında boşluk bırakmak için 1.230 mm seçildi. Direk borusu karbon kompozit, uç bağlantıları titanyum ve alüminyum adayıdır. Dış çapı 70 mm, iç çapı 63 mm olan borudaki birincil kablo kanalı ve kelepçeli dış yedek hat ayrı güzergâhlardadır. Çift taraflı alt yatak, içi boş mil ve kama kilidi, motor üzerindeki sürekli tutma yükünü azaltmayı amaçlar. Rulman iç elemanları, dişli profilleri, hareketli kablo kıvrımları ve kilidin iç hareketi ayrıntılandırılmamıştır.</p>
+<table>
+<thead>
+<tr>
+<th>Grup</th>
+<th>Sabit üst grup</th>
+<th>Açık durum eksen noktası, mm</th>
+<th>Hareket</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MAST</td>
+<td>BODY</td>
+<td>(650, 330, 1230)</td>
+<td>+Y etrafında −90° park, 0° açık</td>
+</tr>
+<tr>
+<td>PAN</td>
+<td>MAST</td>
+<td>(650, 330, 1980)</td>
+<td>Yerel +Z etrafında ±175°</td>
+</tr>
+<tr>
+<td>TILT</td>
+<td>PAN</td>
+<td>(650, 330, 2180)</td>
+<td>Yerel +Y etrafında −40° yukarıdan +65° aşağıya</td>
+</tr>
+</tbody>
+</table>
+<p>Menteşeden eğim eksenine 950 mm vardır. Başlıkta alıcı ile eş eksenli lidar, iki spektral kamera ve 340 mm tabanlı stereo çift bulunur. Nötr pozda ışın (756, 330, 2180) mm noktasından +X yönünde çıkar. Azimut ve eğim sıfırda kilitlenmeden katlanmaya izin verilmez. İniş sistemi uzaklaştıktan ve araç durduktan sonra park kilidi serbest kalır. Katlama tahriki direği dik konuma getirir. İki bağımsız konum bilgisi ve kilit sensörü uyuşursa tarama başlar. Tutarsızlıkta hareket kesilir. Kablo birikimini önlemek için azimut yazılımla sınırlandırılır. Tam çevre için arka 10° sektörde aracın yön değiştirmesi gerekir.</p>
+<h2>Geometrik denetim</h2>
+<p>100 katı bileşen, 58 geometrik tanım ve üç mafsal üretildi. OpenCascade ile katı geçerliliği kontrol edildi. Başlık parkta X = −372…−232 mm, Y = 75…585 mm, Z = 1152…1343 mm aralığında kalır. Gövde üzerindeki servis kapağı tutucularının üst sınırı 1.111 mm olduğundan düşey fark en az 41 mm’dir. Katlanma −90° ile 0° arasında 15° adımlı yedi pozda incelendi. Azimut ve eğim sıfırken direk içindeki ve şasiyle arasındaki sınırlayıcı kutuları örtüşen adaylara toplam 250 ortak hacim işlemi uygulandı. 0,001 mm³ üzerinde katı çakışması görülmedi. Bu kontrol diğer sistemleri, sürekli hareketi, toleransları, kablo bükülmesini veya titreşimi kapsamaz.</p>
+<h2>Derinlik ve tarama hesabı</h2>
+<p><a href="../arastirma/18.md">Stereo araştırması</a> ve <a href="../arastirma/19.md">lidar araştırması</a> doğrultusunda paralel optik eksenler için merkez açısal adımı 310 µrad/piksel ve eşleme belirsizliği 0,5 piksel varsayıldı. Doğrultulmuş stereo görüntüde uzaklık belirsizliği σZ ≈ Z² × 0,000310 × 0,5 / 0,340 olur. Lidar örnek aralığı, ışına dik yüzey için Z tan(Δθ) bağıntısıyla hesaplanır.</p>
+<table>
+<thead>
+<tr>
+<th>Menzil</th>
+<th>Stereo σZ</th>
+<th>Lidar 0,2°</th>
+<th>Lidar 0,08°</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5 m</td>
+<td>11,4 mm</td>
+<td>17,5 mm</td>
+<td>7,0 mm</td>
+</tr>
+<tr>
+<td>10 m</td>
+<td>45,6 mm</td>
+<td>34,9 mm</td>
+<td>14,0 mm</td>
+</tr>
+<tr>
+<td>20 m</td>
+<td>182,4 mm</td>
+<td>69,8 mm</td>
+<td>27,9 mm</td>
+</tr>
+</tbody>
+</table>
+<p>20 m uzakta 100 mm genişliğindeki bir engel ince taramada yaklaşık 3,6 örnek aralığı kaplar. Açısal örnekleme tek başına menzil doğruluğunu veya engel tespitini kanıtlamaz. Başlık kaba yönelmeyi, iç tarayıcı ince süpürmeyi üstlenir. 60° × 20° pencereyi 0,2° adımla, uç noktalar dahil taramak 301 × 101 = 30.401 ölçüm gerektirir. Saniyede 20.000 geçerli dönüş hedefiyle salt toplama süresi en az 1,52 saniyedir. Aynı pencereyi 0,08° ile taramak 9,43 saniyeye çıkar. Bu nedenle ayrıntılı tarama şüpheli hücrelerle sınırlanır. Bekleme, ayna dönüşü ve eksik veriler süreyi artırır.</p>
+<p>Senkron enkoder ve atalet verileriyle ölçümler araç çerçevesine taşınır. Tozdan erken dönüş, düşük doku veya çelişen derinlik durumunda hücre bilinmeyen sayılır ve koridor yeniden taranır. Optik pencere kirlenmesini havadaki tozdan ayırmak için düşük basınçlı CO₂ odasında açık ve koyu hedefler, farklı geliş açıları ve ayrı kirlenme seviyeleri gerekir. Soğukta açılma torku, kilit tekrar edilebilirliği, odak kayması, kör alan, yanlış alarm ve engel kaçırma oranları fiziksel deney bekler.</p></article><article id="s17"><h1>KIZILİZ 5R · Eklem ve takım kesiti</h1>
+<p>Katlı kolun <a href="../src/arm.py">parametrik modülü</a> 139 katı içerir. Beşi sabit azimut yatak grubunda, 134'ü sırasıyla 18, 40, 40, 17 ve 19 parçalı beş hareketli grupta bulunur. Kaidenin oturma yüzeyi Z = 800 mm'dedir. İlk iki eksen (1160, −400, 930) mm noktasında kesişir. 830 ve 755 mm uzunluğundaki bağlantılar, katlanırken aynı hacme girmemeleri için mafsal orta düzleminden karşılıklı 50 mm kaçık yerleştirildi. Bileğin merkezinden temas ucuna 280 mm vardır.</p>
+<table>
+<thead>
+<tr>
+<th>Grup</th>
+<th>İşlev</th>
+<th>Katlı yön</th>
+<th style="text-align: right;">Mutlak sıfıra göre katlı açı</th>
+<th style="text-align: right;">CAD bağıl sınırı</th>
+<th style="text-align: right;">Aday oran</th>
+<th style="text-align: right;">Motor momenti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td>Yön</td>
+<td>+Z</td>
+<td style="text-align: right;">90°</td>
+<td style="text-align: right;">−205…25°</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">1,08 N·m</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>Omuz</td>
+<td>+X</td>
+<td style="text-align: right;">18°</td>
+<td style="text-align: right;">−98…82°</td>
+<td style="text-align: right;">160</td>
+<td style="text-align: right;">3,13 N·m</td>
+</tr>
+<tr>
+<td>A3</td>
+<td>Dirsek</td>
+<td>+X</td>
+<td style="text-align: right;">−162°</td>
+<td style="text-align: right;">−2…154°</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">2,08 N·m</td>
+</tr>
+<tr>
+<td>A4</td>
+<td>Bilek</td>
+<td>+X</td>
+<td style="text-align: right;">54°</td>
+<td style="text-align: right;">−179…71°</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">1,15 N·m</td>
+</tr>
+<tr>
+<td>A5</td>
+<td>Takım dönüşü</td>
+<td>−Z</td>
+<td style="text-align: right;">0°</td>
+<td style="text-align: right;">−175…175°</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">0,44 N·m</td>
+</tr>
+</tbody>
+</table>
+<p>Motor momentleri, <a href="#s18">kol yük hesabındaki</a> aday çıkış hedeflerinin oran ve varsayılan verime bölünmesiyle bulundu. A1–A4 için dalga dişli kademesinde %60, A5 için planet kartuşta %75 verim alındı. Stator, çıkış mili, yatak, kodlayıcı ve redüktör paket geometrileridir. Diş biçimleri ve küçük iç elemanlar ayrıca tasarlanmalıdır. Soğukta kalkış, fren tutma, boşluk ve tork–hız sınırları henüz ölçülmedi.</p>
+<h2>Yük ve kablo yolu</h2>
+<p>Takım tepkisi yük hücresinden bilek taşıyıcısına ve çapraz makaralı çıkış yataklarına, karbon tüpler üzerinden kaideye geçer. Ø44/36 mm tüpe 300 N·m saf eğilme uygulandığında π(44⁴−36⁴)/64 = 101.536 mm⁴ kesit atalet momenti ve yaklaşık 65 MPa nominal dış lif gerilmesi çıkar. Bu homojen kiriş hesabı, tabakalı malzeme dayanımına veya yapıştırma bileziğinin güvenliğine kanıt oluşturmaz. Eksen kaçıklığı nedeniyle burulma ve bağlantılarda soyulma ayrıca sınanmalıdır.</p>
+<p>Örgü iki uç fişi arasında üç kelepçeyle taşınır. Omuz, dirsek ve bilek milindeki Ø32 mm geçiş, servis payı için ayrılmıştır. Esnek kablo halkalarının gerçek eğilme yarıçapı ve toz labirenti ömrü çevrim testinde belirlenmelidir.</p>
+<h2>Numune ve doğrulama</h2>
+<p>Mikroskop ve Raman optikleri kesici merkezinden 43 mm uzaktadır. Merkezleme pimi, dişli oyucu ve içi boş mil tek takım halinde ±175° sınırı içinde salınır. Örnek görevde 165° ileri ve geri tarama vardır. Yaklaşık 79 mm uzunluğundaki Ø20 mm iç boşluk tek başına 24,8 cm³ brüt hacim verir. Hareket hesabındaki 0,5 kg dönüş yükü yapısal bir sınama yüküdür. Kesici ilerlemesi, çapak tutulması, kartuşa madde geçişi ve kapak sızdırmazlığı deney gerektirir.</p>
+<p>OpenCascade ile 94 farklı geometri geçerlilik kontrolünü geçti. İlk kontrolde altı kelepçe pabucu ve dört fişin çakışması bulunup geometrileri düzeltildi. Son kontrolde üçgen sınır kutuları ile aday çiftler seçildi, katı ortak hacmi 0,001 mm³ üzerinde olan çift aranarak katlı duruşta tüm kol, sonra 50, 65, 80, 95, 110, 117, 145, 158, 169 ve 180. karelerde farklı kol grupları karşılaştırıldı. Bu örneklerde kesişim görülmedi. Araç donanımı ve sürekli hareket süpürmesi bu teste dahil değildir. <a href="../sim/arm.json">Hareket kaydındaki</a> 361 konumda CAD eksen dönüşlerinden türetilen uç koordinatları ile kayıt arasındaki en büyük fark 0,00000182 mm oldu. Bu değer sayısal tutarlılığı gösterir. Gerçek konum hassasiyeti için esneme, sensörler ve mekanik boşluk değerlendirilmelidir.</p></article><article id="s18"><h1>Beş eksenli kol ve eğimli yüzeyden numune alma</h1>
+<p><strong>Ön tasarım kararı.</strong> 54 kg kolu taşıyan omuz için 300 N·m çıkış momenti hedefleniyor. Mars’ta seçilen hareket boyunca en yüksek statik yük 147,3 N·m. Aynı yörünge Dünya’da 389,3 N·m gerektiriyor. Dünya düzeneğinde uzuvlar ve takım ayrı ayrı hafifletilmeli. Motor yeterliliği için ayrıca sürtünme ve ivme ölçümü gerekli.</p>
+<p><img alt="Numune hareketi ve eklem momentleri" src="../gorsel/arm.png" /></p>
+<h2>Geometri ve hareket</h2>
+<p>Milimetre cinsinden omuz (1160, −400, 930). X öne, Y sola ve Z yukarı yöneliyor. Yatay yön açısı ψ, omuz θ, dirsek δ, bilek β ve takım dönüşü γ sırasıyla Z, yerel −Y, −Y, −Y ve takımın +X ekseni çevresinde ölçülüyor. Beş açının mekanik sınır varsayımları derece cinsinden [−115, 115], [−80, 100], [−164, −8], [−125, 125] ve [−175, 175]. Katlı konum (90, 18, −162, 54, 0).</p>
+<p>İleri çözümde q yükselişindeki doğrultu v(q) = (cos ψ cos q, sin ψ cos q, sin q). Uç konumu omuz + 830 v(θ) + 755 v(θ+δ) + 280 v(φ), burada φ = θ+δ+β. Takım ekseni etrafındaki dönüş ucu yerinden oynatmaz. Beş eksen, takımın bağımsız bir yanal eğim almasına izin vermez.</p>
+<p>Ters çözümde ψ = atan2(Δy,Δx). İstenen takım eğiminden bilek koordinatları r = hypot(Δx,Δy) − 280 cos φ ve h = Δz − 280 sin φ bulunur. δ = −acos[(r²+h²−830²−755²)/(2×830×755)] ve θ = atan2(h,r) − atan2(755 sin δ,830+755 cos δ). Bilek β = φ−θ−δ. Erişim dışı kosinüs değerleri ve limit ihlalleri reddedilir. Açık zincirin toplam boyu 1865 mm’dir. Dirseğin −8° durağı tam doğrulmayı önler. 75.000 rastgele eklem örneğinde bütün link uçları X &gt; 1000 ve Z ≥ 0 koşulunu sağladığında 100 mm kenarlı 11.262 ayrı hücreye uç erişti. Bu 11,262 m³ hücre kapsamı örnekleme yoğunluğuna bağlıdır. Hücrelerin tümü çarpışmasız çalışma alanı sayılmaz.</p>
+<p>Önce katlı kolun yönü 90°’den 13°’ye döner. Açılan kol son 205 mm’yi −80° eğimli doğrunun üzerinde ilerler. 205 mm yarıçaplı küresel kaya modelindeki hedef (2485,14, −94,07, 195,00) mm’dir. Temas duruşu (13, 8,01, −57,59, −30,41, 0) derece. Takım 165° dönüp geri gelir. 300 s içindeki 361 kaydın 158–202 arası sıfır tabanlı karelerinde uç konumu hatası 0,000001 mm’den küçüktür. Bu yalnızca çözümün sayısal tutarlılığıdır. Görevde numune alma sırasında kaya kırılması, takımın iç beslemesi ve kapsül aktarımı modellenmedi. Uçta net 0,5 kg ilave yük taşındığı varsayıldı. Hareket interpolasyonu 10u³−15u⁴+6u⁵ kullanır.</p>
+<h2>Çarpışma ve denge incelemesi</h2>
+<p>Kapsül yarıçapları 75, 70 ve 65 mm. Son 105 mm’de takım zarfı uca doğru sıfıra iner. Merkez çizgilerinde en çok 5 mm aralıklı örnekler alındı. Gövde kutusu 2000 × 1400 × 450 mm, alt yüzü 650 mm yüksekte. Tekerler 600 mm çaplı ve 230 mm genişlikte altı silindir. Hareket boyunca <strong>örneklenmiş</strong> minimum açıklıklar gövdede 85,0 mm, tekerlerde 572,6 mm, zeminde 179,6 mm ve üst kol ile takım arasında 93,3 mm. Kaya ile en küçük uzaklık temas anında sıfır. Mafsal komşuları, sabit kaide bağlantısı, hortumlar, kablo payı, ek çıkıntılar ve zaman örnekleri arasındaki olası temaslar için gerçek katı modelle süpürme testi gerekiyor.</p>
+<p>Kütleler omuzda 10 kg, üst kol merkezinde 17 kg, ön kol merkezinde 15 kg ve takım merkezinde 12 kg. 820 kg toplamın katlı merkezi (0, 0, 820) mm kabul edildi. Bu referans ile hareket boyunca ileri kayma en çok 47,85 mm ve sağa kayma 15,44 mm. Altı teker düz zemindeyken 2200 × 2220 mm destek dikdörtgeni içinde düşey tepki bileşkesinin en yakın kenara uzaklığı en az 1052 mm çıktı. Hesap ağırlık ve dış temas momentlerini zeminde dengeledi. Eğim, tek teker yük kaybı ve kayma için bu sonuç yeterli değildir.</p>
+<h2>Çıkış momentleri ve taşıma kapasitesi</h2>
+<p>Her eksende moment, ilgili mafsaldan sonraki kütlelerin ağırlıkları ile uç tepkilerinin moment toplamının eksene izdüşümü. Temas sırasında 30 N eksenel kaya tepkisi ve ±4 N·m takım direnci uygulandı. Kaya tepki kuvveti bu duruşta omzu kısmen boşaltır. Aşağıdaki hedefler birer boyutlandırma varsayımıdır.</p>
+<table>
+<thead>
+<tr>
+<th>Eksen</th>
+<th style="text-align: right;">Mars tepe N·m</th>
+<th style="text-align: right;">Dünya tepe N·m</th>
+<th style="text-align: right;">Aday çıkış N·m</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yön</td>
+<td style="text-align: right;">3,94</td>
+<td style="text-align: right;">3,94</td>
+<td style="text-align: right;">65</td>
+</tr>
+<tr>
+<td>Omuz</td>
+<td style="text-align: right;">147,26</td>
+<td style="text-align: right;">389,27</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr>
+<td>Dirsek</td>
+<td style="text-align: right;">45,32</td>
+<td style="text-align: right;">119,80</td>
+<td style="text-align: right;">150</td>
+</tr>
+<tr>
+<td>Bilek</td>
+<td style="text-align: right;">1,17</td>
+<td style="text-align: right;">3,10</td>
+<td style="text-align: right;">55</td>
+</tr>
+<tr>
+<td>Takım</td>
+<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">12</td>
+</tr>
+</tbody>
+</table>
+<p>Temassız, yatay tam uzanma üst sınırında omuz ağırlık momenti 3,71 × (17 × 0,415 + 15 × 1,2075 + 12 × 1,725) = 170,17 N·m. 1,5 yük çarpanı altında ilave yük sınırı (300/1,5 − 170,17)/(3,71 × 1,865) ≈ 4,31 kg. Aynı yöntem dirsekte yaklaşık 10,2 kg, bilekte 26 kg verir. Omuz belirleyici. En olumsuz doğrultuda 30 N yanal temas 55,95 N·m daha ekleyebilir. Bu nedenle yük sınırı temas sırasında kullanılamaz. Yük sensörü, akım limiti ve otomatik geri çekilme deneyi gerekir.</p>
+<p><a href="../src/ik.py">Hesap ve üretim kodu</a> · <a href="../sim/arm.json">Hareket örnekleri</a> · <a href="../sim/arm.csv">Moment, denge ve konum kayıtları</a> · <a href="../arastirma/16.md">Eklem araştırması</a> · <a href="../arastirma/17.md">Numune yönetimi</a></p></article><article id="s19"><h1>D07 · İniş kademesi ve yük yolları</h1>
+<p><strong>Yerleşim.</strong> Dört eğimli sehpanın her biri iki motor paketi taşır. Sehpa kuvvetleri ikişer payandadan çevre kirişlerine, üç tambur köprüsüne ve araçtaki çift kesmeli pimlere gider. İki yandaki irtifa radarları ve optik başlıklar kademe merkezinden 860 mm uzaktadır. Görüş alanının askıdaki araç tarafından kısmen kapanması ve toz gerisaçılımı ışın izleme ve uçuş deneyi gerektirir. Merkezdeki çift atalet birimi, güverte üzerindeki iki tank dış zarfından ayrı yerleştirildi.</p>
+<p>Sekiz açık çan, ölçüm bileziği ve üst flanşlar yalnızca yerleşim modelidir. Dışa eğim 15°, çıkışların izdüşümleri x = ±890 ve ±1190 mm, y = ±1300 mm, z = 1660 mm. Dört motorlu aşamada dıştaki x = ±1190 mm grubunun açık kaldığı varsayılır. İtki ve sarf hesabı <a href="#s25">D02</a> içindedir. Isıl akı, egzozun araca ve zemine etkisi, tek motor arızası, yönelim denetimi ve uçuş onayı bu geometriyle çözülemez.</p>
+<h2>Askı yüklerinin düzeltilmesi</h2>
+<p>Araç üzerindeki üç Y doğrultulu pim ekseninin merkezleri mm cinsinden (760, −620, 1180), (760, 620, 1180), (−850, 0, 1180). Halatlar düşey ve momentler dengedeyse toplam P yükünün arka askıdaki payı (760 − xG)/1610 olur. Her ön askının payı (850 + xG)/3220 ± yG/1240. İşaret aynı taraftaki askı için artıdır. Kütle merkezinin izdüşümü bu üçgenin dışına çıkarsa askılardan biri boşalır. Bu durumda doğrusal dağılım geçersizdir.</p>
+<table>
+<thead>
+<tr>
+<th>Durum</th>
+<th style="text-align: right;">Ön sol</th>
+<th style="text-align: right;">Ön sağ</th>
+<th style="text-align: right;">Arka</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>xG = yG = 0 için pay</td>
+<td style="text-align: right;">%26,40</td>
+<td style="text-align: right;">%26,40</td>
+<td style="text-align: right;">%47,20</td>
+</tr>
+<tr>
+<td>820 kg, Mars, sabit hız</td>
+<td style="text-align: right;">803 N</td>
+<td style="text-align: right;">803 N</td>
+<td style="text-align: right;">1.436 N</td>
+</tr>
+<tr>
+<td>D02 nominal tepe toplamı 3 × 1.321 N ile yaklaşık</td>
+<td style="text-align: right;">1.046 N</td>
+<td style="text-align: right;">1.046 N</td>
+<td style="text-align: right;">1.871 N</td>
+</tr>
+</tbody>
+</table>
+<p>Son satır aynı ivme profilini kullanır ve halat başına eşit yük kabulünü düzeltir. Yanal salınım etkisi eklenmemiştir. D02’nin birleşik olumsuz örneğinde bir askı zaten %50 yük alır. 2.180 N yük ve 75 mm etkin yarıçapta makara üzerindeki yük momenti 163,5 N·m. Gerçek yük dağılımı katlı konumdaki kütle merkezi, şasi esnekliği, kablo boşluğu ve tambur eşzamanlama hatasıyla yeniden hesaplanmalıdır.</p>
+<h2>Kablo düzeni ve ayrılma</h2>
+<p>DR0, DR1 ve DR2 tamburları −Y ekseninde döner. 7.000 mm açılma için θ = ℓ/75 radyan, yaklaşık 14,85 tur gerekir. 8 mm çap varsayımıyla 15 tur 120 mm yer kaplar. 124 mm net tamburda yalnız 4 mm pay kalır. Kılavuz toleransı, halatın ezilmesi ve ilk sarım ankrajı için bu pay dar olabilir. Üretim öncesi döşeme deneyi, daha geniş tambur veya ayrı ankraj oluğu gerekir. Nominal frenleme işinin 21,3 kJ oluşu ısıl çevrim testine girdidir. Sistem, <a href="../arastirma/04.md">R04’teki değişken yarıçaplı fren</a> yerine ilk kinematik çözümde sabit yarıçap kullanır. Tek kat sarımda açılma ile açı doğrusal kalır.</p>
+<p>SKY ile BODY arasındaki 0–7.000 mm kızak ilişkisi yalnız askı uzamasını temsil eder. Gerçekte bu iki araç arasında rijit ray yoktur. LINES başlangıç konumunun referansıdır. Katı çubuk gibi uzamaz. Filmin esnek hatları hareket eden kademe ile üç pim arasına yeniden çizilir. Elektrik hattı x = −850, y = 100 mm konumundadır. Araç yükünün tekerleklere geçtiği bağımsız doğrulandıktan sonra mekanik ve elektrik ayrılma geri bildirimleri birleştirilir. Kopma düzeneğinin içi, ilk rijit uçuş kilidi ve hat toplama kaseti ayrıntıları fiziksel prototipte çözülmelidir. Tek hattın takılı kalması halinde ayrılma manevrasına geçiş ayrıca sınanmalıdır.</p>
+<h2>Tasarım değişiklikleri ve sınırlar</h2>
+<p>İlk iki tankın silindirik dış zarfı toplam 242 L idi. İki adet Ø480 × 1.080 mm gövdeyle bu değer 391 L oldu. Temsilî 1 kg/L yoğunlukta 340 kg taşıma için yalnız silindirik zarfın %87’si gerekir. İç cidar, yalıtım, boşluk ve kullanılamayan kalıntı ayrı doğrulanmalıdır. Tanklar dış örtüleriyle gösterildiği için CAD hacminden kademe kütlesi çıkarılamaz. 510 kg kuru bütçe ve 340 kg sarf bütçesi sistem girdileridir.</p>
+<p>İlk katı denetiminde arka tambur yatağı ile göbek hattı freni 12,83 cm³ kesişti. Yatak genişliği 124 mm’den 100 mm’ye düşürüldü. Düzeltmeyle bu ikili arasında 5 mm yatay açıklık kaldı. Bu yerel kontrol, taşıyıcıların dayanımı veya hareketli düzenin tüm strokta boşluk garantisi değildir.</p>
+<p>Son sürümde 196 parça örneğinin 51 benzersiz geometrisi OpenCascade katı geçerlilik sınamasını geçti. Nominal istasyonda üçgen ağ sınır kutuları çakışan çiftlerin BRep ortak hacmi denetlendi. Alt montaj içinde 0,01 mm³ üzeri kesişim saptanmadı. Çevreleyen kutunun yaklaşık yatay boyutu 2.644 × 2.818 mm, tavan kotu 2.726 mm’dir. Araç, dış kapsül ve açılım süpürme hacmi bu sınamanın dışında kalır.</p></article><article id="s20"><h1>D20 · Atmosferik giriş ve paraşütten motorlu inişe geçiş</h1>
+<p><strong>Devir koşulu henüz sağlanmıyor.</strong> Filmdeki 20 m paraşütle, 16 g/m³ yüzey yoğunluğu kabulünde motorlar 1.400 m’de devreye girerken düşey hız 87,43 m/s, kalan yatay hız 6,69 m/s. <a href="#s25">D02 iniş hesabı</a> burada 80 m/s ve sıfır yatay hızla başlıyor. Bu iki çözümü kesintisiz uçuş kanıtı olarak kullanamayız. 22 m eşdeğer çapta düşey koşul sağlansa bile 3,43 m/s yatay hız kalıyor.</p>
+<p><img alt="Giriş ve motorlu inişe geçiş" src="../gorsel/entry.png" /></p>
+<h2>Kapsül boşluğu ve giriş kütlesi</h2>
+<p><a href="#s21">Kütle tahmininden</a> itibaren 831,41 kg yüzey aracı, 590,37 kg kuru platform ve 340 kg akışkan 1.761,78 kg eder. Arka kabuk, paraşüt ve destekler için 480 kg, ön koruma için 520 kg yer ayırdım. Bunlar öngörü, tartım yapılmadı. Giriş kütlesi 2.761,78 kg, ön kalkan sonrasında 2.241,78 kg. 5,24 m kabukta Cᴅ = 1,45 varsayımıyla balistik katsayı m/(CᴅA) = 88,3 kg/m². <a href="https://ntrs.nasa.gov/api/citations/20070016022/downloads/20070016022.pdf?attachment=true#page=3">MSL’nin yaklaşık 140 kg/m² referansıyla</a> aradaki fark, görevlerin giriş yörüngelerini doğrudan eşitlemeyi engeller.</p>
+<p>Film geometrisindeki arka kabuk profili ve ön kalkanın arka yüzü ile 1.240 CAD parçasının üçgen ağı köşelerini aynı eksene yerleştirdim. Direk −90°, kızak +100 mm, kabuk tabanı araç referansının 0,80 m altında. En büyük araç yarıçapı 1,873 m. En küçük yatay pay 112 mm, ön kalkan tarafındaki en küçük düşey pay 335 mm. Yalnız radyal profil ölçeklenirse sıfır payla yaklaşık 4,94 m çap gerekir. Bu bir köşe taraması. Kalınlık, iç kirişler, paketli paraşüt, ayırma mekanizmaları, titreşim ve eğik yüzeye dik açıklık hesaba girmedi. 112 mm radyal bütçe tüketildiğinde çap veya profil değişmeli.</p>
+<h2>Yöntem ve tarama</h2>
+<p>Başlangıç irtifası 125 km kabul edildi. Hız 5.334 m/s ve uçuş hattı açısı −15,5° değerlerini <a href="../arastirma/02.md">R02’deki Mars 2020 kaynaklarından</a> aldım. Model dönmeyen küresel bir gezegende iki hız bileşenini ve irtifayı sayısal tümleştiriyor. Yarıçap 3.390 km, yüzeyde g = 3,71 m/s², atmosfer ρ = ρ₀ exp(−h/10.800 m). Yukarı etkin kaldırma/sürükleme oranı girişte 0,10, paraşütte sıfır. Hava hızı 414,22 m/s’ye gelince 1,67 s içinde sürükleme alanı doğrusal artıyor. Ön kalkan 144,9 m/s’de ayrılıyor. Bunlar karşılaştırma eşikleri. Gerçek atmosfer ve uçuş bilgisayarı tetikleri modellenmedi.</p>
+<p>Paraşüt için sabit etkin Cᴅ = 0,55 ve nominal daire alanı, kalkan sonrası kapsül için 10 m² ek sürükleme alanı seçtim. <a href="https://ntrs.nasa.gov/api/citations/20130012762/downloads/20130012762.pdf?attachment=true#page=4">NASA MSL paraşüt modelinde</a> alan salınımı, şişme ve Mach etkileri ayrı ele alınır. Buradaki basitleştirmede arka kabuk ayrılınca motorlara kadar 1 s sürüklemesiz düşüş kabul edilir. Ayrılma yüksekliği bu sürenin sonunda 1.400 m kalacak şekilde belirlenir. CSV’deki evreler 0 giriş, 1 paraşüt ve ön kalkan, 2 paraşüt ve arka kabuk, 3 motor devridir.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Yüzey yoğunluğu g/m³</th>
+<th style="text-align: right;">20 m açılma irtifası m</th>
+<th style="text-align: right;">20 m kalkan ayrılma irtifası m</th>
+<th style="text-align: right;">20 m düşey / yatay hız m/s</th>
+<th style="text-align: right;">24 m düşey hız m/s</th>
+<th style="text-align: right;">80 m/s düşey için çap m</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">12,0</td>
+<td style="text-align: right;">6.248</td>
+<td style="text-align: right;">4.284</td>
+<td style="text-align: right;">93,65 / 31,59</td>
+<td style="text-align: right;">82,37</td>
+<td style="text-align: right;">24,91</td>
+</tr>
+<tr>
+<td style="text-align: right;">14,5</td>
+<td style="text-align: right;">8.247</td>
+<td style="text-align: right;">6.302</td>
+<td style="text-align: right;">90,85 / 11,90</td>
+<td style="text-align: right;">77,16</td>
+<td style="text-align: right;">23,09</td>
+</tr>
+<tr>
+<td style="text-align: right;">16,0</td>
+<td style="text-align: right;">9.286</td>
+<td style="text-align: right;">7.352</td>
+<td style="text-align: right;">87,43 / 6,69</td>
+<td style="text-align: right;">73,61</td>
+<td style="text-align: right;">22,00</td>
+</tr>
+<tr>
+<td style="text-align: right;">18,5</td>
+<td style="text-align: right;">10.819</td>
+<td style="text-align: right;">8.899</td>
+<td style="text-align: right;">81,64 / 2,57</td>
+<td style="text-align: right;">68,47</td>
+<td style="text-align: right;">20,43</td>
+</tr>
+</tbody>
+</table>
+<h2>Karar ve sınamalar</h2>
+<p>Nominal 20 m koşulunda tepe dinamik basınç yaklaşık 8,29 kPa. En büyük zaman adımını 1 s’den 0,2 s’ye düşürmek devir hızını 0,01 m/s’den az değiştirdi. Fiziksel belirsizlik daha büyük. Cᴅ = 0,45 ve 0,65 için düşey sonuçlar 95,56 ve 80,90 m/s. Giriş boyunca yukarı kaldırma oranını sıfır, 0,10 ve 0,15 aldığımızda paraşüt eşiği sırasıyla 3,89, 9,29 ve 12,08 km’de görülüyor. Dolayısıyla <a href="../arastirma/05.md">R05 görsel konumlama</a> için kalan süre de değişir. <a href="../arastirma/06.md">R06 yoğunlukları</a> irtifa profilini tek başına tanımlamaz.</p>
+<p>22–25 m sınıfını 20 m ile birlikte sınayın. Çapı büyütmek paket hacmini, taşıyıcı yükünü ve kütleyi değiştirir. 12 g/m³ için 24,91 m çözümünde bile yaklaşık 12 m/s yatay hız var. Motorlu fazı bu iki bileşenle, rüzgâr ve eğim dağılımı altında yeniden bağlamak gerekir. Dünya’da aynı kütlenin ağırlığı Mars’ın 2,64 katıdır. Yalnız düşüş yüksekliğini eşlemek yerine yüksek irtifada Mach sayısı ve dinamik basıncı birlikte ölçen açılma testleri, ayrıca kabuk oturma mastarı, ısıl koruma, kalkan ayrılması ve tekrar temas deneyleri gerekir. Bu taramada aerotermal yük, kapsül dönüşleri, askı dinamiği ve yanal hedefleme çözülmedi.</p>
+<p><a href="../src/entry.py">Tümleme kodu</a> · <a href="../sim/entry.csv">Zaman serileri</a></p></article><article id="s21"><h1>D11 · Kütle, yük yolları ve sol boyunca enerji</h1>
+<p><strong>Kapsam.</strong> D11, ilk tahsisleri ve üç solluk ısıl hesabı korur. Dolu zarf sütunu, ana montajdaki tüm R2 parçalarıyla yeniden hesaplandı. Güncel uçuş kütleleri ve kabul ölçütleri <a href="#s2">D30 incelemesinde</a> yer alır.</p>
+<p><strong>Kütle bütçesi henüz kapanmadı.</strong> 820 kg, hareket ve iniş hesaplarında kullanılan tasarım hedefi. Parçaların CAD malzeme etiketleri tüm hacme uygulandığında yüzey aracında 1285.6 kg eşdeğeri elde ediliyor. 465.6 kg fark, hem zarf modelleme hem hafifletme işidir. Gerçek kütleyi belirlemek için içi boş ekipman modelleri, tedarikçi verileri ve tartım gerekir. Bu çalışmadaki yük değerleri tahsise bağlıdır.</p>
+<p><img alt="Kütle ve güç karşılaştırması" src="../gorsel/budgets.png" /></p>
+<h2>Tahsis ve hacim denetimi</h2>
+<table>
+<thead>
+<tr>
+<th>Birim</th>
+<th style="text-align: right;">Tahsis kg</th>
+<th style="text-align: right;">Dolu zarf kg</th>
+<th style="text-align: right;">Fark kg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gövde</td>
+<td style="text-align: right;">386.05</td>
+<td style="text-align: right;">899.1</td>
+<td style="text-align: right;">+513.0</td>
+</tr>
+<tr>
+<td>Yürüyüş</td>
+<td style="text-align: right;">158.00</td>
+<td style="text-align: right;">199.2</td>
+<td style="text-align: right;">+41.2</td>
+</tr>
+<tr>
+<td>Tekerler</td>
+<td style="text-align: right;">120.00</td>
+<td style="text-align: right;">97.7</td>
+<td style="text-align: right;">-22.3</td>
+</tr>
+<tr>
+<td>Direk</td>
+<td style="text-align: right;">35.00</td>
+<td style="text-align: right;">40.5</td>
+<td style="text-align: right;">+5.5</td>
+</tr>
+<tr>
+<td>Kol</td>
+<td style="text-align: right;">54.00</td>
+<td style="text-align: right;">23.4</td>
+<td style="text-align: right;">-30.6</td>
+</tr>
+<tr>
+<td>Drone ve taşıyıcı</td>
+<td style="text-align: right;">21.95</td>
+<td style="text-align: right;">25.8</td>
+<td style="text-align: right;">+3.8</td>
+</tr>
+<tr>
+<td>Sky Crane kuru</td>
+<td style="text-align: right;">510.00</td>
+<td style="text-align: right;">1442.7</td>
+<td style="text-align: right;">+932.7</td>
+</tr>
+</tbody>
+</table>
+<p>Altı yüzey alt sistemi 775 kg. Sisteme ayrılan 45 kg büyüme payı ile 820 kg. Gövdede 160 kg kabuk ve taşıyıcılar, 80 kg jeneratör, ısı devresi ve radyatör, 30 kg batarya paketi, 65 kg aviyonik, dağıtım ve haberleşme, 51,05 kg bilim yükü ve altyapısı ayrıldı. Bunlar kütle hedefleri. Drone kaleminde 1,95 kg uçan araç, 7 kg kalkan ve 13 kg tutucu, vinç ve arayüz bulunur. İniş öncesi montaj 820 + 510 + 340 = 1.670 kg. Yakıt yalnız 340 kg kaleminde hesaba katılır.</p>
+<p>UAV kökü ve mafsal ağacındaki altları toplam 17 grupta 188 katı içeriyor. Uçan parçaların dolu zarf eşdeğeri 6,689 kg. Kalkan ve araç üzerinde kalan bağlantılar bu değere katılmadı. Dolu zarf hesabı yalnızca hacim tutarlılığını denetler.</p>
+<p>Hesap her tekrar için CAD katı hacmi ile yoğunluk çarpımını toplar. Varsayılan yoğunluklar kg/L olarak Al 2,70, Ti 4,43, çelik 7,8, NiTi 6,45, CFRP 1,60, poliimid 1,42, cam 2,5, silis 2,2, kablo 4,0 ve hücre 5,3. Renk kodu copper turuncu anodize Al. Ekipmanların gövdeleri dolu prizma veya silindir, örneğin iki batarya zarfı 137.3 kg ve iki tankın silindirik ısıl örtü zarfı 555.0 kg çıkıyor. Önce bunların gerçek donanım kütlelerini girin. Dolu üst tabla 84.6 kg. 15 mm yerine iki 1 mm Al yüz ve 13 mm, 80 kg/m³ çekirdek, kenar dolgusu hariç yaklaşık 13.5 kg verir. Bu değişiklik ancak yüz burkulması, burç çekme ve titreşim deneyiyle kabul edilebilir. Sonraki adım masif rocker gövdelerini ve askı mesnetlerini boşaltmak. Füzyon, kablo ayrıntıları, rezerve edilen ancak çizilmeyen donanım ve gerçek kompozit layup dikkate alınmadı.</p>
+<h2>İki alternatif donanım kestirimi</h2>
+<p>Aynı yerleşimde belirli katılar yerine aşağıdaki modülleri koyan iki hesap yapıldı. Kalan kalemler çizili kütleleriyle taşındı. Uçan araç alt satırı toplama ikinci kez eklenmedi. Bunlar dağılımın alt ve üst güven sınırları değildir.</p>
+<table>
+<thead>
+<tr>
+<th>Kütle • kg</th>
+<th style="text-align: right;">İyimser</th>
+<th style="text-align: right;">Nominal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gövde</td>
+<td style="text-align: right;">353.73</td>
+<td style="text-align: right;">430.81</td>
+</tr>
+<tr>
+<td>Yürüyüş</td>
+<td style="text-align: right;">152.47</td>
+<td style="text-align: right;">178.53</td>
+</tr>
+<tr>
+<td>Teker</td>
+<td style="text-align: right;">101.65</td>
+<td style="text-align: right;">107.52</td>
+</tr>
+<tr>
+<td>Direk</td>
+<td style="text-align: right;">32.67</td>
+<td style="text-align: right;">38.15</td>
+</tr>
+<tr>
+<td>Kol</td>
+<td style="text-align: right;">54.00</td>
+<td style="text-align: right;">54.00</td>
+</tr>
+<tr>
+<td>UAV, yalnız uçan kısım</td>
+<td style="text-align: right;">1.82</td>
+<td style="text-align: right;">2.41</td>
+</tr>
+<tr>
+<td>UAV dahil taşıma grubu</td>
+<td style="text-align: right;">15.82</td>
+<td style="text-align: right;">22.41</td>
+</tr>
+<tr>
+<td>Yüzey aracı, yedeksiz</td>
+<td style="text-align: right;">710.34</td>
+<td style="text-align: right;">831.41</td>
+</tr>
+<tr>
+<td>Yüzey aracı, 45 kg payla</td>
+<td style="text-align: right;">755.34</td>
+<td style="text-align: right;">876.41</td>
+</tr>
+<tr>
+<td>İniş kademesi, kuru</td>
+<td style="text-align: right;">434.14</td>
+<td style="text-align: right;">590.37</td>
+</tr>
+<tr>
+<td>Motorlu iniş başlangıcı, yedeksiz ve 340 kg yakıtla</td>
+<td style="text-align: right;">1484.48</td>
+<td style="text-align: right;">1761.78</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sonuç.</strong> Büyüme payı eklenmeden nominal araç ile 820 kg hedef arasındaki fark +11.4 kg. Kademe ile 510 kg farkı +80.4 kg. 1,95 kg ile uçan alt sistem farkı +0.46 kg. CAD üzerinde hafifletme ve modüller ayrı ölçülene kadar D01–03 ve uçuş hesapları hedef kütleye bağlı kalır. Aynı rotor alanında ideal askı gücü nominal kütlede (m/1,95)¹·⁵ = 1.37 çarpanıyla değişir.</p>
+<ul>
+<li><strong>Gövde.</strong> <a href="https://www.jpl.nasa.gov/news/press_kits/mars_2020/download/mars_2020_launch_press_kit.pdf#page=38">JPL görev dosyası</a> iki pakette 26,5 kg ve jeneratörde 45 kg bildirir. Paket için ilk değere nominalde 3,5 kg ekledim. Veri kutuları, bilgisayarlar ve regülatörlerin 76.5 L zarfına kabuk ve kartlar için 0,38 / 0,56 kg/L varsaydım. Üst ve alt panelde 4.88 m² × 5,3 / 7,5 kg/m² sandviç, yan kapak ve uç perdelerde dolu kesitin %18 / %27’si, dikmelerde içi boş kesitle %24 / %38’i, kaset ve ısı yayıcılarda %42 / %63’ü kaldı. Bilim yükü ve resmedilmemiş termal tesisat için 55 / 76 kg eklendi.</li>
+<li><strong>Uçan araç.</strong> 4 palanın 0.184 m² tek yüzüne iki tarafta 0,20 / 0,30 mm CFRP, toplam 72 / 100 g kiriş ve çekirdek eklendi. Rotor palaları 189 / 276 g. <a href="https://www.nasa.gov/wp-content/uploads/2024/01/battery-system-design-testing-and-operation-for-the-mars-perseverance-rover-and-ingenuity-helicopter.pdf#page=18">NASA batarya çalışmasındaki</a> 273 g hücre grubunu ambalajla 310 / 360 g aldım. Tahrik ve rotor kafası 460 / 620, elektronik ve optik 280 / 370, gövde ve ayak 310 / 400, panel 130 / 180, ısı ve kablo 140 / 200 g modül tahminidir. Roverda kalkan 5 / 7 kg ve tutucu, vinç, arayüz 9 / 13 kg. İnce kabuk burkulması, rezonans ve enerji yeterliliği ayrıca sınanmalı.</li>
+<li><strong>Kademe.</strong> Dolu tank ve uç hacimleri yerine destek bantları dahil 47 / 68 kg kapalı donanım tahsisi, motor ve arayüz için birim başına 13 / 18 kg, çizilmeyen ortak servisler için 45 / 75 kg ayrıldı. Tablayla ana kiriş ve askı mesnetleri cepli kesitte dolu değerin %25 / %38’i, üç tür aviyonik zarf gövdeyle aynı etkin yoğunlukta. Bu sayılar ekipman teklifleriyle sınanacak varsayımlardır.</li>
+<li><strong>Diğerleri.</strong> Rocker ve bogie kesitinin %35 / %55’i, optik tablanın %38 / %60’ı bırakıldı. Hareket ve direk için sırasıyla 12 / 20 ile 2 / 4 kg eyleyici ve bağlantı eklendi. Teker setine %4 / %10 bağlantı payı geldi. Boş ekipmanlı kol için D03’ün 54 kg tahsisi korundu.</li>
+</ul>
+<h2>Kütle merkezi</h2>
+<p>D03 referansı direk dik, kol katlı, yükler yerindeyken CG = (0, 0, 820) mm varsayar. Aşağıdaki değişimler Σmᵢrᵢ / Σmᵢ ile bu kalibrasyona uygulanır. Direğin hareketli 23 kg kısmının dik merkezini (650, 330, 1860) mm, kalkan ve helikopter merkezlerini (0, 0, 265) ve (0, 0, 460) mm aldım. Kalibrasyon gerçek tartımın yerini tutmaz.</p>
+<table>
+<thead>
+<tr>
+<th>Durum</th>
+<th style="text-align: right;">kg</th>
+<th>X / Y / Z mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direk katlı, tekerler açık</td>
+<td style="text-align: right;">820</td>
+<td>-17.67 / 0.00 / 802.33</td>
+</tr>
+<tr>
+<td>Direk dik, kol kapalı</td>
+<td style="text-align: right;">820</td>
+<td>0.00 / 0.00 / 820.00</td>
+</tr>
+<tr>
+<td>Kol en ileri CG konumunda</td>
+<td style="text-align: right;">820</td>
+<td>47.85 / -9.00 / 810.44</td>
+</tr>
+<tr>
+<td>Kol yuvada, kalkan ayrıldı</td>
+<td style="text-align: right;">813</td>
+<td>0.00 / 0.00 / 824.78</td>
+</tr>
+<tr>
+<td>Helikopter de ayrıldı</td>
+<td style="text-align: right;">811,05</td>
+<td>0.00 / 0.00 / 825.66</td>
+</tr>
+</tbody>
+</table>
+<p>Direk katlıyken D07 arka askı oranı 48.30 %. D02 nominal tepe toplamı 3.963 N alınırsa arkada 1914 N oluşur. Bu, tam merkezli 1.871 N tahminini yükseltir. Kızak 100 mm yukarı giderse en çok 278 kg yürüyüş+teker tahsisiyle Z artışı ≤33,9 mm. Kademe, kuru ve yakıt merkezleri (0,0,2150) ve (0,0,2468) mm varsayılırsa fren başında birleşik Z yaklaşık 1553 mm, 7 m askıda temas öncesi 126,7 kg yakıtla 4479 mm. İkinci değer iki ayrı gövdenin bileşkesidir. Yüzeyde devrilme hesabı için araç merkezi kullanılmalı.</p>
+<h2>Şasi ve yerçekimi</h2>
+<p>Üst iki 100 × 58 × 4 mm alüminyum kutu kirişin her biri için 1.610 mm açıklıklı basit mesnet, merkezde 820 g/2 yük ve E = 69 GPa varsayıldı. Düşey boyut 58 mm. I = (100×58³ − 92×50³)/12. Eğilme gerilmesi FLh/(8I), sehim FL³/(48EI). Mars 3,71 m/s² için 26.6 MPa ve 2.87 mm. Dünya 9,80665 m/s² için 70.3 MPa ve 7.59 mm. D02 toplam 3,86 kN ortalama temas tepkisiyle 33.7 MPa. 1,5 katsayılı Dünya statik deneyi en az 105.4 MPa izin verilebilir gerilme gerektirir. Gerçek birleşimler, alt kirişlerin katkısı, burulma ve dinamik tepe yükü ile sonuç değişir. Çapraz teker testinde şasiye gerinim ölçer ve deplasman sensörü bağlanmalı.</p>
+<h2>Isı ve batarya • üç sol simülasyonu</h2>
+<p>Bir sol 24,66 saat. Elektrik üretimi 110 W, dağıtım %90, yıllık azalma senaryosu %3. İki 43 Ah, 28 V paket başlangıçta toplam 2.408 Wh. Beşinci yılda %80 kapasite, soğuk arızada ayrıca tek paket. Başlangıç %75, üst sınır %95, görev kesme %20. Şarj %93, deşarj %92 verim, şarj yalnız 0…25 °C. Hücre gerilim eğrisi ve soğuk kapasite kaybı çözülmedi.</p>
+<p>Taban 36 W. Yerel saatte 08.00'de 30 dakika 100 W ön ısı, 09.00'da 72 dakika 300 W sürüş, 11.00'de 30 dakika 85 W tarama, 12.00'de 60 dakika 210 W bilim, 13.12'de 45 dakika 40 W araç altı destek, 14.00'te 12 dakika 85 W görüntüleme eklenir. UHF 07.00 ve 17.00'de 8'er dakika 60 W. Uzun rotada sürüş süresi %46 artar. Koruma kipinde taban 21 W ve yalnız haberleşme, ısıtma aktiftir.</p>
+<p>İki ısıl düğüm 28 ve 64 kJ/K. Batarya ve aviyonik dış iletkenlikleri 0,28 ve 0,32 W/K, aralarında 0,6 W/K. Kutuda 12 W temel ısı ve ek yüklerin %10'u kalır. Çevre −56 ± 41 °C sinüs, tepe 14.00. Aviyonik 12 °C altında MMRTG atık ısısından en çok 25 W alır, 20 °C üstünde radyatör en çok 1,5 W/K ekler. Batarya 8 °C altında 95 W ile sınırlı oransal ısıtıcı kullanır. Başlangıç 9 ve 10 °C. Soğuk ve koruma örneklerinde çevre 25 K daha soğuk, dış iletkenlik iki kat ve ısı geri kazanımı sıfır. Enerji dengesi yaklaşık 60 s ileri Euler adımıyla çözülür.</p>
+<table>
+<thead>
+<tr>
+<th>Senaryo</th>
+<th style="text-align: right;">Bara Wh</th>
+<th style="text-align: right;">Yük Wh</th>
+<th style="text-align: right;">Isıtıcı Wh</th>
+<th style="text-align: right;">Net Wh</th>
+<th style="text-align: right;">Tepe W</th>
+<th style="text-align: right;">A/paket</th>
+<th style="text-align: right;">En düşük %</th>
+<th>Batarya °C</th>
+<th>Aviyonik °C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Başlangıç</td>
+<td style="text-align: right;">2441</td>
+<td style="text-align: right;">2002</td>
+<td style="text-align: right;">388</td>
+<td style="text-align: right;">+330</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">5.7</td>
+<td style="text-align: right;">68.6</td>
+<td>6.7 … 8.9</td>
+<td>8.1 … 13.2</td>
+</tr>
+<tr>
+<td>Yıl 5</td>
+<td style="text-align: right;">2096</td>
+<td style="text-align: right;">2002</td>
+<td style="text-align: right;">388</td>
+<td style="text-align: right;">+2</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">6.0</td>
+<td style="text-align: right;">57.8</td>
+<td>6.7 … 8.9</td>
+<td>8.1 … 13.2</td>
+</tr>
+<tr>
+<td>Soğuk arıza</td>
+<td style="text-align: right;">2096</td>
+<td style="text-align: right;">3270</td>
+<td style="text-align: right;">1656</td>
+<td style="text-align: right;">-1277</td>
+<td style="text-align: right;">402</td>
+<td style="text-align: right;">14.4</td>
+<td style="text-align: right;">0.0</td>
+<td>3.9 … 8.8</td>
+<td>-33.5 … 9.9</td>
+</tr>
+<tr>
+<td>Koruma</td>
+<td style="text-align: right;">2096</td>
+<td style="text-align: right;">2223</td>
+<td style="text-align: right;">1689</td>
+<td style="text-align: right;">-157</td>
+<td style="text-align: right;">159</td>
+<td style="text-align: right;">3.4</td>
+<td style="text-align: right;">55.8</td>
+<td>3.9 … 8.8</td>
+<td>-34.7 … 9.9</td>
+</tr>
+<tr>
+<td>Uzun rota</td>
+<td style="text-align: right;">2096</td>
+<td style="text-align: right;">2163</td>
+<td style="text-align: right;">384</td>
+<td style="text-align: right;">-170</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">6.0</td>
+<td style="text-align: right;">31.0</td>
+<td>6.7 … 8.9</td>
+<td>8.1 … 13.8</td>
+</tr>
+<tr>
+<td>Kısa sürüş</td>
+<td style="text-align: right;">2096</td>
+<td style="text-align: right;">1825</td>
+<td style="text-align: right;">391</td>
+<td style="text-align: right;">+191</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">6.0</td>
+<td style="text-align: right;">67.7</td>
+<td>6.7 … 8.9</td>
+<td>8.1 … 12.8</td>
+</tr>
+<tr>
+<td>Isıl yedek</td>
+<td style="text-align: right;">2096</td>
+<td style="text-align: right;">1652</td>
+<td style="text-align: right;">1118</td>
+<td style="text-align: right;">+412</td>
+<td style="text-align: right;">133</td>
+<td style="text-align: right;">2.2</td>
+<td style="text-align: right;">75.1</td>
+<td>5.3 … 8.9</td>
+<td>-20.4 … 10.0</td>
+</tr>
+</tbody>
+</table>
+<p>Enerjiler üçüncü sol, uç değerler üç sol boyunca. Net, depolama kayıpları sonrasında üst sınırda kısılmadan önceki denge. Akım 24 V altında eşit paylaşımlı talep. Negatif net uzun görevde sürdürülemez. %20 altı plan kabul edilmez. CSV’de sıfır altı sanal bakiye talebin karşılanamadığını gösterir. Isıl eğriler kesme eşiğinden sonra harici besleme varsa geçerlidir. Körlemesine görev sürdürmek yerine bir sonraki sol için enerji tahmini, düşük kapasitede sürüş iptali, yedek paket ve ısı köprüsü onarımı tasarım kapısıdır.</p>
+<p><strong>Revize operasyon.</strong> Beşinci yılın standart planındaki marj 2 Wh/sol altında kalıyor. O nedenle günlük sürüşe 36 dakika tavan öneriyorum. Üçüncü solda depolama kayıpları sonrası ek pay 191 Wh. Köprü iletkenliğinin iki katına çıktığı arızada yalnız yük kesmek yetersiz. Önceden yerleştirilecek ayrık ısı köprüleri ve yalıtım ile arıza anı toplam dış iletkenliğini nominalin 1,3 katında sınırlayan yedek tasarımda, tek paket ve ısı geri kazanımı kaybıyla koruma kipi +412 Wh/sol veriyor. Kabul için termal odada bu sınır ve en düşük aviyonik sıcaklığı doğrulanmalı. İki tasarım da henüz denenmedi.</p>
+<h2>Veri ve dayanıklılık</h2>
+<p>İki 480 s röle penceresi × 1 Mbit/s × %70 / 8 = 84 MB/sol. Örnek kota sağlık 4, rota 12, bilim 46, uçuş 18 MB. 4 MB yedek kalır. Bir pencere kaybı 38 MB birikim yaratır. Sağlık ve özetler öne alınır, ham bilim kayıtları tutulur. Bağımsız olay belleği, tek bit düzeltme, yedek bilgisayar geçişi ve aktüatör akım kilidi için toz ve sıcaklık testlerine hata enjeksiyonu eklenmeli. X bandı anteninin sınırlı görüşü nedeniyle sürekli doğrudan bağlantı varsayılmıyor.</p>
+<p><a href="../src/budgets.py">Hesap kodu</a> · <a href="../sim/budgets.csv">Zaman serisi</a> · <a href="../arastirma/21.md">Isı</a> · <a href="../arastirma/22.md">Üretim</a> · <a href="../arastirma/23.md">Batarya</a> · <a href="../arastirma/24.md">Röle</a> · <a href="../arastirma/25.md">Şasi</a> · <a href="../arastirma/26.md">Toz</a> · <a href="../arastirma/27.md">Radyasyon</a> · <a href="../arastirma/20.md">Rota</a></p></article><article id="s22"><h1>D16 · Otonom geçişler ve yanlış karar denemeleri</h1>
+<p><strong>Ön karar</strong> — Ayrılma yetkisi için bağımsız bir doğrulama kanalı gerekiyor. Geçerli süreyi düzelttikten sonra da birden çok kanalı aynı anda bozan arıza, tekerler havadayken kesme izni üretebildi. Mevcut kütle tahmininde helikopterin kalkışı da engelleniyor.</p>
+<p><a href="../src/autonomy.py">Yürütülebilir deney</a> ile <a href="../sim/autonomy.json">40 denetimin kaydı</a> aynı klasör ağacında yer alır. Tüm yazılım kontrolleri beklenen sonucu verdi. Bu sayı, arızanın yeniden üretildiğini doğrulayan testleri de içeriyor. Senaryo kapsamından görev güvenilirliği olasılığı türetilemez.</p>
+<h2>İniş ve ayrılma</h2>
+<p><a href="../sim/descent_R11.csv">D02 kaydı</a> 100 Hz hızla bağımsız olarak tekrar oynatıldı. İki yanın yükleri gerçek temasta ağırlığın yarısı olacak şekilde idealize edildi. Raporlanan tek halat kuvveti eşit paylaşım varsayımına göre üçle çarpılarak toplam gerilmeye çevrildi. Bu dönüşüm yalnızca yükün boşaldığını algılamak içindir. Tekil hat dayanımında D07 dağılımı kullanılmalıdır.</p>
+<p>Gerekli işaretler aynı anda gözlenmelidir. Askı en az 6,99 m açılmış, süspansiyon kilitli, iki yanda ayrı ayrı ağırlığın %25’inden fazla yük, toplam askı yükü %15 altında, geçerli radar 0–80 mm aralığında ve kademe düşey hızının mutlak değeri 0,06 m/s altında olmalıdır. Radar üst sınırı hariçtir. Her geçersiz örnek zamanlayıcıyı sıfırlar.</p>
+<table>
+<thead>
+<tr>
+<th>Deneme</th>
+<th>Sonuç</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Eski 45 örnek sayacı</td>
+<td>51,89 ile 52,33 s arası yalnız 440 ms. İlk örnek de sayıldığından kesme 10 ms erken.</td>
+</tr>
+<tr>
+<td>Düzeltilmiş zaman damgası kontrolü</td>
+<td>46 örnek, 450 ms, kesme 52,34 s.</td>
+</tr>
+<tr>
+<td>Açılma darbesi veya erken iki sahte teker yükü</td>
+<td>Kesme yine 52,34 s.</td>
+</tr>
+<tr>
+<td>Tek yan, yüklü halat, negatif radar veya geçersiz veri</td>
+<td>52,34 s sonuna kadar kesme yok.</td>
+</tr>
+<tr>
+<td>52,10–52,12 s arasında geçersizlik</td>
+<td>Sayaç yeniden başladı, kayıt penceresinde izin yok.</td>
+</tr>
+<tr>
+<td>45–46 s arasında tüm yük, hız ve uzaklık kanallarında eşzamanlı sahte temas</td>
+<td>45,45 s’de hatalı izin, nominal ilk temas 51,74 s.</td>
+</tr>
+<tr>
+<td>Aynı arıza ile ilave bağımsız mekanik temas izni</td>
+<td>52,34 s’de izin.</td>
+</tr>
+</tbody>
+</table>
+<p>Son satırda ek kanalın hatasız olduğu, sıfır zemin açıklığına karşılık veren ideal bir anahtar varsayıldı. Gerçek düğme, kablo ve bağımsız güç yolu tasarımı yapılmalı. <a href="../arastirma/28.md">Geçmiş iniş hataları</a> uyarınca uçuş bilgisayarıyla açılma darbesi, zaman eşlemesi, takılı anahtar, ortak besleme kaybı ve geciken kesme durumları birlikte denenmelidir. Süresiz bekleme yakıtı tüketebilir. Burada yalnız kesme izni sınandı.</p>
+<h2>Rota ve sürüş</h2>
+<p><img alt="Yeni kaya ve doğu yönünde A* güzergâhı" src="../gorsel/autonomy.png" /></p>
+<p><a href="../arastirma/20.md">R20</a> temelinde 36 × 22 m sentetik yüzeyi 0,25 m aralıkla örnekledik. Yerel eğim 12° üstündeyse, görüntü belirsizlik puanı 0,45’i aşıyorsa veya kaya bulunuyorsa hücre yasaklanır. Engel ve harita kenarları, araç merkezini 2,45 m uzakta tutacak şekilde genişletilir. Bu ön tasarım seçimi aracın yatay yarı köşegenine ve ızgara payına dayanıyor. Sekiz komşulu A* çaprazda engel köşelerini kesmez. Adım uzunluğu, iki uç hücrenin eğim, belirsizlik ve engele yakınlık ağırlıklarının ortalamasıyla çarpılır. Öklid uzaklığı alt sınırdır.</p>
+<p>Araç (3, 11) m noktasından (33, 11) m hedefine giderken (10, 11) m noktasında (17, 11) m merkezli yeni engel algılar. Yarıçap 0,80 m iken 30,21 m plan yerine katedilen bölüm dahil 32,69 m yol gerekir. Yarıçap 1,15 m olursa iki koridor da kapanır. Rota boş, harita bir saniye veya daha eski, kol açık, askı bağlı ya da patinaj %25’i aşmışsa sürüş engellenir. Dönüş yarıçapı, fren mesafesi ve toprağın batması için ek yerel yörünge denetimi gerekir. <a href="#s13">D01</a> farklı bir engel sahasında rijit teker temasını sınar.</p>
+<h2>Numune ve uçuş</h2>
+<p><a href="../sim/arm.json">D03</a> temas karesinde eklemlerin sınırı, 2 mm uç konum toleransı, fren, hazır kap, temiz tanık yüzeyi ve 300 N·m altındaki omuz momenti birlikte aranır. Uzak uç, çözülmüş fren, 312 N·m aşırı yük, eksik kap ve kirli tanık tek tek reddedildi. Kaya kırılması veya fiilî numune yakalama sınanmadı.</p>
+<p><a href="#s5">D12</a> +3° itki payları yoğunluğa göre doğrusal interpolasyonla alındı. İtki sabit varsayılıp ağırlık yeni kütleyle ölçeklendi. 16 g/m³ ve 1,95 kg için %35,7 pay var. 12 g/m³ düzeyinde %1,8’e, 16 g/m³ ve 2,41 kg için %9,8’e düşüyor. İkisi de önerilen %20 eşiğinin altında. 1,95 kg örneğinde bile kumanda donanımı onaylanmamış, dönüş alanı güvensiz, vinç bağlı, rover 3 m’den yakın veya enerji 4,73 Wh × 1,25 altında ise kalkış engellenir. Filmdeki izinli sorti bu koşulların sağlanmasına bağlı bir tasarım senaryosudur.</p>
+<p>Buradaki eşikler senaryo girdileridir. Gerçek sensörler, güç kaynakları, gecikmeler, yükler ve yazılım zamanlamasıyla yapılan kapalı çevrim deneyler sonunda güncellenmelidir.</p></article><article id="s23"><h1>D17 · Kütle artışının bağımsız incelemesi</h1>
+<p><strong>Öneri — Drone kalkışını kilitli tutun.</strong> <a href="#s21">D11</a> nominal modül tahmini olan 2,41 kg ile, 16 g/m³ yoğunlukta ve 2.600 dev/dak hızda mevcut sabit hatvenin üretebildiği itki ağırlıktan %18,8 düşük. Tasarımda henüz bulunmayan +3° kolektif hareketi varsaysak dahi pay %9,8. <a href="#s27">D12</a> tarafından önerilen %20 eşiği karşılanmıyor. İniş için ters dinamik hesap daha yüksek kütlede çekiş ve yakıt açısından umut veriyor. Duruş kararlılığı ile hatların taşıma yeterliliği açık kalıyor.</p>
+<p><img alt="Kütleye bağlı yakıt ve rotor payı" src="../gorsel/review_mass.png" /></p>
+<h2>Arka askı yükü ve yakıt</h2>
+<p><a href="#s25">D02</a> komut profilini 2 ms adımla ayrı bir çözücüde yeniden kurdum. İtki değişirken toplam kademe kütlesi M için M′ = −k[(g + a)M + P] denklemini her aralıkta sabit orta nokta katsayılarıyla üstel olarak çözdüm. k = 1 / (cos 15° cos θ × 9,80665 × Isp). Başlangıçta 340 kg akışkan var. Temas sonrası 100 Hz ölçümde ilk ve son geçerli örnek arasında en az 450 ms bekleniyor. Standart kesme anı 52,34 s. Yatay 300 m’ye kadar sarf hesaplandı. Tahsis senaryosundaki 239,37 kg sarf D02 ile 0,1 kg içinde uyuştu.</p>
+<table>
+<thead>
+<tr>
+<th>Senaryo</th>
+<th style="text-align: right;">Araç / kuru kademe, kg</th>
+<th style="text-align: right;">İlk kütle, kg</th>
+<th style="text-align: right;">Temasa dek sarf, kg</th>
+<th style="text-align: right;">300 m’de kalan, kg</th>
+<th style="text-align: right;">Motor başına aralık, N</th>
+<th style="text-align: right;">Arka / tek ön tepe, N</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tahsis</td>
+<td style="text-align: right;">820 / 510</td>
+<td style="text-align: right;">1.670</td>
+<td style="text-align: right;">213,27</td>
+<td style="text-align: right;">100,63</td>
+<td style="text-align: right;">611–1.672</td>
+<td style="text-align: right;">1.914 / 1.024</td>
+</tr>
+<tr>
+<td>Nominal</td>
+<td style="text-align: right;">831,41 / 590,37</td>
+<td style="text-align: right;">1.761,78</td>
+<td style="text-align: right;">224,99</td>
+<td style="text-align: right;">86,10</td>
+<td style="text-align: right;">677–1.754</td>
+<td style="text-align: right;">1.940 / 1.039</td>
+</tr>
+<tr>
+<td>45 kg büyüme payıyla</td>
+<td style="text-align: right;">876,41 / 590,37</td>
+<td style="text-align: right;">1.806,78</td>
+<td style="text-align: right;">230,73</td>
+<td style="text-align: right;">80,58</td>
+<td style="text-align: right;">671–1.805</td>
+<td style="text-align: right;">2.043 / 1.096</td>
+</tr>
+<tr>
+<td>Aynı kütle, olumsuz</td>
+<td style="text-align: right;">876,41 / 590,37</td>
+<td style="text-align: right;">1.806,78</td>
+<td style="text-align: right;">238,17</td>
+<td style="text-align: right;">71,28</td>
+<td style="text-align: right;">663–1.800</td>
+<td style="text-align: right;">2.043 / 1.096</td>
+</tr>
+</tbody>
+</table>
+<p>Olumsuz koşulda başlangıç hızı 80’den 90 m/s’ye, Isp 210’dan 200 s’ye, sensör gecikmesi 0’dan 0,75 s’ye değişti. Askı açılma profili aynı tutuldu. En yüksek motor komutunun biraz azalması, dört motorlu evrede daha az yakıt kalmasından kaynaklanıyor. Kapanışta kalan yakıta yanal kaçınma, hız hatası ve hatlarda kullanılamayan miktar dahil edilmedi. <a href="../arastirma/03.md">R03</a> referans bandına uyum tek başına uçuş onayı vermez.</p>
+<p>Katlı direğin 23 kg’lık hareketli kısmı 630 mm geriye gidiyor. Diğer kütle değişikliklerini merkezde kabul ettim. xG = −23 × 630 / m ile nominal −17,43 mm, büyüme payıyla −16,53 mm. <a href="#s19">D07</a> arka oranı (760 − xG)/1610, nominalde %48,29. Askı açılmasında tepe toplam kuvvet m × (3,71 + 7 × 10 / (36√3)). Paylı durumda 75 mm tamburda 153,2 N·m bulunuyor. Yalnızca statik moment paylaşımı kullanıldı. Aynı araçta xG’nin 50 mm daha geriye kayması arka hatta yaklaşık 132 N daha bindirir. Üçlü yük hücresi deneyi ve asimetrik açılma ölçümü yapılmalı. Gerilim kaybında, tek hat sıkışmasında veya eksik pim ayrılmasında uzaklaşma komutu engellenmeli.</p>
+<h2>Rotor itki ve atalet incelemesi</h2>
+<p>D12 katsayılarıyla her pala kesitinde 16 düğümlü Gauss integrasyonu ve indüklenmiş hız için bağımsız kök çözümü kullandım. Bu, sayısal uygulamayı denetler. Aynı aerodinamik varsayımları doğrulamak için düşük basınçlı döner deney gerekir.</p>
+<table>
+<thead>
+<tr>
+<th>Yoğunluk, g/m³</th>
+<th style="text-align: right;">Sabit / +3° itki, N</th>
+<th style="text-align: right;">1,95 kg sabit / +3° payı</th>
+<th style="text-align: right;">2,41 kg sabit / +3° payı</th>
+<th style="text-align: right;">+3° ve %20 payla üst kütle, kg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12,0</td>
+<td style="text-align: right;">5,44 / 7,36</td>
+<td style="text-align: right;">−%24,8 / %1,8</td>
+<td style="text-align: right;">−%39,1 / −%17,6</td>
+<td style="text-align: right;">1,65</td>
+</tr>
+<tr>
+<td>14,5</td>
+<td style="text-align: right;">6,58 / 8,90</td>
+<td style="text-align: right;">−%9,1 / %23,0</td>
+<td style="text-align: right;">−%26,4 / −%0,5</td>
+<td style="text-align: right;">2,00</td>
+</tr>
+<tr>
+<td>16,0</td>
+<td style="text-align: right;">7,26 / 9,82</td>
+<td style="text-align: right;">%0,3 / %35,7</td>
+<td style="text-align: right;">−%18,8 / %9,8</td>
+<td style="text-align: right;">2,21</td>
+</tr>
+<tr>
+<td>18,5</td>
+<td style="text-align: right;">8,39 / 11,35</td>
+<td style="text-align: right;">%16,0 / %56,9</td>
+<td style="text-align: right;">−%6,1 / %27,0</td>
+<td style="text-align: right;">2,55</td>
+</tr>
+</tbody>
+</table>
+<p>16 g/m³’te 2,41 kg için askıda yaklaşık +1,99° ve 366 W gerekli. 36 Wh paketten D12 gece, bekleme ve emniyet payları ayrılınca 5,14 Wh kalıyor. Bu değer, hızlanma ve manevralardan önce, yaklaşık 51 saniyelik eşdeğer askıya izin veriyor. Bir dakikalık sorti tekrar boyutlandırılmalı.</p>
+<p><strong>Atalet düzeltmesi.</strong> D11’deki 189 ve 276 g toplam pala kütlelerini yerel veterle orantılı dağıttım. J = mₚ ∫r²c(r)dr / ∫c(r)dr ile iki rotor birlikte 0,0260 ve 0,0379 kg·m². Göbek ataleti ayrıca ölçülmeli. D12’deki 0,018 kg·m² tahminine duyarlılık yüksek. Aynı beşinci derece hız rampasında şaft gücünü devir oranının küpüyle, ivmelenme gücünü Jωω′ ile ölçekledim.</p>
+<table>
+<thead>
+<tr>
+<th>Araç / pala kütlesi</th>
+<th style="text-align: right;">6 s tepe güç</th>
+<th style="text-align: right;">530 W için en kısa hesap süresi</th>
+<th style="text-align: right;">Denenecek süre / tepe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1,95 kg / 189 g</td>
+<td style="text-align: right;">600 W</td>
+<td style="text-align: right;">7,21 s</td>
+<td style="text-align: right;">8 s / 496 W</td>
+</tr>
+<tr>
+<td>2,41 kg / 276 g</td>
+<td style="text-align: right;">832 W</td>
+<td style="text-align: right;">12,02 s</td>
+<td style="text-align: right;">13 s / 509 W</td>
+</tr>
+</tbody>
+</table>
+<p>Uzun rampa enerji ihtiyacını artırabilir. 16 g/m³’te +3° ile %20 pay için <strong>en az 204 g</strong> net azaltım gerek. Örnek bir hafifletme çalışmasında pala grubundan 87 g, iniş takımı ve gövdeden 90 g, elektroniğin birleştirilmesinden 90 g hedeflenebilir. Böylece 2,143 kg’a inilir ve yeni hatve mekanizmasıyla kabloları için yalnızca 63 g kalır. Bu dar marj, daha küçük aviyonik ya da daha büyük rotor zarfı seçeneğini karşılaştırmayı gerektirir. Mevcut CAD’de bu değişiklikler uygulanmadı.</p>
+<p><strong>Kabul sırası.</strong> Önce uçan donanımı tartın ve iki rotor ataletini ölçün. Ardından eş eksenli rotorların kolektif, siklik ve karşı tork kapasitesini, tam yükte pala açıklığını ve soğuk paket gücünü doğrulayın. Ölçülen itki payı %20’den azsa, dönüş ve gece enerjisi yetersizse veya hatve kumandası doğrulanmadıysa kalkış engeli kalmalı. Filmdeki uçuş, tahsis kütlesindeki görev hedefinin canlandırmasıdır.</p>
+<p><a href="../src/review_mass.py">Hesap kodu</a> · <a href="../sim/review_mass.csv">Sayısal sonuçlar</a></p></article><article id="s24"><h1>D22 · Paraşütten motorlu inişe devir</h1>
+<p><strong>Karar.</strong> 20 m kanopiyi tasarım karşılaştırmasında tutun. <a href="#s20">Giriş modelinin</a> 1.400 m’de verdiği hızları <a href="#s25">motorlu iniş hesabına</a> aktardığımızda düşey itki talebi 12 koşulun tümünde 400–3.000 N referans aralığı içinde kaldı. Yatay hızın sıfırlanması ve hedef alanın içinde kalınması ayrıca gösterilmeli. Özellikle düşük yoğunlukta yalnız düşey hıza bakarak kanopi seçmek yanıltır.</p>
+<h2>Birleşik kütle ve hız</h2>
+<p><a href="#s21">Nominal donanım tahmini</a> ile araç 831,41 kg, kuru iniş kademesi 590,37 kg ve başlangıç yakıtı 340 kg. Arka askı payı 0,483. Aşağıdaki süreler motorlu iniş başlangıcından ölçülür. İlk satır 80 m/s varsayımı ile aynı kütleleri karşılaştırmak içindir. Filmdeki tahsis kütleleri ve zaman çizelgesi ayrı bir gösterim senaryosudur.</p>
+<table>
+<thead>
+<tr>
+<th>Yüzey ρ (g/m³)</th>
+<th>Çap (m)</th>
+<th>Düşey / yatay (m/s)</th>
+<th>Temas / kesme (s)</th>
+<th>Tek motor (N)</th>
+<th>Temasta kalan (kg)</th>
+<th>300 m’de kalan (kg)</th>
+<th>Yatay pay sonrası (kg)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Referans</td>
+<td>—</td>
+<td>80,00 / 0,00</td>
+<td>51,74 / 52,34</td>
+<td>676–1.754</td>
+<td>114,99</td>
+<td>86,06</td>
+<td>86,06</td>
+</tr>
+<tr>
+<td>12,0</td>
+<td>20</td>
+<td>93,65 / 31,59</td>
+<td>46,80 / 47,39</td>
+<td>680–1.757</td>
+<td>118,64</td>
+<td>89,57</td>
+<td>61,59</td>
+</tr>
+<tr>
+<td>12,0</td>
+<td>24</td>
+<td>82,37 / 14,49</td>
+<td>50,77 / 51,36</td>
+<td>677–1.755</td>
+<td>115,98</td>
+<td>87,01</td>
+<td>74,18</td>
+</tr>
+<tr>
+<td>14,5</td>
+<td>20</td>
+<td>90,85 / 11,90</td>
+<td>47,69 / 48,29</td>
+<td>680–1.757</td>
+<td>118,21</td>
+<td>89,15</td>
+<td>78,62</td>
+</tr>
+<tr>
+<td>16,0</td>
+<td>20</td>
+<td>87,43 / 6,69</td>
+<td>48,86 / 49,45</td>
+<td>679–1.756</td>
+<td>117,52</td>
+<td>88,49</td>
+<td>82,57</td>
+</tr>
+<tr>
+<td>16,0</td>
+<td>22,00</td>
+<td>80,00 / 3,43</td>
+<td>51,74 / 52,34</td>
+<td>676–1.754</td>
+<td>114,99</td>
+<td>86,06</td>
+<td>83,03</td>
+</tr>
+<tr>
+<td>16,0</td>
+<td>24</td>
+<td>73,61 / 1,66</td>
+<td>54,68 / 55,28</td>
+<td>673–1.750</td>
+<td>111,50</td>
+<td>82,72</td>
+<td>81,25</td>
+</tr>
+<tr>
+<td>18,5</td>
+<td>20</td>
+<td>81,64 / 2,57</td>
+<td>51,06 / 51,66</td>
+<td>677–1.754</td>
+<td>115,66</td>
+<td>86,71</td>
+<td>84,44</td>
+</tr>
+</tbody>
+</table>
+<p>Yüksek düşey hızda D02 aynı mesafeye daha kısa, daha sert bir frenleme profili sığdırır. Yerçekimine karşı harcanan itki süresi kısalınca bazı hızlı örneklerde yakıt sarfı da düşer. Bu etki sabit frenleme profiline bağlıdır. Askı açılışı her seferinde aynı hız ve yükseklikte başlatıldığından arka hattın 1.941 N tepe yükü değişmedi. Yatay manevra sırasında oluşabilecek ek halat yükleri bu hesapta yoktur.</p>
+<h2>Yatay hareket için ek bütçe</h2>
+<p>1.761,78 kg başlangıç kütlesi ve 6,69 m/s yatay hız için yaklaşık impuls m|u| = 11,79 kN·s, giderilecek kinetik enerji mu²/2 = 39,42 kJ. D02’deki 210 s özgül itki ve 15° motor eğimiyle yatay hız için ayrıca m|u|/(9,80665 × 210 × cos 15°) kadar yakıt ayırmak 5,92 kg verir. 12 g/m³ ve 20 m kanopide bu karşılık 27,98 kg’a çıkar. Kinetik enerji, yakıtın kimyasal enerjisini veya batarya tüketimini ifade etmez.</p>
+<p>Son sütun birinci mertebeden bütçe taramasıdır. Yatay ve düşey itkiyi birlikte vektörlemenin faydası, motorların diferansiyel kısılması, gövde dönüşleri, rüzgâr, ayrılma sapması, kaçınma ve asgari rezerv dışarıda kaldı. Sonuç ne üst sınır ne de güvenli rezerv garantisidir. 24 m çap için özellikle seyrek atmosferdeki ek yatay pay avantajını, açılma şoku ve kanopi kütlesiyle birlikte deneyde karşılaştırın. Dünya testlerinde 9,80665 m/s² ile Mars’ın 3,71 m/s² yerçekimi ve farklı atmosfer birlikte ölçeklenmelidir.</p>
+<p><a href="../src/edl_link.py">Yeniden çalıştırma kodu</a> · <a href="../sim/edl_link.csv">13 koşulun tam tablosu</a> · <a href="#s23">Bağımsız kütle incelemesi</a></p></article><article id="s25"><h1>Sky Crane • motorlu iniş ve ayrılma</h1>
+<p><strong>Ön sonuç.</strong> Düz yüzeydeki ters dinamik modelde sekiz motorla fren, dört motorla askı ve uzaklaşma, nominal ve birleşik olumsuz örnekte motor başına 400–3.000 N referans bandına sığdı. Motor kısma oranı, itki süresi, uçuş kontrolü ve sıcak çalışma yeterliliği bu hesapla kanıtlanmaz.</p>
+<p><img alt="İniş profili" src="../gorsel/descent.png" /></p>
+<h2>Yük ve itki</h2>
+<p>Başlangıçta 820 kg araç, 510 kg kuru kademe, 340 kg yakıt vardır. Kapsül ayrımı öncesindeki sarf dahil edilmedi. Yüzeyden 1.400 m ve 80 m/s düşey hız başlangıç koşullarıdır. <a href="https://www.jpl.nasa.gov/news/press_kits/MSLLaunch.pdf#page=31">R03, JPL görev dosyası</a> ve <a href="https://ntrs.nasa.gov/api/citations/20090007730/downloads/20090007730.pdf#page=7">MSL tasarım verisi</a> referans alındı. 15° dışa eğim ve 210 s sabit özgül itki kendi varsayımlarımızdır. Düşey hareket yukarı pozitif. Platformun istenen ivmesi a, askı boyu değişimi ℓ, kademenin kuru ve yakıt toplamı M iken askıdaki düşey yük P = m(g + a − ℓ″), motor başına itki T = [M(g + a) + P] / [n cos(15°) cos(θ)]. Rijit durumda P aynı yük yolunu temsil eder. Temasta P sıfıra iner. Sarf hızı nT/(9,80665 Isp). Mars'ta g = 3,71 m/s². Aerodinamik sürükleme ve yatay düzeltmelerin inişteki sarfı dışarıda.</p>
+<table>
+<thead>
+<tr>
+<th>Durum</th>
+<th style="text-align: right;">Temasa dek kg</th>
+<th style="text-align: right;">300 m’ye dek kg</th>
+<th style="text-align: right;">Kalan kg</th>
+<th style="text-align: right;">Tek motor N</th>
+<th style="text-align: right;">Halat tepe N</th>
+<th style="text-align: right;">Salınım °</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nominal</td>
+<td style="text-align: right;">213.3</td>
+<td style="text-align: right;">239.4</td>
+<td style="text-align: right;">100.6</td>
+<td style="text-align: right;">611–1672</td>
+<td style="text-align: right;">1321</td>
+<td style="text-align: right;">0.82</td>
+</tr>
+<tr>
+<td>Birleşik yük</td>
+<td style="text-align: right;">237.7</td>
+<td style="text-align: right;">267.0</td>
+<td style="text-align: right;">73.0</td>
+<td style="text-align: right;">635–1804</td>
+<td style="text-align: right;">2180</td>
+<td style="text-align: right;">3.27</td>
+</tr>
+</tbody>
+</table>
+<p>Birleşik durumda kuru kütleler %10 arttı, hız 90 m/s, özgül itki 200 s, bir askının payı %50, temas verisi gecikmesi 0,75 s oldu. Açılmanın ilk iki saniyesinde 3 rad/s sinüzoidal yanal ivme genliği 0,05 yerine 0,20 m/s². L = 0,65 + ℓ için tek düzlem yaklaşımı φ″ + (2L′/L + 0,08)φ′ + (g + a)sinφ/L = −aᵧ/L. Bu, yanal açıklık ve karmaşık üçlü askı burulması için ön elemedir. Merkez kaçıklığı ölçülerek üç gerçek halat kuvveti ayrıca çözülmelidir.</p>
+<h2>Uçuş olayları</h2>
+<ol>
+<li>Sabit ivmeli fren 34.21 s sürer. Açık teker referansı 18,6 m ve hız 0,75 m/s iken dört motor kapanır. Ani itki geçişi varsayıldı. Eşit itki korunurken dört motorun erken kapanmasıyla oluşabilecek 0,2 s yarım itki aralığı, sabit hız rejiminde yaklaşık 0,37 m/s ilave aşağı hız demektir. Motorların bindirmeli geçişi tezgâhta doğrulanmalıdır.</li>
+<li>Altı saniyede 7 m ilave askı açılır. Normalize zaman u için ℓ = 7(10u³ − 15u⁴ + 6u⁵). Askı açılma işi ∫P dℓ = 21.3 kJ. <a href="https://ntrs.nasa.gov/api/citations/20130008824/downloads/20130008824.pdf#page=267">R04 fren çalışması</a> ile aynı mertebededir. Üç mekanik halattan ayrı elektrik hattı vardır. Süspansiyon bu aralıkta 4,5 s içinde açılır. Teker açıklığı, gövde kütle kayması ve kilit darbeleri yaklaşım modelinde ayrıca çözülmedi.</li>
+<li>Son 1,5 m'de hız 0,20 m/s’ye iner. 51.74 s’de teker temasıyla araçta 16,4 J düşey kinetik enerji bulunur. Örnek 20 mm durma mesafesinde ortalama toplam yüzey reaksiyonu yaklaşık 3,86 kN olur. Gerçek darbe tepesi için sönüm ve teker testi gerekir. Kademe 0,2 s boyunca 1 m/s² net yukarı ivmeyle durur, 20 mm askı boşluğu oluşur.</li>
+<li><a href="https://llis.nasa.gov/lesson/938">R28’in erken temas dersi</a> gereği açılma bitmiş, iki yanın her biri araç ağırlığının %25’inden fazla yük almış, askı yükü %15 altına inmiş, geçerli bağımsız yüzey uzaklığı 0–80 mm ve kademe hızı 0,06 m/s altında olmalıdır. 0,45 s sürekli doğrulama sonrası 52.34 s’de kesme varsayılır. Birleşik durumda gecikme 1.21 s. Yan yükler simetrik ideal sensörlerden gelir. Yanlış açılma sinyali, tek yan, veri geçersizliği, negatif radar ve yüklü halat için mantık denemeleri geçti. Sahada radar, yük ve yönelim hataları birbirinden bağımsız olmayabilir.</li>
+<li>Kesim onayı sonrası önce dikey çıkış, 1,3 s sonra 40° eğime geçiş gelir. 68.69 s’de yatay 300 m eşiğinde hareket durumu kaydedilir. İrtifa 82.5 m. Bu noktadan sonraki uzak bölgeye düşüş modellenmedi. <a href="https://ntrs.nasa.gov/api/citations/20070016022/downloads/20070016022.pdf#page=8">MSL uzaklaşma hedefi</a> ile son konum kabulü farklıdır.</li>
+</ol>
+<h2>Sayısal ve fiziksel doğrulama</h2>
+<p>Hız ve konum ilk bölümlerde analitik, yakıt ve salınım adım hesabıyla, uzaklaşma ise ivme integraliyle bulunur. 10 ms adımı 5 ms’ye indirmek toplam sarfı 0.027 kg değiştirdi. 100 Hz CSV ve 25 Hz JSON kaydında z açık teker referansını, stage ilk montaja göre kademe ofsetini, dx ayrılma sonrası ilerlemeyi metre ile verir. Yükselme sırasında halat bağlantısı yoktur. Pitch +Y çevresinde derece, thrust etkin motor başına N’dur.</p>
+<p>Bu bir komut profili uygulanabilirlik incelemesidir. Uçuş bilgisayarı kapalı çevrim sınaması, motor geçiş tepkisi, 6 serbestlik dereceli rüzgâr ve yakıt çalkantısı modeli, egzozun toz kaldırması, eğimli tek teker teması, kesici arızası ve kademenin son çarpma bölgesi açık kalır. Dünya kulesinde araç ve kademe ağırlıkları ayrı dengelenerek gerçek kütle ve atalet korunmalıdır.</p></article><article id="s26"><h1>D08 · Karın altı hava aracı ve bırakma · R1.1 arşivi</h1>
+<p><strong>Önceki sürüm.</strong> Buradaki sabit hatveli düzen, grup sayıları ve kütleler ilk karşılaştırma içindir. R2 ailesinde 211 parça var. UAV grubunda 74, her ROT göbeğinde 15, dört pala grubunun her birinde 14, her döner tablada 6 ve iki sabit tabla ile altı piston grubunun her birinde 2 parça bulunur. Toplam 188 parça uçar. Gezicide kalan 14 parçayla kalkana ait 9 parça bu hesaba katılmaz. <a href="#s4">Güncel göbek</a> · <a href="#s2">Kütleler</a> · <a href="../cad/BOM.csv">Parça listesi</a></p>
+<p>KIZILİZ, <a href="../arastirma/15.md">Ingenuity’nin koruma ve bırakma deneyiminden</a> hareketle helikopteri uçuş yöneliminde taşır. Dört sabit ayak, ayrı bir bacak açma komutunu ortadan kaldırır. Alt açıklığın bedeli, kalkan takılıyken düzgün zeminde yalnız 245 mm geçiş yüksekliğidir. İlk rota bu nedenle taş çıkıntılarından arındırılmış bir bırakma düzlüğüne gider.</p>
+<h2>Mekanik düzen</h2>
+<table>
+<thead>
+<tr>
+<th>Grup</th>
+<th>Düzen</th>
+<th>Ölçü ve görev</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BODY</td>
+<td>14 sabit parça</td>
+<td>Dört kalkan askısı, merkez vinç kaseti ve ayırma çenesi</td>
+</tr>
+<tr>
+<td>SHIELD</td>
+<td>9 parça</td>
+<td>1.448 × 738 × 42 mm alt tepsi, dört kenar saptırıcısı</td>
+</tr>
+<tr>
+<td>UAV</td>
+<td>54 parça</td>
+<td>330 mm ayak–başlık yüksekliği, 434 × 372 mm ayak merkezleri, aşağı bakan iki optik</td>
+</tr>
+<tr>
+<td>ROT1 ve ROT2</td>
+<td>Her birinde 16 parça</td>
+<td>76 mm dikey rotor aralığı, 640 mm nominal pala yarıçapı, karşı dönüş</td>
+</tr>
+</tbody>
+</table>
+<p>Karbon borulu iniş ayakları her pabuçta bir yük hücresine ve esnek tampona basar. İki motorun sabit taşıyıcısı içi boş merkez borusudur. Gezegen yüzeyinde güneş gören 284 × 166 mm panelin brüt hücre alanı akım toplayıcı gölgeleri öncesinde 0,039004 m²’dir. Bu alanın tek başına geceyi geçirmeye yeteceği doğrulanmamıştır.</p>
+<p>Pala kesitinde bağıl kalınlık %8,5 ve azami kambur %3 seçildi. Kökten uca 51, 84, 92, 76 ve 55 mm veterler ile 17°, 15°, 12°, 10° ve 8° hatveler kullanıldı. CAD’de beş ayrı sabit kesit, her iki kenardaki burulmayı basamaklı yaklaştırıyor. <a href="../arastirma/14.md">Düşük Reynolds sayısına ilişkin araştırma</a>, akış deneyinde sürekli yüzeyli üretim numunesiyle sınanmalı. Buradaki hatve geometrisi kaldırma verisi sağlamaz. Siklik kumanda mekanizması, motor içi sargılar ve rotor esnekliği bu modelin dışında.</p>
+<h2>Sıralama ve kilitler</h2>
+<ol>
+<li>İki rotoru gövdenin X doğrultusunda kilitle. Dört ayırma kartuşunu tetikle, kalkanı 245 mm aşağı bırak. SHIELD kılavuzu bu düşüşün geometrik yoludur. Kalkanın sekip devrilmediğini doğrula.</li>
+<li>Kalkan geride kalıncaya kadar düz ilerle. İlk ve ikinci alan arasındaki mesafeyi araç boyu ve gözlenen kalkan konumu belirler. Dört ayak altında yük taşımaya elverişli zemin ile gövdenin çıkış hattını tekrar doğrula.</li>
+<li>Merkez başlığını vinçle 295 mm indir. UAV kayarı düşey kablo izdüşümüdür. Üst uç gövdeye göre (0, 0, 625) mm, alt uç aynı eksende aşağı hareket eder. Açılan esnek halat ve tambur içi CAD'e dahil edilmedi. Dört yük hücresi temas gösterip kablo gerilimi azaldığında başlığı ayır. Elektrik bağlantısı açılmalı, vinç toplanmalı.</li>
+<li>Rotorlar parkta kilitliyken rover +X yönünde uzaklaşır. Kalkıştan önce çevre açıklığını, atmosfer yoğunluğunu, görsel navigasyon için yüzey dokusunu, yerel bağlantıyı ve güç payını doğrula. Her iki pozitif Z mafsalını eşit büyüklükte zıt işaretle sür.</li>
+</ol>
+<h2>Denetim</h2>
+<p>OpenCascade, 109 parçanın 61 ayrı geometrisinde katı geçerliliğini doğruladı. Park konumunda eksenlere paralel kutuları üç yönde hacim paylaşan 12 parça çifti için ortak katı hacmi 0,001 mm³ üstüne çıkmadı. Bu denetim yalnız bu modülün içindeki parçalara uygulandı.</p>
+<p>Düz zeminde bıraktıktan sonra en yüksek nokta 330 mm’dir. Şasi altı 650 mm, arka ısıl birim altı yaklaşık 581 mm olduğundan düz çıkışta bu yüzeylerde sırasıyla 320 ve 251 mm düşey pay vardır. Gövdede kalan alçak kartuşların iç kenarı yanalda 291 mm, park etmiş aracın dış sınırı yaklaşık 206 mm'dir. Yanal bütçe 85 mm ile sınırlıdır. Erken rotor dönüşü bu sınırı ihlal eder. Sapma, yatış, sarkaç, ayak batması ve kartuş takılması ile ayrı deney gereklidir.</p>
+<p>1,95 kg hedef kütle, Mars’ta yaklaşık 7,23 N statik merkez askı yükü verir. Kontrolsüz 295 mm düşüş ideal olarak 1,48 m/s temasa ve 2,13 J enerjiye ulaşır. Normal çalışma kontrollü indirmedir. Fren kaybı deneyi, dönme önleyici askı, bağlantı ayrılma algısı, CO₂ odasında rotorlar arası en küçük dinamik açıklık ve soğuk çevrim deneyi uçuş öncesi açık konulardır.</p></article><article id="s27"><h1>D12 · Karın altı helikopterin uçuş penceresi</h1>
+<p><strong>Karar.</strong> 1,95 kg tahsisle, 16 g/m³ yoğunlukta bir dakikalık keşif için boyutlandırmaya devam edilebilir. Düşük yoğunlukta kalkışı erteleyin. Gerçek pala poları ve uçuş kumandası doğrulanana kadar bu araçla kontrollü uçuş gösterilmiş sayılmaz. <a href="#s26">D08 mekanik tasarımı</a> sabit kesitli palalar içeriyor. Hesabın gerektirdiği kolektif ve siklik kumanda, rotorlar arası tork farkı ve bunların kütlesi donanımda henüz çözülmedi.</p>
+<h2>Kaldırma ve rotor yükü</h2>
+<p><a href="../arastirma/06.md">Yoğunluk aralığı</a>, <a href="../arastirma/13.md">Ingenuity uçuşları</a> ve <a href="../arastirma/14.md">pala araştırması</a> başlangıç noktalarıdır. İki eş eksenli rotorun ortak alanı π × 0,64² = 1,287 m². Mars ağırlığı 7,23 N ve disk yükü 5,62 N/m². Dünya’daki aynı kütle 19,12 N gelir. Aynı CO₂ atmosferinde bir Dünya askı testinde yaklaşık 11,89 N yukarı destek ve askı düzeneğinin atalet düzeltmesi gerekir.</p>
+<p>İdeal askı gücü T³ᐟ²/√(2ρA) ile hesaplandı. Her palanın beş kesitini 40’ar dilime böldüm. Dört pala için yerel kaldırma ve sürüklemeyi disk normaline ve dönme düzlemine ayırdım. Temsili Cₗ = 5,1(α + 2°) bağıntısında açı toplamı radyana çevrildi ve Cₗ ±0,9 ile sınırlandı. Cᴅ = 0,045 + 0,05 Cₗ². Ortak ideal indüklenmiş hız, şaft gücüne 1,14 düzeltme, elektrik verimine 0,86 ve aviyoniğe 25 W varsayıldı. Bu değerler ölçülmüş profil verileri değildir. İki rotorun ayrı akımları, uç kaybı, yalpa dinamiği ve sıkıştırılabilirlik düzeltmesi açık kalır.</p>
+<table>
+<thead>
+<tr>
+<th>ρ (g/m³)</th>
+<th>Sabit hatve itkisi (N)</th>
+<th>Askı için ek hatve</th>
+<th>+3° itki payı</th>
+<th>İdeal güç (W)</th>
+<th>Elektrik (W)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12,0</td>
+<td>5,44</td>
+<td>+2,80°</td>
+<td>%1,8</td>
+<td>110,7</td>
+<td>303</td>
+</tr>
+<tr>
+<td>14,5</td>
+<td>6,58</td>
+<td>+0,87°</td>
+<td>%23,0</td>
+<td>100,7</td>
+<td>300</td>
+</tr>
+<tr>
+<td>16,0</td>
+<td>7,26</td>
+<td>−0,03°</td>
+<td>%35,7</td>
+<td>95,9</td>
+<td>300</td>
+</tr>
+<tr>
+<td>18,5</td>
+<td>8,39</td>
+<td>−1,23°</td>
+<td>%56,9</td>
+<td>89,2</td>
+<td>304</td>
+</tr>
+</tbody>
+</table>
+<p>2.600 dev/dak için pala ucu 174,3 m/s ve 230 m/s ses hızıyla M = 0,758. En hızlı yatay uçuşu ekleyince ilerleyen uç M ≈ 0,767. %75 yarıçapta 76 mm veter, μ = 1,05 × 10⁻⁵ Pa·s ve 16 g/m³ ile Re ≈ 15.135. İki şaftın torku eşit paylaştığı kabulünde askıda şaft başına 0,435 N·m, uçuşta tepe 0,482 N·m, hızlanmada yaklaşık 0,91 N·m gerekir. Eş hız, zıt yön tek başına sıfır sapma momenti sağlamaz.</p>
+<h2>Sayısal sorti</h2>
+<p><a href="../sim/flight_R11.csv">Sıralı kayıt</a> ve <a href="../sim/flight_R11.json">film verisi</a> saniyede 25 örnekle 60 saniyeyi kapsar. Düz zemindeki başlangıçta gezgin +X doğrultusunda 3 m ötededir. Bu uzaklık yalnızca hesap yerleşimidir. <a href="../arastirma/15.md">Kalkan ayrılması, vinç ve araç uzaklaşması</a> doğrulanmadan rotorlar çözülmemeli.</p>
+<table>
+<thead>
+<tr>
+<th>Zaman (s)</th>
+<th>Komut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–6</td>
+<td>Devir artırma</td>
+</tr>
+<tr>
+<td>6–14</td>
+<td>4,2 m yüksekliğe dikey kalkış</td>
+</tr>
+<tr>
+<td>14–44</td>
+<td>Yarı eksenleri 4 ve 6 m olan elips boyunca keşif, en uzak Y = 12 m</td>
+</tr>
+<tr>
+<td>44–46</td>
+<td>Asılı bekleme ve iniş kararı</td>
+</tr>
+<tr>
+<td>46–56</td>
+<td>Başlangıç noktasına kontrollü iniş</td>
+</tr>
+<tr>
+<td>56–60</td>
+<td>Rotorları durdurma</td>
+</tr>
+</tbody>
+</table>
+<p>Beşinci dereceden konum profillerinin hız ve ivmeleriyle gereken itki vektörünü çıkardım. Rüzgâr yok, yatay sürükleme için CᴅA = 0,075 m² alındı. Gövde yönelimi Rz Ry Rx sırasındadır. Tepe yatay hız 2,08 m/s, yükseliş 0,98 m/s ve gereken itki 7,97 N. Hesaplanan hatve düzeltmesi −0,83° ile +0,98° arasında. Bu, komut izlenebildiğinde gerekli kuvvetleri gösteren ters dinamik hesabıdır. Görsel konum kestirimi, rüzgâr, geçiş aerodinamiği, zemin etkisi ve hata altında kararlılık denenmelidir.</p>
+<h2>Enerji ve sıcaklık</h2>
+<p>Toplam rotor ataleti 0,018 kg·m² varsayımıyla, dört saniyelik hızlanma 617 W tepe güç gerektirdi. Hızlanmayı altı saniyeye yaymak tepeyi <strong>473 W</strong> düzeyine çekti. 530 W, seçilen paketin sınanması gereken tasarım hedefidir. 18 V yük geriliminde tepe akım yaklaşık 26,3 A olur. Gerilim çökmesi, yüksek akım ve düşük sıcaklık birlikte sınanmalı.</p>
+<p>Bir sorti <strong>4,73 Wh</strong> tüketiyor. 36 Wh varsayımsal paketin %80 kullanılabilir kısmından 15,47 Wh gece ısısı, 4,19 Wh bekleme, 4 Wh emniyet payı ayrılınca 5,14 Wh kalır. Bu enerji sabit 300 W ile yaklaşık 62 saniyelik eşdeğer çalışma sağlar. Kademe geçişlerinin ve dönüş rezervinin ayrı hesaba katılması gerekir.</p>
+<p>0,039004 m² hücre alanı, 3 kWh/m²/sol yüzey ışınımı, %29 hücre ve %78 toplam derleme verimiyle 26,47 Wh/sol şarj beklenir. 14 saatlik gece boyunca içeriği −15 °C civarında, dışarıyı −80 °C ve etkin ısıl iletkenliği 0,017 W/K alırsak yaklaşık 15,47 Wh ısı gerekir. Bu sıcaklık bir koruma hedefidir. Şarj için hücrelerin uygun sıcaklığa çıkması ayrıca gerekir. 0,17 W bekleme ve bir uçuşla günlük pay yaklaşık <strong>2,08 Wh</strong>. Işınım yarıya inerse açık 11,16 Wh’a çıkar. İletkenlik iki katına çıkarsa açık 13,39 Wh olur. Bu koşullarda uçuşu iptal etmek bile geceyi garanti etmez. Kalkan altındayken kablolu besleme, ayrılmadan önce dolu ve sıcak batarya, görev sonrası düşük tüketim modu gerekir.</p>
+<h2>Kabul ölçütleri</h2>
+<p>İlk sınama önerisi dört yoğunlukta gerçek iki rotorlu sehpa deneyidir. Ölçülen askı itki payı %20’nin altındaysa, yedek iniş alanı seçilemiyorsa veya dönüş ve gece bütçesi kapanmıyorsa kalkışı engelleyin. Dinamik 76 mm rotor aralığını, pala esnemesini, dağıtılmış kütleyi, kapalı çevrim tutumu ve doku kaybında yatay hız hatasını ölçün. Bu eşik tasarım önerisidir.</p>
+<p><img alt="Uçuş simülasyonu" src="../gorsel/flight.png" /></p></article><article id="s28"><h1>D19 · Karşı dönüşlü rotorlar için R2 kumanda kafası</h1>
+<p><strong>Karar</strong> — <a href="#s26">D08’in sabit hatveli taşıyıcısı</a> yerine, her rotora ayrı bir kumanda tablası yerleştiren bir seçenek hazırladım. Bu seçenek <a href="../cad/KIZILIZ.step">ana montaj</a> ve görev filminden bağımsızdır. Alt ve üst rotor kotları sırasıyla 489 ve 565 mm. Pala bağlantıları, dönme merkezinden 40 mm’de sonlanır. <a href="#s27">D12’deki</a> palaların başlangıç yarıçapı korunur.</p>
+<p><img alt="Alt tabla, bileşenler ve örnek komut" src="../gorsel/pitch.png" /></p>
+<h2>Kinematik zincir</h2>
+<p>Sabit iç boru iki motor dayanağını ve toplam altı doğrusal servo yuvasını taşır. Her rotor için 120° aralıklı üç piston turuncu dış tablaya bağlanır. Üçünün eşit hareketi kolektif hatveyi, aralarındaki farklar iki yöndeki tabla eğimini belirler. Çatal, dış tablanın gövdeye göre dönmesini sınırlar. Yatak üzerinden iç tabla döner. Karşılıklı iki kısa bağlantı, 8 mm kollara ve çift yataklı pala köklerine hareket aktarır. Üst rotorun hatve kolları ters taraftadır. İki tablanın ortak kolektifi düşey itki, fark kolektifi sapma momenti için adaydır. Devir ve kolektif arasındaki gerçek dağılım henüz belirlenmedi.</p>
+<p>Hesapta rotor açısı ψ için ek hatve θ = θ₀ + θc cos ψ + θs sin ψ. Karşı kök için ψ + π kullanılır. Koldaki bağlantı noktası 13,5 mm eksenel, ±8 mm teğetsel açıklıkta. Tabla bağlantı yarıçapı 15,69 mm. Servo yarıçapı 20 mm. Geometrik faz kayması ±30,65°. Tabla düzlemine kolektif için 8 sin θ₀, çevrimsel için yaklaşık 8 cos θ₀ × (θc cos ψ + θs sin ψ) mm uygulanır. Üst rotorun yönü ters çevrilir. Çevrimsel açılar radyan cinsindedir. Sabit uzunluğu 11,9 mm kabul edilen bağlantının kapanışı sayısal kök çözümüyle kontrol edildi. Tabla eğiminden doğan ikinci derece yatay kaçıklık ihmal edildi.</p>
+<table>
+<thead>
+<tr>
+<th>Örnek giriş ve çıkış</th>
+<th>Sonuç</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kolektif, boyuna ve yanal çevrimsel</td>
+<td>2,00°, 0,76°, 0,50°</td>
+</tr>
+<tr>
+<td>Alt rotor servo komutları</td>
+<td>+0,350 / +0,370 / +0,118 mm</td>
+</tr>
+<tr>
+<td>Üst rotor servo komutları</td>
+<td>−0,441 / −0,205 / −0,192 mm</td>
+</tr>
+<tr>
+<td>İki kökün bir turdaki hatve aralığı</td>
+<td>1,091° – 2,910°</td>
+</tr>
+<tr>
+<td>2 × 361 örnekte en büyük sayısal sapma</td>
+<td>0,00033° altında</td>
+</tr>
+</tbody>
+</table>
+<p>Bu son değer yalnızca ideal model içindeki uyumu gösterir. ±0,8 mm strok seçimi bir varsayımdır. 0,1° hedef hata, 8 mm kol ucunda yaklaşık 14 µm harekete karşılık gelir. 2.600 dev/dak için kökler 43,3 Hz çevrim görür. Sabit çevrimsel komutta bu değişimi dönen tabla üretir. Bu frekansı servoların her turda izlemesi gerekmez.</p>
+<h2>Kütle ve doğrulama</h2>
+<p><a href="#s21">D11</a> iyimser modül değerleri ile <a href="#s23">D17’nin</a> bulgularına göre 1,95 kg için aşağıdaki <strong>hedef dağılımı</strong> öneriyorum.</p>
+<table>
+<thead>
+<tr>
+<th>Uçan modül</th>
+<th style="text-align: right;">Hedef, g</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dört pala</td>
+<td style="text-align: right;">190</td>
+</tr>
+<tr>
+<td>Hücreler ve paket</td>
+<td style="text-align: right;">320</td>
+</tr>
+<tr>
+<td>Tahrik, iki kumanda kafası, altı servo ve güç sürücüleri</td>
+<td style="text-align: right;">510</td>
+</tr>
+<tr>
+<td>Elektronik, algılayıcılar ve haberleşme</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr>
+<td>Gövde ve iniş takımı</td>
+<td style="text-align: right;">320</td>
+</tr>
+<tr>
+<td>Panel</td>
+<td style="text-align: right;">135</td>
+</tr>
+<tr>
+<td>Isıl donanım ve kablolar</td>
+<td style="text-align: right;">150</td>
+</tr>
+<tr>
+<td>Büyüme payı</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr>
+<td><strong>Toplam</strong></td>
+<td style="text-align: right;"><strong>1.950</strong></td>
+</tr>
+</tbody>
+</table>
+<p>510 g içindeki ön dağılım iki motor için 260 g, kafa ve yataklar için 100 g, altı servo için 90 g, güç sürücüleri için 60 g. Dolu zarf hesabı 99,16 g verdi. Zarf motor ve servo temsillerini de içeriyor. Gerçek sargılar, mıknatıslar, elektronik, kablo ve dişli kütlelerinin yerine bu değeri koymak çift sayım veya eksik tahmin yaratır. 25 g büyüme payı yalnızca %1,28. Nominal uçan araç 2,41 kg iken önerilen %20 itki payı koşulu 16 g/m³ yoğunlukta sağlanmıyor. Tartım, itki ve güç deneylerine dek kalkış izni verilmemeli.</p>
+<p><strong>Katı kontrolü.</strong> 31 ayrı geometri, 117 STEP katısı. İlk nötr kontrolde çatal mesnetleri ve göbek üst kapağı çevresinde 12 girişim bulundu. Çatal kolu kaydırıldı ve kapak dış yarıçapı 7,60 mm’den 5,25 mm’ye indirildi. Güncel STEP yeniden açıldı. 117 katı geçerlilik kontrolünü geçti. Üçgen sınır kutularıyla ön elemeden sonra incelenen nötr çiftlerde 0,0001 mm³ üzerinde ortak hacim görülmedi.</p>
+<p><strong>Açık konular.</strong> Mafsal gözleri ve servo gövdeleri yerleşim zarflarıdır. Kök omuzlarının yük yolu, mafsal pimleri, iç tablanın dönme kılavuzu, yatak ön yükü ve soğuk yağlama üretim detayına indirilmelidir. 76 mm rotor aralığının esneyen palalarla korunması, karşı tork yetkisi, denetleyici faz ayarı ve servo takılması dinamik tezgâhta sınanmalıdır. D17’nin hafif pala varsayımıyla en az 8 saniyelik devir rampası ayrıca değerlendirilmelidir.</p>
+<p><a href="../cad/variant/PITCH_R2.step">R2 STEP</a> · <a href="../src/pitch.py">Parametrik Python</a> · <a href="../cad/variant/Hatve.csv">Açı kayıtları</a> · <a href="../cad/variant/pitch.json">Parça ve eklem verileri</a></p></article><article id="s29"><h1>D23 · R2 kısa uçuş deneyi</h1>
+<p><strong>Ana araçta kalkış kilidi sürüyor.</strong> 72 koşulun 12’si yalnızca sayısal ön elemeden geçti. Tam rota hiçbirinde enerji bütçesine sığmadı. 18,5 g/m³ yoğunlukta hafif palalarla, önce bağlı ve ardından emniyet ağı içinde kısa bir tur sınanabilir.</p>
+<h2>Kütle ve model</h2>
+<p><a href="#s23">D17</a> hafifletme önerisindeki 2,143 kg’a <a href="#s28">D19</a> rotor kafasının 99,16 g katı zarf eşdeğeri eklendi. Çıkan 2,24216 kg bir duyarlılık girdisidir. Eski kafa sökümü, servoların gerçek ağırlığı ve kablo donanımı tartılmayı bekliyor. <a href="#s21">D11</a> nominal pala takımına dönünce 87 g eklenerek 2,32916 kg elde ediliyor. İki rotorun pala ataletleri sırasıyla 0,0260 ve 0,0379 kg·m². Göbek ve servo yükleri dışarıda.</p>
+<p><a href="#s27">D12</a> katsayılarıyla 2.600 dev/dak, ±3° kolektif, 530 W tepe, 5,14 Wh kullanılabilir sorti enerjisi, %25 ek dönüş payı ve en az %20 askı itki fazlası uygulandı. Aynı 4,2 m irtifaya çıkış, duruş, iniş ve dört saniyelik rotor duruşu korundu. Kısa turda 30 saniyelik yatay kısım 10 saniyeye, yatay boyutlar dokuzda bire indirildi. Böylece yatay ivme korunuyor. En uzak yanal nokta 1,33 m. İvmelenme süreleri 8–16 saniye arasında birer saniye aralıkla tarandı.</p>
+<table>
+<thead>
+<tr>
+<th>Pala</th>
+<th>Yoğunluk</th>
+<th>Askı payı</th>
+<th>En yüksek kuvvette pay</th>
+<th>Kısa turda uygun rampa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>189 g</td>
+<td>16 g/m³</td>
+<td>%18,05</td>
+<td>%7,11</td>
+<td>Yok</td>
+</tr>
+<tr>
+<td>276 g</td>
+<td>16 g/m³</td>
+<td>%13,64</td>
+<td>%3,11</td>
+<td>Yok</td>
+</tr>
+<tr>
+<td>189 g</td>
+<td>18,5 g/m³</td>
+<td>%36,49</td>
+<td>%23,85</td>
+<td>8–16 s</td>
+</tr>
+<tr>
+<td>276 g</td>
+<td>18,5 g/m³</td>
+<td>%31,40</td>
+<td>%19,22</td>
+<td>12–14 s</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Deneme adayı.</strong> Hafif pala, 18,5 g/m³ ve 8 s rampa ile toplam 42 s, tepe 522 W, tüketim 3,604 Wh ve dönüş payıyla 4,505 Wh bulundu. Aynı koşulda tam rota 5,513 Wh, payla 6,892 Wh istiyor. Kısa turda 8 W tepe boşluğu dar olduğu için daha uzun rampalar ayrıca sınanmalı. %20 marjın manevra sırasında da korunması istenirse ağır palalı seçenekler elenir. Kuvvet payı durağan +3° itkisinin ilgili yüke oranından hesaplandı. Siklik hareket, kumanda gecikmesi, düşük sıcaklıkta gerilim çökmesi, rüzgâr ve gerçek göbek ataleti doğrulanmadan serbest uçuş önerilmiyor.</p>
+<p><a href="../sim/r2sortie.csv">Sayısal sonuçlar</a> · <a href="../src/r2sortie.py">Bağımsız hesap</a></p></article><article id="s30"><h1>R2 · Ön tasarımın deney planı</h1>
+<p>Güncel <a href="#s0">sistem kararları</a> ile birlikte uygulayın. Aşağıdaki ölçütler fiziksel deney hedefleridir.</p>
+<h2>Prototip kabul planı</h2>
+<table>
+<thead>
+<tr>
+<th>Öncelik</th>
+<th>Deney</th>
+<th>Karar ölçütü</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Kütle ve ağırlık merkezi tartımı, üç yük hücreli askı, bağımsız sensör arızası</td>
+<td>Her aşamada pozitif hat yükü, yanlış kesme sıfır, doğrulama zaman aralığı en az 450 ms</td>
+</tr>
+<tr>
+<td>2</td>
+<td>12–18,5 g/m³ aralığında bağlı rotor deneyi, kök gerinimi ve hızlanma</td>
+<td>Operasyon penceresinde ölçülen itki payı ≥%20, güç sınırı ve kumanda otoritesi birlikte sağlanmalı</td>
+</tr>
+<tr>
+<td>3</td>
+<td>NiTi kartuş ve kuşak, tek sivri kaya ve gevşek zemin, sıcak-soğuk çevrim</td>
+<td>Burkulma, kalıcı set, çatlak ilerlemesi ve kayma haritalanmadan engel sınıfı ilan edilmez</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Mars ağırlık telafili kol ve drone çıkışı, eğimli çapraz teker</td>
+<td>Fiziksel durdurma, servis hattı yarıçapı, açık kilit, beklenmeyen temas ve akım ölçümü</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tozlu termal vakum, bir batarya kaybı ve işlemci devri</td>
+<td>Gece sonunda pozitif kullanılabilir enerji, kritik sıcaklıkların ve yeniden başlatma süresinin korunması</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Numune, boş taşıyıcı ve referans mineral döngüsü</td>
+<td>Ayrı kimlikler ve eşik altı malzeme taşınması, gezegen koruma incelemesi</td>
+</tr>
+</tbody>
+</table>
+<p>Yer çekimi telafisi eylemsizliği ve zeminin gerilme durumunu tek başına eşleştirmez. Mars’ın 3,71 m/s² değeri ile Dünya’nın 9,80665 m/s² değeri arasında yaklaşık 2,64 kat ağırlık farkı vardır. Her deneyde neyin ölçeklendiği ayrıca kayda geçmelidir.</p></article><article id="s31"><h1>Araştırma ve tasarım kayıtları</h1>
+<p>30 araştırma oturumu R01–R30, onlarla eşleşen 30 yazılı not ve 107 ayrı kaynak bağlantısı bulunur. Aynı yayına giden farklı adresler veya sayfa bağlantıları olabilir. Bu sayı benzersiz yayın sayısı olarak yorumlanmamalı. <a href="Arastirma.html">Kaynak dosyası</a> teknik notları özgün bağlantılarıyla sunar.</p>
+<p>Araştırma tamamlandıktan sonra 30 ek oturumda tasarım ve inceleme yürütüldü. Eşzamanlı kapasite üç alt ajandı. Türkişi CAD Agent mimarisindeki ayrı ölçüm, tasarım eleştirisi ve çıktıların yeniden okunması yöntemleri izlendi. Bu kayıt, o projenin kendi sertifikasyonu veya uzay ajansı onayı değildir.</p>
+<table>
+<thead>
+<tr>
+<th>Ekip</th>
+<th>Görev</th>
+<th>İnceleme çıktısı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D01</td>
+<td>Diferansiyel ve temas çözümü</td>
+<td><a href="#s13">Arazi</a></td>
+</tr>
+<tr>
+<td>D02</td>
+<td>Motorlu iniş ve olaylar</td>
+<td><a href="#s25">İniş</a></td>
+</tr>
+<tr>
+<td>D03</td>
+<td>İleri ve ters kinematik</td>
+<td><a href="#s18">Kol</a></td>
+</tr>
+<tr>
+<td>D04</td>
+<td>Şasi, aviyonik, haberleşme</td>
+<td><a href="#s11">Gövde</a></td>
+</tr>
+<tr>
+<td>D05</td>
+<td>Mafsallar, yatak ve sürüş</td>
+<td><a href="#s12">Yürüyüş</a></td>
+</tr>
+<tr>
+<td>D06</td>
+<td>Redüktör, kol ve takım</td>
+<td><a href="#s17">Mekanik</a></td>
+</tr>
+<tr>
+<td>D07</td>
+<td>Üst platform ve askı yükleri</td>
+<td><a href="#s19">Sky Crane</a></td>
+</tr>
+<tr>
+<td>D08</td>
+<td>Alt istasyon ve rotorlar</td>
+<td><a href="#s26">Bırakma</a></td>
+</tr>
+<tr>
+<td>D09</td>
+<td>Katlanır gözlem başlığı</td>
+<td><a href="#s16">Direk</a></td>
+</tr>
+<tr>
+<td>D10</td>
+<td>Düzlem petek çözümü</td>
+<td><a href="#s14">Petek</a></td>
+</tr>
+<tr>
+<td>D11</td>
+<td>Kütle, güç, dayanım ve ısı</td>
+<td><a href="#s21">Bütçeler</a></td>
+</tr>
+<tr>
+<td>D12</td>
+<td>Rotor performansı ve keşif</td>
+<td><a href="#s27">Uçuş</a></td>
+</tr>
+<tr>
+<td>D13</td>
+<td>Çevrimdışı inceleyici</td>
+<td><a href="../app/OKU.md">Kılavuz</a></td>
+</tr>
+<tr>
+<td>D14</td>
+<td>Dokuz pafta ve dokuz kesit</td>
+<td><a href="../cad/drawings/KIZILIZ_Teknik.pdf">Teknik dosya</a></td>
+</tr>
+<tr>
+<td>D15</td>
+<td>Bağımsız STEP ölçümü</td>
+<td><a href="#s10">R2 için 507 geri okuma</a></td>
+</tr>
+<tr>
+<td>D16</td>
+<td>Otonomi, hatalar ve emniyet</td>
+<td><a href="#s22">Senaryo testleri</a></td>
+</tr>
+<tr>
+<td>D17</td>
+<td>Bağımsız uçuş ve kütle denetimi</td>
+<td><a href="#s23">Tasarım eleştirisi</a></td>
+</tr>
+<tr>
+<td>D18</td>
+<td>Montajlar arası çakışma</td>
+<td><a href="#s9">Katı denetimi</a></td>
+</tr>
+<tr>
+<td>D19</td>
+<td>Alternatif hatve kafası</td>
+<td><a href="#s28">R2</a></td>
+</tr>
+<tr>
+<td>D20</td>
+<td>Giriş ve kanopi modeli</td>
+<td><a href="#s20">Atmosferik geçiş</a></td>
+</tr>
+<tr>
+<td>D21</td>
+<td>Bağımsız enine teker çözümü</td>
+<td><a href="#s15">Kuşak</a></td>
+</tr>
+<tr>
+<td>D22</td>
+<td>Giriş ile itki devri</td>
+<td><a href="#s24">Bağlantı hesabı</a></td>
+</tr>
+<tr>
+<td>D23</td>
+<td>Kısa sorti ve atalet karşılaştırması</td>
+<td><a href="#s29">R2 uçuş incelemesi</a></td>
+</tr>
+<tr>
+<td>D24</td>
+<td>Bütünleşik çift rotor</td>
+<td><a href="#s4">Hatve mekanizması</a></td>
+</tr>
+<tr>
+<td>D25</td>
+<td>44 saniyelik koşullu tur</td>
+<td><a href="#s5">Uçuş hesabı</a></td>
+</tr>
+<tr>
+<td>D26</td>
+<td>Birleşik frenleme</td>
+<td><a href="#s6">İniş hesabı</a></td>
+</tr>
+<tr>
+<td>D27</td>
+<td>Etkileşimli inceleme</td>
+<td><a href="../app/index.html">İnceleyici</a></td>
+</tr>
+<tr>
+<td>D28</td>
+<td>Bağımsız çakışma denetimi</td>
+<td><a href="#s9">Açıklıklar</a></td>
+</tr>
+<tr>
+<td>D29</td>
+<td>Manyetik mikroörnek</td>
+<td><a href="#s8">Tutunma</a></td>
+</tr>
+<tr>
+<td>D30</td>
+<td>Kütle ve yerleşim</td>
+<td><a href="#s2">Bütçe karşılaştırması</a></td>
+</tr>
+</tbody>
+</table>
+<p>Ana tasarım çalışması, ortak parametrik veri yapısı, iki sıralı petek şekli, STEP ağacı, SolidCraft mafsalları, stüdyo ve Mars sahneleri, film, ses efektleri ve teslim kontrolünü kapsar. Ajan İzleme sunucusundaki iki lider konumu kullanımda kaldı. Başka oturumlar kapatılmadı. Bu nedenle <a href="../CANLI.html">yerel pano</a> yayın hizmetinden bağımsızdır.</p></article><article id="s32"><h1>R2.1 · Bağımsız SolidCraft montajları</h1>
+<p><a href="../MONTAJ.html">Montaj kütüphanesi</a> her sistemin sürülebilir belgesine, nötr STEP dosyasına, hareket ve patlatma videolarına, kesite ve ölçü kaydına erişim sağlar.</p>
+<table>
+<thead>
+<tr>
+<th>Sistem</th>
+<th>Dosyalar</th>
+<th style="text-align: right;">Katı</th>
+<th style="text-align: right;">Mafsal</th>
+<th style="text-align: right;">Oran bağı</th>
+<th>Ölçüler</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../MONTAJ.html#body">Görev gövdesi</a></td>
+<td><a href="../cad/systems/body.sc">SC</a> · <a href="../cad/systems/body.step">STEP</a></td>
+<td style="text-align: right;">215</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td><a href="../kontrol/sc_body.json">Kayıt</a></td>
+</tr>
+<tr>
+<td><a href="../MONTAJ.html#mobility">Rocker-bogie</a></td>
+<td><a href="../cad/systems/mobility.sc">SC</a> · <a href="../cad/systems/mobility.step">STEP</a></td>
+<td style="text-align: right;">205</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">2</td>
+<td><a href="../kontrol/sc_mobility.json">Kayıt</a></td>
+</tr>
+<tr>
+<td><a href="../MONTAJ.html#wheels">Petek tekerler</a></td>
+<td><a href="../cad/systems/wheels.sc">SC</a> · <a href="../cad/systems/wheels.step">STEP</a></td>
+<td style="text-align: right;">276</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td><a href="../kontrol/sc_wheels.json">Kayıt</a></td>
+</tr>
+<tr>
+<td><a href="../MONTAJ.html#mast">Keşif direği</a></td>
+<td><a href="../cad/systems/mast.sc">SC</a> · <a href="../cad/systems/mast.step">STEP</a></td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+<td><a href="../kontrol/sc_mast.json">Kayıt</a></td>
+</tr>
+<tr>
+<td><a href="../MONTAJ.html#arm">Numune kolu</a></td>
+<td><a href="../cad/systems/arm.sc">SC</a> · <a href="../cad/systems/arm.step">STEP</a></td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+<td><a href="../kontrol/sc_arm.json">Kayıt</a></td>
+</tr>
+<tr>
+<td><a href="../MONTAJ.html#drone">Öncü hava aracı</a></td>
+<td><a href="../cad/systems/drone.sc">SC</a> · <a href="../cad/systems/drone.step">STEP</a></td>
+<td style="text-align: right;">211</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">14</td>
+<td><a href="../kontrol/sc_drone.json">Kayıt</a></td>
+</tr>
+<tr>
+<td><a href="../MONTAJ.html#sky">Sky Crane</a></td>
+<td><a href="../cad/systems/sky.sc">SC</a> · <a href="../cad/systems/sky.step">STEP</a></td>
+<td style="text-align: right;">196</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+<td><a href="../kontrol/sc_sky.json">Kayıt</a></td>
+</tr>
+</tbody>
+</table>
+<h2>Ana montajla ilişki</h2>
+<p>Yedi belgede 1.342 katı bulunur. Ana montajdaki aynı rijit grup farklı sistemlerden parça içerebildiğinden, bağımsız belgelerde grup ve mafsal sayıları toplanarak ana montajın mafsal sayısı bulunamaz. Örneğin tahrik çıkışındaki iki katı süspansiyona, kalan 46 katı tekerleğe aittir. Tekerleklerin mil eksenleri bağımsız belgede sabit referansa bağlıdır. İniş kademesi alt askı grubuna göre hareket eder. Ana montajın katlı direği, kendi teknik dosyasında açık konumda başlar.</p>
+<p>Her tasarım için ayrı, boş bir SolidCraft belgesi açıldı. Montaj eksenleri ve stroklar ortak sahneden türetildi. Belgeler sayfada gösterilen test değerlerine sürüldü, başlangıca döndürüldü ve kaydedildi. Sağlanan sürüş örnekleri işlev kontrolüdür. Yaptırılabilecek bütün hareketlerin çarpışmasız olduğu anlamına gelmez. Kalkan ve direk kilitleri için <a href="#s7">olay deneyi</a> geçerlidir.</p>
+<h2>Denetim</h2>
+<p>Yerel dosyaya gömülü STEP gruplarının SHA-256 özetleri, teslim edilen grup dosyalarıyla karşılaştırıldı. Her geometri ailesinde kapalı katılar analitik hacim ve altı kutu sınırına göre bire bir eşleştirildi. Aktarım eşikleri 0,001 mm ve 0,01 mm³ olarak belirlendi. Üretim toleransları ayrıca tanımlanmalıdır.</p>
+<p><a href="../kontrol/native.json">Denetim sonuçları</a> · <a href="../src/check_native.py">Ölçü doğrulaması</a> · <a href="../src/systems.json">İçeri aktarma planları</a> · <a href="../src/subsystems.py">Alt montaj üretimi</a></p></article></main></html>

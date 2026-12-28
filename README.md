@@ -22,6 +22,17 @@
 
 ---
 
+## KIZILİZ · Otonom Mars keşif aracı
+
+<p align="center">
+  <a href="yayinlar/2026-12-28-kiziliz-mars/"><img width="47%" src="yayinlar/2026-12-28-kiziliz-mars/kontrol/Kimlik.jpg" alt="KIZILİZ, altı petek tekerlek ve katlı robot kol"></a>
+  <a href="https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/film/KIZILIZ.mp4"><img width="47%" src="yayinlar/2026-12-28-kiziliz-mars/kontrol/son.jpg" alt="Görev filminden bir kare. KIZILİZ ve mini hava aracı Mars yüzeyinde."></a>
+</p>
+
+Sekiz motorlu Sky Crane ile inişten beş eksenli kolla numune toplamaya uzanan görev simülasyonu. Yedi alt montajı SolidCraft'ta düzenleyebilir, tarayıcıda süspansiyonu ve diğer mekanizmaları hareket ettirebilirsiniz.
+
+[Proje ve tüm kaynaklar](yayinlar/2026-12-28-kiziliz-mars/) · [CAD ve 3B inceleyici paketi](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/KIZILIZ_R21_CAD.zip) · [SolidCraft](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/cad/KIZILIZ.sc) · [STEP](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/cad/KIZILIZ.step) · [Görev filmi](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/film/KIZILIZ.mp4)
+
 ## MİHENK 30 · TPV ekstrüzyon makinesi
 
 <p align="center">

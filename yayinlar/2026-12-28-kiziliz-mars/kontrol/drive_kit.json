@@ -1,0 +1,51 @@
+{
+  "motor_pair_cm3": 66.3927603800456,
+  "servo_six_cm3": 31.680000000000003,
+  "motor_gcc": 3.916089623502734,
+  "servo_gcc": 2.840909090909091,
+  "solids": 229,
+  "tests": [
+    {
+      "deg": 0,
+      "azimuth": 0,
+      "checks": 85,
+      "hits": []
+    },
+    {
+      "deg": -3,
+      "azimuth": 23,
+      "checks": 78,
+      "hits": []
+    },
+    {
+      "deg": 3,
+      "azimuth": 86,
+      "checks": 62,
+      "hits": []
+    },
+    {
+      "deg": 1.5,
+      "azimuth": 167,
+      "checks": 66,
+      "hits": []
+    },
+    {
+      "deg": -3,
+      "azimuth": 90,
+      "checks": 54,
+      "hits": []
+    },
+    {
+      "deg": 3,
+      "azimuth": 0,
+      "checks": 54,
+      "hits": []
+    },
+    {
+      "deg": -3,
+      "azimuth": 0,
+      "checks": 54,
+      "hits": []
+    }
+  ]
+}

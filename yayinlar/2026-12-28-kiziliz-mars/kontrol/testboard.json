@@ -1,0 +1,8 @@
+{
+  "design": 30,
+  "research": 30,
+  "archive": 12,
+  "manual_limit": 42.5,
+  "lowered_limit": 287.5,
+  "sky_locks": true
+}
