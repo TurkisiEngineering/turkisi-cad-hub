@@ -2,7 +2,14 @@
 
 **Türkişi Engineering** · 28 Aralık 2026
 
-[![KIZILİZ ve mini hava aracı Mars yüzeyinde](kontrol/son.jpg)](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/film/KIZILIZ.mp4)
+<a href="https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/medya/KIZILIZ_3B.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="kontrol/Kimlik.jpg">
+    <img src="medya/KIZILIZ.gif" alt="KIZILİZ yüzey aracının patlatılmış montajı" width="100%">
+  </picture>
+</a>
+
+[Montaj GIF’i](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/medya/KIZILIZ.gif) · [Yüksek çözünürlüklü MP4](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/medya/KIZILIZ_3B.mp4) · [Mars yüzeyinden bir kare](kontrol/son.jpg)
 
 [**CAD ve 3B inceleyiciyi indir** · 52 MB](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/KIZILIZ_R21_CAD.zip) · [**Görev filmini indir** · 1 dk 44 sn](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/film/KIZILIZ.mp4) · [**Teknik resimler** · PDF](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/cad/drawings/KIZILIZ_Teknik.pdf)
 
@@ -44,6 +51,16 @@ cd yayinlar/2026-12-28-kiziliz-mars
 | Hareket | [Çalışma prensipleri](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/film/Mekanizmalar.mp4) · [Patlatılmış montaj](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/film/Patlatilmis.mp4) · [16 ayrı video](film/bolumler/) |
 | Araştırma ve hesaplar | [Araştırma notları](arastirma/) · [Mühendislik raporları](rapor/) · [Simülasyon verileri](sim/) |
 | Kontrol | [Ölçüm kayıtları](kontrol/) · [SHA-256 listesi](SHA256.txt) · [Ürün görselleri](gorsel/) |
+
+## Animasyonu yeniden üretin
+
+[Kurulum kılavuzundaki](OKU.md) Python ortamında, bu klasörden çalıştırın. İlk komut CAD geometrisinden 240 kare üretir. İkincisi başlık ve sürüm bilgisini ekleyip sekiz saniyelik döngüyü MP4 ve GIF olarak kaydeder. Son komut dikey kurgu için 22,5 saniyelik temiz görüntü oluşturur. Animasyon kaynakları bu depodaki [src](src/) klasöründedir. Hızlı ZIP, R2.1'in özgün CAD ve simülasyon kaynaklarını içerir.
+
+```sh
+python src/orbit.py Orbit.mp4
+python src/promo.py Orbit.mp4 medya
+python src/social_shots.py Orbit.mp4 Sahne.mp4
+```
 
 ## Tasarımın sınırları
 

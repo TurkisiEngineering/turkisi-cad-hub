@@ -24,10 +24,12 @@
 
 ## KIZILİZ · Otonom Mars keşif aracı
 
-<p align="center">
-  <a href="yayinlar/2026-12-28-kiziliz-mars/"><img width="47%" src="yayinlar/2026-12-28-kiziliz-mars/kontrol/Kimlik.jpg" alt="KIZILİZ, altı petek tekerlek ve katlı robot kol"></a>
-  <a href="https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/film/KIZILIZ.mp4"><img width="47%" src="yayinlar/2026-12-28-kiziliz-mars/kontrol/son.jpg" alt="Görev filminden bir kare. KIZILİZ ve mini hava aracı Mars yüzeyinde."></a>
-</p>
+<a href="yayinlar/2026-12-28-kiziliz-mars/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-28-kiziliz-mars/kontrol/Kimlik.jpg">
+    <img src="yayinlar/2026-12-28-kiziliz-mars/medya/KIZILIZ.gif" alt="KIZILİZ’in petek tekerlekleri, süspansiyonu, direği, kolu ve mini hava aracı ayrılıp yeniden birleşiyor." width="100%">
+  </picture>
+</a>
 
 Sekiz motorlu Sky Crane ile inişten beş eksenli kolla numune toplamaya uzanan görev simülasyonu. Yedi alt montajı SolidCraft'ta düzenleyebilir, tarayıcıda süspansiyonu ve diğer mekanizmaları hareket ettirebilirsiniz.
 
