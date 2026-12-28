@@ -1,0 +1,142 @@
+[
+ {
+  "command": "component.create",
+  "params": {
+   "activate": false,
+   "name": "Reduktor",
+   "parent": "root"
+  }
+ },
+ {
+  "command": "component.move_bodies",
+  "params": {
+   "component": "Reduktor",
+   "bodies": [
+    "D06_D6",
+    "D09_input_hub",
+    "D11_MIC5E_rotor"
+   ]
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "a": "base",
+   "b": "Reduktor",
+   "type": "revolute",
+   "name": "Reduktor_mil",
+   "at": {
+    "occurrence": "base",
+    "point": [
+     -15,
+     -168,
+     -70
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "limits": [
+    [
+     0,
+     130
+    ]
+   ]
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "Tambur",
+   "b": "Reduktor_mil",
+   "ratio": 1
+  }
+ },
+ {
+  "command": "component.create",
+  "params": {
+   "activate": false,
+   "name": "Kavrama",
+   "parent": "root"
+  }
+ },
+ {
+  "command": "component.move_bodies",
+  "params": {
+   "component": "Kavrama",
+   "bodies": [
+    "D12_MIC5E_armature",
+    "D14_flange",
+    "D15_SK1_input",
+    "D16_SK1_trip"
+   ]
+  }
+ },
+ {
+  "command": "joint.as_built",
+  "params": {
+   "a": "base",
+   "b": "Kavrama",
+   "type": "revolute",
+   "name": "Kavrama_mil",
+   "at": {
+    "occurrence": "base",
+    "point": [
+     -15,
+     -168,
+     -70
+    ],
+    "z": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "limits": [
+    [
+     0,
+     130
+    ]
+   ]
+  }
+ },
+ {
+  "command": "joint.motion_link",
+  "params": {
+   "a": "Tambur",
+   "b": "Kavrama_mil",
+   "ratio": 1
+  }
+ },
+ {
+  "command": "browser.visibility",
+  "params": {
+   "folder": "joints",
+   "visible": false
+  }
+ },
+ {
+  "command": "motion.play",
+  "params": {
+   "study": "SARMAL",
+   "step": 64
+  }
+ },
+ {
+  "command": "joint.list",
+  "params": {}
+ },
+ {
+  "command": "motion.play",
+  "params": {
+   "study": "SARMAL",
+   "step": 0
+  }
+ },
+ {
+  "command": "joint.list",
+  "params": {}
+ }
+]

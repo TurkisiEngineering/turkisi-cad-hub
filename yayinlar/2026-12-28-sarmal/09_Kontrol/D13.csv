@@ -1,0 +1,163 @@
+﻿test,ms,beklenen,gözlenen,çekiş_izni,neden,geçti
+enerji kaybı,0,HAZIR,HAZIR,0,,1
+enerji kaybı,100,ÇEK,ÇEK,1,,1
+enerji kaybı,200,KİLİT,KİLİT,0,enerji,1
+enerji kaybı,300,KİLİT,KİLİT,0,,1
+enerji kaybı,400,KİLİT,KİLİT,0,,1
+enerji kaybı,500,HAZIR,HAZIR,0,,1
+kafes açık,0,HAZIR,HAZIR,0,,1
+kafes açık,100,ÇEK,ÇEK,1,,1
+kafes açık,200,KİLİT,KİLİT,0,izin,1
+kafes açık,300,KİLİT,KİLİT,0,,1
+kafes açık,400,KİLİT,KİLİT,0,,1
+kafes açık,500,HAZIR,HAZIR,0,,1
+onay yok,0,HAZIR,HAZIR,0,,1
+onay yok,100,ÇEK,ÇEK,1,,1
+onay yok,200,KİLİT,KİLİT,0,izin,1
+onay yok,300,KİLİT,KİLİT,0,,1
+onay yok,400,KİLİT,KİLİT,0,,1
+onay yok,500,HAZIR,HAZIR,0,,1
+acil duruş,0,HAZIR,HAZIR,0,,1
+acil duruş,100,ÇEK,ÇEK,1,,1
+acil duruş,200,KİLİT,KİLİT,0,kaçış,1
+acil duruş,300,KİLİT,KİLİT,0,,1
+acil duruş,400,KİLİT,KİLİT,0,,1
+acil duruş,500,HAZIR,HAZIR,0,,1
+kurtarma,0,HAZIR,HAZIR,0,,1
+kurtarma,100,ÇEK,ÇEK,1,,1
+kurtarma,200,KİLİT,KİLİT,0,kaçış,1
+kurtarma,300,KİLİT,KİLİT,0,,1
+kurtarma,400,KİLİT,KİLİT,0,,1
+kurtarma,500,HAZIR,HAZIR,0,,1
+sıkışma,0,HAZIR,HAZIR,0,,1
+sıkışma,100,ÇEK,ÇEK,1,,1
+sıkışma,200,KİLİT,KİLİT,0,aktarma,1
+sıkışma,300,KİLİT,KİLİT,0,,1
+sıkışma,400,KİLİT,KİLİT,0,,1
+sıkışma,500,HAZIR,HAZIR,0,,1
+kayma,0,HAZIR,HAZIR,0,,1
+kayma,100,ÇEK,ÇEK,1,,1
+kayma,200,KİLİT,KİLİT,0,aktarma,1
+kayma,300,KİLİT,KİLİT,0,,1
+kayma,400,KİLİT,KİLİT,0,,1
+kayma,500,HAZIR,HAZIR,0,,1
+örnek yok,0,HAZIR,HAZIR,0,,1
+örnek yok,100,ÇEK,ÇEK,1,,1
+örnek yok,200,KİLİT,KİLİT,0,belirsiz,1
+örnek yok,300,KİLİT,KİLİT,0,,1
+örnek yok,400,KİLİT,KİLİT,0,,1
+örnek yok,500,HAZIR,HAZIR,0,,1
+kopuk ölçüm,0,HAZIR,HAZIR,0,,1
+kopuk ölçüm,100,ÇEK,ÇEK,1,,1
+kopuk ölçüm,200,KİLİT,KİLİT,0,belirsiz,1
+kopuk ölçüm,300,KİLİT,KİLİT,0,,1
+kopuk ölçüm,400,KİLİT,KİLİT,0,,1
+kopuk ölçüm,500,HAZIR,HAZIR,0,,1
+sol eşik,0,HAZIR,HAZIR,0,,1
+sol eşik,100,ÇEK,ÇEK,1,,1
+sol eşik,200,KİLİT,KİLİT,0,gerilim,1
+sol eşik,300,KİLİT,KİLİT,0,,1
+sol eşik,400,KİLİT,KİLİT,0,,1
+sol eşik,500,HAZIR,HAZIR,0,,1
+sağ eşik,0,HAZIR,HAZIR,0,,1
+sağ eşik,100,ÇEK,ÇEK,1,,1
+sağ eşik,200,KİLİT,KİLİT,0,gerilim,1
+sağ eşik,300,KİLİT,KİLİT,0,,1
+sağ eşik,400,KİLİT,KİLİT,0,,1
+sağ eşik,500,HAZIR,HAZIR,0,,1
+dal sonu,0,HAZIR,HAZIR,0,,1
+dal sonu,100,ÇEK,ÇEK,1,,1
+dal sonu,200,KİLİT,KİLİT,0,strok,1
+dal sonu,300,KİLİT,KİLİT,0,,1
+dal sonu,400,KİLİT,KİLİT,0,,1
+dal sonu,500,HAZIR,HAZIR,0,,1
+açıklık,0,HAZIR,HAZIR,0,,1
+açıklık,100,ÇEK,ÇEK,1,,1
+açıklık,200,KİLİT,KİLİT,0,açıklık,1
+açıklık,300,KİLİT,KİLİT,0,,1
+açıklık,400,KİLİT,KİLİT,0,,1
+açıklık,500,HAZIR,HAZIR,0,,1
+tel farkı,0,HAZIR,HAZIR,0,,1
+tel farkı,100,ÇEK,ÇEK,1,,1
+tel farkı,200,KİLİT,KİLİT,0,uyuşmazlık,1
+tel farkı,300,KİLİT,KİLİT,0,,1
+tel farkı,400,KİLİT,KİLİT,0,,1
+tel farkı,500,HAZIR,HAZIR,0,,1
+kumanda kalktı,0,HAZIR,HAZIR,0,,1
+kumanda kalktı,100,ÇEK,ÇEK,1,,1
+kumanda kalktı,200,KİLİT,KİLİT,0,bırak,1
+kumanda kalktı,300,KİLİT,KİLİT,0,,1
+kumanda kalktı,400,KİLİT,KİLİT,0,,1
+kumanda kalktı,500,HAZIR,HAZIR,0,,1
+harekette sıfırla,0,HAZIR,HAZIR,0,,1
+harekette sıfırla,100,ÇEK,ÇEK,1,,1
+harekette sıfırla,200,KİLİT,KİLİT,0,bırak,1
+harekette sıfırla,300,KİLİT,KİLİT,0,,1
+harekette sıfırla,400,KİLİT,KİLİT,0,,1
+harekette sıfırla,500,HAZIR,HAZIR,0,,1
+açılış,0,KİLİT,KİLİT,0,,1
+giriş engelli,100,KİLİT,KİLİT,0,izin,1
+yük altında,200,KİLİT,KİLİT,0,,1
+gecikme,0,HAZIR,HAZIR,0,,1
+gecikme,100,ÇEK,ÇEK,1,,1
+gecikme,201,KİLİT,KİLİT,0,belirsiz,1
+süre,0,HAZIR,HAZIR,0,,1
+süre,100,ÇEK,ÇEK,1,,1
+süre,200,ÇEK,ÇEK,1,,1
+süre,300,ÇEK,ÇEK,1,,1
+süre,400,ÇEK,ÇEK,1,,1
+süre,500,ÇEK,ÇEK,1,,1
+süre,600,ÇEK,ÇEK,1,,1
+süre,700,ÇEK,ÇEK,1,,1
+süre,800,ÇEK,ÇEK,1,,1
+süre,900,ÇEK,ÇEK,1,,1
+süre,1000,ÇEK,ÇEK,1,,1
+süre,1100,ÇEK,ÇEK,1,,1
+süre,1200,ÇEK,ÇEK,1,,1
+süre,1300,ÇEK,ÇEK,1,,1
+süre,1400,ÇEK,ÇEK,1,,1
+süre,1500,ÇEK,ÇEK,1,,1
+süre,1600,ÇEK,ÇEK,1,,1
+süre,1700,ÇEK,ÇEK,1,,1
+süre,1800,ÇEK,ÇEK,1,,1
+süre,1900,ÇEK,ÇEK,1,,1
+süre,2000,ÇEK,ÇEK,1,,1
+süre,2100,ÇEK,ÇEK,1,,1
+süre,2200,ÇEK,ÇEK,1,,1
+süre,2300,ÇEK,ÇEK,1,,1
+süre,2400,ÇEK,ÇEK,1,,1
+süre,2500,ÇEK,ÇEK,1,,1
+süre,2600,ÇEK,ÇEK,1,,1
+süre,2700,ÇEK,ÇEK,1,,1
+süre,2800,ÇEK,ÇEK,1,,1
+süre,2900,ÇEK,ÇEK,1,,1
+süre,3000,ÇEK,ÇEK,1,,1
+süre,3100,ÇEK,ÇEK,1,,1
+süre,3200,ÇEK,ÇEK,1,,1
+süre,3300,ÇEK,ÇEK,1,,1
+süre,3400,ÇEK,ÇEK,1,,1
+süre,3500,ÇEK,ÇEK,1,,1
+süre,3600,ÇEK,ÇEK,1,,1
+süre,3700,ÇEK,ÇEK,1,,1
+süre,3800,ÇEK,ÇEK,1,,1
+süre,3900,ÇEK,ÇEK,1,,1
+süre,4000,ÇEK,ÇEK,1,,1
+süre,4100,ÇEK,ÇEK,1,,1
+süre,4200,ÇEK,ÇEK,1,,1
+süre,4300,ÇEK,ÇEK,1,,1
+süre,4400,ÇEK,ÇEK,1,,1
+süre,4500,ÇEK,ÇEK,1,,1
+süre,4600,ÇEK,ÇEK,1,,1
+süre,4700,ÇEK,ÇEK,1,,1
+süre,4800,ÇEK,ÇEK,1,,1
+süre,4900,ÇEK,ÇEK,1,,1
+süre,5000,ÇEK,ÇEK,1,,1
+süre,5100,KİLİT,KİLİT,0,süre,1
+teyit yok,0,HAZIR,HAZIR,0,,1
+teyit yok,100,ÇEK,ÇEK,1,,1
+teyit yok,200,KİLİT,KİLİT,0,bırak,1
+teyit yok,300,KİLİT,KİLİT,0,,1
+teyit yok,400,KİLİT,KİLİT,0,,1
+teyit yok,500,KİLİT,KİLİT,0,,1
+teyit yok,600,KİLİT,KİLİT,0,,1
+teyit yok,700,ALARM,ALARM,0,boşalma teyitsiz,1

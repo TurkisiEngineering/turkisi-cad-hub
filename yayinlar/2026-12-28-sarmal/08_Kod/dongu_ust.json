@@ -1,0 +1,26 @@
+[
+  {
+    "command": "motion.export_animation",
+    "params": {
+      "study": "SARMAL",
+      "width": 1000,
+      "height": 900,
+      "samples": 145,
+      "fps": 20,
+      "grid": false,
+      "axes": false,
+      "camera": {
+        "target": [
+          0,
+          137.5,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 1.570795,
+        "distance": 1040,
+        "fov": 0
+      },
+      "path": "02_CAD/SARMAL_Sarilma_Dongusu.gif"
+    }
+  }
+]

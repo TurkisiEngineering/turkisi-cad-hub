@@ -1,0 +1,34 @@
+﻿Grup;Referans;Kalem;Miktar;Birim;Birim_alt_USD;Birim_üst_USD;Tutar_alt_USD;Tutar_üst_USD;Kaynak
+M;D01–06;Pololu 4695 motor + enkoder + redüktör;1;adet;60,95;60,95;60,95;60,95;L1
+M;D10–12;Ogura MIC-5E kavrama 24 V;1;adet;100,00;260,00;100,00;260,00;T
+M;D15–17;R+W SK1 1.5 F ayırıcı 0,30 N·m;1;adet;250,00;650,00;250,00;650,00;T
+M;D09/13/14/18/29–32/36;Çelik mil Ø8, göbek, dayama, flanş, bilezikler;1;set;75,00;210,00;75,00;210,00;İ
+M;D24–26;Alüminyum motor plakası ve iki rulman köprüsü;1;set;60,00;165,00;60,00;165,00;İ
+M;D27–28;608 rulman 8×22×7;2;adet;4,00;15,00;8,00;30,00;T
+M;D33–35;Alüminyum oluklu tambur, tespit vidası ve uç sıkma;1;set;35,00;95,00;35,00;95,00;İ
+M;D04/07/08/19–22;M3/M4 bağlantı, kolon, ara parça ve saplama;1;set;20,00;55,00;20,00;55,00;İ
+M;P0–4;R18 oluklu POM makara ve kaymalı burç;5;set;10,00;30,00;50,00;150,00;İ
+M;P0–3;Sabit pim, kolon ve başlık;4;set;5,00;14,00;20,00;56,00;İ
+M;P4;Yüzer çatal, kılavuz ray, pim, kolon ve saplamalar;1;set;40,00;130,00;40,00;130,00;İ
+M;T;Ø1 örgülü UHMWPE ana ve ortak kol hattı, paylı stok;3;m;3,00;8,00;9,00;24,00;T
+M;T collar / P stop;Konum bileziği ve sabit durdurucu;2;set;12,00;40,00;24,00;80,00;İ
+M;K00–23;Dragon Skin 10 Slow, iki körük için sarf ve fire;1;kit;40,00;85,00;40,00;85,00;T
+M;AR/AL disc;POM Ø62×4 kılavuz disk;26;adet;3,00;10,00;78,00;260,00;İ
+M;AR/AL eye;PTFE burç Ø6/3×4;26;adet;1,00;3,00;26,00;78,00;İ
+M;AR/AL blade;Yay çeliği 436×24×0,30, kenar bitirme;2;adet;10,00;35,00;20,00;70,00;İ
+M;AR/AL mount/snap;Omuz flanşı ve dört tespit pimi;2;set;20,00;65,00;40,00;130,00;İ
+M;AR/AL tip/ear/tab;Uç pimi, iki kulak ve çekme kolu;2;set;15,00;45,00;30,00;90,00;İ
+M;F01–06;Alüminyum taşıyıcı, 4 kulak, ABS gövde, kapak ve taban, 4 ayak;1;set;200,00;570,00;200,00;570,00;İ
+M;F07–08 / AR/AL cap/grip;Göğüs pedi, erişim çıkıntıları ve yumuşak uçlar;1;set;45,00;125,00;45,00;125,00;İ
+M;F09–11;İki buton kapağı, halka ve ışık penceresi;1;set;15,00;45,00;15,00;45,00;İ
+E;E01;Yıkanabilir kılıf, ince dolgu ve ayrılan dikiş;2;adet;25,00;80,00;50,00;160,00;İ
+E;E02;Ön erişimli bağımsız mekanik bırakma, ayırıcı ve tutucu cep;2;set;45,00;180,00;90,00;360,00;İ
+E;E03;Kol başına gerilim ve strok algılama, yükselteç;2;set;70,00;220,00;140,00;440,00;T
+E;E04;Pololu 2992 H köprü fiyat referansı;1;adet;44,95;44,95;44,95;44,95;L2
+E;E05;24 V güç, akım sınırlama, kart, enkoder, kablo, koruma;1;set;120,00;350,00;120,00;350,00;T
+E;E06;İzlemeli röle, kontaktörler, durdurma, manuel sıfırlama ve kumanda;1;set;220,00;650,00;220,00;650,00;T
+E;E07;Koruyucu, tezgâh sabitleme ve ek bağlantılar;1;set;65,00;220,00;65,00;220,00;İ
+E;E08;Omurga kelepçeleri ve ön yük ayarı için prototip parçalar;1;set;40,00;170,00;40,00;170,00;İ
+U;U01;Tekrar kullanılan bölünebilir prototip kalıbı ve mastar;1;set;140,00;520,00;140,00;520,00;İ
+U;U02;Döküm, montaj ve ayar işçiliği;16;saat;20,00;50,00;320,00;800,00;İ
+X;X01;Manken kesitleri, kuvvet ölçüm ekipmanı, basınç haritalama ve kayıt;1;set;900,00;7000,00;900,00;7000,00;T

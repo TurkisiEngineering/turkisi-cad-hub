@@ -22,6 +22,29 @@
 
 ---
 
+## SARMAL · Tek motorlu sarılma makinesi
+
+<p align="center">
+  <a href="yayinlar/2026-12-28-sarmal/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-28-sarmal/09_Kontrol/RBS_SARMAL_sira.png">
+      <img width="52%" src="yayinlar/2026-12-28-sarmal/02_CAD/SARMAL_Sarilma_3B.gif" alt="İki körüklü kol mankeni sarıyor ve yeniden açılıyor.">
+    </picture>
+  </a>
+  <a href="yayinlar/2026-12-28-sarmal/02_CAD/CANLI.md">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-28-sarmal/06_Studio/Canli.png">
+      <img width="46%" src="yayinlar/2026-12-28-sarmal/02_CAD/SARMAL_Sarilma_Dongusu.gif" alt="Üstten görünümde tambur, yüzer makara ve iki kolun hareketi.">
+    </picture>
+  </a>
+</p>
+
+**Bir kol önce temas ederse diğeri nasıl devam eder?** Bir izleyicimizin fikrini SolidCraft’ta modelledik. Yüzer makara tek tamburun çekişini iki kola paylaştırıyor. 43 mafsal ve 13 hareket bağıyla sarılma ve geri açılma döngüsünü inceleyebilirsiniz. Bu bir manken simülasyonu. İnsan üzerinde kullanım için doğrulanmadı.
+
+**[Tüm kaynakları indir (ZIP)](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-sarmal/SARMAL_B2.zip)** · [Projeyi incele](yayinlar/2026-12-28-sarmal/) · [SolidCraft hareket dosyası](yayinlar/2026-12-28-sarmal/02_CAD/SARMAL_Tam.sc) · [Mühendislik raporu](yayinlar/2026-12-28-sarmal/07_Rapor/SARMAL.pdf)
+
+---
+
 ## Tek mil, üç taret · Karton bardak makinesi
 
 <p align="center">

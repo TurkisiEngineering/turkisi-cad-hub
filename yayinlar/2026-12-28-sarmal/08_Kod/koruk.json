@@ -1,0 +1,336 @@
+[
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Adim",
+   "expression": "36 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Dip",
+   "expression": "33 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Tepe",
+   "expression": "43 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Et",
+   "expression": "1.3 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Omuz",
+   "expression": "275 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Kok",
+   "expression": "10 mm"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "name": "Sag_profil"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "Omuz + Dip",
+     "Kok + Adim * 0 / 36"
+    ],
+    [
+     "Omuz + Dip",
+     "Kok + Adim * 2 / 36"
+    ],
+    [
+     "Omuz + Tepe",
+     "Kok + Adim * 8 / 36"
+    ],
+    [
+     "Omuz + Tepe",
+     "Kok + Adim * 10 / 36"
+    ],
+    [
+     "Omuz + Dip",
+     "Kok + Adim * 16 / 36"
+    ],
+    [
+     "Omuz + Dip",
+     "Kok + Adim * 20 / 36"
+    ],
+    [
+     "Omuz + Tepe",
+     "Kok + Adim * 26 / 36"
+    ],
+    [
+     "Omuz + Tepe",
+     "Kok + Adim * 28 / 36"
+    ],
+    [
+     "Omuz + Dip",
+     "Kok + Adim * 34 / 36"
+    ],
+    [
+     "Omuz + Dip",
+     "Kok + Adim * 36 / 36"
+    ],
+    [
+     "Omuz + Dip - Et",
+     "Kok + Adim * 36 / 36"
+    ],
+    [
+     "Omuz + Dip - Et",
+     "Kok + Adim * 34 / 36"
+    ],
+    [
+     "Omuz + Tepe - Et",
+     "Kok + Adim * 28 / 36"
+    ],
+    [
+     "Omuz + Tepe - Et",
+     "Kok + Adim * 26 / 36"
+    ],
+    [
+     "Omuz + Dip - Et",
+     "Kok + Adim * 20 / 36"
+    ],
+    [
+     "Omuz + Dip - Et",
+     "Kok + Adim * 16 / 36"
+    ],
+    [
+     "Omuz + Tepe - Et",
+     "Kok + Adim * 10 / 36"
+    ],
+    [
+     "Omuz + Tepe - Et",
+     "Kok + Adim * 8 / 36"
+    ],
+    [
+     "Omuz + Dip - Et",
+     "Kok + Adim * 2 / 36"
+    ],
+    [
+     "Omuz + Dip - Et",
+     "Kok + Adim * 0 / 36"
+    ]
+   ],
+   "closed": true,
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.solve",
+  "params": {}
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "name": "Sag_koruk",
+   "sketch": "Sag_profil",
+   "angle": "360 deg",
+   "operation": "new",
+   "body_name": "SagK01",
+   "axis": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "origin": [
+     "Omuz",
+     0,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "inspect.measure",
+  "params": {}
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "name": "Sol_profil"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-Omuz + Dip",
+     "Kok + Adim * 0 / 36"
+    ],
+    [
+     "-Omuz + Dip",
+     "Kok + Adim * 2 / 36"
+    ],
+    [
+     "-Omuz + Tepe",
+     "Kok + Adim * 8 / 36"
+    ],
+    [
+     "-Omuz + Tepe",
+     "Kok + Adim * 10 / 36"
+    ],
+    [
+     "-Omuz + Dip",
+     "Kok + Adim * 16 / 36"
+    ],
+    [
+     "-Omuz + Dip",
+     "Kok + Adim * 20 / 36"
+    ],
+    [
+     "-Omuz + Tepe",
+     "Kok + Adim * 26 / 36"
+    ],
+    [
+     "-Omuz + Tepe",
+     "Kok + Adim * 28 / 36"
+    ],
+    [
+     "-Omuz + Dip",
+     "Kok + Adim * 34 / 36"
+    ],
+    [
+     "-Omuz + Dip",
+     "Kok + Adim * 36 / 36"
+    ],
+    [
+     "-Omuz + Dip - Et",
+     "Kok + Adim * 36 / 36"
+    ],
+    [
+     "-Omuz + Dip - Et",
+     "Kok + Adim * 34 / 36"
+    ],
+    [
+     "-Omuz + Tepe - Et",
+     "Kok + Adim * 28 / 36"
+    ],
+    [
+     "-Omuz + Tepe - Et",
+     "Kok + Adim * 26 / 36"
+    ],
+    [
+     "-Omuz + Dip - Et",
+     "Kok + Adim * 20 / 36"
+    ],
+    [
+     "-Omuz + Dip - Et",
+     "Kok + Adim * 16 / 36"
+    ],
+    [
+     "-Omuz + Tepe - Et",
+     "Kok + Adim * 10 / 36"
+    ],
+    [
+     "-Omuz + Tepe - Et",
+     "Kok + Adim * 8 / 36"
+    ],
+    [
+     "-Omuz + Dip - Et",
+     "Kok + Adim * 2 / 36"
+    ],
+    [
+     "-Omuz + Dip - Et",
+     "Kok + Adim * 0 / 36"
+    ]
+   ],
+   "closed": true,
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.solve",
+  "params": {}
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.revolve",
+  "params": {
+   "name": "Sol_koruk",
+   "sketch": "Sol_profil",
+   "angle": "360 deg",
+   "operation": "new",
+   "body_name": "SolK01",
+   "axis": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "origin": [
+     "-Omuz",
+     0,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "inspect.measure",
+  "params": {}
+ },
+ {
+  "command": "solid.pattern.rectangular",
+  "params": {
+   "bodies": [
+    "SagK01"
+   ],
+   "dir1": [
+    0,
+    1,
+    0
+   ],
+   "count1": 12,
+   "spacing1": "Adim",
+   "name": "Sag_12_hucre"
+  }
+ },
+ {
+  "command": "solid.pattern.rectangular",
+  "params": {
+   "bodies": [
+    "SolK01"
+   ],
+   "dir1": [
+    0,
+    1,
+    0
+   ],
+   "count1": 12,
+   "spacing1": "Adim",
+   "name": "Sol_12_hucre"
+  }
+ }
+]

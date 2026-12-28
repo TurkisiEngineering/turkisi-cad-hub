@@ -1,0 +1,635 @@
+[
+  {
+    "display_value": 330.0,
+    "name": "En",
+    "unit": "mm",
+    "value": 330.0
+  },
+  {
+    "display_value": 300.0,
+    "name": "Derinlik",
+    "unit": "mm",
+    "value": 300.0
+  },
+  {
+    "display_value": 40.0,
+    "name": "Kacis",
+    "unit": "mm",
+    "value": 40.0
+  },
+  {
+    "display_value": 35.0,
+    "name": "Mesafe",
+    "unit": "mm",
+    "value": 35.0
+  },
+  {
+    "display_value": 48.0,
+    "name": "DisR",
+    "unit": "mm",
+    "value": 48.0
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "Elips",
+    "projected": null,
+    "sketch": 1,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "e1"
+      ],
+      "dimensions": [
+        "k1"
+      ],
+      "points": [
+        "p1",
+        "p2"
+      ]
+    },
+    "curves": [
+      "e1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "dof": 0,
+    "failing": [],
+    "planar_dof": 0,
+    "profiles": 1,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 1,
+    "sketch": 1
+  },
+  {
+    "bodies": [
+      "Manken"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Manken"
+    ],
+    "feature": 2,
+    "ms": 68.7126,
+    "name": "Test mankeni",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Manken",
+      "Testtablasi"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Testtablasi"
+    ],
+    "feature": 3,
+    "ms": 38.460300000000004,
+    "name": "Test tablasi",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Manken",
+      "Testtablasi",
+      "SagKilif"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "SagKilif"
+    ],
+    "feature": 4,
+    "ms": 43.9407,
+    "name": "Sag kilif",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Manken",
+      "Testtablasi",
+      "SagKilif"
+    ],
+    "changed_bodies": [
+      "SagKilif"
+    ],
+    "created_bodies": [],
+    "feature": 5,
+    "ms": 257.442,
+    "name": "Sag bosluk",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Manken",
+      "Testtablasi",
+      "SagKilif",
+      "SagAyak60"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "SagAyak60"
+    ],
+    "feature": 6,
+    "ms": 112.50789999999999,
+    "name": "Sag ayak 60",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Manken",
+      "Testtablasi",
+      "SagKilif",
+      "SagAyak60",
+      "SagAyak480"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "SagAyak480"
+    ],
+    "feature": 7,
+    "ms": 109.6109,
+    "name": "Sag ayak 480",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Manken",
+      "Testtablasi",
+      "SagKilif",
+      "SagAyak60",
+      "SagAyak480",
+      "SolKilif"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "SolKilif"
+    ],
+    "feature": 8,
+    "ms": 78.2298,
+    "name": "Sol kilif",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Manken",
+      "Testtablasi",
+      "SagKilif",
+      "SagAyak60",
+      "SagAyak480",
+      "SolKilif"
+    ],
+    "changed_bodies": [
+      "SolKilif"
+    ],
+    "created_bodies": [],
+    "feature": 9,
+    "ms": 257.5488,
+    "name": "Sol bosluk",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Manken",
+      "Testtablasi",
+      "SagKilif",
+      "SagAyak60",
+      "SagAyak480",
+      "SolKilif",
+      "SolAyak60"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "SolAyak60"
+    ],
+    "feature": 10,
+    "ms": 84.6014,
+    "name": "Sol ayak 60",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Manken",
+      "Testtablasi",
+      "SagKilif",
+      "SagAyak60",
+      "SagAyak480",
+      "SolKilif",
+      "SolAyak60",
+      "SolAyak480"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "SolAyak480"
+    ],
+    "feature": 11,
+    "ms": 39.895199999999996,
+    "name": "Sol ayak 480",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "appearance": {
+      "color": "#b18166",
+      "name": "Custom",
+      "opacity": 0.55
+    },
+    "bodies": [
+      "Manken"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#f9d99f",
+      "name": "Custom",
+      "opacity": 0.32
+    },
+    "bodies": [
+      "SagKilif",
+      "SolKilif"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "appearance": {
+      "color": "#8cadac",
+      "name": "Custom",
+      "opacity": 0.35
+    },
+    "bodies": [
+      "Testtablasi"
+    ],
+    "components": [],
+    "faces": []
+  },
+  {
+    "bodies": [
+      {
+        "area_mm2": 306013.57649903424,
+        "bbox": {
+          "max": [
+            205.0,
+            335.0,
+            104.0
+          ],
+          "min": [
+            -125.0,
+            35.0,
+            -48.0
+          ]
+        },
+        "center_of_mass": [
+          39.99999999999999,
+          185.0,
+          28.000000000000004
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "other": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 15246.086316018194,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Manken",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 11818671.562804801
+      },
+      {
+        "area_mm2": 715712.0,
+        "bbox": {
+          "max": [
+            352.0,
+            515.0,
+            -48.0
+          ],
+          "min": [
+            -352.0,
+            27.0,
+            -60.0
+          ]
+        },
+        "center_of_mass": [
+          0.0,
+          271.0,
+          -54.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "mass_g": 5318.18496,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Testtablasi",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 4122624.0
+      },
+      {
+        "area_mm2": 250948.8503724259,
+        "bbox": {
+          "max": [
+            323.00000000000006,
+            442.00000000000006,
+            48.000000000000014
+          ],
+          "min": [
+            227.0,
+            9.999999999999998,
+            -48.00000000000001
+          ]
+        },
+        "center_of_mass": [
+          275.00000000000006,
+          225.99999999999997,
+          1.3161923975279456e-14
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 720.8699759564228,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "SagKilif",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 558813.9348499401
+      },
+      {
+        "area_mm2": 18095.573684677205,
+        "bbox": {
+          "max": [
+            330.0,
+            76.00000000000001,
+            -59.99999999999999
+          ],
+          "min": [
+            298.0,
+            44.0,
+            -224.00000000000003
+          ]
+        },
+        "center_of_mass": [
+          314.0,
+          59.99999999999999,
+          -142.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 170.14664749912484,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "SagAyak60",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 131896.62596831383
+      },
+      {
+        "area_mm2": 18095.573684677205,
+        "bbox": {
+          "max": [
+            330.0,
+            496.00000000000006,
+            -59.999999999999986
+          ],
+          "min": [
+            298.0,
+            464.0,
+            -224.00000000000003
+          ]
+        },
+        "center_of_mass": [
+          314.0,
+          480.0,
+          -142.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 170.1466474991249,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "SagAyak480",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 131896.62596831386
+      },
+      {
+        "area_mm2": 250948.85037242595,
+        "bbox": {
+          "max": [
+            -226.99999999999997,
+            442.00000000000006,
+            48.00000000000001
+          ],
+          "min": [
+            -323.00000000000006,
+            9.999999999999998,
+            -48.000000000000014
+          ]
+        },
+        "center_of_mass": [
+          -275.00000000000006,
+          226.0,
+          -4.825521025324029e-14
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 6,
+        "face_types": {
+          "cylinder": 2,
+          "plane": 2
+        },
+        "faces": 4,
+        "kernel": {
+          "edges": 6,
+          "faces": 4,
+          "shells": 1,
+          "vertices": 4
+        },
+        "mass_g": 720.8699759564233,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "SolKilif",
+        "notes": [],
+        "vertices": 4,
+        "volume_mm3": 558813.9348499406
+      },
+      {
+        "area_mm2": 18095.573684677212,
+        "bbox": {
+          "max": [
+            -298.0,
+            76.00000000000001,
+            -59.99999999999999
+          ],
+          "min": [
+            -330.0,
+            43.99999999999999,
+            -224.00000000000003
+          ]
+        },
+        "center_of_mass": [
+          -314.0,
+          60.0,
+          -142.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 170.14664749912492,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "SolAyak60",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 131896.6259683139
+      },
+      {
+        "area_mm2": 18095.573684677205,
+        "bbox": {
+          "max": [
+            -298.0,
+            496.00000000000006,
+            -59.99999999999999
+          ],
+          "min": [
+            -330.0,
+            463.99999999999994,
+            -224.00000000000003
+          ]
+        },
+        "center_of_mass": [
+          -314.0,
+          480.0,
+          -142.0
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 170.1466474991248,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "SolAyak480",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 131896.6259683138
+      }
+    ],
+    "body_count": 8,
+    "total": {
+      "area_mm2": 1596005.5719825951,
+      "edges": 39,
+      "faces": 29,
+      "mass_g": 22686.597817927537,
+      "open_bodies_skipped": 0,
+      "vertices": 26,
+      "volume_mm3": 17586509.936377943
+    }
+  }
+]
