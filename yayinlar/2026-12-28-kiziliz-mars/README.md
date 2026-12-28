@@ -2,6 +2,21 @@
 
 **Türkişi Engineering** · 28 Aralık 2026
 
+<p align="center">
+  <a href="https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/medya/KIZILIZ_Inis.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="medya/Inis.jpg">
+      <img src="medya/KIZILIZ_Inis.gif" width="600" alt="Sky Crane alçalıyor, KIZILİZ üç halatla yere iniyor. Taşıyıcı ayrılıyor ve kamera direği yükseliyor.">
+    </picture>
+  </a>
+</p>
+
+**Son yedi metre nasıl geçiliyor?** Taşıyıcı havada kalırken üç askı hattı açılıyor. Altı tekerlek yere oturunca hatlar serbest kalıyor. Taşıyıcı uzaklaştıktan sonra kamera direği açılıyor. Bu 10 saniyelik hızlandırılmış 3B canlandırma, [iniş hesabındaki](sim/descent.json) konumları kullanıyor.
+
+[İniş GIF’ini indir](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/medya/KIZILIZ_Inis.gif) · [1440 × 1080 MP4](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/medya/KIZILIZ_Inis.mp4) · [Kamera ve hareket kodu](src/inis.py)
+
+## Patlatılmış montaj
+
 <a href="https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-28-kiziliz-mars/medya/KIZILIZ_3B.mp4">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="kontrol/Kimlik.jpg">
@@ -61,6 +76,12 @@ python src/orbit.py Orbit.mp4
 python src/promo.py Orbit.mp4 medya
 python src/social_shots.py Orbit.mp4 Sahne.mp4
 ```
+
+İniş sekansını yeniden üretmek için aynı ortamda aşağıdaki komutu çalıştırın. Betik R2.1 geometrisini ve konum kayıtlarını altı kamera planıyla yeniden işler. Windows yazı tiplerini ve OpenGL bağlamını kullanır. İsteğe bağlı olarak PATH üzerinde Gifsicle varsa GIF’i web için sıkıştırır.
+
+~~~sh
+python src/inis.py
+~~~
 
 ## Tasarımın sınırları
 
