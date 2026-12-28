@@ -24,14 +24,16 @@
 
 ## MİHENK 30 · TPV ekstrüzyon makinesi
 
-<p align="center">
-  <a href="yayinlar/2026-12-28-tpv30/"><img width="47%" src="yayinlar/2026-12-28-tpv30/09_Gorsel/10_Mihenk.png" alt="MİHENK 30 ve 60 L kurutucu hazne"></a>
-  <a href="yayinlar/2026-12-28-tpv30/09_Gorsel/Kesit.mp4"><img width="47%" src="yayinlar/2026-12-28-tpv30/09_Gorsel/Kesit.png" alt="Üç bölgeli helisel vida kesiti"></a>
-</p>
+<a href="yayinlar/2026-12-28-tpv30/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-28-tpv30/09_Gorsel/10_Mihenk.png">
+    <img src="yayinlar/2026-12-28-tpv30/11_Medya/Mihenk30.gif" alt="MİHENK 30 · 324 bileşenin patlatılmış görünümü, dönen vida ve montaj" width="100%">
+  </picture>
+</a>
 
 Ø30 × 28D tek vida, üç bağımsız kovan bölgesi ve üç klapeli ortak fan. 7 kg/sa kapasite hedefi prototipte doğrulanmayı bekliyor.
 
-[Proje ve kaynaklar](yayinlar/2026-12-28-tpv30/) · [SolidCraft](yayinlar/2026-12-28-tpv30/03_CAD/MIHENK_30_RevC.sc) · [STEP](yayinlar/2026-12-28-tpv30/04_STEP/MIHENK_30.step) · [Montaj videosu](yayinlar/2026-12-28-tpv30/09_Gorsel/Patlatma.mp4)
+[Proje ve kaynaklar](yayinlar/2026-12-28-tpv30/) · [SolidCraft](yayinlar/2026-12-28-tpv30/03_CAD/MIHENK_30_RevC.sc) · [STEP](yayinlar/2026-12-28-tpv30/04_STEP/MIHENK_30.step) · [Montaj videosu](yayinlar/2026-12-28-tpv30/09_Gorsel/Patlatma.mp4) · [Vida kesiti](yayinlar/2026-12-28-tpv30/09_Gorsel/Kesit.mp4)
 
 ## SARMAL · Tek motorlu sarılma makinesi
 

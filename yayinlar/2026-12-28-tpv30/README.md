@@ -2,13 +2,22 @@
 
 **Türkişi Engineering · Rev C · 28 Aralık 2026**
 
-[![Kurutucu hazneli MİHENK 30](09_Gorsel/10_Mihenk.png)](09_Gorsel/10_Mihenk.png)
+<a href="11_Medya/Mihenk30.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="09_Gorsel/10_Mihenk.png">
+    <img src="11_Medya/Mihenk30.gif" alt="MİHENK 30 · 324 bileşenin patlatılmış görünümü, dönen vida ve montaj" width="100%">
+  </picture>
+</a>
+
+[8 saniyelik filmi aç](11_Medya/Mihenk30.mp4) · [GIF’i indir](11_Medya/Mihenk30.gif?raw=true) · [Sabit ürün görseli](09_Gorsel/10_Mihenk.png) · [Animasyonun Python kaynağı](11_Medya/Vitrin.py)
 
 Ø30 mm tek vidalı, 28D etkili çalışma boyu ve üç bağımsız kovan ısıtma bölgesi olan pilot ekstrüder. Referans işlem, Santoprene 121-67W175 granülünden değiştirilebilir Ø3 × 36 mm test kalıbına akıştır. **7 kg/sa hedefi henüz fiziksel prototipte doğrulanmadı.** Dosyalar mühendislik incelemesi içindir. Satın alma, imalat ve sıcak devreye alma onayı bekliyor.
 
 [SolidCraft montajını indir](03_CAD/MIHENK_30_RevC.sc) · [Komple STEP](04_STEP/MIHENK_30.step) · [Parça STEP dosyaları](04_STEP/Parca) · [Teknik rapor](Rapor.md) · [Kaynak kodla yeniden üretim](KAYNAKLAR.md)
 
 ## Makinenin içine bakın
+
+Filmde önce 324 CAD bileşeni ayrılıyor. Kamera 840 mm boyunca dönen vidayı izlerken besleme, sıkıştırma ve ölçüm bölgeleri sırasıyla vurgulanıyor. Hareketler tanıtım amaçlıdır. [Bağımlılıkları](requirements.txt) kurduktan sonra Windows’ta proje klasöründen `python 11_Medya/Vitrin.py` komutuyla MP4 ve GIF dosyalarını yeniden oluşturabilirsiniz. Betik yerel STL dosyalarını, Arial, Segoe UI ve Consolas yazı tiplerini kullanır.
 
 | Patlatılmış görünümden montaja | Vida dönüşü ve TPV akışı |
 |---|---|
