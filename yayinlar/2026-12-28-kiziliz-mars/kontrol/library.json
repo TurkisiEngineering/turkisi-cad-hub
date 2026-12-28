@@ -1,0 +1,37 @@
+{
+  "mobility": [
+    "film/bolumler/02_rocker_hareket.mp4",
+    "film/bolumler/02_rocker_patlatma.mp4",
+    "cad/drawings/pafta-4.png"
+  ],
+  "wheels": [
+    "film/bolumler/03_petek_hareket.mp4",
+    "film/bolumler/03_petek_patlatma.mp4",
+    "cad/drawings/pafta-5.png"
+  ],
+  "drone": [
+    "film/bolumler/06_drone_hareket.mp4",
+    "film/bolumler/06_drone_patlatma.mp4",
+    "cad/drawings/pafta-8.png"
+  ],
+  "arm": [
+    "film/bolumler/05_kol_hareket.mp4",
+    "film/bolumler/05_kol_patlatma.mp4",
+    "cad/drawings/pafta-7.png"
+  ],
+  "mast": [
+    "film/bolumler/04_direk_hareket.mp4",
+    "film/bolumler/04_direk_patlatma.mp4",
+    "cad/drawings/pafta-6.png"
+  ],
+  "sky": [
+    "film/bolumler/07_sky_hareket.mp4",
+    "film/bolumler/07_sky_patlatma.mp4",
+    "cad/drawings/pafta-9.png"
+  ],
+  "body": [
+    "film/bolumler/01_govde_hareket.mp4",
+    "film/bolumler/01_govde_patlatma.mp4",
+    "cad/drawings/pafta-3.png"
+  ]
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KIZILİZ R2 • Türkişi Engineering / Montaj inceleme</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--bg:#10151b;--face:#161e25;--line:#303b44;--mut:#a0b1bf;--t:#80ddcb;--a:#ff874e}
+body{background:var(--bg);color:#eff1ed;font:14px "Segoe UI",system-ui,sans-serif;margin:0;overflow:hidden}
+header,.row,.btns,.play,.chip,.seg{display:flex;align-items:center;gap:9px}header{height:67px;border-bottom:1px solid var(--line);padding:0 21px;background:#11171c;justify-content:space-between}
+header b{font-weight:800;letter-spacing:.09em;font-size:21px}header .divide{height:21px;border-left:1px solid #465560;margin:0 8px}
+header small,.mut,.hint{color:var(--mut)}.chip,.tag,.bar{font:600 11px Consolas,monospace;letter-spacing:.12em}.chip{color:var(--t);gap:7px}
+.chip::before{content:'';display:block;background:currentColor;width:6px;height:6px;border-radius:50%}
+button,select,input{font:inherit;cursor:pointer;color:inherit;accent-color:var(--a)}
+button,select{background:#202b33;border:1px solid #35434e;border-radius:7px;padding:8px 11px;white-space:nowrap}button:hover,select:hover,.on{border-color:var(--t);color:var(--t)}button:focus-visible,input:focus-visible{outline:2px solid var(--t)}button,select{font-size:13px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 319px;height:calc(100dvh - 67px)}
+#stage{position:relative;min-width:0;background:radial-gradient(ellipse at 50% 44%,#344653 0%,#1d2b35 46%,#111921 79%);isolation:isolate}
+canvas{display:block;touch-action:none;cursor:grab;position:absolute;inset:0;width:100%;height:100%;z-index:-1}canvas:active{cursor:grabbing}
+aside{background:var(--face);border-left:1px solid var(--line);overflow:auto;scrollbar-width:thin}
+section{padding:17px 19px;border-bottom:1px solid var(--line)}
+h2{font-weight:650;font-size:14px;margin:0 0 12px}.tag{color:var(--a);display:block;margin-bottom:6px}.row{justify-content:space-between}.row h2{margin:0}.text{color:var(--t);background:none;padding:3px;border:none;font-size:12px}.text:hover{text-decoration:underline}
+#systems{margin-top:9px}.sys{display:grid;grid-template-columns:18px 1fr 28px;align-items:center;border-radius:6px;padding:3px 4px;gap:7px}.sys:hover{background:#202d36}.sys button{text-align:left;padding:4px 0;background:none;border:0}.sys input{width:15px;height:15px;accent-color:var(--t);margin:0}
+.sys span,output,.mono{font:13px Consolas,monospace;color:var(--t)}.sys span{text-align:right;color:var(--mut)}
+input[type=range]{margin:9px 0 2px;width:100%;height:15px;min-width:30px}.bounds{font-size:11px;color:var(--mut)}.seg{gap:4px}.seg button{padding:4px 8px;font-size:12px}
+#title{position:absolute;top:25px;left:26px;pointer-events:none}h1{font-size:clamp(20px,2.4vw,34px);font-weight:600;letter-spacing:-.035em;margin:3px 0 7px}
+#list,#part,#solid{max-width:100%}
+#list{width:100%;margin:12px 0 8px}
+#part{position:absolute;top:22px;right:22px;max-width:43%;padding:12px 18px;border:1px solid #536369;background:#111b21ed;border-radius:9px;font-size:13px}
+#part b{display:block;margin-bottom:4px} #part .tag{font-size:10px} #part button{margin-top:6px}
+.hint{font-size:12px;line-height:1.55;margin:8px 0 0}
+#transport{position:absolute;bottom:18px;left:23px;right:23px;display:grid;gap:9px;justify-items:center}
+.play{width:min(100%,670px);border-radius:11px;padding:10px;background:#111920ed;border:1px solid #394953;box-shadow:0 6px 28px #0003}
+.play input{flex:1;margin:0}#status{min-width:80px;text-align:right;padding-right:6px}#play{color:#181d20;background:var(--a);border:none;font-weight:700;min-width:37px}
+#notice{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);max-width:440px}#views{justify-content:center;gap:3px}
+#views button{border-color:transparent;background:#1a242caa;font-size:12px}#views button:hover{border-color:var(--line)}#menu{display:none}
+@media(max-width:1000px){header small,header .divide,.chip{display:none}main{grid-template-columns:minmax(0,1fr) 270px}section{padding:12px 13px}.play select{max-width:130px}.controls{display:none}}
+@media(max-width:760px){header{padding:0 12px;height:57px}.btns{gap:5px}header b{font-size:17px}#menu{display:block}header .btns button{font-size:12px;padding:6px}main{display:block;height:calc(100dvh - 57px)}#stage{height:100%}aside{position:absolute;right:0;top:57px;bottom:0;width:286px;display:none}aside.open{display:block}#title{left:14px;top:14px}#part{top:105px;max-width:80%;right:12px}#transport{bottom:13px;left:8px;right:8px}.play{padding:8px;gap:6px}#status{font-size:11px;min-width:53px}#views button{padding:6px}.play select{max-width:122px}}
+.headset{display:flex;gap:6px;margin-top:10px}.headset button{font-size:12px;flex:1;padding:6px}
+#readout{margin-top:13px;line-height:1.7;font-size:13px;text-shadow:0 1px 4px #0e1419}
+#title{isolation:isolate}
+#title:has(#readout:not(:empty))::before{content:'';position:absolute;z-index:-1;inset:-14px -18px;background:#101a21d9;border-radius:12px;box-shadow:0 0 30px 15px #101a2180}
+.controls{background:#101a21bc;color:#c5d1d7;padding:2px 10px;border-radius:5px}
+#readout b{font:bold 12px "Segoe UI",sans-serif;color:#ffab78;display:block;margin-bottom:2px}
+#readout span{display:block}
+#blade{display:grid;grid-template-columns:1fr 1fr;gap:4px;color:var(--t);line-height:1.7;margin-top:7px}
+#blade[hidden]{display:none}
+@media(max-width:760px){#readout{font-size:11px;margin-top:8px} #readout b{font-size:11px}}
+</style>
+</head>
+<body>
+<header>
+<div class="row"><svg width="35" height="35" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="16" stroke="#ff874e" stroke-width="2.7"/><path d="M2 25 13 14l9 10 8-8 8 8M8 32l7-7m2 9 7-6" stroke="#ff874e" stroke-width="2.7"/></svg><b>KIZILİZ</b><span class="divide"></span><small>TÜRKİŞİ ENGINEERING</small></div>
+<div class="btns"><span class="chip">ÇEVRİMDIŞI</span><button id="home">Yüzey</button><button id="whole">Tam montaj</button><button id="reset" title="Başlangıca dön">Sıfırla</button><button id="menu">Araçlar</button></div>
+</header>
+<main>
+<div id="stage">
+<div id="title"><span class="tag">R2　/　MEKANİK İNCELEME</span><h1 id="head">Mars keşif aracı</h1><span class="mut" id="count"></span><div id="readout" class="mono"></div></div>
+<div id="part" hidden></div><div id="notice">Geometri hazırlanıyor…</div>
+<div id="transport">
+<div class="row" id="views"><button data-view="iso">Perspektif</button><button data-view="front">Ön</button><button data-view="side">Yan</button><button data-view="top">Üst</button><button id="fit">Sığdır</button></div>
+<div class="play"><button id="play" aria-label="Oynat veya duraklat">▶</button>
+<select aria-label="Hareket senaryosu" id="scenario"><option value="road">Arazi geçişi</option><option value="arm">Numune alma</option><option value="descent">Motorlu iniş</option><option value="mast">Direk taraması</option><option value="release">Drone bırakma</option><option value="flight">Koşullu uçuş</option><option value="hub">Rotor başlığı</option></select>
+<input type="range" id="time" min="0" max="1000" value="0" aria-label="Hareket ilerlemesi"><output id="status">0,00 m</output></div>
+<div class="hint controls">Sürükle ve döndür　·　Tekerlekle yaklaş　·　Sağ tuşla kaydır　·　Parçaya tıkla ve malzemeyi gör</div>
+</div>
+</div>
+<aside>
+<section><div class="row"><h2>Alt sistemler</h2><button class="text" id="all">Tümünü göster</button></div><div id="systems"></div><div class="hint">Tek başına incelemek için sistem adına tıkla.</div></section>
+<section><div class="row"><h2>Mafsal hareketi</h2><button class="text" id="neutral">Nötr konum</button></div><select id="list" aria-label="Mafsal"></select>
+<div class="row"><span class="mut" id="joint"></span><output id="angle"></output></div><input id="slide" type="range" aria-label="Eklem konumu"><div class="row bounds" id="limits"></div>
+<div class="headset"><button id="lower">Alt başlık</button><button id="upper">Üst başlık</button><button id="sortie">Uçuş</button></div>
+<div id="blade" class="mono" hidden></div></section>
+<section><div class="row"><h2>Patlatılmış görünüm</h2><output id="ratio">%0</output></div>
+<input id="spread" type="range" min="0" max="100" value="0" aria-label="Parça ayrımı"></section>
+<section><div class="row"><h2>Kesit düzlemi</h2><div class="seg" id="clip"><button class="on" data-cut="-1">Yok</button><button data-cut="0">X</button><button data-cut="1">Y</button><button data-cut="2">Z</button></div></div>
+<input type="range" id="plane" aria-label="Kesit konumu" min="0" max="100" value="50" disabled><div class="row"><span class="hint">Görsel kesit</span><output id="cutValue">—</output></div></section>
+<section><div class="tag">ÖN TASARIM　/　R2</div><p class="hint">Boyutlar mm, açılar derece. Senaryolarda hareketler hızlandırılabilir. Elle sürülen mafsallarda çarpışma denetimi yoktur. Kesit yüzeyi açıktır. Uçuş, 2,242 kg ve 18,5 g/m³ varsayımlarına bağlı bir hesap örneğidir.</p></section>
+</aside>
+</main>
+<script src="three.min.js"></script><script src="model.js"></script><script src="viewer.js"></script>
+</body></html>

@@ -1,0 +1,1343 @@
+name;volume_mm3;closed
+P0001 Karın taşıyıcı paneli;33446400;true
+P0002 Üst tabla ve servis pencereleri;31349880;true
+P0003 Boyuna kutu kiriş 100×58×4;2196000;true
+P0004 Enine kutu kiriş 86×58×4;1240320;true
+P0005 Kızak yatay ankrajı;549840;true
+P0003 Boyuna kutu kiriş 100×58×4 (2);2196000;true
+P0004 Enine kutu kiriş 86×58×4 (2);1240320;true
+P0005 Kızak yatay ankrajı (2);549840;true
+P0006 Askı ve kızak dikmesi;1473600;true
+P0006 Askı ve kızak dikmesi (2);1473600;true
+P0006 Askı ve kızak dikmesi (3);1473600;true
+P0006 Askı ve kızak dikmesi (4);1473600;true
+P0007 Kızak düşey ankrajı;442080;true
+P0008 Yan ısıl kalkan;1859192;true
+P0009 Köşe taşıyıcı sütun;2290968.0000000005;true
+P0010 Yan örtü;2934792;true
+P0011 Alt eşik şeridi;74600;true
+P0012 Servis girintisi çerçevesi;243760;true
+P0013 Isıl lâmeller;13230;true
+P0013 Isıl lâmeller (2);13230;true
+P0013 Isıl lâmeller (3);13230;true
+P0013 Isıl lâmeller (4);13230;true
+P0014 Kapak bağlantısı;2199.1148575128523;true
+P0014 Kapak bağlantısı (2);2199.114857512853;true
+P0007 Kızak düşey ankrajı (2);442080;true
+P0008 Yan ısıl kalkan (2);1859192;true
+P0009 Köşe taşıyıcı sütun (2);2290968.0000000005;true
+P0015 Yan örtü;2934792;true
+P0016 Alt eşik şeridi;74600;true
+P0017 Servis girintisi çerçevesi;243760;true
+P0013 Isıl lâmeller (5);13230;true
+P0013 Isıl lâmeller (6);13230;true
+P0013 Isıl lâmeller (7);13230;true
+P0013 Isıl lâmeller (8);13230;true
+P0014 Kapak bağlantısı (3);2199.114857512855;true
+P0014 Kapak bağlantısı (4);2199.114857512856;true
+P0003 Boyuna kutu kiriş 100×58×4 (3);2196000;true
+P0004 Enine kutu kiriş 86×58×4 (3);1240320;true
+P0005 Kızak yatay ankrajı (3);549840;true
+P0003 Boyuna kutu kiriş 100×58×4 (4);2196000;true
+P0004 Enine kutu kiriş 86×58×4 (4);1240320;true
+P0005 Kızak yatay ankrajı (4);549840;true
+P0006 Askı ve kızak dikmesi (5);1473600;true
+P0006 Askı ve kızak dikmesi (6);1473600;true
+P0006 Askı ve kızak dikmesi (7);1473600;true
+P0006 Askı ve kızak dikmesi (8);1473600;true
+P0007 Kızak düşey ankrajı (3);442080;true
+P0008 Yan ısıl kalkan (3);1859192;true
+P0009 Köşe taşıyıcı sütun (3);2290968.0000000005;true
+P0018 Yan örtü;2934792;true
+P0019 Alt eşik şeridi;74600;true
+P0020 Servis girintisi çerçevesi;243760;true
+P0013 Isıl lâmeller (9);13230;true
+P0013 Isıl lâmeller (10);13230;true
+P0013 Isıl lâmeller (11);13230;true
+P0013 Isıl lâmeller (12);13230;true
+P0014 Kapak bağlantısı (5);2199.114857512855;true
+P0014 Kapak bağlantısı (6);2199.114857512856;true
+P0007 Kızak düşey ankrajı (4);442080;true
+P0008 Yan ısıl kalkan (4);1859192;true
+P0009 Köşe taşıyıcı sütun (4);2290968.0000000005;true
+P0021 Yan örtü;2934792;true
+P0022 Alt eşik şeridi;74600;true
+P0023 Servis girintisi çerçevesi;243760;true
+P0013 Isıl lâmeller (13);13230;true
+P0013 Isıl lâmeller (14);13230;true
+P0013 Isıl lâmeller (15);13230;true
+P0013 Isıl lâmeller (16);13230;true
+P0014 Kapak bağlantısı (7);2199.1148575128523;true
+P0014 Kapak bağlantısı (8);2199.114857512853;true
+P0024 Uç perde;7614000;true
+P0025 Pah sızdırmazlık çıtası;283410.0000009452;true
+P0026 Pah sızdırmazlık çıtası;283410.0000009453;true
+P0024 Uç perde (2);7614000;true
+P0027 Pah sızdırmazlık çıtası;283410.0000009452;true
+P0028 Pah sızdırmazlık çıtası;283410.0000009453;true
+P0029 Sökülebilir servis kaseti;2565960;true
+P0030 Servis kaseti flanşı;991159.9999999999;true
+P0031 Isıl üst örtü;474930.00000000006;true
+P0032 Tutucu başı;923.6282401553992;true
+P0032 Tutucu başı (2);923.6282401553977;true
+P0029 Sökülebilir servis kaseti (2);2565960.0000000005;true
+P0030 Servis kaseti flanşı (2);991159.9999999999;true
+P0031 Isıl üst örtü (2);474930.00000000006;true
+P0032 Tutucu başı (3);923.6282401554001;true
+P0032 Tutucu başı (4);923.6282401553988;true
+P0029 Sökülebilir servis kaseti (3);2565960;true
+P0030 Servis kaseti flanşı (3);991159.9999999999;true
+P0031 Isıl üst örtü (3);474930.00000000006;true
+P0032 Tutucu başı (5);923.6282401553988;true
+P0032 Tutucu başı (6);923.6282401554004;true
+P0029 Sökülebilir servis kaseti (4);2565960.0000000005;true
+P0030 Servis kaseti flanşı (4);991159.9999999999;true
+P0031 Isıl üst örtü (4);474930.00000000006;true
+P0032 Tutucu başı (7);923.6282401553981;true
+P0032 Tutucu başı (8);923.6282401553991;true
+P0033 Isı yayıcı taban;2691008;true
+P0034 Batarya modülü;25425119.999999993;true
+P0035 Yalıtım örtüsü;623136;true
+P0036 Kaset kilit kayışı;49400;true
+P0036 Kaset kilit kayışı (2);49400;true
+P0037 Güç fişi;14743.494323296896;true
+P0038 Kablo yükseltici;13995.795271742541;true
+P0033 Isı yayıcı taban (2);2691008;true
+P0039 Uçuş bilgisayarı;19129376;true
+P0035 Yalıtım örtüsü (2);623136;true
+P0036 Kaset kilit kayışı (3);49400;true
+P0036 Kaset kilit kayışı (4);49400;true
+P0037 Güç fişi (2);14743.494323296894;true
+P0040 Kablo yükseltici;27228.183528662757;true
+P0041 Ayrılmış güç ve veri demeti;176639.9999999994;true
+P0042 Veri dağıtım birimi;11907720;true
+P0043 Güç regülatörü;7219008;true
+P0044 Dirsek konnektörü;21952;true
+P0044 Dirsek konnektörü (2);21952;true
+P0044 Dirsek konnektörü (3);21952;true
+P0044 Dirsek konnektörü (4);21952;true
+P0045 Dağıtım kablosu;21111.5026321234;true
+P0046 Dağıtım kablosu;59916.45508926469;true
+P0047 Regülatör kablosu;27545.48438667534;true
+P0048 Regülatör kablosu;48455.92508896912;true
+P0033 Isı yayıcı taban (3);2691008;true
+P0034 Batarya modülü (2);25425119.999999993;true
+P0035 Yalıtım örtüsü (3);623136;true
+P0036 Kaset kilit kayışı (5);49400;true
+P0036 Kaset kilit kayışı (6);49400;true
+P0037 Güç fişi (3);14743.494323296893;true
+P0038 Kablo yükseltici (2);13995.795271742549;true
+P0033 Isı yayıcı taban (4);2691008;true
+P0039 Uçuş bilgisayarı (2);19129375.999999996;true
+P0035 Yalıtım örtüsü (4);623136;true
+P0036 Kaset kilit kayışı (7);49400;true
+P0036 Kaset kilit kayışı (8);49400;true
+P0037 Güç fişi (4);14743.494323296893;true
+P0040 Kablo yükseltici (2);27228.18352866278;true
+P0041 Ayrılmış güç ve veri demeti (2);176639.9999999994;true
+P0042 Veri dağıtım birimi (2);11907720;true
+P0043 Güç regülatörü (2);7219008;true
+P0044 Dirsek konnektörü (5);21952;true
+P0044 Dirsek konnektörü (6);21952;true
+P0044 Dirsek konnektörü (7);21952;true
+P0044 Dirsek konnektörü (8);21952;true
+P0045 Dağıtım kablosu (2);21111.502632123407;true
+P0046 Dağıtım kablosu (2);59916.455089264695;true
+P0047 Regülatör kablosu (2);27545.484386675274;true
+P0048 Regülatör kablosu (2);48455.92508896912;true
+P0049 Askı pabucu;321792;true
+P0050 Askı çatalı;111402.42833638324;true
+P0051 Askı çatalı;111402.42833638324;true
+P0052 Askı pimi;109680.85351845379;true
+P0053 Pim emniyeti;6779.5569464467735;true
+P0053 Pim emniyeti (2);6779.556946446765;true
+P0049 Askı pabucu (2);321792;true
+P0050 Askı çatalı (2);111402.42833638324;true
+P0051 Askı çatalı (2);111402.42833638324;true
+P0052 Askı pimi (2);109680.85351845379;true
+P0053 Pim emniyeti (3);6779.556946446773;true
+P0053 Pim emniyeti (4);6779.556946446774;true
+P0049 Askı pabucu (3);321792;true
+P0050 Askı çatalı (3);111402.42833638324;true
+P0051 Askı çatalı (3);111402.42833638324;true
+P0052 Askı pimi (3);109680.85351845379;true
+P0053 Pim emniyeti (5);6779.556946446775;true
+P0053 Pim emniyeti (6);6779.556946446776;true
+P0054 Kol konsol payandası;115919.99999987068;true
+P0054 Kol konsol payandası (2);115919.99999987068;true
+P0055 Kol konsolu;920312.0000000001;true
+P0056 Omuz merkezleme bileziği;254921.3942828903;true
+P0057 Hazcam gövdesi;150529.41199675476;true
+P0058 Hazcam koruyucu;27595.749869132673;true
+P0059 Hazcam camı;27185.20654116162;true
+P0057 Hazcam gövdesi (2);150529.41199675482;true
+P0058 Hazcam koruyucu (2);27595.749869132655;true
+P0059 Hazcam camı (2);27185.20654116155;true
+P0057 Hazcam gövdesi (3);150529.41199675476;true
+P0058 Hazcam koruyucu (3);27595.749869132702;true
+P0059 Hazcam camı (3);27185.206541161602;true
+P0057 Hazcam gövdesi (4);150529.41199675488;true
+P0058 Hazcam koruyucu (4);27595.749869132644;true
+P0059 Hazcam camı (4);27185.20654116155;true
+P0060 Isıl yalıtıcı ara parça;2628382.077699364;true
+P0061 Jeneratör ön flanşı;4116837.261043675;true
+P0062 Jeneratör dış muhafazası;4337282.81754607;true
+P0063 Jeneratör arka kapağı;2886338.2504856214;true
+P0064 Isı dağıtım diski;772882.0582655462;true
+P0065 Radyatör kanadı;805759.9997776975;true
+P0066 Isı yayıcı kenar;47953.27026439476;true
+P0067 Radyatör kanadı;805760.0002581081;true
+P0066 Isı yayıcı kenar (2);47953.27026439465;true
+P0068 Radyatör kanadı;805759.999778063;true
+P0066 Isı yayıcı kenar (3);47953.27026439465;true
+P0069 Radyatör kanadı;805760.0002581446;true
+P0066 Isı yayıcı kenar (4);47953.27026439476;true
+P0070 Radyatör kanadı;805759.9997780937;true
+P0066 Isı yayıcı kenar (5);47953.2702643948;true
+P0071 Radyatör kanadı;805760.0002585868;true
+P0066 Isı yayıcı kenar (6);47953.27026439464;true
+P0072 Radyatör kanadı;805759.999777724;true
+P0066 Isı yayıcı kenar (7);47953.27026439465;true
+P0073 Radyatör kanadı;805760.0002585641;true
+P0066 Isı yayıcı kenar (8);47953.2702643948;true
+P0074 Anten kaidesi;649272.9537174024;true
+P0084 UHF röle ayağı;237645.77628079994;true
+P0085 UHF yalıtkanı;113751.83399870935;true
+P0086 UHF monopolu;21262.29907949574;true
+P0101 Kızak sırtı;241040;true
+P0102 Doğrusal kılavuz;184448;true
+P0103 Kapalı tutucu dudak;121568;true
+P0105 Açık konum dayaması;8976;true
+P0106 Ray ankraj başı;1608.4954386379827;true
+P0106 Ray ankraj başı (2);1608.4954386379795;true
+P0101 Kızak sırtı (2);241040;true
+P0102 Doğrusal kılavuz (2);184448;true
+P0103 Kapalı tutucu dudak (2);121568;true
+P0105 Açık konum dayaması (2);8976;true
+P0106 Ray ankraj başı (3);1608.4954386379795;true
+P0106 Ray ankraj başı (4);1608.4954386379802;true
+P0108 Açılma vidası;29863.979765024582;true
+P0109 Üst vida yatağı;43008;true
+P0109 Üst vida yatağı (2);43008;true
+P0101 Kızak sırtı (3);241040;true
+P0102 Doğrusal kılavuz (3);184448;true
+P0103 Kapalı tutucu dudak (3);121568;true
+P0105 Açık konum dayaması (3);8976;true
+P0106 Ray ankraj başı (5);1608.4954386379795;true
+P0106 Ray ankraj başı (6);1608.4954386379802;true
+P0101 Kızak sırtı (4);241040;true
+P0102 Doğrusal kılavuz (4);184448;true
+P0103 Kapalı tutucu dudak (4);121568;true
+P0105 Açık konum dayaması (4);8976;true
+P0106 Ray ankraj başı (7);1608.4954386379827;true
+P0106 Ray ankraj başı (8);1608.4954386379795;true
+P0108 Açılma vidası (2);29863.97976502462;true
+P0109 Üst vida yatağı (3);43008;true
+P0109 Üst vida yatağı (4);43008;true
+P0211 Azimut soket flanşı;136565.03265154827;true
+P0212 A1 stator kovanı;183657.5065288602;true
+P0213 A1 fırçasız motor;221570.24667238066;true
+P0214 A1 dalga redüktörü;117621.22895040194;true
+P0215 A1 çapraz makaralı yatak;92287.42579185354;true
+P0305 Kilitli direk kaidesi;453120;true
+P0306 Kaide tutucusu;1809.5573684677213;true
+P0306 Kaide tutucusu (2);1809.5573684677206;true
+P0307 Alt çatal;123552;true
+P0308 Alt yatak dış yuvası;35317.784611656476;true
+P0309 Alt çapraz makaralı yatak;35456.0146884144;true
+P0310 Labirent toz dudağı;7539.822368615497;true
+P0306 Kaide tutucusu (3);1809.5573684677222;true
+P0306 Kaide tutucusu (4);1809.5573684677263;true
+P0307 Alt çatal (2);123552;true
+P0308 Alt yatak dış yuvası (2);35317.784611656476;true
+P0309 Alt çapraz makaralı yatak (2);35456.01468841441;true
+P0310 Labirent toz dudağı (2);7539.822368615496;true
+P0311 Katlama redüktörü;115610.60965210438;true
+P0312 Fırçasız kaldırma motoru;115811.67158193415;true
+P0313 Açı algılayıcı;11633.317596243005;true
+P0314 Kama kilit gövdesi;90477.8684233861;true
+P0315 Kilit yayı kapağı;22167.077763729565;true
+P0316 Sınır göstergesi;3694.5129606215996;true
+P0367 Ayırma kartuşu;42750.79283004988;true
+P0368 Kalkan askı çubuğu;33816.103323240706;true
+P0369 Askı flanşı;46721.7659441874;true
+P0367 Ayırma kartuşu (2);42750.79283004989;true
+P0368 Kalkan askı çubuğu (2);33816.10332324063;true
+P0369 Askı flanşı (2);46721.76594418742;true
+P0367 Ayırma kartuşu (3);42750.792830049875;true
+P0368 Kalkan askı çubuğu (3);33816.103323240684;true
+P0369 Askı flanşı (3);46721.765944187406;true
+P0367 Ayırma kartuşu (4);42750.79283004991;true
+P0368 Kalkan askı çubuğu (4);33816.103323240706;true
+P0369 Askı flanşı (4);46721.76594418737;true
+P0370 Vinç motor kartuşu;351144;true
+P0371 Ayırma çenesi;14866.016436786904;true
+HGA_AZ: P0075 Azimut tablası;378473.95016326965;true
+HGA_AZ: P0076 Anten çatalı;76032;true
+HGA_AZ: P0076 Anten çatalı (2);76032;true
+HGA_EL: P0077 Yükseliş göbeği;276661.2154457316;true
+HGA_EL: P0078 Anten boynu;56548.66776461627;true
+HGA_EL: P0079 X bandı anten sırtı;2467274.923236265;true
+HGA_EL: P0080 Anten ağız kuşağı;175583.61340913406;true
+HGA_EL: P0081 Düzlemsel dizi;1241356.3547688564;true
+HGA_EL: P0082 Dizi koruma halkası;3116.4599123610697;true
+HGA_EL: P0083 Dizi koruma halkası;5830.7959650626535;true
+D_PIN: P0087 Ara konik pinyon;111351.11266859337;true
+D_PIN: P0088 Pinyon mili;49027.69495192225;true
+D_PIN: P0091 Pinyon somunu;6126.105674500111;true
+LIFT: P0089 Pinyon rulmanı;36473.89070817759;true
+LIFT: P0090 Pinyon yuvası;45238.9342116929;true
+LIFT: P0094 Ana mil iç yatağı;57123.57922022311;true
+LIFT: P0095 Denge mili borusu;1486975.4932044717;true
+LIFT: P0094 Ana mil iç yatağı (2);57123.57922022308;true
+LIFT: P0096 Ana mil dış yatağı;167968.39281683197;true
+LIFT: P0097 Toz labirenti;12465.839649444302;true
+LIFT: P0098 Köprü taşıyıcı pabucu;21560;true
+LIFT: P0099 Pinyon bağlantı kulağı;17328;true
+LIFT: P0100 Gövde bağlantı nervürü;4224;true
+LIFT: P0104 Kızak burcu;44064;true
+LIFT: P0104 Kızak burcu (2);44064;true
+LIFT: P0107 Kilitli mafsal arabası;360076.7918209454;true
+LIFT: P0110 Döner somun kartuşu;60182.5731625536;true
+LIFT: P0111 Somun kaması;4146.902302738527;true
+LIFT: P0094 Ana mil iç yatağı (3);57123.57922022311;true
+LIFT: P0095 Denge mili borusu (2);1486975.4932044717;true
+LIFT: P0094 Ana mil iç yatağı (4);57123.57922022308;true
+LIFT: P0096 Ana mil dış yatağı (2);167968.39281683197;true
+LIFT: P0097 Toz labirenti (2);12465.839649444302;true
+LIFT: P0098 Köprü taşıyıcı pabucu (2);21560;true
+LIFT: P0099 Pinyon bağlantı kulağı (2);17328;true
+LIFT: P0100 Gövde bağlantı nervürü (2);4224;true
+LIFT: P0104 Kızak burcu (3);44064;true
+LIFT: P0104 Kızak burcu (4);44064;true
+LIFT: P0148 Kilitli mafsal arabası;360076.7918209454;true
+LIFT: P0149 Döner somun kartuşu;60182.573162553585;true
+LIFT: P0111 Somun kaması (2);4146.902302738525;true
+L: P0087 Eş konik yan dişli;111351.11266859337;true
+L: P0092 İçi boş yarım mil;684408.5259551528;true
+L: P0093 Dişli sırtı;29028.316119169693;true
+L: P0112 Rocker ana gövdesi;9892987.977377925;true
+L: P0113 Üst kuşak;131103.00000071252;true
+L: P0114 Denge kolu renk işareti;34943.99999995919;true
+L: P0115 Poyra adaptörü;234271.70577084448;true
+L: P0116 Ana mafsal dış kapak;174974.14443433707;true
+L: P0117 Mafsal konum kodlayıcısı;40715.04079052374;true
+L: P0118 Kapak cıvatası;706.8583470577065;true
+L: P0118 Kapak cıvatası (2);706.8583470577062;true
+L: P0118 Kapak cıvatası (3);706.8583470577062;true
+L: P0118 Kapak cıvatası (4);706.8583470577058;true
+L: P0118 Kapak cıvatası (5);706.8583470577069;true
+L: P0118 Kapak cıvatası (6);706.8583470577064;true
+L: P0119 Bogie aks adaptörü;101335.21263419234;true
+L: P0120 Bogie aksı;90779.46131813066;true
+L: P0121 Aks omzu;4423.362456254433;true
+L: P0128 Bogie mil somunu;19634.95408493618;true
+L: P0129 Dümen statoru;174169.8967150181;true
+L: P0130 Dümen redüktörü;120275.87474268512;true
+L: P0131 Kral pim yatağı;36144.02347955055;true
+B_L: P0122 Bogie denge kirişi;6826658.435069235;true
+B_L: P0123 Bogie sırt takviyesi;66560.00000004022;true
+B_L: P0124 Bogie kolu işareti;26831.99999995425;true
+B_L: P0125 Bogie açılı temas yatağı;70233.44536365345;true
+B_L: P0125 Bogie açılı temas yatağı (2);70233.44536365343;true
+B_L: P0126 Rulman ayırma bileziği;20231.856689118267;true
+B_L: P0127 Bogie toz kapağı;48094.64193380604;true
+B_L: P0137 Sürüş motoru sargısı;176808.8345440335;true
+B_L: P0138 Motor muhafazası;150796.44737231;true
+B_L: P0139 Planet kademe dış gövdesi;184490.02858206056;true
+B_L: P0140 Poyra labirent contası;40513.97886069405;true
+B_L: P0141 İçi boş sabit muylu;229210.60000591137;true
+B_L: P0142 İç rulman;96996.67317958479;true
+B_L: P0143 Dış rulman;116396.00781550184;true
+B_L: P0146 Rulman ara parçası;48490.482608158374;true
+B_L: P0129 Dümen statoru;174169.89671501817;true
+B_L: P0130 Dümen redüktörü;120275.8747426851;true
+B_L: P0131 Kral pim yatağı;36144.02347955058;true
+STL0: P0132 Kral pim;162866.44634740212;true
+STL0: P0133 Yön kodlayıcı halkası;15550.883635269452;true
+STL0: P0134 Dümen çatalı;1243403.9999999995;true
+STL0: P0135 Çatal takviyesi;46904;true
+STL0: P0136 Çatal adaptörü;555958.2271278249;true
+STL0: P0137 Sürüş motoru sargısı;176808.8345440336;true
+STL0: P0138 Motor muhafazası;150796.44737230995;true
+STL0: P0139 Planet kademe dış gövdesi;184490.0285820606;true
+STL0: P0140 Poyra labirent contası;40513.97886069405;true
+STL0: P0141 İçi boş sabit muylu;229210.60000591134;true
+STL0: P0142 İç rulman;96996.67317958476;true
+STL0: P0143 Dış rulman;116396.00781550184;true
+STL0: P0146 Rulman ara parçası;48490.48260815847;true
+WL0: P0144 Tork şaftı;157016.8008264179;true
+WL0: P0145 Tahrik flanşı;160711.3137870396;true
+WL0: P0157 Tahrik kovanı;666567.4212754145;true
+WL0: P0158 Geçme burcu;82074.1080750333;true
+WL0: P0159 Geçme burcu;242939.35990209886;true
+WL0: P0160 Hız halkası;72021.01158354593;true
+WL0: P0161 Dış poyra kapağı;113097.33552923288;true
+WL0: P0162 Enkoder;28670.174556660473;true
+WL0: P0163 Göbek ağ flanşı;546693.6703923861;true
+WL0: P0164 Esnek tel;16823.09990399998;true
+WL0: P0165 Poyra cıvatası;785.39816339745;true
+WL0: P0164 Esnek tel (2);16823.099903999948;true
+WL0: P0165 Poyra cıvatası (2);785.3981633974497;true
+WL0: P0164 Esnek tel (3);16823.099903999788;true
+WL0: P0165 Poyra cıvatası (3);785.3981633974496;true
+WL0: P0164 Esnek tel (4);16823.09990400001;true
+WL0: P0165 Poyra cıvatası (4);785.3981633974505;true
+WL0: P0164 Esnek tel (5);16823.099904000013;true
+WL0: P0165 Poyra cıvatası (5);785.3981633974499;true
+WL0: P0164 Esnek tel (6);16823.099904000046;true
+WL0: P0165 Poyra cıvatası (6);785.3981633974504;true
+WL0: P0164 Esnek tel (7);16823.099903999828;true
+WL0: P0165 Poyra cıvatası (7);785.3981633974512;true
+WL0: P0164 Esnek tel (8);16823.09990399992;true
+WL0: P0165 Poyra cıvatası (8);785.3981633974512;true
+WL0: P0166 Kademeli petek 2×20;443378.9758101719;true
+WL0: P0166 Kademeli petek 2×20 (2);443378.9758101719;true
+WL0: P0167 Çevresel esnek kuşak;826615.8590125288;true
+WL0: P0168 Çekiş pabucu;19936.124216785316;true
+WL0: P0169 Çekiş pabucu;19936.1242233554;true
+WL0: P0170 Çekiş pabucu;19936.124297935297;true
+WL0: P0171 Çekiş pabucu;19936.12429793134;true
+WL0: P0172 Çekiş pabucu;19936.124223365478;true
+WL0: P0173 Çekiş pabucu;19936.124216785982;true
+WL0: P0174 Çekiş pabucu;19936.124223355506;true
+WL0: P0175 Çekiş pabucu;19936.12429793502;true
+WL0: P0176 Çekiş pabucu;19936.124297931256;true
+WL0: P0177 Çekiş pabucu;19936.12422336536;true
+WL0: P0178 Çekiş pabucu;19936.124216785833;true
+WL0: P0179 Çekiş pabucu;19936.12422335518;true
+WL0: P0180 Çekiş pabucu;19936.12429793482;true
+WL0: P0181 Çekiş pabucu;19936.12429793116;true
+WL0: P0182 Çekiş pabucu;19936.124223365074;true
+WL0: P0183 Çekiş pabucu;19936.124216785913;true
+WL0: P0184 Çekiş pabucu;19936.124223355022;true
+WL0: P0185 Çekiş pabucu;19936.12429793486;true
+WL0: P0186 Çekiş pabucu;19936.124297931092;true
+WL0: P0187 Çekiş pabucu;19936.124223364695;true
+WL1: P0144 Tork şaftı;157016.8008264179;true
+WL1: P0145 Tahrik flanşı;160711.31378703954;true
+WL1: P0157 Tahrik kovanı;666567.4212754137;true
+WL1: P0158 Geçme burcu;82074.1080750333;true
+WL1: P0159 Geçme burcu;242939.35990209875;true
+WL1: P0160 Hız halkası;72021.01158354605;true
+WL1: P0161 Dış poyra kapağı;113097.33552923288;true
+WL1: P0162 Enkoder;28670.174556660484;true
+WL1: P0163 Göbek ağ flanşı;546693.6703923895;true
+WL1: P0164 Esnek tel;16823.09990399998;true
+WL1: P0165 Poyra cıvatası;785.3981633974502;true
+WL1: P0164 Esnek tel (2);16823.09990400002;true
+WL1: P0165 Poyra cıvatası (2);785.3981633974498;true
+WL1: P0164 Esnek tel (3);16823.099904000035;true
+WL1: P0165 Poyra cıvatası (3);785.3981633974506;true
+WL1: P0164 Esnek tel (4);16823.099904000046;true
+WL1: P0165 Poyra cıvatası (4);785.3981633974502;true
+WL1: P0164 Esnek tel (5);16823.099903999944;true
+WL1: P0165 Poyra cıvatası (5);785.3981633974503;true
+WL1: P0164 Esnek tel (6);16823.099903999868;true
+WL1: P0165 Poyra cıvatası (6);785.3981633974508;true
+WL1: P0164 Esnek tel (7);16823.09990399988;true
+WL1: P0165 Poyra cıvatası (7);785.3981633974511;true
+WL1: P0164 Esnek tel (8);16823.099904000064;true
+WL1: P0165 Poyra cıvatası (8);785.3981633974505;true
+WL1: P0188 Kademeli petek 2×20;443378.97581017314;true
+WL1: P0188 Kademeli petek 2×20 (2);443378.97581017314;true
+WL1: P0167 Çevresel esnek kuşak;826615.8590125481;true
+WL1: P0168 Çekiş pabucu;19936.124216785833;true
+WL1: P0169 Çekiş pabucu;19936.124223355182;true
+WL1: P0170 Çekiş pabucu;19936.124297934533;true
+WL1: P0171 Çekiş pabucu;19936.12429793111;true
+WL1: P0172 Çekiş pabucu;19936.12422336523;true
+WL1: P0173 Çekiş pabucu;19936.124216785818;true
+WL1: P0174 Çekiş pabucu;19936.124223355186;true
+WL1: P0175 Çekiş pabucu;19936.124297934723;true
+WL1: P0176 Çekiş pabucu;19936.124297931343;true
+WL1: P0177 Çekiş pabucu;19936.12422336525;true
+WL1: P0178 Çekiş pabucu;19936.124216785833;true
+WL1: P0179 Çekiş pabucu;19936.12422335519;true
+WL1: P0180 Çekiş pabucu;19936.124297934693;true
+WL1: P0181 Çekiş pabucu;19936.124297931223;true
+WL1: P0182 Çekiş pabucu;19936.124223365154;true
+WL1: P0183 Çekiş pabucu;19936.12421678575;true
+WL1: P0184 Çekiş pabucu;19936.124223355186;true
+WL1: P0185 Çekiş pabucu;19936.124297934795;true
+WL1: P0186 Çekiş pabucu;19936.12429793124;true
+WL1: P0187 Çekiş pabucu;19936.12422336504;true
+STL2: P0132 Kral pim;162866.446347402;true
+STL2: P0133 Yön kodlayıcı halkası;15550.883635269432;true
+STL2: P0134 Dümen çatalı;1243403.9999999995;true
+STL2: P0135 Çatal takviyesi;46904;true
+STL2: P0147 Çatal adaptörü;8824.733763933664;true
+STL2: P0137 Sürüş motoru sargısı;176808.83454403354;true
+STL2: P0138 Motor muhafazası;150796.44737231015;true
+STL2: P0139 Planet kademe dış gövdesi;184490.02858206062;true
+STL2: P0140 Poyra labirent contası;40513.978860694006;true
+STL2: P0141 İçi boş sabit muylu;229210.6000059114;true
+STL2: P0142 İç rulman;96996.67317958479;true
+STL2: P0143 Dış rulman;116396.00781550196;true
+STL2: P0146 Rulman ara parçası;48490.482608158396;true
+WL2: P0144 Tork şaftı;157016.8008264179;true
+WL2: P0145 Tahrik flanşı;160711.31378703957;true
+WL2: P0157 Tahrik kovanı;666567.421275415;true
+WL2: P0158 Geçme burcu;82074.10807503332;true
+WL2: P0159 Geçme burcu;242939.359902099;true
+WL2: P0160 Hız halkası;72021.01158354596;true
+WL2: P0161 Dış poyra kapağı;113097.33552923283;true
+WL2: P0162 Enkoder;28670.174556660517;true
+WL2: P0163 Göbek ağ flanşı;546693.6703923882;true
+WL2: P0164 Esnek tel;16823.09990399994;true
+WL2: P0165 Poyra cıvatası;785.3981633974505;true
+WL2: P0164 Esnek tel (2);16823.099903999966;true
+WL2: P0165 Poyra cıvatası (2);785.3981633974482;true
+WL2: P0164 Esnek tel (3);16823.099903999788;true
+WL2: P0165 Poyra cıvatası (3);785.3981633974515;true
+WL2: P0164 Esnek tel (4);16823.099903999926;true
+WL2: P0165 Poyra cıvatası (4);785.3981633974494;true
+WL2: P0164 Esnek tel (5);16823.09990399997;true
+WL2: P0165 Poyra cıvatası (5);785.3981633974493;true
+WL2: P0164 Esnek tel (6);16823.099903999944;true
+WL2: P0165 Poyra cıvatası (6);785.3981633974503;true
+WL2: P0164 Esnek tel (7);16823.099903999828;true
+WL2: P0165 Poyra cıvatası (7);785.3981633974529;true
+WL2: P0164 Esnek tel (8);16823.09990400009;true
+WL2: P0165 Poyra cıvatası (8);785.3981633974494;true
+WL2: P0166 Kademeli petek 2×20;443378.9758101703;true
+WL2: P0166 Kademeli petek 2×20 (2);443378.9758101703;true
+WL2: P0167 Çevresel esnek kuşak;826615.8590125262;true
+WL2: P0168 Çekiş pabucu;19936.124216785833;true
+WL2: P0169 Çekiş pabucu;19936.12422335528;true
+WL2: P0170 Çekiş pabucu;19936.124297934573;true
+WL2: P0171 Çekiş pabucu;19936.124297931095;true
+WL2: P0172 Çekiş pabucu;19936.124223365197;true
+WL2: P0173 Çekiş pabucu;19936.124216785982;true
+WL2: P0174 Çekiş pabucu;19936.124223355153;true
+WL2: P0175 Çekiş pabucu;19936.124297935035;true
+WL2: P0176 Çekiş pabucu;19936.12429793112;true
+WL2: P0177 Çekiş pabucu;19936.124223364815;true
+WL2: P0178 Çekiş pabucu;19936.124216785316;true
+WL2: P0179 Çekiş pabucu;19936.1242233554;true
+WL2: P0180 Çekiş pabucu;19936.12429793532;true
+WL2: P0181 Çekiş pabucu;19936.1242979313;true
+WL2: P0182 Çekiş pabucu;19936.12422336537;true
+WL2: P0183 Çekiş pabucu;19936.124216785913;true
+WL2: P0184 Çekiş pabucu;19936.12422335541;true
+WL2: P0185 Çekiş pabucu;19936.124297934875;true
+WL2: P0186 Çekiş pabucu;19936.124297931157;true
+WL2: P0187 Çekiş pabucu;19936.124223365332;true
+R: P0087 Eş konik yan dişli;111351.11266859337;true
+R: P0092 İçi boş yarım mil;684408.5259551528;true
+R: P0093 Dişli sırtı;29028.316119169693;true
+R: P0150 Rocker ana gövdesi;9892987.977377925;true
+R: P0151 Üst kuşak;131103.00000071252;true
+R: P0152 Denge kolu renk işareti;34943.99999995919;true
+R: P0115 Poyra adaptörü;234271.70577084448;true
+R: P0116 Ana mafsal dış kapak;174974.14443433707;true
+R: P0117 Mafsal konum kodlayıcısı;40715.04079052374;true
+R: P0118 Kapak cıvatası;706.8583470577058;true
+R: P0118 Kapak cıvatası (2);706.8583470577062;true
+R: P0118 Kapak cıvatası (3);706.8583470577062;true
+R: P0118 Kapak cıvatası (4);706.8583470577065;true
+R: P0118 Kapak cıvatası (5);706.8583470577064;true
+R: P0118 Kapak cıvatası (6);706.8583470577069;true
+R: P0119 Bogie aks adaptörü;101335.21263419239;true
+R: P0120 Bogie aksı;90779.46131813066;true
+R: P0121 Aks omzu;4423.36245625443;true
+R: P0128 Bogie mil somunu;19634.954084936195;true
+R: P0129 Dümen statoru;174169.89671501823;true
+R: P0130 Dümen redüktörü;120275.87474268508;true
+R: P0131 Kral pim yatağı;36144.023479550604;true
+B_R: P0153 Bogie denge kirişi;6826658.435069235;true
+B_R: P0154 Bogie sırt takviyesi;66560.00000004022;true
+B_R: P0155 Bogie kolu işareti;26831.99999995425;true
+B_R: P0125 Bogie açılı temas yatağı;70233.44536365346;true
+B_R: P0125 Bogie açılı temas yatağı (2);70233.44536365339;true
+B_R: P0126 Rulman ayırma bileziği;20231.856689118264;true
+B_R: P0127 Bogie toz kapağı;48094.64193380605;true
+B_R: P0137 Sürüş motoru sargısı;176808.8345440335;true
+B_R: P0138 Motor muhafazası;150796.44737231;true
+B_R: P0139 Planet kademe dış gövdesi;184490.02858206056;true
+B_R: P0140 Poyra labirent contası;40513.97886069405;true
+B_R: P0141 İçi boş sabit muylu;229210.60000591137;true
+B_R: P0142 İç rulman;96996.67317958479;true
+B_R: P0143 Dış rulman;116396.00781550184;true
+B_R: P0146 Rulman ara parçası;48490.482608158374;true
+B_R: P0129 Dümen statoru;174169.8967150181;true
+B_R: P0130 Dümen redüktörü;120275.87474268518;true
+B_R: P0131 Kral pim yatağı;36144.023479550626;true
+STR0: P0132 Kral pim;162866.4463474021;true
+STR0: P0133 Yön kodlayıcı halkası;15550.883635269422;true
+STR0: P0156 Dümen çatalı;1243403.9999999995;true
+STR0: P0135 Çatal takviyesi;46904;true
+STR0: P0136 Çatal adaptörü;555958.2271278249;true
+STR0: P0137 Sürüş motoru sargısı;176808.83454403354;true
+STR0: P0138 Motor muhafazası;150796.44737231015;true
+STR0: P0139 Planet kademe dış gövdesi;184490.02858206062;true
+STR0: P0140 Poyra labirent contası;40513.978860694006;true
+STR0: P0141 İçi boş sabit muylu;229210.6000059114;true
+STR0: P0142 İç rulman;96996.67317958479;true
+STR0: P0143 Dış rulman;116396.00781550196;true
+STR0: P0146 Rulman ara parçası;48490.482608158396;true
+WR0: P0144 Tork şaftı;157016.8008264179;true
+WR0: P0145 Tahrik flanşı;160711.31378703957;true
+WR0: P0157 Tahrik kovanı;666567.421275415;true
+WR0: P0158 Geçme burcu;82074.10807503332;true
+WR0: P0159 Geçme burcu;242939.359902099;true
+WR0: P0160 Hız halkası;72021.01158354596;true
+WR0: P0161 Dış poyra kapağı;113097.33552923283;true
+WR0: P0162 Enkoder;28670.174556660517;true
+WR0: P0163 Göbek ağ flanşı;546693.6703923882;true
+WR0: P0164 Esnek tel;16823.099904000002;true
+WR0: P0165 Poyra cıvatası;785.3981633974493;true
+WR0: P0164 Esnek tel (2);16823.09990400001;true
+WR0: P0165 Poyra cıvatası (2);785.3981633974494;true
+WR0: P0164 Esnek tel (3);16823.099903999788;true
+WR0: P0165 Poyra cıvatası (3);785.3981633974515;true
+WR0: P0164 Esnek tel (4);16823.099903999962;true
+WR0: P0165 Poyra cıvatası (4);785.3981633974482;true
+WR0: P0164 Esnek tel (5);16823.09990399989;true
+WR0: P0165 Poyra cıvatası (5);785.3981633974505;true
+WR0: P0164 Esnek tel (6);16823.09990399995;true
+WR0: P0165 Poyra cıvatası (6);785.3981633974494;true
+WR0: P0164 Esnek tel (7);16823.099903999824;true
+WR0: P0165 Poyra cıvatası (7);785.3981633974529;true
+WR0: P0164 Esnek tel (8);16823.09990399988;true
+WR0: P0165 Poyra cıvatası (8);785.3981633974503;true
+WR0: P0189 Kademeli petek 2×20;443378.9758101719;true
+WR0: P0189 Kademeli petek 2×20 (2);443378.9758101719;true
+WR0: P0167 Çevresel esnek kuşak;826615.8590125262;true
+WR0: P0190 Çekiş pabucu;19936.124216785316;true
+WR0: P0191 Çekiş pabucu;19936.1242233554;true
+WR0: P0192 Çekiş pabucu;19936.124297935297;true
+WR0: P0193 Çekiş pabucu;19936.12429793134;true
+WR0: P0194 Çekiş pabucu;19936.124223365478;true
+WR0: P0195 Çekiş pabucu;19936.124216785982;true
+WR0: P0196 Çekiş pabucu;19936.124223355506;true
+WR0: P0197 Çekiş pabucu;19936.12429793502;true
+WR0: P0198 Çekiş pabucu;19936.124297931256;true
+WR0: P0199 Çekiş pabucu;19936.12422336536;true
+WR0: P0200 Çekiş pabucu;19936.124216785833;true
+WR0: P0201 Çekiş pabucu;19936.12422335518;true
+WR0: P0202 Çekiş pabucu;19936.12429793482;true
+WR0: P0203 Çekiş pabucu;19936.12429793116;true
+WR0: P0204 Çekiş pabucu;19936.124223365074;true
+WR0: P0205 Çekiş pabucu;19936.124216785913;true
+WR0: P0206 Çekiş pabucu;19936.124223355022;true
+WR0: P0207 Çekiş pabucu;19936.12429793486;true
+WR0: P0208 Çekiş pabucu;19936.124297931092;true
+WR0: P0209 Çekiş pabucu;19936.124223364695;true
+WR1: P0144 Tork şaftı;157016.8008264179;true
+WR1: P0145 Tahrik flanşı;160711.31378703954;true
+WR1: P0157 Tahrik kovanı;666567.4212754137;true
+WR1: P0158 Geçme burcu;82074.1080750333;true
+WR1: P0159 Geçme burcu;242939.35990209875;true
+WR1: P0160 Hız halkası;72021.01158354605;true
+WR1: P0161 Dış poyra kapağı;113097.33552923288;true
+WR1: P0162 Enkoder;28670.174556660484;true
+WR1: P0163 Göbek ağ flanşı;546693.6703923895;true
+WR1: P0164 Esnek tel;16823.09990399994;true
+WR1: P0165 Poyra cıvatası;785.3981633974503;true
+WR1: P0164 Esnek tel (2);16823.09990400006;true
+WR1: P0165 Poyra cıvatası (2);785.3981633974499;true
+WR1: P0164 Esnek tel (3);16823.09990400009;true
+WR1: P0165 Poyra cıvatası (3);785.3981633974502;true
+WR1: P0164 Esnek tel (4);16823.099903999893;true
+WR1: P0165 Poyra cıvatası (4);785.3981633974505;true
+WR1: P0164 Esnek tel (5);16823.099903999904;true
+WR1: P0165 Poyra cıvatası (5);785.3981633974502;true
+WR1: P0164 Esnek tel (6);16823.09990399997;true
+WR1: P0165 Poyra cıvatası (6);785.3981633974505;true
+WR1: P0164 Esnek tel (7);16823.09990399991;true
+WR1: P0165 Poyra cıvatası (7);785.398163397451;true
+WR1: P0164 Esnek tel (8);16823.09990399998;true
+WR1: P0165 Poyra cıvatası (8);785.3981633974504;true
+WR1: P0210 Kademeli petek 2×20;443378.97581017314;true
+WR1: P0210 Kademeli petek 2×20 (2);443378.97581017314;true
+WR1: P0167 Çevresel esnek kuşak;826615.8590125481;true
+WR1: P0190 Çekiş pabucu;19936.124216785833;true
+WR1: P0191 Çekiş pabucu;19936.124223355182;true
+WR1: P0192 Çekiş pabucu;19936.124297934533;true
+WR1: P0193 Çekiş pabucu;19936.12429793111;true
+WR1: P0194 Çekiş pabucu;19936.12422336523;true
+WR1: P0195 Çekiş pabucu;19936.124216785818;true
+WR1: P0196 Çekiş pabucu;19936.124223355186;true
+WR1: P0197 Çekiş pabucu;19936.124297934723;true
+WR1: P0198 Çekiş pabucu;19936.124297931343;true
+WR1: P0199 Çekiş pabucu;19936.12422336525;true
+WR1: P0200 Çekiş pabucu;19936.124216785833;true
+WR1: P0201 Çekiş pabucu;19936.12422335519;true
+WR1: P0202 Çekiş pabucu;19936.124297934693;true
+WR1: P0203 Çekiş pabucu;19936.124297931223;true
+WR1: P0204 Çekiş pabucu;19936.124223365154;true
+WR1: P0205 Çekiş pabucu;19936.12421678575;true
+WR1: P0206 Çekiş pabucu;19936.124223355186;true
+WR1: P0207 Çekiş pabucu;19936.124297934795;true
+WR1: P0208 Çekiş pabucu;19936.12429793124;true
+WR1: P0209 Çekiş pabucu;19936.12422336504;true
+STR2: P0132 Kral pim;162866.44634740203;true
+STR2: P0133 Yön kodlayıcı halkası;15550.883635269432;true
+STR2: P0156 Dümen çatalı;1243403.9999999995;true
+STR2: P0135 Çatal takviyesi;46904;true
+STR2: P0147 Çatal adaptörü;8824.733763933731;true
+STR2: P0137 Sürüş motoru sargısı;176808.8345440336;true
+STR2: P0138 Motor muhafazası;150796.44737230995;true
+STR2: P0139 Planet kademe dış gövdesi;184490.0285820606;true
+STR2: P0140 Poyra labirent contası;40513.97886069405;true
+STR2: P0141 İçi boş sabit muylu;229210.60000591134;true
+STR2: P0142 İç rulman;96996.67317958476;true
+STR2: P0143 Dış rulman;116396.00781550184;true
+STR2: P0146 Rulman ara parçası;48490.48260815847;true
+WR2: P0144 Tork şaftı;157016.8008264179;true
+WR2: P0145 Tahrik flanşı;160711.3137870396;true
+WR2: P0157 Tahrik kovanı;666567.4212754145;true
+WR2: P0158 Geçme burcu;82074.1080750333;true
+WR2: P0159 Geçme burcu;242939.35990209886;true
+WR2: P0160 Hız halkası;72021.01158354593;true
+WR2: P0161 Dış poyra kapağı;113097.33552923288;true
+WR2: P0162 Enkoder;28670.174556660473;true
+WR2: P0163 Göbek ağ flanşı;546693.6703923861;true
+WR2: P0164 Esnek tel;16823.099903999893;true
+WR2: P0165 Poyra cıvatası;785.3981633974499;true
+WR2: P0164 Esnek tel (2);16823.09990400003;true
+WR2: P0165 Poyra cıvatası (2);785.3981633974505;true
+WR2: P0164 Esnek tel (3);16823.099903999788;true
+WR2: P0165 Poyra cıvatası (3);785.3981633974496;true
+WR2: P0164 Esnek tel (4);16823.099903999944;true
+WR2: P0165 Poyra cıvatası (4);785.3981633974497;true
+WR2: P0164 Esnek tel (5);16823.099903999933;true
+WR2: P0165 Poyra cıvatası (5);785.39816339745;true
+WR2: P0164 Esnek tel (6);16823.099904000017;true
+WR2: P0165 Poyra cıvatası (6);785.3981633974512;true
+WR2: P0164 Esnek tel (7);16823.099903999824;true
+WR2: P0165 Poyra cıvatası (7);785.3981633974512;true
+WR2: P0164 Esnek tel (8);16823.099903999944;true
+WR2: P0165 Poyra cıvatası (8);785.3981633974504;true
+WR2: P0189 Kademeli petek 2×20;443378.9758101703;true
+WR2: P0189 Kademeli petek 2×20 (2);443378.9758101703;true
+WR2: P0167 Çevresel esnek kuşak;826615.8590125288;true
+WR2: P0190 Çekiş pabucu;19936.124216785833;true
+WR2: P0191 Çekiş pabucu;19936.12422335528;true
+WR2: P0192 Çekiş pabucu;19936.124297934573;true
+WR2: P0193 Çekiş pabucu;19936.124297931095;true
+WR2: P0194 Çekiş pabucu;19936.124223365197;true
+WR2: P0195 Çekiş pabucu;19936.124216785982;true
+WR2: P0196 Çekiş pabucu;19936.124223355153;true
+WR2: P0197 Çekiş pabucu;19936.124297935035;true
+WR2: P0198 Çekiş pabucu;19936.12429793112;true
+WR2: P0199 Çekiş pabucu;19936.124223364815;true
+WR2: P0200 Çekiş pabucu;19936.124216785316;true
+WR2: P0201 Çekiş pabucu;19936.1242233554;true
+WR2: P0202 Çekiş pabucu;19936.12429793532;true
+WR2: P0203 Çekiş pabucu;19936.1242979313;true
+WR2: P0204 Çekiş pabucu;19936.12422336537;true
+WR2: P0205 Çekiş pabucu;19936.124216785913;true
+WR2: P0206 Çekiş pabucu;19936.12422335541;true
+WR2: P0207 Çekiş pabucu;19936.124297934875;true
+WR2: P0208 Çekiş pabucu;19936.124297931157;true
+WR2: P0209 Çekiş pabucu;19936.124223365332;true
+A1: P0216 A1 içi boş şaft;126467.95386291077;true
+A1: P0217 Azimut kodlayıcı tamburu;125877.33444403583;true
+A1: P0218 A1 çıkış işareti;57001.0571067332;true
+A1: P0219 Omuz taşıyıcı tablası;123445.74173015733;true
+A1: P0220 Omuz çatal yanağı;54528;true
+A1: P0221 Yanak takviyesi;960;true
+A1: P0221 Yanak takviyesi (2);960;true
+A1: P0222 Kaide başlığı;392.69908169872315;true
+A1: P0222 Kaide başlığı (2);392.6990816987244;true
+A1: P0222 Kaide başlığı (3);392.6990816987247;true
+A1: P0222 Kaide başlığı (4);392.69908169872383;true
+A1: P0222 Kaide başlığı (5);392.6990816987234;true
+A1: P0223 A2 giriş flanşı;74813.88745258738;true
+A1: P0224 A2 toz labirenti;48254.86315913918;true
+A1: P0225 A2 stator kabuğu;116867.24671354055;true
+A1: P0226 A2 sargı paketi;219031.83980828043;true
+A1: P0227 A2 dalga üreteci;149068.57141283565;true
+A1: P0228 A2 sabit çember;88215.92171280121;true
+A2: P0229 A2 içi boş çıkış mili;111589.37105550992;true
+A2: P0230 A2 çapraz makara bileziği;152002.81895128862;true
+A2: P0231 A2 çıkış endeksi;24931.679298888524;true
+A2: P0232 A2 esnek tas;61025.43729598148;true
+A2: P0233 A2 koruma çanı;124491.892083803;true
+A2: P0234 A2 çıkış enkoderi;91709.37274359314;true
+A2: P0235 A2 kovan kapağı;87282.86869468527;true
+A2: P0236 A2 kapak başlığı;318.0862561759662;true
+A2: P0236 A2 kapak başlığı (2);318.0862561759655;true
+A2: P0236 A2 kapak başlığı (3);318.08625617596545;true
+A2: P0237 A3 giriş flanşı;60789.81784696248;true
+A2: P0238 A3 toz labirenti;39056.279869428225;true
+A2: P0239 A3 stator kabuğu;105557.51316061708;true
+A2: P0240 A3 sargı paketi;168364.2334911843;true
+A2: P0241 A3 dalga üreteci;103980.43364851491;true
+A2: P0242 A3 sabit çember;78414.15263360126;true
+A2: P0261 Dış mafsal kulağı;46175.99998503405;true
+A2: P0262 Tüp adaptörü;108160.00004641368;true
+A2: P0263 Kulak sabitleme başlığı;381.7035074111578;true
+A2: P0263 Kulak sabitleme başlığı (2);381.70350741115624;true
+A2: P0264 Yapıştırma bileziği;22321.015803755512;true
+A2: P0265 Yapıştırma bileziği;3986.681077405484;true
+A2: P0266 Dış mafsal kulağı;46175.99998509356;true
+A2: P0267 Tüp adaptörü;108160.00004628059;true
+A2: P0263 Kulak sabitleme başlığı (3);381.7035074111588;true
+A2: P0263 Kulak sabitleme başlığı (4);381.7035074111583;true
+A2: P0264 Yapıştırma bileziği (2);22321.015803755552;true
+A2: P0265 Yapıştırma bileziği (2);3986.681077405481;true
+A2: P0268 Taşıyıcı karbon boru;302598.2043937693;true
+A2: P0269 İnce ısıl kılıf;56297.34035233014;true
+A2: P0270 Kablo kelepçesi;3964.4386014180623;true
+A2: P0271 Kablo pabucu;359.99999829644196;true
+A2: P0270 Kablo kelepçesi (2);3964.4386014179886;true
+A2: P0271 Kablo pabucu (2);359.99999829643446;true
+A2: P0270 Kablo kelepçesi (3);3964.438601417995;true
+A2: P0271 Kablo pabucu (3);359.9999982964337;true
+A2: P0272 Güç ve veri örgüsü;32270.439737673594;true
+A2: P0273 Kablo fişi;1728.0000072268792;true
+A2: P0273 Kablo fişi (2);1728.0000072268301;true
+A2: P0274 Optik kalibrasyon bandı;5857.537201729877;true
+A3: P0229 A3 içi boş çıkış mili;111589.37105550956;true
+A3: P0243 A3 çapraz makara bileziği;117621.22895040188;true
+A3: P0244 A3 çıkış endeksi;22518.936140931302;true
+A3: P0245 A3 esnek tas;54051.10160501251;true
+A3: P0246 A3 koruma çanı;111938.08784005768;true
+A3: P0247 A3 çıkış enkoderi;73010.61326942663;true
+A3: P0248 A3 kovan kapağı;70921.45415478977;true
+A3: P0236 A3 kapak başlığı;318.08625617596806;true
+A3: P0236 A3 kapak başlığı (2);318.0862561759683;true
+A3: P0236 A3 kapak başlığı (3);318.08625617596834;true
+A3: P0249 A4 giriş flanşı;40432.29745170069;true
+A3: P0250 A4 toz labirenti;25735.927018207512;true
+A3: P0251 A4 stator kabuğu;86707.95723907824;true
+A3: P0252 A4 sargı paketi;95981.93875247549;true
+A3: P0253 A4 dalga üreteci;41902.56281358063;true
+A3: P0254 A4 sabit çember;62077.870834934445;true
+A3: P0275 Dış mafsal kulağı;46176.000056146804;true
+A3: P0276 Tüp adaptörü;108159.99981301335;true
+A3: P0263 Kulak sabitleme başlığı;381.70350741116005;true
+A3: P0263 Kulak sabitleme başlığı (2);381.70350741115647;true
+A3: P0264 Yapıştırma bileziği;22321.015803755297;true
+A3: P0265 Yapıştırma bileziği;3986.681077405413;true
+A3: P0277 Dış mafsal kulağı;46176.000056099074;true
+A3: P0278 Tüp adaptörü;108159.99981304446;true
+A3: P0263 Kulak sabitleme başlığı (3);381.703507411157;true
+A3: P0263 Kulak sabitleme başlığı (4);381.70350741116005;true
+A3: P0264 Yapıştırma bileziği (2);22321.015803755414;true
+A3: P0265 Yapıştırma bileziği (2);3986.6810774054347;true
+A3: P0279 Taşıyıcı karbon boru;264899.0925506913;true
+A3: P0280 İnce ısıl kılıf;47852.73929948189;true
+A3: P0270 Kablo kelepçesi;3964.4386014179963;true
+A3: P0281 Kablo pabucu;359.99999987949343;true
+A3: P0270 Kablo kelepçesi (2);3964.4386014180336;true
+A3: P0281 Kablo pabucu (2);359.9999998794941;true
+A3: P0270 Kablo kelepçesi (3);3964.43860141805;true
+A3: P0281 Kablo pabucu (3);359.9999998794959;true
+A3: P0282 Güç ve veri örgüsü;28500.528553366705;true
+A3: P0283 Kablo fişi;1728.0000110710907;true
+A3: P0283 Kablo fişi (2);1728.000011071108;true
+A3: P0284 Optik kalibrasyon bandı;5328.241671453224;true
+A4: P0229 A4 içi boş çıkış mili;111589.37105550965;true
+A4: P0255 A4 çapraz makara bileziği;68361.05614211393;true
+A4: P0256 A4 çıkış endeksi;18497.697544336694;true
+A4: P0257 A4 esnek tas;42427.20878673015;true
+A4: P0258 A4 koruma çanı;91015.08076715002;true
+A4: P0259 A4 çıkış enkoderi;45867.252742410965;true
+A4: P0260 A4 kovan kapağı;47171.01369365075;true
+A4: P0236 A4 kapak başlığı;318.08625617596726;true
+A4: P0236 A4 kapak başlığı (2);318.08625617596476;true
+A4: P0236 A4 kapak başlığı (3);318.0862561759643;true
+A4: P0285 Bilek kılavuz yanağı;33792;true
+A4: P0286 Bilek flanş bağı;52800;true
+A4: P0287 Bilek yük hücresi;101244.10644723829;true
+A4: P0288 Gerilme ölçer kuşak;7326.194068171387;true
+A4: P0289 A5 stator kabuğu;115783.39724805193;true
+A4: P0290 A5 motor ve planet kartuş;186233.61250480294;true
+A4: P0291 A5 çıkış yatağı;21771.23708937725;true
+A5: P0292 A5 mil;23156.679449610354;true
+A5: P0293 Takım bağlantı yüzeyi;110269.90214100174;true
+A5: P0294 Takım fabrika referansı;69250.12686307983;true
+A5: P0295 Örnek tutucu kartuş;92991.14254625776;true
+A5: P0296 Talaş siperliği;17416.98967150181;true
+A5: P0297 İçi boş oyucu şaftı;17124.821554718044;true
+A5: P0298 Kesici halka;4319.68989868597;true
+A5: P0299 Kılavuz köprüsü;316.6399999999994;true
+A5: P0300 Merkezleme ucu;50.265482457436995;true
+A5: P0301 Karot kesici diş;33.238050274979614;true
+A5: P0301 Karot kesici diş (2);33.238050274979585;true
+A5: P0301 Karot kesici diş (3);33.238050274979464;true
+A5: P0301 Karot kesici diş (4);33.2380502749797;true
+A5: P0302 Raman ışın başlığı;11309.733552923255;true
+A5: P0303 Optik çerçeve;989.6016858807808;true
+A5: P0304 Kaplamalı optik;1017.8760197630967;true
+A5: P0302 Raman ışın başlığı (2);11309.733552923211;true
+A5: P0303 Optik çerçeve (2);989.6016858807693;true
+A5: P0304 Kaplamalı optik (2);1017.8760197630991;true
+MAST: P0317 Hareketli içi boş mil;185253.43559688292;true
+MAST: P0318 Göbek bileziği;701153.2147987846;true
+MAST: P0319 Direk alt flanşı;165404.85321150266;true
+MAST: P0320 Direk borusu;428486.53441209113;true
+MAST: P0321 Yalıtılmış servis kanalı;184097.32950036213;true
+MAST: P0322 Dairesel kelepçe;30479.73192512822;true
+MAST: P0323 Hat tespit kulağı;4860;true
+MAST: P0322 Dairesel kelepçe (2);30479.73192512822;true
+MAST: P0323 Hat tespit kulağı (2);4860;true
+MAST: P0322 Dairesel kelepçe (3);30479.73192512822;true
+MAST: P0323 Hat tespit kulağı (3);4860;true
+MAST: P0322 Dairesel kelepçe (4);30479.73192512822;true
+MAST: P0323 Hat tespit kulağı (4);4860;true
+MAST: P0324 Yedek veri demeti;64239.28658060415;true
+MAST: P0325 Kablo koruyucu körük;2403.3183799961885;true
+MAST: P0325 Kablo koruyucu körük (2);2403.318379996192;true
+MAST: P0326 Azimut adaptörü;116641.05204248187;true
+MAST: P0327 Azimut redüktörü;725575.9560877915;true
+MAST: P0328 Azimut enkoder bandı;104049.54868689396;true
+MAST: P0329 Dönüş yatağı;141032.37740495306;true
+PAN: P0329 Azimut çıkışı;141032.37740495306;true
+PAN: P0330 Çatal alt köprüsü;928200;true
+PAN: P0331 Çatal nervürü;280440;true
+PAN: P0332 Eğim mesnedi;146432;true
+PAN: P0333 Eğim yatağı;50799.55320854696;true
+PAN: P0334 Toz sıyırıcı;4335.397861953898;true
+PAN: P0335 Eğim enkoderi;36989.11190336623;true
+PAN: P0336 Yanal muhafaza;18010.750683030292;true
+PAN: P0332 Eğim mesnedi (2);146432;true
+PAN: P0333 Eğim yatağı (2);50799.55320854697;true
+PAN: P0334 Toz sıyırıcı (2);4335.397861953918;true
+PAN: P0335 Eğim enkoderi (2);36989.1119033662;true
+PAN: P0336 Yanal muhafaza (2);18010.75068303029;true
+TILT: P0337 Eğim kısa mili;14844.025288211777;true
+TILT: P0337 Eğim kısa mili (2);14844.025288211798;true
+TILT: P0338 Ortak optik tabla;5861320.000000002;true
+TILT: P0339 Optik siperlik;280800;true
+TILT: P0340 Üst ısıl örtü;96288;true
+TILT: P0341 Güneşlik;61344;true
+TILT: P0342 Güneşlik ayağı;15336;true
+TILT: P0343 Isıl arka taşıyıcı;202272;true
+TILT: P0344 Radyatör çıkıntısı;23552;true
+TILT: P0344 Radyatör çıkıntısı (2);23552;true
+TILT: P0344 Radyatör çıkıntısı (3);23552;true
+TILT: P0344 Radyatör çıkıntısı (4);23552;true
+TILT: P0344 Radyatör çıkıntısı (5);23552;true
+TILT: P0344 Radyatör çıkıntısı (6);23552;true
+TILT: P0344 Radyatör çıkıntısı (7);23552;true
+TILT: P0345 Stereo lens yatağı;63617.25123519332;true
+TILT: P0346 Odak grubu;116182.37951505749;true
+TILT: P0347 Tanı halkası;19000.352368911073;true
+TILT: P0348 Optik başlık;39307.607281715515;true
+TILT: P0349 Stereo odak camı;33703.38297882988;true
+TILT: P0350 Koruyucu silis;2591.813939211578;true
+TILT: P0351 Optik tabla tutucu;251.32741228718277;true
+TILT: P0351 Optik tabla tutucu (2);251.32741228718243;true
+TILT: P0352 Yardımcı spektral kamera;59545.74715614099;true
+TILT: P0353 Filtre yuvası;8293.804605477078;true
+TILT: P0354 Spektral filtre;9072.919583567322;true
+TILT: P0355 Kalibrasyon işareti;157.07963267948685;true
+TILT: P0355 Kalibrasyon işareti (2);157.0796326794888;true
+TILT: P0345 Stereo lens yatağı (2);63617.25123519335;true
+TILT: P0346 Odak grubu (2);116182.37951505749;true
+TILT: P0347 Tanı halkası (2);19000.352368911143;true
+TILT: P0348 Optik başlık (2);39307.60728171544;true
+TILT: P0349 Stereo odak camı (2);33703.38297882987;true
+TILT: P0350 Koruyucu silis (2);2591.813939211585;true
+TILT: P0351 Optik tabla tutucu (3);251.32741228718314;true
+TILT: P0351 Optik tabla tutucu (4);251.3274122871826;true
+TILT: P0352 Yardımcı spektral kamera (2);59545.74715614095;true
+TILT: P0353 Filtre yuvası (2);8293.804605477055;true
+TILT: P0354 Spektral filtre (2);9072.919583567338;true
+TILT: P0355 Kalibrasyon işareti (3);157.07963267948674;true
+TILT: P0355 Kalibrasyon işareti (4);157.07963267948915;true
+TILT: P0356 Lidar tarama motoru;152675.11977915675;true
+TILT: P0357 Döner ayna muhafazası;116176.09632975029;true
+TILT: P0358 Alıcı çerçevesi;13722.476710880203;true
+TILT: P0359 Toz siperi;22921.06000059101;true
+TILT: P0360 Alıcı açıklığı;38792.38608652665;true
+TILT: P0361 Verici izolasyonu;4222.300526424678;true
+TILT: P0362 Lidar çıkış penceresi;5026.548245743667;true
+SHIELD: P0363 Taş kalkanı;7411768;true
+SHIELD: P0364 Yan deflektör;350000;true
+SHIELD: P0365 Ön ve arka deflektör;159600;true
+SHIELD: P0366 Kalkan oturma burcu;48490.482608158454;true
+SHIELD: P0366 Kalkan oturma burcu (2);48490.48260815848;true
+SHIELD: P0364 Yan deflektör (2);350000;true
+SHIELD: P0365 Ön ve arka deflektör (2);159600;true
+SHIELD: P0366 Kalkan oturma burcu (3);48490.48260815848;true
+SHIELD: P0366 Kalkan oturma burcu (4);48490.482608158454;true
+UAV: P0372 Taşıma başlığı;7263.362215099603;true
+UAV: P0373 Batarya alt plakası;128479.99999999999;true
+UAV: P0374 Isıl örtülü aviyonik kutusu;2185266;true
+UAV: P0375 Motor tablası;205568.00000000003;true
+UAV: P0376 Akış kamerası;16084.95438637974;true
+UAV: P0377 Optik cam;1592.7874753700253;true
+UAV: P0378 İrtifa optiği;9047.7868423386;true
+UAV: P0379 Optik cam;763.4070148223195;true
+UAV: P0380 Yan veri yolu;11552;true
+UAV: P0381 Hava aracı işaret şeridi;1320;true
+UAV: P0382 Isıl kilit bandı;1596;true
+UAV: P0383 Ayak kök pabucu;8320;true
+UAV: P0384 İniş ayağı;4215.916244464106;true
+UAV: P0385 Kum pabucu;8796.459430051418;true
+UAV: P0386 Elastik tampon;3801.327110843647;true
+UAV: P0387 Yük hücresi;804.2477193189856;true
+UAV: P0383 Ayak kök pabucu (2);8320;true
+UAV: P0388 İniş ayağı;4215.9162444639105;true
+UAV: P0385 Kum pabucu (2);8796.459430051418;true
+UAV: P0386 Elastik tampon (2);3801.327110843649;true
+UAV: P0387 Yük hücresi (2);804.2477193189859;true
+UAV: P0380 Yan veri yolu (2);11552;true
+UAV: P0381 Hava aracı işaret şeridi (2);1320;true
+UAV: P0382 Isıl kilit bandı (2);1596;true
+UAV: P0383 Ayak kök pabucu (3);8320;true
+UAV: P0389 İniş ayağı;4215.9162444639105;true
+UAV: P0385 Kum pabucu (3);8796.459430051418;true
+UAV: P0386 Elastik tampon (3);3801.3271108436484;true
+UAV: P0387 Yük hücresi (3);804.2477193189854;true
+UAV: P0383 Ayak kök pabucu (4);8320;true
+UAV: P0390 İniş ayağı;4215.916244464105;true
+UAV: P0385 Kum pabucu (4);8796.459430051418;true
+UAV: P0386 Elastik tampon (4);3801.327110843647;true
+UAV: P0387 Yük hücresi (4);804.2477193189858;true
+UAV: P0391 Durağan iç boru;3624.392612593472;true
+UAV: P0392 Tahrik ve servo dayanağı;2337.9229873190284;true
+UAV: P0393 Motor stator yerleşimi;3871.2275473860323;true
+UAV: P0403 Lineer servo zarfı;371.0000000000008;true
+UAV: P0404 Kılavuz kovanı;24.12743157956961;true
+UAV: P0403 Lineer servo zarfı (2);371.00000000000074;true
+UAV: P0404 Kılavuz kovanı (2);24.127431579569606;true
+UAV: P0403 Lineer servo zarfı (3);371.0000000000006;true
+UAV: P0404 Kılavuz kovanı (3);24.127431579569613;true
+UAV: P0408 Çatal kolu;34.199999999999946;true
+UAV: P0408 Çatal kolu (2);34.199999999999946;true
+UAV: P0409 Çatal mesnedi;11.479999999999986;true
+UAV: P0392 Tahrik ve servo dayanağı (2);2337.922987319218;true
+UAV: P0393 Motor stator yerleşimi (2);3871.2275473859895;true
+UAV: P0403 Lineer servo zarfı (4);370.9999999999968;true
+UAV: P0404 Kılavuz kovanı (4);24.12743157956961;true
+UAV: P0403 Lineer servo zarfı (5);370.99999999999676;true
+UAV: P0404 Kılavuz kovanı (5);24.127431579569606;true
+UAV: P0403 Lineer servo zarfı (6);370.99999999999665;true
+UAV: P0404 Kılavuz kovanı (6);24.127431579569613;true
+UAV: P0408 Çatal kolu (3);34.199999999999946;true
+UAV: P0408 Çatal kolu (4);34.199999999999946;true
+UAV: P0409 Çatal mesnedi (2);11.479999999999986;true
+UAV: P0422 Panel adaptörü;11149.512327590175;true
+UAV: P0423 Panel arkalığı;234720;true
+UAV: P0424 Merkez bağlantısı;5089.380098815466;true
+UAV: P0425 Fotovoltaik dizi;17632;true
+UAV: P0426 Güneş hücresi;1870;true
+UAV: P0425 Fotovoltaik dizi (2);17632;true
+UAV: P0426 Güneş hücresi (2);1870;true
+UAV: P0427 Akım toplayıcı;61.600000000014006;true
+UAV: P0427 Akım toplayıcı (2);61.600000000014006;true
+UAV: P0427 Akım toplayıcı (3);61.600000000014006;true
+UAV: P0425 Fotovoltaik dizi (3);17632;true
+UAV: P0426 Güneş hücresi (3);1870;true
+UAV: P0425 Fotovoltaik dizi (4);17632;true
+UAV: P0426 Güneş hücresi (4);1870;true
+UAV: P0427 Akım toplayıcı (4);61.600000000014006;true
+UAV: P0427 Akım toplayıcı (5);61.600000000014006;true
+UAV: P0427 Akım toplayıcı (6);61.600000000014006;true
+ROT1: P0394 Çan tahrik zarfı;839.5435127820692;true
+ROT1: P0395 Çan omzu;353.4920053819236;true
+ROT1: P0396 Tahrik kovanı;848.9557243722227;true
+ROT1: P0397 Üst yatak;111.91923828413638;true
+ROT1: P0397 Üst yatak (2);111.91923828413638;true
+ROT1: P0398 Kanat taşıyıcı;1317.7041248345495;true
+ROT1: P0399 Kapak halkası;50.73672135547656;true
+ROT1: P0412 Çiftli yatak yuvası;83.40928495280903;true
+ROT1: P0413 Kök rulmanı;31.80862561759635;true
+ROT1: P0413 Kök rulmanı (2);31.808625617596352;true
+ROT1: P0414 Göbek omzu;149.68799999999624;true
+ROT1: P0412 Çiftli yatak yuvası (2);83.40928495280903;true
+ROT1: P0413 Kök rulmanı (3);31.80862561759635;true
+ROT1: P0413 Kök rulmanı (4);31.808625617596352;true
+ROT1: P0414 Göbek omzu (2);149.68799999999624;true
+R1T: P0400 Döner tabla;1552.6002221452904;true
+R1T: P0401 Tabla yatak izi;253.56422625653545;true
+R1T: P0420 Hareket çubuğu;11.136239098628748;true
+R1T: P0421 Alt mafsal;6.234490621048792;true
+R1T: P0420 Hareket çubuğu (2);11.136239098628748;true
+R1T: P0421 Alt mafsal (2);6.234490621048794;true
+R1S: P0402 Kumanda tablası;1326.028559968398;true
+R1S: P0407 Çatal dili;6.912000000000106;true
+R1P0: P0405 Servo pistonu;8.732685099183662;true
+R1P0: P0406 Küresel uç zarfı;17.250485260861335;true
+R1P1: P0405 Servo pistonu;8.732685099183662;true
+R1P1: P0406 Küresel uç zarfı;17.250485260861343;true
+R1P2: P0405 Servo pistonu;8.732685099183653;true
+R1P2: P0406 Küresel uç zarfı;17.250485260861346;true
+R1A: P0410 Hatve mili;122.58887233388965;true
+R1A: P0411 Kol burcu;18.912387774610696;true
+R1A: P0415 Pala bağlantı tutucusu;730.8000000000029;true
+R1A: P0416 Sıkma cıvatası başı;13.609379375351502;true
+R1A: P0417 Emniyet somunu;11.545353001942926;true
+R1A: P0416 Sıkma cıvatası başı (2);13.609379375351498;true
+R1A: P0417 Emniyet somunu (2);11.545353001942923;true
+R1A: P0418 Hatve kolu;23.39999999999941;true
+R1A: P0419 Mafsal gözü;5.541769440932479;true
+R1A: P0433 Pala kesimi 1;10119.808472510429;true
+R1A: P0434 Pala kesimi 2;46427.942571509404;true
+R1A: P0435 Pala kesimi 3;85717.98400474561;true
+R1A: P0436 Pala kesimi 4;51555.47679505597;true
+R1A: P0437 Pala kesimi 5;14538.770898640336;true
+R1B: P0410 Hatve mili;122.58887233388965;true
+R1B: P0411 Kol burcu;18.912387774610696;true
+R1B: P0415 Pala bağlantı tutucusu;730.8000000000029;true
+R1B: P0416 Sıkma cıvatası başı;13.609379375351502;true
+R1B: P0417 Emniyet somunu;11.545353001942926;true
+R1B: P0416 Sıkma cıvatası başı (2);13.609379375351498;true
+R1B: P0417 Emniyet somunu (2);11.545353001942924;true
+R1B: P0418 Hatve kolu;23.39999999999941;true
+R1B: P0419 Mafsal gözü;5.541769440932479;true
+R1B: P0428 Pala kesimi 1;10119.808472510429;true
+R1B: P0429 Pala kesimi 2;46427.942571509404;true
+R1B: P0430 Pala kesimi 3;85717.98400474561;true
+R1B: P0431 Pala kesimi 4;51555.47679505597;true
+R1B: P0432 Pala kesimi 5;14538.770898640336;true
+ROT2: P0394 Çan tahrik zarfı;839.5435127820601;true
+ROT2: P0395 Çan omzu;353.4920053819236;true
+ROT2: P0396 Tahrik kovanı;848.9557243722279;true
+ROT2: P0397 Üst yatak;111.91923828413638;true
+ROT2: P0397 Üst yatak (2);111.91923828413638;true
+ROT2: P0398 Kanat taşıyıcı;1317.7041248345495;true
+ROT2: P0399 Kapak halkası;50.73672135547656;true
+ROT2: P0412 Çiftli yatak yuvası;83.40928495280932;true
+ROT2: P0413 Kök rulmanı;31.808625617597883;true
+ROT2: P0413 Kök rulmanı (2);31.80862561759788;true
+ROT2: P0414 Göbek omzu;149.68799999999624;true
+ROT2: P0412 Çiftli yatak yuvası (2);83.40928495280932;true
+ROT2: P0413 Kök rulmanı (3);31.808625617597883;true
+ROT2: P0413 Kök rulmanı (4);31.80862561759788;true
+ROT2: P0414 Göbek omzu (2);149.68799999999624;true
+R2T: P0400 Döner tabla;1552.6002221453646;true
+R2T: P0401 Tabla yatak izi;253.56422625655114;true
+R2T: P0420 Hareket çubuğu;11.136239098628899;true
+R2T: P0421 Alt mafsal;6.234490621048794;true
+R2T: P0420 Hareket çubuğu (2);11.136239098628899;true
+R2T: P0421 Alt mafsal (2);6.234490621048792;true
+R2S: P0402 Kumanda tablası;1326.0285599684594;true
+R2S: P0407 Çatal dili;6.911999999999615;true
+R2P0: P0405 Servo pistonu;8.732685099183344;true
+R2P0: P0406 Küresel uç zarfı;17.250485260862376;true
+R2P1: P0405 Servo pistonu;8.732685099183339;true
+R2P1: P0406 Küresel uç zarfı;17.250485260862376;true
+R2P2: P0405 Servo pistonu;8.73268509918333;true
+R2P2: P0406 Küresel uç zarfı;17.25048526086237;true
+R2A: P0410 Hatve mili;122.58887233388577;true
+R2A: P0411 Kol burcu;18.912387774611094;true
+R2A: P0415 Pala bağlantı tutucusu;730.7999999999881;true
+R2A: P0416 Sıkma cıvatası başı;13.6093793753515;true
+R2A: P0417 Emniyet somunu;11.54535300194293;true
+R2A: P0416 Sıkma cıvatası başı (2);13.609379375351496;true
+R2A: P0417 Emniyet somunu (2);11.545353001942926;true
+R2A: P0418 Hatve kolu;23.39999999999941;true
+R2A: P0419 Mafsal gözü;5.541769440932086;true
+R2A: P0443 Pala kesimi 1;10119.80847251043;true
+R2A: P0444 Pala kesimi 2;46427.94257150949;true
+R2A: P0445 Pala kesimi 3;85717.98400474571;true
+R2A: P0446 Pala kesimi 4;51555.476795055634;true
+R2A: P0447 Pala kesimi 5;14538.770898640265;true
+R2B: P0410 Hatve mili;122.58887233388577;true
+R2B: P0411 Kol burcu;18.912387774611094;true
+R2B: P0415 Pala bağlantı tutucusu;730.7999999999881;true
+R2B: P0416 Sıkma cıvatası başı;13.6093793753515;true
+R2B: P0417 Emniyet somunu;11.54535300194293;true
+R2B: P0416 Sıkma cıvatası başı (2);13.609379375351494;true
+R2B: P0417 Emniyet somunu (2);11.545353001942928;true
+R2B: P0418 Hatve kolu;23.39999999999941;true
+R2B: P0419 Mafsal gözü;5.541769440932084;true
+R2B: P0438 Pala kesimi 1;10119.80847251043;true
+R2B: P0439 Pala kesimi 2;46427.94257150949;true
+R2B: P0440 Pala kesimi 3;85717.98400474571;true
+R2B: P0441 Pala kesimi 4;51555.476795055634;true
+R2B: P0442 Pala kesimi 5;14538.770898640265;true
+SKY: P0448 Yan kiriş;17600000;true
+SKY: P0449 Ön arka travers;13120000;true
+SKY: P0450 Tank yatağı iç boyuna kiriş;11220000;true
+SKY: P0451 Köşe emniyet levhası;168480;true
+SKY: P0452 Köşe bağlantı başı;9896.016858807821;true
+SKY: P0452 Köşe bağlantı başı (2);9896.016858807854;true
+SKY: P0453 Eğik motor tablası;7444800.000000007;true
+SKY: P0454 Motor yatağı payandası;549547.1180987901;true
+SKY: P0454 Motor yatağı payandası (2);549547.1180987901;true
+SKY: P0455 Açık çan kademesi;178976.53347501007;true
+SKY: P0456 Açık çan kademesi;654324.6347043759;true
+SKY: P0457 Açık çan kademesi;637303.4857072245;true
+SKY: P0458 Açık çan kademesi;529144.7338294364;true
+SKY: P0459 Açık çan kademesi;262869.6236964727;true
+SKY: P0460 Motor koruması;1662844.9915455254;true
+SKY: P0461 İtki ölçüm bileziği;520310.57528753835;true
+SKY: P0462 Motor üst flanşı;633722.0700821326;true
+SKY: P0455 Açık çan kademesi (2);178976.53347501;true
+SKY: P0456 Açık çan kademesi (2);654324.634704376;true
+SKY: P0457 Açık çan kademesi (2);637303.4857072248;true
+SKY: P0458 Açık çan kademesi (2);529144.7338294365;true
+SKY: P0459 Açık çan kademesi (2);262869.6236964728;true
+SKY: P0460 Motor koruması (2);1662844.9915455244;true
+SKY: P0461 İtki ölçüm bileziği (2);520310.57528753835;true
+SKY: P0462 Motor üst flanşı (2);633722.0700821326;true
+SKY: P0451 Köşe emniyet levhası (2);168480;true
+SKY: P0452 Köşe bağlantı başı (3);9896.016858807827;true
+SKY: P0452 Köşe bağlantı başı (4);9896.016858807836;true
+SKY: P0453 Eğik motor tablası (2);7444800.000000007;true
+SKY: P0463 Motor yatağı payandası;549547.1180987901;true
+SKY: P0463 Motor yatağı payandası (2);549547.1180987901;true
+SKY: P0455 Açık çan kademesi (3);178976.53347501007;true
+SKY: P0456 Açık çan kademesi (3);654324.6347043759;true
+SKY: P0457 Açık çan kademesi (3);637303.4857072248;true
+SKY: P0458 Açık çan kademesi (3);529144.7338294361;true
+SKY: P0459 Açık çan kademesi (3);262869.6236964724;true
+SKY: P0460 Motor koruması (3);1662844.9915455244;true
+SKY: P0461 İtki ölçüm bileziği (3);520310.57528753823;true
+SKY: P0462 Motor üst flanşı (3);633722.0700821325;true
+SKY: P0455 Açık çan kademesi (4);178976.53347501036;true
+SKY: P0456 Açık çan kademesi (4);654324.6347043768;true
+SKY: P0457 Açık çan kademesi (4);637303.4857072254;true
+SKY: P0458 Açık çan kademesi (4);529144.7338294367;true
+SKY: P0459 Açık çan kademesi (4);262869.62369647255;true
+SKY: P0460 Motor koruması (4);1662844.9915455305;true
+SKY: P0461 İtki ölçüm bileziği (4);520310.5752875384;true
+SKY: P0462 Motor üst flanşı (4);633722.0700821327;true
+SKY: P0464 Tank dış ısıl örtüsü;195432195.79451388;true
+SKY: P0465 Tank uç koruması;9050614.275727406;true
+SKY: P0466 Tank uç kapağı;597229.3298180336;true
+SKY: P0467 Çevresel tank bağı;1830480.3755406283;true
+SKY: P0468 Tank alt sehpası;377000;true
+SKY: P0469 Tank iç dayanağı;419250;true
+SKY: P0469 Tank iç dayanağı (2);419250;true
+SKY: P0470 Motor telemetri kablosu;82636.4531600261;true
+SKY: P0471 Kabuk geçişi;57760;true
+SKY: P0465 Tank uç koruması (2);9050614.275727406;true
+SKY: P0466 Tank uç kapağı (2);597229.3298180336;true
+SKY: P0467 Çevresel tank bağı (2);1830480.3755406304;true
+SKY: P0468 Tank alt sehpası (2);377000;true
+SKY: P0469 Tank iç dayanağı (3);419250;true
+SKY: P0469 Tank iç dayanağı (4);419250;true
+SKY: P0470 Motor telemetri kablosu (2);82636.4531600261;true
+SKY: P0471 Kabuk geçişi (2);57760;true
+SKY: P0472 Radar kaseti;7849050;true
+SKY: P0473 İrtifa radarı;1170557.4227275571;true
+SKY: P0474 Çevre optiği;422405.98183106945;true
+SKY: P0475 Kontrast merceği;45364.59791783658;true
+SKY: P0448 Yan kiriş (2);17600000;true
+SKY: P0449 Ön arka travers (2);13120000;true
+SKY: P0450 Tank yatağı iç boyuna kiriş (2);11220000;true
+SKY: P0451 Köşe emniyet levhası (3);168480;true
+SKY: P0452 Köşe bağlantı başı (5);9896.016858807829;true
+SKY: P0452 Köşe bağlantı başı (6);9896.016858807834;true
+SKY: P0453 Eğik motor tablası (3);7444799.999999993;true
+SKY: P0476 Motor yatağı payandası;549547.1180987901;true
+SKY: P0476 Motor yatağı payandası (2);549547.1180987901;true
+SKY: P0455 Açık çan kademesi (5);178976.53347501007;true
+SKY: P0456 Açık çan kademesi (5);654324.6347043759;true
+SKY: P0457 Açık çan kademesi (5);637303.4857072248;true
+SKY: P0458 Açık çan kademesi (5);529144.7338294361;true
+SKY: P0459 Açık çan kademesi (5);262869.6236964724;true
+SKY: P0460 Motor koruması (5);1662844.9915455244;true
+SKY: P0461 İtki ölçüm bileziği (5);520310.57528753823;true
+SKY: P0462 Motor üst flanşı (5);633722.0700821325;true
+SKY: P0455 Açık çan kademesi (6);178976.53347501036;true
+SKY: P0456 Açık çan kademesi (6);654324.6347043768;true
+SKY: P0457 Açık çan kademesi (6);637303.4857072254;true
+SKY: P0458 Açık çan kademesi (6);529144.7338294367;true
+SKY: P0459 Açık çan kademesi (6);262869.62369647255;true
+SKY: P0460 Motor koruması (6);1662844.9915455305;true
+SKY: P0461 İtki ölçüm bileziği (6);520310.5752875384;true
+SKY: P0462 Motor üst flanşı (6);633722.0700821327;true
+SKY: P0451 Köşe emniyet levhası (4);168480;true
+SKY: P0452 Köşe bağlantı başı (7);9896.016858807816;true
+SKY: P0452 Köşe bağlantı başı (8);9896.016858807849;true
+SKY: P0453 Eğik motor tablası (4);7444799.999999993;true
+SKY: P0477 Motor yatağı payandası;549547.1180987901;true
+SKY: P0477 Motor yatağı payandası (2);549547.1180987901;true
+SKY: P0455 Açık çan kademesi (7);178976.53347501007;true
+SKY: P0456 Açık çan kademesi (7);654324.6347043759;true
+SKY: P0457 Açık çan kademesi (7);637303.4857072245;true
+SKY: P0458 Açık çan kademesi (7);529144.7338294364;true
+SKY: P0459 Açık çan kademesi (7);262869.6236964727;true
+SKY: P0460 Motor koruması (7);1662844.9915455254;true
+SKY: P0461 İtki ölçüm bileziği (7);520310.57528753835;true
+SKY: P0462 Motor üst flanşı (7);633722.0700821326;true
+SKY: P0455 Açık çan kademesi (8);178976.53347501;true
+SKY: P0456 Açık çan kademesi (8);654324.634704376;true
+SKY: P0457 Açık çan kademesi (8);637303.4857072248;true
+SKY: P0458 Açık çan kademesi (8);529144.7338294365;true
+SKY: P0459 Açık çan kademesi (8);262869.6236964728;true
+SKY: P0460 Motor koruması (8);1662844.9915455244;true
+SKY: P0461 İtki ölçüm bileziği (8);520310.57528753835;true
+SKY: P0462 Motor üst flanşı (8);633722.0700821326;true
+SKY: P0464 Tank dış ısıl örtüsü (2);195432195.79451385;true
+SKY: P0465 Tank uç koruması (3);9050614.275727406;true
+SKY: P0466 Tank uç kapağı (3);597229.3298180336;true
+SKY: P0467 Çevresel tank bağı (3);1830480.3755406304;true
+SKY: P0468 Tank alt sehpası (3);377000;true
+SKY: P0469 Tank iç dayanağı (5);419250;true
+SKY: P0469 Tank iç dayanağı (6);419250;true
+SKY: P0470 Motor telemetri kablosu (3);82636.4531600261;true
+SKY: P0471 Kabuk geçişi (3);57760;true
+SKY: P0465 Tank uç koruması (4);9050614.275727406;true
+SKY: P0466 Tank uç kapağı (4);597229.3298180336;true
+SKY: P0467 Çevresel tank bağı (4);1830480.3755406283;true
+SKY: P0468 Tank alt sehpası (4);377000;true
+SKY: P0469 Tank iç dayanağı (7);419250;true
+SKY: P0469 Tank iç dayanağı (8);419250;true
+SKY: P0470 Motor telemetri kablosu (4);82636.4531600261;true
+SKY: P0471 Kabuk geçişi (4);57760;true
+SKY: P0472 Radar kaseti (2);7849050;true
+SKY: P0473 İrtifa radarı (2);1170557.422727557;true
+SKY: P0474 Çevre optiği (2);422405.9818310694;true
+SKY: P0475 Kontrast merceği (2);45364.59791783658;true
+SKY: P0478 Askı ana mesnedi;12586000;true
+SKY: P0480 Tambur yatağı;324000;true
+SKY: P0481 Tambur rulmanı;217599.27355824373;true
+SKY: P0480 Tambur yatağı (2);324000;true
+SKY: P0481 Tambur rulmanı (2);217599.2735582436;true
+SKY: P0484 Fren paketi;798416.9233539236;true
+SKY: P0485 Yük izleme bileziği;64088.49013323178;true
+SKY: P0486 Tambur çıkışı;6534.51271946682;true
+SKY: P0487 Kılavuz omzu;311040;true
+SKY: P0478 Askı ana mesnedi (2);12586000;true
+SKY: P0480 Tambur yatağı (3);324000;true
+SKY: P0481 Tambur rulmanı (3);217599.27355824373;true
+SKY: P0480 Tambur yatağı (4);324000;true
+SKY: P0481 Tambur rulmanı (4);217599.2735582437;true
+SKY: P0484 Fren paketi (2);798416.9233539243;true
+SKY: P0485 Yük izleme bileziği (2);64088.49013323179;true
+SKY: P0486 Tambur çıkışı (2);6534.512719466806;true
+SKY: P0487 Kılavuz omzu (2);311040;true
+SKY: P0490 Arka askı mesnedi;12772000;true
+SKY: P0480 Tambur yatağı (5);324000;true
+SKY: P0481 Tambur rulmanı (5);217599.27355824376;true
+SKY: P0480 Tambur yatağı (6);324000;true
+SKY: P0481 Tambur rulmanı (6);217599.27355824376;true
+SKY: P0484 Fren paketi (3);798416.9233539238;true
+SKY: P0485 Yük izleme bileziği (3);64088.49013323179;true
+SKY: P0486 Tambur çıkışı (3);6534.5127194667975;true
+SKY: P0487 Kılavuz omzu (3);311040;true
+SKY: P0493 Göbek hattı freni;297728.73578070477;true
+SKY: P0494 İniş bilgisayarı kaidesi;7142400;true
+SKY: P0495 İniş bilgisayarı;28978400;true
+SKY: P0496 Bağımsız ölçüm birimi;1345344;true
+SKY: P0497 IMU hizalama noktası;19008;true
+SKY: P0496 Bağımsız ölçüm birimi (2);1345344;true
+SKY: P0497 IMU hizalama noktası (2);19008;true
+SKY: P0498 Radyatör kanadı;25840;true
+SKY: P0498 Radyatör kanadı (2);25840;true
+SKY: P0498 Radyatör kanadı (3);25840;true
+SKY: P0498 Radyatör kanadı (4);25840;true
+SKY: P0498 Radyatör kanadı (5);25840;true
+SKY: P0498 Radyatör kanadı (6);25840;true
+DR0: P0479 Tambur flanşı;318519.79596216115;true
+DR0: P0479 Tambur flanşı (2);318519.7959621619;true
+DR0: P0482 Tambur;1739374.188586526;true
+DR0: P0483 Fren mili;437912.8831691883;true
+LINES: P0488 Yük halatı;31164.59912361105;true
+LINES: P0489 Fırdöndü gözü;72382.29473870884;true
+LINES: P0488 Yük halatı (2);31164.59912361098;true
+LINES: P0489 Fırdöndü gözü (2);72382.29473870884;true
+LINES: P0488 Yük halatı (3);31164.599123610944;true
+LINES: P0489 Fırdöndü gözü (3);72382.29473870886;true
+LINES: P0491 Elektrik göbek hattı;81430.08158104788;true
+LINES: P0492 Göbek hattı fişi;11341.149479459162;true
+DR1: P0479 Tambur flanşı;318519.7959621619;true
+DR1: P0479 Tambur flanşı (2);318519.7959621613;true
+DR1: P0482 Tambur;1739374.188586526;true
+DR1: P0483 Fren mili;437912.8831691883;true
+DR2: P0479 Tambur flanşı;318519.7959621619;true
+DR2: P0479 Tambur flanşı (2);318519.7959621619;true
+DR2: P0482 Tambur;1739374.1885865263;true
+DR2: P0483 Fren mili;437912.8831691883;true

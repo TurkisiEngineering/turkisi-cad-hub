@@ -1,0 +1,1343 @@
+﻿Sıra;Sistem;Hareket grubu;Parça;Malzeme adayı;Geometri;X mm;Y mm;Z mm
+1;body;BODY;Karın taşıyıcı paneli;CFRP;P0001;0.0;0.0;656.0
+2;body;BODY;Üst tabla ve servis pencereleri;Al 6061-T6 / beyaz kaplama;P0002;0.0;0.0;1092.5
+3;body;BODY;Boyuna kutu kiriş 100×58×4;Al 6061-T6;P0003;0.0;-620.0;691.0
+4;body;BODY;Enine kutu kiriş 86×58×4;Al 6061-T6;P0004;-850.0;0.0;691.0
+5;body;BODY;Kızak yatay ankrajı;Ti-6Al-4V;P0005;0.0;-685.0;691.0
+6;body;BODY;Boyuna kutu kiriş 100×58×4;Al 6061-T6;P0003;0.0;-620.0;1056.0
+7;body;BODY;Enine kutu kiriş 86×58×4;Al 6061-T6;P0004;-850.0;0.0;1056.0
+8;body;BODY;Kızak yatay ankrajı;Ti-6Al-4V;P0005;0.0;-685.0;1056.0
+9;body;BODY;Askı ve kızak dikmesi;Al 6061-T6;P0006;-850.0;-620.0;873.5
+10;body;BODY;Askı ve kızak dikmesi;Al 6061-T6;P0006;-134.0;-620.0;873.5
+11;body;BODY;Askı ve kızak dikmesi;Al 6061-T6;P0006;134.0;-620.0;873.5
+12;body;BODY;Askı ve kızak dikmesi;Al 6061-T6;P0006;760.0;-620.0;873.5
+13;body;BODY;Kızak düşey ankrajı;Ti-6Al-4V;P0007;-134.0;-685.0;873.5
+14;body;BODY;Yan ısıl kalkan;Siyah anodize Al;P0008;-536.5;-674.0;873.5
+15;body;BODY;Köşe taşıyıcı sütun;Al 6061-T6;P0009;-954.0;-550.0;873.5
+16;body;BODY;Yan örtü;Al 6061-T6 / beyaz kaplama;P0010;-538.0;-684.0;874.0
+17;body;BODY;Alt eşik şeridi;Turuncu anodize Al;P0011;-538.0;-692.0;730.5
+18;body;BODY;Servis girintisi çerçevesi;CFRP;P0012;-388.5;-692.5;882.0
+19;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;-288.0;-697.5;882.0
+20;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;-355.0;-697.5;882.0
+21;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;-422.0;-697.5;882.0
+22;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;-489.0;-697.5;882.0
+23;body;BODY;Kapak bağlantısı;Ti-6Al-4V;P0014;-825.0;-693.5;772.0
+24;body;BODY;Kapak bağlantısı;Ti-6Al-4V;P0014;-825.0;-693.5;991.0
+25;body;BODY;Kızak düşey ankrajı;Ti-6Al-4V;P0007;134.0;-685.0;873.5
+26;body;BODY;Yan ısıl kalkan;Siyah anodize Al;P0008;536.5;-674.0;873.5
+27;body;BODY;Köşe taşıyıcı sütun;Al 6061-T6;P0009;954.0;-550.0;873.5
+28;body;BODY;Yan örtü;Al 6061-T6 / beyaz kaplama;P0015;538.0;-684.0;874.0
+29;body;BODY;Alt eşik şeridi;Turuncu anodize Al;P0016;538.0;-692.0;730.5
+30;body;BODY;Servis girintisi çerçevesi;CFRP;P0017;388.5;-692.5;882.0
+31;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;288.0;-697.5;882.0
+32;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;355.0;-697.5;882.0
+33;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;422.0;-697.5;882.0
+34;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;489.0;-697.5;882.0
+35;body;BODY;Kapak bağlantısı;Ti-6Al-4V;P0014;825.0;-693.5;772.0
+36;body;BODY;Kapak bağlantısı;Ti-6Al-4V;P0014;825.0;-693.5;991.0
+37;body;BODY;Boyuna kutu kiriş 100×58×4;Al 6061-T6;P0003;0.0;620.0;691.0
+38;body;BODY;Enine kutu kiriş 86×58×4;Al 6061-T6;P0004;760.0;0.0;691.0
+39;body;BODY;Kızak yatay ankrajı;Ti-6Al-4V;P0005;0.0;685.0;691.0
+40;body;BODY;Boyuna kutu kiriş 100×58×4;Al 6061-T6;P0003;0.0;620.0;1056.0
+41;body;BODY;Enine kutu kiriş 86×58×4;Al 6061-T6;P0004;760.0;0.0;1056.0
+42;body;BODY;Kızak yatay ankrajı;Ti-6Al-4V;P0005;0.0;685.0;1056.0
+43;body;BODY;Askı ve kızak dikmesi;Al 6061-T6;P0006;-850.0;620.0;873.5
+44;body;BODY;Askı ve kızak dikmesi;Al 6061-T6;P0006;-134.0;620.0;873.5
+45;body;BODY;Askı ve kızak dikmesi;Al 6061-T6;P0006;134.0;620.0;873.5
+46;body;BODY;Askı ve kızak dikmesi;Al 6061-T6;P0006;760.0;620.0;873.5
+47;body;BODY;Kızak düşey ankrajı;Ti-6Al-4V;P0007;-134.0;685.0;873.5
+48;body;BODY;Yan ısıl kalkan;Siyah anodize Al;P0008;-536.5;674.0;873.5
+49;body;BODY;Köşe taşıyıcı sütun;Al 6061-T6;P0009;-954.0;550.0;873.5
+50;body;BODY;Yan örtü;Al 6061-T6 / beyaz kaplama;P0018;-538.0;684.0;874.0
+51;body;BODY;Alt eşik şeridi;Turuncu anodize Al;P0019;-538.0;692.0;730.5
+52;body;BODY;Servis girintisi çerçevesi;CFRP;P0020;-388.5;692.5;882.0
+53;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;-288.0;697.5;882.0
+54;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;-355.0;697.5;882.0
+55;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;-422.0;697.5;882.0
+56;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;-489.0;697.5;882.0
+57;body;BODY;Kapak bağlantısı;Ti-6Al-4V;P0014;-825.0;693.5;772.0
+58;body;BODY;Kapak bağlantısı;Ti-6Al-4V;P0014;-825.0;693.5;991.0
+59;body;BODY;Kızak düşey ankrajı;Ti-6Al-4V;P0007;134.0;685.0;873.5
+60;body;BODY;Yan ısıl kalkan;Siyah anodize Al;P0008;536.5;674.0;873.5
+61;body;BODY;Köşe taşıyıcı sütun;Al 6061-T6;P0009;954.0;550.0;873.5
+62;body;BODY;Yan örtü;Al 6061-T6 / beyaz kaplama;P0021;538.0;684.0;874.0
+63;body;BODY;Alt eşik şeridi;Turuncu anodize Al;P0022;538.0;692.0;730.5
+64;body;BODY;Servis girintisi çerçevesi;CFRP;P0023;388.5;692.5;882.0
+65;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;288.0;697.5;882.0
+66;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;355.0;697.5;882.0
+67;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;422.0;697.5;882.0
+68;body;BODY;Isıl lâmeller;Al 6061-T6;P0013;489.0;697.5;882.0
+69;body;BODY;Kapak bağlantısı;Ti-6Al-4V;P0014;825.0;693.5;772.0
+70;body;BODY;Kapak bağlantısı;Ti-6Al-4V;P0014;825.0;693.5;991.0
+71;body;BODY;Uç perde;Al 6061-T6 / beyaz kaplama;P0024;-992.5;0.0;873.5
+72;body;BODY;Pah sızdırmazlık çıtası;Ti-6Al-4V;P0025;-952.5;-637.0;873.5
+73;body;BODY;Pah sızdırmazlık çıtası;Ti-6Al-4V;P0026;-952.5;637.0;873.5
+74;body;BODY;Uç perde;Al 6061-T6 / beyaz kaplama;P0024;992.5;0.0;873.5
+75;body;BODY;Pah sızdırmazlık çıtası;Ti-6Al-4V;P0027;952.5;-637.0;873.5
+76;body;BODY;Pah sızdırmazlık çıtası;Ti-6Al-4V;P0028;952.5;637.0;873.5
+77;body;BODY;Sökülebilir servis kaseti;CFRP;P0029;-355.0;-290.0;1092.5
+78;body;BODY;Servis kaseti flanşı;Al 6061-T6;P0030;-355.0;-290.0;1102.5
+79;body;BODY;Isıl üst örtü;Alüminize poliimid MLI;P0031;-355.0;-290.0;1106.5
+80;body;BODY;Tutucu başı;Ti-6Al-4V;P0032;-565.0;-290.0;1108.0
+81;body;BODY;Tutucu başı;Ti-6Al-4V;P0032;-145.0;-290.0;1108.0
+82;body;BODY;Sökülebilir servis kaseti;CFRP;P0029;-355.0;290.0;1092.5
+83;body;BODY;Servis kaseti flanşı;Al 6061-T6;P0030;-355.0;290.0;1102.5
+84;body;BODY;Isıl üst örtü;Alüminize poliimid MLI;P0031;-355.0;290.0;1106.5
+85;body;BODY;Tutucu başı;Ti-6Al-4V;P0032;-565.0;290.0;1108.0
+86;body;BODY;Tutucu başı;Ti-6Al-4V;P0032;-145.0;290.0;1108.0
+87;body;BODY;Sökülebilir servis kaseti;CFRP;P0029;355.0;-290.0;1092.5
+88;body;BODY;Servis kaseti flanşı;Al 6061-T6;P0030;355.0;-290.0;1102.5
+89;body;BODY;Isıl üst örtü;Al 6061-T6 / beyaz kaplama;P0031;355.0;-290.0;1106.5
+90;body;BODY;Tutucu başı;Ti-6Al-4V;P0032;145.0;-290.0;1108.0
+91;body;BODY;Tutucu başı;Ti-6Al-4V;P0032;565.0;-290.0;1108.0
+92;body;BODY;Sökülebilir servis kaseti;CFRP;P0029;355.0;290.0;1092.5
+93;body;BODY;Servis kaseti flanşı;Al 6061-T6;P0030;355.0;290.0;1102.5
+94;body;BODY;Isıl üst örtü;Al 6061-T6 / beyaz kaplama;P0031;355.0;290.0;1106.5
+95;body;BODY;Tutucu başı;Ti-6Al-4V;P0032;145.0;290.0;1108.0
+96;body;BODY;Tutucu başı;Ti-6Al-4V;P0032;565.0;290.0;1108.0
+97;body;BODY;Isı yayıcı taban;Al 6061-T6;P0033;363.0;-290.0;671.5
+98;body;BODY;Batarya modülü;Siyah anodize Al;P0034;363.0;-290.0;786.0
+99;body;BODY;Yalıtım örtüsü;Alüminize poliimid MLI;P0035;363.0;-290.0;894.0
+100;body;BODY;Kaset kilit kayışı;Ti-6Al-4V;P0036;271.0;-290.0;901.0
+101;body;BODY;Kaset kilit kayışı;Ti-6Al-4V;P0036;455.0;-290.0;901.0
+102;body;BODY;Güç fişi;Turuncu anodize Al;P0037;363.0;-290.0;903.5
+103;body;BODY;Kablo yükseltici;Poliimid izolasyon / Cu;P0038;363.0;-290.0;937.5
+104;body;BODY;Isı yayıcı taban;Al 6061-T6;P0033;-355.0;-290.0;671.5
+105;body;BODY;Uçuş bilgisayarı;Al 6061-T6;P0039;-355.0;-290.0;760.0
+106;body;BODY;Yalıtım örtüsü;Alüminize poliimid MLI;P0035;-355.0;-290.0;842.0
+107;body;BODY;Kaset kilit kayışı;Ti-6Al-4V;P0036;-447.0;-290.0;849.0
+108;body;BODY;Kaset kilit kayışı;Ti-6Al-4V;P0036;-263.0;-290.0;849.0
+109;body;BODY;Güç fişi;Turuncu anodize Al;P0037;-355.0;-290.0;851.5
+110;body;BODY;Kablo yükseltici;Poliimid izolasyon / Cu;P0040;-355.0;-290.0;911.5
+111;body;BODY;Ayrılmış güç ve veri demeti;Poliimid izolasyon / Cu;P0041;1.333;-290.0;991.667
+112;body;BODY;Veri dağıtım birimi;Ti-6Al-4V;P0042;-681.0;-290.0;761.0
+113;body;BODY;Güç regülatörü;Al 6061-T6;P0043;632.0;-290.0;745.0
+114;body;BODY;Dirsek konnektörü;Turuncu anodize Al;P0044;-681.0;-290.0;979.0
+115;body;BODY;Dirsek konnektörü;Turuncu anodize Al;P0044;-355.0;-290.0;979.0
+116;body;BODY;Dirsek konnektörü;Turuncu anodize Al;P0044;363.0;-290.0;979.0
+117;body;BODY;Dirsek konnektörü;Turuncu anodize Al;P0044;632.0;-290.0;979.0
+118;body;BODY;Dağıtım kablosu;Poliimid izolasyon / Cu;P0045;-681.0;-290.0;912.5
+119;body;BODY;Dağıtım kablosu;Poliimid izolasyon / Cu;P0046;-518.0;-290.0;979.0
+120;body;BODY;Regülatör kablosu;Poliimid izolasyon / Cu;P0047;632.0;-290.0;896.5
+121;body;BODY;Regülatör kablosu;Poliimid izolasyon / Cu;P0048;497.5;-290.0;979.0
+122;body;BODY;Isı yayıcı taban;Al 6061-T6;P0033;363.0;290.0;671.5
+123;body;BODY;Batarya modülü;Siyah anodize Al;P0034;363.0;290.0;786.0
+124;body;BODY;Yalıtım örtüsü;Alüminize poliimid MLI;P0035;363.0;290.0;894.0
+125;body;BODY;Kaset kilit kayışı;Ti-6Al-4V;P0036;271.0;290.0;901.0
+126;body;BODY;Kaset kilit kayışı;Ti-6Al-4V;P0036;455.0;290.0;901.0
+127;body;BODY;Güç fişi;Turuncu anodize Al;P0037;363.0;290.0;903.5
+128;body;BODY;Kablo yükseltici;Poliimid izolasyon / Cu;P0038;363.0;290.0;937.5
+129;body;BODY;Isı yayıcı taban;Al 6061-T6;P0033;-355.0;290.0;671.5
+130;body;BODY;Uçuş bilgisayarı;Al 6061-T6;P0039;-355.0;290.0;760.0
+131;body;BODY;Yalıtım örtüsü;Alüminize poliimid MLI;P0035;-355.0;290.0;842.0
+132;body;BODY;Kaset kilit kayışı;Ti-6Al-4V;P0036;-447.0;290.0;849.0
+133;body;BODY;Kaset kilit kayışı;Ti-6Al-4V;P0036;-263.0;290.0;849.0
+134;body;BODY;Güç fişi;Turuncu anodize Al;P0037;-355.0;290.0;851.5
+135;body;BODY;Kablo yükseltici;Poliimid izolasyon / Cu;P0040;-355.0;290.0;911.5
+136;body;BODY;Ayrılmış güç ve veri demeti;Poliimid izolasyon / Cu;P0041;1.333;290.0;991.667
+137;body;BODY;Veri dağıtım birimi;Ti-6Al-4V;P0042;-681.0;290.0;761.0
+138;body;BODY;Güç regülatörü;Al 6061-T6;P0043;632.0;290.0;745.0
+139;body;BODY;Dirsek konnektörü;Turuncu anodize Al;P0044;-681.0;290.0;979.0
+140;body;BODY;Dirsek konnektörü;Turuncu anodize Al;P0044;-355.0;290.0;979.0
+141;body;BODY;Dirsek konnektörü;Turuncu anodize Al;P0044;363.0;290.0;979.0
+142;body;BODY;Dirsek konnektörü;Turuncu anodize Al;P0044;632.0;290.0;979.0
+143;body;BODY;Dağıtım kablosu;Poliimid izolasyon / Cu;P0045;-681.0;290.0;912.5
+144;body;BODY;Dağıtım kablosu;Poliimid izolasyon / Cu;P0046;-518.0;290.0;979.0
+145;body;BODY;Regülatör kablosu;Poliimid izolasyon / Cu;P0047;632.0;290.0;896.5
+146;body;BODY;Regülatör kablosu;Poliimid izolasyon / Cu;P0048;497.5;290.0;979.0
+147;body;BODY;Askı pabucu;Ti-6Al-4V;P0049;760.0;-620.0;1108.0
+148;body;BODY;Askı çatalı;Ti-6Al-4V;P0050;760.0;-660.0;1174.0
+149;body;BODY;Askı çatalı;Ti-6Al-4V;P0051;760.0;-580.0;1174.0
+150;body;BODY;Askı pimi;17-4 PH;P0052;760.0;-620.0;1180.0
+151;body;BODY;Pim emniyeti;Turuncu anodize Al;P0053;760.0;-672.0;1180.0
+152;body;BODY;Pim emniyeti;Turuncu anodize Al;P0053;760.0;-568.0;1180.0
+153;body;BODY;Askı pabucu;Ti-6Al-4V;P0049;760.0;620.0;1108.0
+154;body;BODY;Askı çatalı;Ti-6Al-4V;P0050;760.0;580.0;1174.0
+155;body;BODY;Askı çatalı;Ti-6Al-4V;P0051;760.0;660.0;1174.0
+156;body;BODY;Askı pimi;17-4 PH;P0052;760.0;620.0;1180.0
+157;body;BODY;Pim emniyeti;Turuncu anodize Al;P0053;760.0;568.0;1180.0
+158;body;BODY;Pim emniyeti;Turuncu anodize Al;P0053;760.0;672.0;1180.0
+159;body;BODY;Askı pabucu;Ti-6Al-4V;P0049;-850.0;0.0;1108.0
+160;body;BODY;Askı çatalı;Ti-6Al-4V;P0050;-850.0;-40.0;1174.0
+161;body;BODY;Askı çatalı;Ti-6Al-4V;P0051;-850.0;40.0;1174.0
+162;body;BODY;Askı pimi;17-4 PH;P0052;-850.0;0.0;1180.0
+163;body;BODY;Pim emniyeti;Turuncu anodize Al;P0053;-850.0;-52.0;1180.0
+164;body;BODY;Pim emniyeti;Turuncu anodize Al;P0053;-850.0;52.0;1180.0
+165;body;BODY;Kol konsol payandası;Ti-6Al-4V;P0054;1070.0;-464.0;738.333
+166;body;BODY;Kol konsol payandası;Ti-6Al-4V;P0054;1070.0;-336.0;738.333
+167;body;BODY;Kol konsolu;Al 6061-T6;P0055;1128.0;-400.0;777.5
+168;body;BODY;Omuz merkezleme bileziği;Ti-6Al-4V;P0056;1160.0;-400.0;793.0
+169;body;BODY;Hazcam gövdesi;Siyah anodize Al;P0057;-1017.5;-505.0;976.0
+170;body;BODY;Hazcam koruyucu;Al 6061-T6;P0058;-1043.0;-505.0;976.0
+171;body;BODY;Hazcam camı;Optik cam;P0059;-1041.5;-505.0;976.0
+172;body;BODY;Hazcam gövdesi;Siyah anodize Al;P0057;1017.5;-552.0;976.0
+173;body;BODY;Hazcam koruyucu;Al 6061-T6;P0058;1043.0;-552.0;976.0
+174;body;BODY;Hazcam camı;Optik cam;P0059;1041.5;-552.0;976.0
+175;body;BODY;Hazcam gövdesi;Siyah anodize Al;P0057;-1017.5;505.0;976.0
+176;body;BODY;Hazcam koruyucu;Al 6061-T6;P0058;-1043.0;505.0;976.0
+177;body;BODY;Hazcam camı;Optik cam;P0059;-1041.5;505.0;976.0
+178;body;BODY;Hazcam gövdesi;Siyah anodize Al;P0057;1017.5;552.0;976.0
+179;body;BODY;Hazcam koruyucu;Al 6061-T6;P0058;1043.0;552.0;976.0
+180;body;BODY;Hazcam camı;Optik cam;P0059;1041.5;552.0;976.0
+181;body;BODY;Isıl yalıtıcı ara parça;Ti-6Al-4V;P0060;-1030.0;0.0;879.0
+182;body;BODY;Jeneratör ön flanşı;Al 6061-T6;P0061;-1075.0;0.0;879.0
+183;body;BODY;Jeneratör dış muhafazası;CFRP;P0062;-1350.0;0.0;879.0
+184;body;BODY;Jeneratör arka kapağı;Ti-6Al-4V;P0063;-1625.0;0.0;879.0
+185;body;BODY;Isı dağıtım diski;Siyah anodize Al;P0064;-1648.0;0.0;879.0
+186;body;BODY;Radyatör kanadı;Al 6061-T6;P0065;-1350.0;227.582;973.268
+187;body;BODY;Isı yayıcı kenar;Siyah anodize Al;P0066;-1350.0;291.946;999.928
+188;body;BODY;Radyatör kanadı;Al 6061-T6;P0067;-1350.0;94.268;1106.582
+189;body;BODY;Isı yayıcı kenar;Siyah anodize Al;P0066;-1350.0;120.928;1170.946
+190;body;BODY;Radyatör kanadı;Al 6061-T6;P0068;-1350.0;-94.268;1106.582
+191;body;BODY;Isı yayıcı kenar;Siyah anodize Al;P0066;-1350.0;-120.928;1170.946
+192;body;BODY;Radyatör kanadı;Al 6061-T6;P0069;-1350.0;-227.582;973.268
+193;body;BODY;Isı yayıcı kenar;Siyah anodize Al;P0066;-1350.0;-291.946;999.928
+194;body;BODY;Radyatör kanadı;Al 6061-T6;P0070;-1350.0;-227.582;784.732
+195;body;BODY;Isı yayıcı kenar;Siyah anodize Al;P0066;-1350.0;-291.946;758.072
+196;body;BODY;Radyatör kanadı;Al 6061-T6;P0071;-1350.0;-94.268;651.418
+197;body;BODY;Isı yayıcı kenar;Siyah anodize Al;P0066;-1350.0;-120.928;587.054
+198;body;BODY;Radyatör kanadı;Al 6061-T6;P0072;-1350.0;94.268;651.418
+199;body;BODY;Isı yayıcı kenar;Siyah anodize Al;P0066;-1350.0;120.928;587.054
+200;body;BODY;Radyatör kanadı;Al 6061-T6;P0073;-1350.0;227.582;784.732
+201;body;BODY;Isı yayıcı kenar;Siyah anodize Al;P0066;-1350.0;291.946;758.072
+202;body;BODY;Anten kaidesi;Siyah anodize Al;P0074;-670.0;-370.0;1115.0
+203;body;HGA_AZ;Azimut tablası;Turuncu anodize Al;P0075;-670.0;-370.0;1141.0
+204;body;HGA_AZ;Anten çatalı;Al 6061-T6;P0076;-670.0;-422.0;1196.0
+205;body;HGA_AZ;Anten çatalı;Al 6061-T6;P0076;-670.0;-318.0;1196.0
+206;body;HGA_EL;Yükseliş göbeği;Ti-6Al-4V;P0077;-670.0;-370.0;1240.0
+207;body;HGA_EL;Anten boynu;Siyah anodize Al;P0078;-670.0;-370.0;1282.0
+208;body;HGA_EL;X bandı anten sırtı;Al 6061-T6 / beyaz kaplama;P0079;-670.0;-370.0;1315.0
+209;body;HGA_EL;Anten ağız kuşağı;Ti-6Al-4V;P0080;-670.0;-370.0;1347.0
+210;body;HGA_EL;Düzlemsel dizi;Alüminize poliimid MLI;P0081;-670.0;-370.0;1345.0
+211;body;HGA_EL;Dizi koruma halkası;Al 6061-T6;P0082;-670.0;-370.0;1353.0
+212;body;HGA_EL;Dizi koruma halkası;Al 6061-T6;P0083;-670.0;-370.0;1353.0
+213;body;BODY;UHF röle ayağı;Siyah anodize Al;P0084;-710.0;519.0;1122.5
+214;body;BODY;UHF yalıtkanı;Al 6061-T6 / beyaz kaplama;P0085;-710.0;519.0;1172.5
+215;body;BODY;UHF monopolu;Ti-6Al-4V;P0086;-710.0;519.0;1294.0
+216;mobility;D_PIN;Ara konik pinyon;17-4 PH;P0087;38.0;0.0;850.0
+217;mobility;D_PIN;Pinyon mili;Ti-6Al-4V;P0088;77.0;0.0;850.0
+218;mobility;LIFT;Pinyon rulmanı;17-4 PH;P0089;75.0;0.0;850.0
+219;mobility;LIFT;Pinyon yuvası;Siyah anodize Al;P0090;75.0;0.0;850.0
+220;mobility;D_PIN;Pinyon somunu;Turuncu anodize Al;P0091;95.0;0.0;850.0
+221;mobility;L;Eş konik yan dişli;17-4 PH;P0087;0.0;38.0;850.0
+222;mobility;L;İçi boş yarım mil;Ti-6Al-4V;P0092;0.0;449.0;850.0
+223;mobility;L;Dişli sırtı;Siyah anodize Al;P0093;0.0;53.5;850.0
+224;mobility;LIFT;İç mafsal yatağı;17-4 PH;P0094;0.0;84.5;850.0
+225;mobility;LIFT;Denge mili borusu;Al 6061-T6;P0095;0.0;411.5;850.0
+226;mobility;LIFT;Ana mil iç yatağı;17-4 PH;P0094;0.0;738.5;850.0
+227;mobility;LIFT;Ana mil dış yatağı;17-4 PH;P0096;0.0;772.0;850.0
+228;mobility;LIFT;Toz labirenti;Siyah anodize Al;P0097;0.0;793.0;850.0
+229;mobility;LIFT;Köprü taşıyıcı pabucu;Ti-6Al-4V;P0098;57.0;83.0;850.0
+230;mobility;LIFT;Pinyon bağlantı kulağı;Ti-6Al-4V;P0099;75.0;53.0;850.0
+231;mobility;LIFT;Gövde bağlantı nervürü;Ti-6Al-4V;P0100;75.0;83.0;850.0
+232;mobility;BODY;Kızak sırtı;Al 6061-T6;P0101;-120.0;723.0;900.0
+233;mobility;BODY;Doğrusal kılavuz;Ti-6Al-4V;P0102;-99.0;746.0;900.0
+234;mobility;BODY;Kapalı tutucu dudak;Siyah anodize Al;P0103;-96.0;776.5;900.0
+235;mobility;LIFT;Kızak burcu;17-4 PH;P0104;-82.0;770.0;850.0
+236;mobility;BODY;Açık konum dayaması;Turuncu anodize Al;P0105;-82.0;770.0;785.0
+237;mobility;BODY;Ray ankraj başı;17-4 PH;P0106;-120.0;750.0;790.0
+238;mobility;BODY;Ray ankraj başı;17-4 PH;P0106;-120.0;750.0;1010.0
+239;mobility;BODY;Kızak sırtı;Al 6061-T6;P0101;120.0;723.0;900.0
+240;mobility;BODY;Doğrusal kılavuz;Ti-6Al-4V;P0102;99.0;746.0;900.0
+241;mobility;BODY;Kapalı tutucu dudak;Siyah anodize Al;P0103;96.0;776.5;900.0
+242;mobility;LIFT;Kızak burcu;17-4 PH;P0104;82.0;770.0;850.0
+243;mobility;BODY;Açık konum dayaması;Turuncu anodize Al;P0105;82.0;770.0;785.0
+244;mobility;BODY;Ray ankraj başı;17-4 PH;P0106;120.0;750.0;790.0
+245;mobility;BODY;Ray ankraj başı;17-4 PH;P0106;120.0;750.0;1010.0
+246;mobility;LIFT;Kilitli mafsal arabası;Ti-6Al-4V;P0107;0.0;770.0;850.0
+247;mobility;BODY;Açılma vidası;17-4 PH;P0108;64.0;716.0;893.0
+248;mobility;BODY;Alt vida yatağı;Al 6061-T6;P0109;78.0;716.0;784.0
+249;mobility;BODY;Üst vida yatağı;Al 6061-T6;P0109;78.0;716.0;1002.0
+250;mobility;LIFT;Döner somun kartuşu;Siyah anodize Al;P0110;64.0;728.0;850.0
+251;mobility;LIFT;Somun kaması;Turuncu anodize Al;P0111;64.0;716.0;878.5
+252;mobility;L;Rocker ana gövdesi;Al 6061-T6 / beyaz kaplama;P0112;197.0;823.0;711.467
+253;mobility;L;Üst kuşak;CFRP;P0113;568.75;855.5;795.625
+254;mobility;L;Denge kolu renk işareti;Turuncu anodize Al;P0114;844.0;855.0;670.5
+255;mobility;L;Poyra adaptörü;Ti-6Al-4V;P0115;0.0;821.5;850.0
+256;mobility;L;Ana mafsal dış kapak;Siyah anodize Al;P0116;0.0;859.0;850.0
+257;mobility;L;Mafsal konum kodlayıcısı;Turuncu anodize Al;P0117;0.0;872.0;850.0
+258;mobility;L;Kapak cıvatası;17-4 PH;P0118;48.0;871.5;850.0
+259;mobility;L;Kapak cıvatası;17-4 PH;P0118;24.0;871.5;891.569
+260;mobility;L;Kapak cıvatası;17-4 PH;P0118;-24.0;871.5;891.569
+261;mobility;L;Kapak cıvatası;17-4 PH;P0118;-48.0;871.5;850.0
+262;mobility;L;Kapak cıvatası;17-4 PH;P0118;-24.0;871.5;808.431
+263;mobility;L;Kapak cıvatası;17-4 PH;P0118;24.0;871.5;808.431
+264;mobility;L;Bogie aks adaptörü;Ti-6Al-4V;P0119;-550.0;823.0;610.0
+265;mobility;L;Bogie aksı;17-4 PH;P0120;-550.0;859.5;610.0
+266;mobility;L;Aks omzu;Siyah anodize Al;P0121;-550.0;853.0;610.0
+267;mobility;B_L;Bogie denge kirişi;Al 6061-T6;P0122;-495.833;885.0;495.5
+268;mobility;B_L;Bogie sırt takviyesi;CFRP;P0123;-827.5;919.0;639.167
+269;mobility;B_L;Bogie kolu işareti;Turuncu anodize Al;P0124;-277.0;919.0;474.75
+270;mobility;B_L;Bogie açılı temas yatağı;17-4 PH;P0125;-550.0;866.5;610.0
+271;mobility;B_L;Bogie açılı temas yatağı;17-4 PH;P0125;-550.0;903.5;610.0
+272;mobility;B_L;Rulman ayırma bileziği;Ti-6Al-4V;P0126;-550.0;885.0;610.0
+273;mobility;B_L;Bogie toz kapağı;Siyah anodize Al;P0127;-550.0;919.5;610.0
+274;mobility;L;Bogie mil somunu;Turuncu anodize Al;P0128;-550.0;929.0;610.0
+275;mobility;L;Dümen statoru;Siyah anodize Al;P0129;1100.0;823.0;534.0
+276;mobility;L;Dümen redüktörü;Al 6061-T6;P0130;1100.0;823.0;497.5
+277;mobility;L;Kral pim yatağı;17-4 PH;P0131;1100.0;823.0;474.5
+278;mobility;STL0;Kral pim;Ti-6Al-4V;P0132;1100.0;823.0;506.0
+279;mobility;STL0;Yön kodlayıcı halkası;Turuncu anodize Al;P0133;1100.0;823.0;462.0
+280;mobility;STL0;Dümen çatalı;Al 6061-T6 / beyaz kaplama;P0134;1100.0;823.0;322.0
+281;mobility;STL0;Çatal takviyesi;CFRP;P0135;1100.0;790.0;374.0
+282;mobility;STL0;Çatal adaptörü;Ti-6Al-4V;P0136;1100.0;883.5;300.0
+283;mobility;STL0;Sürüş motoru sargısı;Turuncu anodize Al;P0137;1100.0;935.0;300.0
+284;mobility;STL0;Motor muhafazası;Siyah anodize Al;P0138;1100.0;935.0;300.0
+285;mobility;STL0;Planet kademe dış gövdesi;Al 6061-T6;P0139;1100.0;968.5;300.0
+286;mobility;STL0;Poyra labirent contası;Ti-6Al-4V;P0140;1100.0;988.5;300.0
+287;mobility;STL0;İçi boş sabit muylu;Ti-6Al-4V;P0141;1100.0;1035.0;300.0
+288;mobility;STL0;İç rulman;17-4 PH;P0142;1100.0;1007.5;300.0
+289;mobility;STL0;Dış rulman;17-4 PH;P0143;1100.0;1140.0;300.0
+290;mobility;WL0;Tork şaftı;17-4 PH;P0144;1100.0;1042.5;300.0
+291;mobility;WL0;Tahrik flanşı;Ti-6Al-4V;P0145;1100.0;1184.5;300.0
+292;mobility;STL0;Rulman ara parçası;Al 6061-T6;P0146;1100.0;1072.5;300.0
+293;mobility;B_L;Sürüş motoru sargısı;Turuncu anodize Al;P0137;0.0;935.0;300.0
+294;mobility;B_L;Motor muhafazası;Siyah anodize Al;P0138;0.0;935.0;300.0
+295;mobility;B_L;Planet kademe dış gövdesi;Al 6061-T6;P0139;0.0;968.5;300.0
+296;mobility;B_L;Poyra labirent contası;Ti-6Al-4V;P0140;0.0;988.5;300.0
+297;mobility;B_L;İçi boş sabit muylu;Ti-6Al-4V;P0141;0.0;1035.0;300.0
+298;mobility;B_L;İç rulman;17-4 PH;P0142;0.0;1007.5;300.0
+299;mobility;B_L;Dış rulman;17-4 PH;P0143;0.0;1140.0;300.0
+300;mobility;WL1;Tork şaftı;17-4 PH;P0144;0.0;1042.5;300.0
+301;mobility;WL1;Tahrik flanşı;Ti-6Al-4V;P0145;0.0;1184.5;300.0
+302;mobility;B_L;Rulman ara parçası;Al 6061-T6;P0146;0.0;1072.5;300.0
+303;mobility;B_L;Dümen statoru;Siyah anodize Al;P0129;-1100.0;885.0;534.0
+304;mobility;B_L;Dümen redüktörü;Al 6061-T6;P0130;-1100.0;885.0;497.5
+305;mobility;B_L;Kral pim yatağı;17-4 PH;P0131;-1100.0;885.0;474.5
+306;mobility;STL2;Kral pim;Ti-6Al-4V;P0132;-1100.0;885.0;506.0
+307;mobility;STL2;Yön kodlayıcı halkası;Turuncu anodize Al;P0133;-1100.0;885.0;462.0
+308;mobility;STL2;Dümen çatalı;Al 6061-T6 / beyaz kaplama;P0134;-1100.0;885.0;322.0
+309;mobility;STL2;Çatal takviyesi;CFRP;P0135;-1100.0;852.0;374.0
+310;mobility;STL2;Çatal adaptörü;Ti-6Al-4V;P0147;-1100.0;914.5;300.0
+311;mobility;STL2;Sürüş motoru sargısı;Turuncu anodize Al;P0137;-1100.0;935.0;300.0
+312;mobility;STL2;Motor muhafazası;Siyah anodize Al;P0138;-1100.0;935.0;300.0
+313;mobility;STL2;Planet kademe dış gövdesi;Al 6061-T6;P0139;-1100.0;968.5;300.0
+314;mobility;STL2;Poyra labirent contası;Ti-6Al-4V;P0140;-1100.0;988.5;300.0
+315;mobility;STL2;İçi boş sabit muylu;Ti-6Al-4V;P0141;-1100.0;1035.0;300.0
+316;mobility;STL2;İç rulman;17-4 PH;P0142;-1100.0;1007.5;300.0
+317;mobility;STL2;Dış rulman;17-4 PH;P0143;-1100.0;1140.0;300.0
+318;mobility;WL2;Tork şaftı;17-4 PH;P0144;-1100.0;1042.5;300.0
+319;mobility;WL2;Tahrik flanşı;Ti-6Al-4V;P0145;-1100.0;1184.5;300.0
+320;mobility;STL2;Rulman ara parçası;Al 6061-T6;P0146;-1100.0;1072.5;300.0
+321;mobility;R;Eş konik yan dişli;17-4 PH;P0087;0.0;-38.0;850.0
+322;mobility;R;İçi boş yarım mil;Ti-6Al-4V;P0092;0.0;-449.0;850.0
+323;mobility;R;Dişli sırtı;Siyah anodize Al;P0093;0.0;-53.5;850.0
+324;mobility;LIFT;İç mafsal yatağı;17-4 PH;P0094;0.0;-84.5;850.0
+325;mobility;LIFT;Denge mili borusu;Al 6061-T6;P0095;0.0;-411.5;850.0
+326;mobility;LIFT;Ana mil iç yatağı;17-4 PH;P0094;0.0;-738.5;850.0
+327;mobility;LIFT;Ana mil dış yatağı;17-4 PH;P0096;0.0;-772.0;850.0
+328;mobility;LIFT;Toz labirenti;Siyah anodize Al;P0097;0.0;-793.0;850.0
+329;mobility;LIFT;Köprü taşıyıcı pabucu;Ti-6Al-4V;P0098;57.0;-83.0;850.0
+330;mobility;LIFT;Pinyon bağlantı kulağı;Ti-6Al-4V;P0099;75.0;-53.0;850.0
+331;mobility;LIFT;Gövde bağlantı nervürü;Ti-6Al-4V;P0100;75.0;-83.0;850.0
+332;mobility;BODY;Kızak sırtı;Al 6061-T6;P0101;-120.0;-723.0;900.0
+333;mobility;BODY;Doğrusal kılavuz;Ti-6Al-4V;P0102;-99.0;-746.0;900.0
+334;mobility;BODY;Kapalı tutucu dudak;Siyah anodize Al;P0103;-96.0;-776.5;900.0
+335;mobility;LIFT;Kızak burcu;17-4 PH;P0104;-82.0;-770.0;850.0
+336;mobility;BODY;Açık konum dayaması;Turuncu anodize Al;P0105;-82.0;-770.0;785.0
+337;mobility;BODY;Ray ankraj başı;17-4 PH;P0106;-120.0;-750.0;790.0
+338;mobility;BODY;Ray ankraj başı;17-4 PH;P0106;-120.0;-750.0;1010.0
+339;mobility;BODY;Kızak sırtı;Al 6061-T6;P0101;120.0;-723.0;900.0
+340;mobility;BODY;Doğrusal kılavuz;Ti-6Al-4V;P0102;99.0;-746.0;900.0
+341;mobility;BODY;Kapalı tutucu dudak;Siyah anodize Al;P0103;96.0;-776.5;900.0
+342;mobility;LIFT;Kızak burcu;17-4 PH;P0104;82.0;-770.0;850.0
+343;mobility;BODY;Açık konum dayaması;Turuncu anodize Al;P0105;82.0;-770.0;785.0
+344;mobility;BODY;Ray ankraj başı;17-4 PH;P0106;120.0;-750.0;790.0
+345;mobility;BODY;Ray ankraj başı;17-4 PH;P0106;120.0;-750.0;1010.0
+346;mobility;LIFT;Kilitli mafsal arabası;Ti-6Al-4V;P0148;0.0;-770.0;850.0
+347;mobility;BODY;Açılma vidası;17-4 PH;P0108;64.0;-716.0;893.0
+348;mobility;BODY;Alt vida yatağı;Al 6061-T6;P0109;78.0;-716.0;784.0
+349;mobility;BODY;Üst vida yatağı;Al 6061-T6;P0109;78.0;-716.0;1002.0
+350;mobility;LIFT;Döner somun kartuşu;Siyah anodize Al;P0149;64.0;-728.0;850.0
+351;mobility;LIFT;Somun kaması;Turuncu anodize Al;P0111;64.0;-716.0;878.5
+352;mobility;R;Rocker ana gövdesi;Al 6061-T6 / beyaz kaplama;P0150;197.0;-823.0;711.467
+353;mobility;R;Üst kuşak;CFRP;P0151;568.75;-855.5;795.625
+354;mobility;R;Denge kolu renk işareti;Turuncu anodize Al;P0152;844.0;-855.0;670.5
+355;mobility;R;Poyra adaptörü;Ti-6Al-4V;P0115;0.0;-821.5;850.0
+356;mobility;R;Ana mafsal dış kapak;Siyah anodize Al;P0116;0.0;-859.0;850.0
+357;mobility;R;Mafsal konum kodlayıcısı;Turuncu anodize Al;P0117;0.0;-872.0;850.0
+358;mobility;R;Kapak cıvatası;17-4 PH;P0118;48.0;-871.5;850.0
+359;mobility;R;Kapak cıvatası;17-4 PH;P0118;24.0;-871.5;891.569
+360;mobility;R;Kapak cıvatası;17-4 PH;P0118;-24.0;-871.5;891.569
+361;mobility;R;Kapak cıvatası;17-4 PH;P0118;-48.0;-871.5;850.0
+362;mobility;R;Kapak cıvatası;17-4 PH;P0118;-24.0;-871.5;808.431
+363;mobility;R;Kapak cıvatası;17-4 PH;P0118;24.0;-871.5;808.431
+364;mobility;R;Bogie aks adaptörü;Ti-6Al-4V;P0119;-550.0;-823.0;610.0
+365;mobility;R;Bogie aksı;17-4 PH;P0120;-550.0;-859.5;610.0
+366;mobility;R;Aks omzu;Siyah anodize Al;P0121;-550.0;-853.0;610.0
+367;mobility;B_R;Bogie denge kirişi;Al 6061-T6;P0153;-495.833;-885.0;495.5
+368;mobility;B_R;Bogie sırt takviyesi;CFRP;P0154;-827.5;-919.0;639.167
+369;mobility;B_R;Bogie kolu işareti;Turuncu anodize Al;P0155;-277.0;-919.0;474.75
+370;mobility;B_R;Bogie açılı temas yatağı;17-4 PH;P0125;-550.0;-866.5;610.0
+371;mobility;B_R;Bogie açılı temas yatağı;17-4 PH;P0125;-550.0;-903.5;610.0
+372;mobility;B_R;Rulman ayırma bileziği;Ti-6Al-4V;P0126;-550.0;-885.0;610.0
+373;mobility;B_R;Bogie toz kapağı;Siyah anodize Al;P0127;-550.0;-919.5;610.0
+374;mobility;R;Bogie mil somunu;Turuncu anodize Al;P0128;-550.0;-929.0;610.0
+375;mobility;R;Dümen statoru;Siyah anodize Al;P0129;1100.0;-823.0;534.0
+376;mobility;R;Dümen redüktörü;Al 6061-T6;P0130;1100.0;-823.0;497.5
+377;mobility;R;Kral pim yatağı;17-4 PH;P0131;1100.0;-823.0;474.5
+378;mobility;STR0;Kral pim;Ti-6Al-4V;P0132;1100.0;-823.0;506.0
+379;mobility;STR0;Yön kodlayıcı halkası;Turuncu anodize Al;P0133;1100.0;-823.0;462.0
+380;mobility;STR0;Dümen çatalı;Al 6061-T6 / beyaz kaplama;P0156;1100.0;-823.0;322.0
+381;mobility;STR0;Çatal takviyesi;CFRP;P0135;1100.0;-790.0;374.0
+382;mobility;STR0;Çatal adaptörü;Ti-6Al-4V;P0136;1100.0;-883.5;300.0
+383;mobility;STR0;Sürüş motoru sargısı;Turuncu anodize Al;P0137;1100.0;-935.0;300.0
+384;mobility;STR0;Motor muhafazası;Siyah anodize Al;P0138;1100.0;-935.0;300.0
+385;mobility;STR0;Planet kademe dış gövdesi;Al 6061-T6;P0139;1100.0;-968.5;300.0
+386;mobility;STR0;Poyra labirent contası;Ti-6Al-4V;P0140;1100.0;-988.5;300.0
+387;mobility;STR0;İçi boş sabit muylu;Ti-6Al-4V;P0141;1100.0;-1035.0;300.0
+388;mobility;STR0;İç rulman;17-4 PH;P0142;1100.0;-1007.5;300.0
+389;mobility;STR0;Dış rulman;17-4 PH;P0143;1100.0;-1140.0;300.0
+390;mobility;WR0;Tork şaftı;17-4 PH;P0144;1100.0;-1042.5;300.0
+391;mobility;WR0;Tahrik flanşı;Ti-6Al-4V;P0145;1100.0;-1184.5;300.0
+392;mobility;STR0;Rulman ara parçası;Al 6061-T6;P0146;1100.0;-1072.5;300.0
+393;mobility;B_R;Sürüş motoru sargısı;Turuncu anodize Al;P0137;0.0;-935.0;300.0
+394;mobility;B_R;Motor muhafazası;Siyah anodize Al;P0138;0.0;-935.0;300.0
+395;mobility;B_R;Planet kademe dış gövdesi;Al 6061-T6;P0139;0.0;-968.5;300.0
+396;mobility;B_R;Poyra labirent contası;Ti-6Al-4V;P0140;0.0;-988.5;300.0
+397;mobility;B_R;İçi boş sabit muylu;Ti-6Al-4V;P0141;0.0;-1035.0;300.0
+398;mobility;B_R;İç rulman;17-4 PH;P0142;0.0;-1007.5;300.0
+399;mobility;B_R;Dış rulman;17-4 PH;P0143;0.0;-1140.0;300.0
+400;mobility;WR1;Tork şaftı;17-4 PH;P0144;0.0;-1042.5;300.0
+401;mobility;WR1;Tahrik flanşı;Ti-6Al-4V;P0145;0.0;-1184.5;300.0
+402;mobility;B_R;Rulman ara parçası;Al 6061-T6;P0146;0.0;-1072.5;300.0
+403;mobility;B_R;Dümen statoru;Siyah anodize Al;P0129;-1100.0;-885.0;534.0
+404;mobility;B_R;Dümen redüktörü;Al 6061-T6;P0130;-1100.0;-885.0;497.5
+405;mobility;B_R;Kral pim yatağı;17-4 PH;P0131;-1100.0;-885.0;474.5
+406;mobility;STR2;Kral pim;Ti-6Al-4V;P0132;-1100.0;-885.0;506.0
+407;mobility;STR2;Yön kodlayıcı halkası;Turuncu anodize Al;P0133;-1100.0;-885.0;462.0
+408;mobility;STR2;Dümen çatalı;Al 6061-T6 / beyaz kaplama;P0156;-1100.0;-885.0;322.0
+409;mobility;STR2;Çatal takviyesi;CFRP;P0135;-1100.0;-852.0;374.0
+410;mobility;STR2;Çatal adaptörü;Ti-6Al-4V;P0147;-1100.0;-914.5;300.0
+411;mobility;STR2;Sürüş motoru sargısı;Turuncu anodize Al;P0137;-1100.0;-935.0;300.0
+412;mobility;STR2;Motor muhafazası;Siyah anodize Al;P0138;-1100.0;-935.0;300.0
+413;mobility;STR2;Planet kademe dış gövdesi;Al 6061-T6;P0139;-1100.0;-968.5;300.0
+414;mobility;STR2;Poyra labirent contası;Ti-6Al-4V;P0140;-1100.0;-988.5;300.0
+415;mobility;STR2;İçi boş sabit muylu;Ti-6Al-4V;P0141;-1100.0;-1035.0;300.0
+416;mobility;STR2;İç rulman;17-4 PH;P0142;-1100.0;-1007.5;300.0
+417;mobility;STR2;Dış rulman;17-4 PH;P0143;-1100.0;-1140.0;300.0
+418;mobility;WR2;Tork şaftı;17-4 PH;P0144;-1100.0;-1042.5;300.0
+419;mobility;WR2;Tahrik flanşı;Ti-6Al-4V;P0145;-1100.0;-1184.5;300.0
+420;mobility;STR2;Rulman ara parçası;Al 6061-T6;P0146;-1100.0;-1072.5;300.0
+421;wheels;WL0;Tahrik kovanı;Al 6061-T6;P0157;1100.0;1097.5;300.0
+422;wheels;WL0;Geçme burcu;Al 6061-T6;P0158;1100.0;1007.5;300.0
+423;wheels;WL0;Geçme burcu;Al 6061-T6;P0159;1100.0;1162.0;300.0
+424;wheels;WL0;Hız halkası;Turuncu anodize Al;P0160;1100.0;1162.5;300.0
+425;wheels;WL0;Dış poyra kapağı;Siyah anodize Al;P0161;1100.0;1205.0;300.0
+426;wheels;WL0;Enkoder;Al 6061-T6;P0162;1100.0;1213.0;300.0
+427;wheels;WL0;Göbek ağ flanşı;Al 6061-T6;P0163;1100.0;1110.0;300.0
+428;wheels;WL0;Esnek tel;Al 6061-T6;P0164;1203.933;1105.5;312.519
+429;wheels;WL0;Poyra cıvatası;17-4 PH;P0165;1150.0;1215.0;300.0
+430;wheels;WL0;Esnek tel;Al 6061-T6;P0164;1164.639;1105.5;382.345
+431;wheels;WL0;Poyra cıvatası;17-4 PH;P0165;1135.355;1215.0;335.355
+432;wheels;WL0;Esnek tel;Al 6061-T6;P0164;1087.481;1105.5;403.933
+433;wheels;WL0;Poyra cıvatası;17-4 PH;P0165;1100.0;1215.0;350.0
+434;wheels;WL0;Esnek tel;Al 6061-T6;P0164;1017.655;1105.5;364.639
+435;wheels;WL0;Poyra cıvatası;17-4 PH;P0165;1064.645;1215.0;335.355
+436;wheels;WL0;Esnek tel;Al 6061-T6;P0164;996.067;1105.5;287.481
+437;wheels;WL0;Poyra cıvatası;17-4 PH;P0165;1050.0;1215.0;300.0
+438;wheels;WL0;Esnek tel;Al 6061-T6;P0164;1035.361;1105.5;217.655
+439;wheels;WL0;Poyra cıvatası;17-4 PH;P0165;1064.645;1215.0;264.645
+440;wheels;WL0;Esnek tel;Al 6061-T6;P0164;1112.519;1105.5;196.067
+441;wheels;WL0;Poyra cıvatası;17-4 PH;P0165;1100.0;1215.0;250.0
+442;wheels;WL0;Esnek tel;Al 6061-T6;P0164;1182.345;1105.5;235.361
+443;wheels;WL0;Poyra cıvatası;17-4 PH;P0165;1135.355;1215.0;264.645
+444;wheels;WL0;Kademeli petek 2×20;NiTi aday;P0166;1100.0;1020.0;300.0
+445;wheels;WL0;Kademeli petek 2×20;NiTi aday;P0166;1100.0;1200.0;300.0
+446;wheels;WL0;Çevresel esnek kuşak;Ti-6Al-4V;P0167;1100.0;1110.0;300.0
+447;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0168;1393.48;1110.0;300.0
+448;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0169;1379.116;1110.0;390.69
+449;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0170;1337.43;1110.0;472.503
+450;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0171;1272.503;1110.0;537.43
+451;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0172;1190.69;1110.0;579.116
+452;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0173;1100.0;1110.0;593.48
+453;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0174;1009.31;1110.0;579.116
+454;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0175;927.497;1110.0;537.43
+455;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0176;862.57;1110.0;472.503
+456;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0177;820.884;1110.0;390.69
+457;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0178;806.52;1110.0;300.0
+458;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0179;820.884;1110.0;209.31
+459;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0180;862.57;1110.0;127.497
+460;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0181;927.497;1110.0;62.57
+461;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0182;1009.31;1110.0;20.884
+462;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0183;1100.0;1110.0;6.52
+463;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0184;1190.69;1110.0;20.884
+464;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0185;1272.503;1110.0;62.57
+465;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0186;1337.43;1110.0;127.497
+466;wheels;WL0;Çekiş pabucu;Ti-6Al-4V;P0187;1379.116;1110.0;209.31
+467;wheels;WL1;Tahrik kovanı;Al 6061-T6;P0157;0.0;1097.5;300.0
+468;wheels;WL1;Geçme burcu;Al 6061-T6;P0158;0.0;1007.5;300.0
+469;wheels;WL1;Geçme burcu;Al 6061-T6;P0159;0.0;1162.0;300.0
+470;wheels;WL1;Hız halkası;Turuncu anodize Al;P0160;0.0;1162.5;300.0
+471;wheels;WL1;Dış poyra kapağı;Siyah anodize Al;P0161;0.0;1205.0;300.0
+472;wheels;WL1;Enkoder;Al 6061-T6;P0162;0.0;1213.0;300.0
+473;wheels;WL1;Göbek ağ flanşı;Al 6061-T6;P0163;0.0;1110.0;300.0
+474;wheels;WL1;Esnek tel;Al 6061-T6;P0164;103.933;1105.5;312.519
+475;wheels;WL1;Poyra cıvatası;17-4 PH;P0165;50.0;1215.0;300.0
+476;wheels;WL1;Esnek tel;Al 6061-T6;P0164;64.639;1105.5;382.345
+477;wheels;WL1;Poyra cıvatası;17-4 PH;P0165;35.355;1215.0;335.355
+478;wheels;WL1;Esnek tel;Al 6061-T6;P0164;-12.519;1105.5;403.933
+479;wheels;WL1;Poyra cıvatası;17-4 PH;P0165;0.0;1215.0;350.0
+480;wheels;WL1;Esnek tel;Al 6061-T6;P0164;-82.345;1105.5;364.639
+481;wheels;WL1;Poyra cıvatası;17-4 PH;P0165;-35.355;1215.0;335.355
+482;wheels;WL1;Esnek tel;Al 6061-T6;P0164;-103.933;1105.5;287.481
+483;wheels;WL1;Poyra cıvatası;17-4 PH;P0165;-50.0;1215.0;300.0
+484;wheels;WL1;Esnek tel;Al 6061-T6;P0164;-64.639;1105.5;217.655
+485;wheels;WL1;Poyra cıvatası;17-4 PH;P0165;-35.355;1215.0;264.645
+486;wheels;WL1;Esnek tel;Al 6061-T6;P0164;12.519;1105.5;196.067
+487;wheels;WL1;Poyra cıvatası;17-4 PH;P0165;-0.0;1215.0;250.0
+488;wheels;WL1;Esnek tel;Al 6061-T6;P0164;82.345;1105.5;235.361
+489;wheels;WL1;Poyra cıvatası;17-4 PH;P0165;35.355;1215.0;264.645
+490;wheels;WL1;Kademeli petek 2×20;NiTi aday;P0188;-0.0;1020.0;300.0
+491;wheels;WL1;Kademeli petek 2×20;NiTi aday;P0188;-0.0;1200.0;300.0
+492;wheels;WL1;Çevresel esnek kuşak;Ti-6Al-4V;P0167;0.0;1110.0;300.0
+493;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0168;293.48;1110.0;300.0
+494;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0169;279.116;1110.0;390.69
+495;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0170;237.43;1110.0;472.503
+496;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0171;172.503;1110.0;537.43
+497;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0172;90.69;1110.0;579.116
+498;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0173;0.0;1110.0;593.48
+499;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0174;-90.69;1110.0;579.116
+500;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0175;-172.503;1110.0;537.43
+501;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0176;-237.43;1110.0;472.503
+502;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0177;-279.116;1110.0;390.69
+503;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0178;-293.48;1110.0;300.0
+504;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0179;-279.116;1110.0;209.31
+505;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0180;-237.43;1110.0;127.497
+506;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0181;-172.503;1110.0;62.57
+507;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0182;-90.69;1110.0;20.884
+508;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0183;-0.0;1110.0;6.52
+509;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0184;90.69;1110.0;20.884
+510;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0185;172.503;1110.0;62.57
+511;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0186;237.43;1110.0;127.497
+512;wheels;WL1;Çekiş pabucu;Ti-6Al-4V;P0187;279.116;1110.0;209.31
+513;wheels;WL2;Tahrik kovanı;Al 6061-T6;P0157;-1100.0;1097.5;300.0
+514;wheels;WL2;Geçme burcu;Al 6061-T6;P0158;-1100.0;1007.5;300.0
+515;wheels;WL2;Geçme burcu;Al 6061-T6;P0159;-1100.0;1162.0;300.0
+516;wheels;WL2;Hız halkası;Turuncu anodize Al;P0160;-1100.0;1162.5;300.0
+517;wheels;WL2;Dış poyra kapağı;Siyah anodize Al;P0161;-1100.0;1205.0;300.0
+518;wheels;WL2;Enkoder;Al 6061-T6;P0162;-1100.0;1213.0;300.0
+519;wheels;WL2;Göbek ağ flanşı;Al 6061-T6;P0163;-1100.0;1110.0;300.0
+520;wheels;WL2;Esnek tel;Al 6061-T6;P0164;-996.067;1105.5;312.519
+521;wheels;WL2;Poyra cıvatası;17-4 PH;P0165;-1050.0;1215.0;300.0
+522;wheels;WL2;Esnek tel;Al 6061-T6;P0164;-1035.361;1105.5;382.345
+523;wheels;WL2;Poyra cıvatası;17-4 PH;P0165;-1064.645;1215.0;335.355
+524;wheels;WL2;Esnek tel;Al 6061-T6;P0164;-1112.519;1105.5;403.933
+525;wheels;WL2;Poyra cıvatası;17-4 PH;P0165;-1100.0;1215.0;350.0
+526;wheels;WL2;Esnek tel;Al 6061-T6;P0164;-1182.345;1105.5;364.639
+527;wheels;WL2;Poyra cıvatası;17-4 PH;P0165;-1135.355;1215.0;335.355
+528;wheels;WL2;Esnek tel;Al 6061-T6;P0164;-1203.933;1105.5;287.481
+529;wheels;WL2;Poyra cıvatası;17-4 PH;P0165;-1150.0;1215.0;300.0
+530;wheels;WL2;Esnek tel;Al 6061-T6;P0164;-1164.639;1105.5;217.655
+531;wheels;WL2;Poyra cıvatası;17-4 PH;P0165;-1135.355;1215.0;264.645
+532;wheels;WL2;Esnek tel;Al 6061-T6;P0164;-1087.481;1105.5;196.067
+533;wheels;WL2;Poyra cıvatası;17-4 PH;P0165;-1100.0;1215.0;250.0
+534;wheels;WL2;Esnek tel;Al 6061-T6;P0164;-1017.655;1105.5;235.361
+535;wheels;WL2;Poyra cıvatası;17-4 PH;P0165;-1064.645;1215.0;264.645
+536;wheels;WL2;Kademeli petek 2×20;NiTi aday;P0166;-1100.0;1020.0;300.0
+537;wheels;WL2;Kademeli petek 2×20;NiTi aday;P0166;-1100.0;1200.0;300.0
+538;wheels;WL2;Çevresel esnek kuşak;Ti-6Al-4V;P0167;-1100.0;1110.0;300.0
+539;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0168;-806.52;1110.0;300.0
+540;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0169;-820.884;1110.0;390.69
+541;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0170;-862.57;1110.0;472.503
+542;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0171;-927.497;1110.0;537.43
+543;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0172;-1009.31;1110.0;579.116
+544;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0173;-1100.0;1110.0;593.48
+545;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0174;-1190.69;1110.0;579.116
+546;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0175;-1272.503;1110.0;537.43
+547;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0176;-1337.43;1110.0;472.503
+548;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0177;-1379.116;1110.0;390.69
+549;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0178;-1393.48;1110.0;300.0
+550;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0179;-1379.116;1110.0;209.31
+551;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0180;-1337.43;1110.0;127.497
+552;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0181;-1272.503;1110.0;62.57
+553;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0182;-1190.69;1110.0;20.884
+554;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0183;-1100.0;1110.0;6.52
+555;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0184;-1009.31;1110.0;20.884
+556;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0185;-927.497;1110.0;62.57
+557;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0186;-862.57;1110.0;127.497
+558;wheels;WL2;Çekiş pabucu;Ti-6Al-4V;P0187;-820.884;1110.0;209.31
+559;wheels;WR0;Tahrik kovanı;Al 6061-T6;P0157;1100.0;-1097.5;300.0
+560;wheels;WR0;Geçme burcu;Al 6061-T6;P0158;1100.0;-1007.5;300.0
+561;wheels;WR0;Geçme burcu;Al 6061-T6;P0159;1100.0;-1162.0;300.0
+562;wheels;WR0;Hız halkası;Turuncu anodize Al;P0160;1100.0;-1162.5;300.0
+563;wheels;WR0;Dış poyra kapağı;Siyah anodize Al;P0161;1100.0;-1205.0;300.0
+564;wheels;WR0;Enkoder;Al 6061-T6;P0162;1100.0;-1213.0;300.0
+565;wheels;WR0;Göbek ağ flanşı;Al 6061-T6;P0163;1100.0;-1110.0;300.0
+566;wheels;WR0;Esnek tel;Al 6061-T6;P0164;1203.933;-1105.5;312.519
+567;wheels;WR0;Poyra cıvatası;17-4 PH;P0165;1150.0;-1215.0;300.0
+568;wheels;WR0;Esnek tel;Al 6061-T6;P0164;1164.639;-1105.5;382.345
+569;wheels;WR0;Poyra cıvatası;17-4 PH;P0165;1135.355;-1215.0;335.355
+570;wheels;WR0;Esnek tel;Al 6061-T6;P0164;1087.481;-1105.5;403.933
+571;wheels;WR0;Poyra cıvatası;17-4 PH;P0165;1100.0;-1215.0;350.0
+572;wheels;WR0;Esnek tel;Al 6061-T6;P0164;1017.655;-1105.5;364.639
+573;wheels;WR0;Poyra cıvatası;17-4 PH;P0165;1064.645;-1215.0;335.355
+574;wheels;WR0;Esnek tel;Al 6061-T6;P0164;996.067;-1105.5;287.481
+575;wheels;WR0;Poyra cıvatası;17-4 PH;P0165;1050.0;-1215.0;300.0
+576;wheels;WR0;Esnek tel;Al 6061-T6;P0164;1035.361;-1105.5;217.655
+577;wheels;WR0;Poyra cıvatası;17-4 PH;P0165;1064.645;-1215.0;264.645
+578;wheels;WR0;Esnek tel;Al 6061-T6;P0164;1112.519;-1105.5;196.067
+579;wheels;WR0;Poyra cıvatası;17-4 PH;P0165;1100.0;-1215.0;250.0
+580;wheels;WR0;Esnek tel;Al 6061-T6;P0164;1182.345;-1105.5;235.361
+581;wheels;WR0;Poyra cıvatası;17-4 PH;P0165;1135.355;-1215.0;264.645
+582;wheels;WR0;Kademeli petek 2×20;NiTi aday;P0189;1100.0;-1020.0;300.0
+583;wheels;WR0;Kademeli petek 2×20;NiTi aday;P0189;1100.0;-1200.0;300.0
+584;wheels;WR0;Çevresel esnek kuşak;Ti-6Al-4V;P0167;1100.0;-1110.0;300.0
+585;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0190;1393.48;-1110.0;300.0
+586;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0191;1379.116;-1110.0;390.69
+587;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0192;1337.43;-1110.0;472.503
+588;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0193;1272.503;-1110.0;537.43
+589;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0194;1190.69;-1110.0;579.116
+590;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0195;1100.0;-1110.0;593.48
+591;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0196;1009.31;-1110.0;579.116
+592;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0197;927.497;-1110.0;537.43
+593;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0198;862.57;-1110.0;472.503
+594;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0199;820.884;-1110.0;390.69
+595;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0200;806.52;-1110.0;300.0
+596;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0201;820.884;-1110.0;209.31
+597;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0202;862.57;-1110.0;127.497
+598;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0203;927.497;-1110.0;62.57
+599;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0204;1009.31;-1110.0;20.884
+600;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0205;1100.0;-1110.0;6.52
+601;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0206;1190.69;-1110.0;20.884
+602;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0207;1272.503;-1110.0;62.57
+603;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0208;1337.43;-1110.0;127.497
+604;wheels;WR0;Çekiş pabucu;Ti-6Al-4V;P0209;1379.116;-1110.0;209.31
+605;wheels;WR1;Tahrik kovanı;Al 6061-T6;P0157;0.0;-1097.5;300.0
+606;wheels;WR1;Geçme burcu;Al 6061-T6;P0158;0.0;-1007.5;300.0
+607;wheels;WR1;Geçme burcu;Al 6061-T6;P0159;0.0;-1162.0;300.0
+608;wheels;WR1;Hız halkası;Turuncu anodize Al;P0160;0.0;-1162.5;300.0
+609;wheels;WR1;Dış poyra kapağı;Siyah anodize Al;P0161;0.0;-1205.0;300.0
+610;wheels;WR1;Enkoder;Al 6061-T6;P0162;0.0;-1213.0;300.0
+611;wheels;WR1;Göbek ağ flanşı;Al 6061-T6;P0163;0.0;-1110.0;300.0
+612;wheels;WR1;Esnek tel;Al 6061-T6;P0164;103.933;-1105.5;312.519
+613;wheels;WR1;Poyra cıvatası;17-4 PH;P0165;50.0;-1215.0;300.0
+614;wheels;WR1;Esnek tel;Al 6061-T6;P0164;64.639;-1105.5;382.345
+615;wheels;WR1;Poyra cıvatası;17-4 PH;P0165;35.355;-1215.0;335.355
+616;wheels;WR1;Esnek tel;Al 6061-T6;P0164;-12.519;-1105.5;403.933
+617;wheels;WR1;Poyra cıvatası;17-4 PH;P0165;0.0;-1215.0;350.0
+618;wheels;WR1;Esnek tel;Al 6061-T6;P0164;-82.345;-1105.5;364.639
+619;wheels;WR1;Poyra cıvatası;17-4 PH;P0165;-35.355;-1215.0;335.355
+620;wheels;WR1;Esnek tel;Al 6061-T6;P0164;-103.933;-1105.5;287.481
+621;wheels;WR1;Poyra cıvatası;17-4 PH;P0165;-50.0;-1215.0;300.0
+622;wheels;WR1;Esnek tel;Al 6061-T6;P0164;-64.639;-1105.5;217.655
+623;wheels;WR1;Poyra cıvatası;17-4 PH;P0165;-35.355;-1215.0;264.645
+624;wheels;WR1;Esnek tel;Al 6061-T6;P0164;12.519;-1105.5;196.067
+625;wheels;WR1;Poyra cıvatası;17-4 PH;P0165;-0.0;-1215.0;250.0
+626;wheels;WR1;Esnek tel;Al 6061-T6;P0164;82.345;-1105.5;235.361
+627;wheels;WR1;Poyra cıvatası;17-4 PH;P0165;35.355;-1215.0;264.645
+628;wheels;WR1;Kademeli petek 2×20;NiTi aday;P0210;-0.0;-1020.0;300.0
+629;wheels;WR1;Kademeli petek 2×20;NiTi aday;P0210;-0.0;-1200.0;300.0
+630;wheels;WR1;Çevresel esnek kuşak;Ti-6Al-4V;P0167;0.0;-1110.0;300.0
+631;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0190;293.48;-1110.0;300.0
+632;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0191;279.116;-1110.0;390.69
+633;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0192;237.43;-1110.0;472.503
+634;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0193;172.503;-1110.0;537.43
+635;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0194;90.69;-1110.0;579.116
+636;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0195;0.0;-1110.0;593.48
+637;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0196;-90.69;-1110.0;579.116
+638;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0197;-172.503;-1110.0;537.43
+639;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0198;-237.43;-1110.0;472.503
+640;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0199;-279.116;-1110.0;390.69
+641;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0200;-293.48;-1110.0;300.0
+642;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0201;-279.116;-1110.0;209.31
+643;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0202;-237.43;-1110.0;127.497
+644;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0203;-172.503;-1110.0;62.57
+645;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0204;-90.69;-1110.0;20.884
+646;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0205;-0.0;-1110.0;6.52
+647;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0206;90.69;-1110.0;20.884
+648;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0207;172.503;-1110.0;62.57
+649;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0208;237.43;-1110.0;127.497
+650;wheels;WR1;Çekiş pabucu;Ti-6Al-4V;P0209;279.116;-1110.0;209.31
+651;wheels;WR2;Tahrik kovanı;Al 6061-T6;P0157;-1100.0;-1097.5;300.0
+652;wheels;WR2;Geçme burcu;Al 6061-T6;P0158;-1100.0;-1007.5;300.0
+653;wheels;WR2;Geçme burcu;Al 6061-T6;P0159;-1100.0;-1162.0;300.0
+654;wheels;WR2;Hız halkası;Turuncu anodize Al;P0160;-1100.0;-1162.5;300.0
+655;wheels;WR2;Dış poyra kapağı;Siyah anodize Al;P0161;-1100.0;-1205.0;300.0
+656;wheels;WR2;Enkoder;Al 6061-T6;P0162;-1100.0;-1213.0;300.0
+657;wheels;WR2;Göbek ağ flanşı;Al 6061-T6;P0163;-1100.0;-1110.0;300.0
+658;wheels;WR2;Esnek tel;Al 6061-T6;P0164;-996.067;-1105.5;312.519
+659;wheels;WR2;Poyra cıvatası;17-4 PH;P0165;-1050.0;-1215.0;300.0
+660;wheels;WR2;Esnek tel;Al 6061-T6;P0164;-1035.361;-1105.5;382.345
+661;wheels;WR2;Poyra cıvatası;17-4 PH;P0165;-1064.645;-1215.0;335.355
+662;wheels;WR2;Esnek tel;Al 6061-T6;P0164;-1112.519;-1105.5;403.933
+663;wheels;WR2;Poyra cıvatası;17-4 PH;P0165;-1100.0;-1215.0;350.0
+664;wheels;WR2;Esnek tel;Al 6061-T6;P0164;-1182.345;-1105.5;364.639
+665;wheels;WR2;Poyra cıvatası;17-4 PH;P0165;-1135.355;-1215.0;335.355
+666;wheels;WR2;Esnek tel;Al 6061-T6;P0164;-1203.933;-1105.5;287.481
+667;wheels;WR2;Poyra cıvatası;17-4 PH;P0165;-1150.0;-1215.0;300.0
+668;wheels;WR2;Esnek tel;Al 6061-T6;P0164;-1164.639;-1105.5;217.655
+669;wheels;WR2;Poyra cıvatası;17-4 PH;P0165;-1135.355;-1215.0;264.645
+670;wheels;WR2;Esnek tel;Al 6061-T6;P0164;-1087.481;-1105.5;196.067
+671;wheels;WR2;Poyra cıvatası;17-4 PH;P0165;-1100.0;-1215.0;250.0
+672;wheels;WR2;Esnek tel;Al 6061-T6;P0164;-1017.655;-1105.5;235.361
+673;wheels;WR2;Poyra cıvatası;17-4 PH;P0165;-1064.645;-1215.0;264.645
+674;wheels;WR2;Kademeli petek 2×20;NiTi aday;P0189;-1100.0;-1020.0;300.0
+675;wheels;WR2;Kademeli petek 2×20;NiTi aday;P0189;-1100.0;-1200.0;300.0
+676;wheels;WR2;Çevresel esnek kuşak;Ti-6Al-4V;P0167;-1100.0;-1110.0;300.0
+677;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0190;-806.52;-1110.0;300.0
+678;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0191;-820.884;-1110.0;390.69
+679;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0192;-862.57;-1110.0;472.503
+680;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0193;-927.497;-1110.0;537.43
+681;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0194;-1009.31;-1110.0;579.116
+682;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0195;-1100.0;-1110.0;593.48
+683;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0196;-1190.69;-1110.0;579.116
+684;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0197;-1272.503;-1110.0;537.43
+685;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0198;-1337.43;-1110.0;472.503
+686;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0199;-1379.116;-1110.0;390.69
+687;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0200;-1393.48;-1110.0;300.0
+688;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0201;-1379.116;-1110.0;209.31
+689;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0202;-1337.43;-1110.0;127.497
+690;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0203;-1272.503;-1110.0;62.57
+691;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0204;-1190.69;-1110.0;20.884
+692;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0205;-1100.0;-1110.0;6.52
+693;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0206;-1009.31;-1110.0;20.884
+694;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0207;-927.497;-1110.0;62.57
+695;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0208;-862.57;-1110.0;127.497
+696;wheels;WR2;Çekiş pabucu;Ti-6Al-4V;P0209;-820.884;-1110.0;209.31
+697;arm;BODY;Azimut soket flanşı;Ti-6Al-4V;P0211;1160.0;-400.0;803.0
+698;arm;BODY;A1 stator kovanı;Al 6061-T6 / beyaz kaplama;P0212;1160.0;-400.0;824.5
+699;arm;BODY;A1 fırçasız motor;CFRP;P0213;1160.0;-400.0;815.5
+700;arm;BODY;A1 dalga redüktörü;Al 6061-T6;P0214;1160.0;-400.0;834.0
+701;arm;BODY;A1 çapraz makaralı yatak;17-4 PH;P0215;1160.0;-400.0;834.0
+702;arm;A1;A1 içi boş şaft;Ti-6Al-4V;P0216;1160.0;-400.0;824.5
+703;arm;A1;Azimut kodlayıcı tamburu;Siyah anodize Al;P0217;1160.0;-400.0;846.5
+704;arm;A1;A1 çıkış işareti;Turuncu anodize Al;P0218;1160.0;-400.0;851.5
+705;arm;A1;Omuz taşıyıcı tablası;Al 6061-T6;P0219;1160.0;-400.0;856.0
+706;arm;A1;Omuz çatal yanağı;Ti-6Al-4V;P0220;1090.0;-400.0;894.5
+707;arm;A1;Yanak takviyesi;Al 6061-T6;P0221;1104.0;-425.0;862.0
+708;arm;A1;Yanak takviyesi;Al 6061-T6;P0221;1104.0;-375.0;862.0
+709;arm;A1;Kaide başlığı;17-4 PH;P0222;1125.67;-458.698;861.5
+710;arm;A1;Kaide başlığı;17-4 PH;P0222;1193.835;-458.985;861.5
+711;arm;A1;Kaide başlığı;17-4 PH;P0222;1228.0;-400.0;861.5
+712;arm;A1;Kaide başlığı;17-4 PH;P0222;1193.835;-341.015;861.5
+713;arm;A1;Kaide başlığı;17-4 PH;P0222;1125.67;-341.302;861.5
+714;arm;A1;A2 giriş flanşı;Al 6061-T6;P0223;1099.0;-400.0;930.0
+715;arm;A1;A2 toz labirenti;Siyah anodize Al;P0224;1104.0;-400.0;930.0
+716;arm;A1;A2 stator kabuğu;Al 6061-T6 / beyaz kaplama;P0225;1131.0;-400.0;930.0
+717;arm;A1;A2 sargı paketi;CFRP;P0226;1118.0;-400.0;930.0
+718;arm;A1;A2 dalga üreteci;17-4 PH;P0227;1143.0;-400.0;930.0
+719;arm;A1;A2 sabit çember;Ti-6Al-4V;P0228;1143.0;-400.0;930.0
+720;arm;A2;A2 içi boş çıkış mili;Ti-6Al-4V;P0229;1161.5;-400.0;930.0
+721;arm;A2;A2 çapraz makara bileziği;17-4 PH;P0230;1164.0;-400.0;930.0
+722;arm;A2;A2 çıkış endeksi;Turuncu anodize Al;P0231;1164.0;-400.0;930.0
+723;arm;A2;A2 esnek tas;Ti-6Al-4V;P0232;1190.5;-400.0;930.0
+724;arm;A2;A2 koruma çanı;Al 6061-T6 / beyaz kaplama;P0233;1190.5;-400.0;930.0
+725;arm;A2;A2 çıkış enkoderi;Siyah anodize Al;P0234;1213.0;-400.0;930.0
+726;arm;A2;A2 kovan kapağı;Al 6061-T6;P0235;1220.5;-400.0;930.0
+727;arm;A2;A2 kapak başlığı;17-4 PH;P0236;1226.5;-413.961;876.801
+728;arm;A2;A2 kapak başlığı;17-4 PH;P0236;1226.5;-452.308;913.004
+729;arm;A2;A2 kapak başlığı;17-4 PH;P0236;1226.5;-442.564;964.833
+730;arm;A2;A3 giriş flanşı;Al 6061-T6;P0237;1221.0;389.377;1186.484
+731;arm;A2;A3 toz labirenti;Siyah anodize Al;P0238;1216.0;389.377;1186.484
+732;arm;A2;A3 stator kabuğu;Al 6061-T6 / beyaz kaplama;P0239;1189.0;389.377;1186.484
+733;arm;A2;A3 sargı paketi;CFRP;P0240;1202.0;389.377;1186.484
+734;arm;A2;A3 dalga üreteci;17-4 PH;P0241;1177.0;389.377;1186.484
+735;arm;A2;A3 sabit çember;Ti-6Al-4V;P0242;1177.0;389.377;1186.484
+736;arm;A3;A3 içi boş çıkış mili;Ti-6Al-4V;P0229;1158.5;389.377;1186.484
+737;arm;A3;A3 çapraz makara bileziği;17-4 PH;P0243;1156.0;389.377;1186.484
+738;arm;A3;A3 çıkış endeksi;Turuncu anodize Al;P0244;1156.0;389.377;1186.484
+739;arm;A3;A3 esnek tas;Ti-6Al-4V;P0245;1129.5;389.377;1186.484
+740;arm;A3;A3 koruma çanı;Al 6061-T6 / beyaz kaplama;P0246;1129.5;389.377;1186.484
+741;arm;A3;A3 çıkış enkoderi;Siyah anodize Al;P0247;1107.0;389.377;1186.484
+742;arm;A3;A3 kovan kapağı;Al 6061-T6;P0248;1099.5;389.377;1186.484
+743;arm;A3;A3 kapak başlığı;17-4 PH;P0236;1093.5;435.031;1168.688
+744;arm;A3;A3 kapak başlığı;17-4 PH;P0236;1093.5;429.019;1215.286
+745;arm;A3;A3 kapak başlığı;17-4 PH;P0236;1093.5;386.56;1235.403
+746;arm;A3;A4 giriş flanşı;Al 6061-T6;P0249;1099.0;-221.431;742.706
+747;arm;A3;A4 toz labirenti;Siyah anodize Al;P0250;1104.0;-221.431;742.706
+748;arm;A3;A4 stator kabuğu;Al 6061-T6 / beyaz kaplama;P0251;1131.0;-221.431;742.706
+749;arm;A3;A4 sargı paketi;CFRP;P0252;1118.0;-221.431;742.706
+750;arm;A3;A4 dalga üreteci;17-4 PH;P0253;1143.0;-221.431;742.706
+751;arm;A3;A4 sabit çember;Ti-6Al-4V;P0254;1143.0;-221.431;742.706
+752;arm;A4;A4 içi boş çıkış mili;Ti-6Al-4V;P0229;1161.5;-221.431;742.706
+753;arm;A4;A4 çapraz makara bileziği;17-4 PH;P0255;1164.0;-221.431;742.706
+754;arm;A4;A4 çıkış endeksi;Turuncu anodize Al;P0256;1164.0;-221.431;742.706
+755;arm;A4;A4 esnek tas;Ti-6Al-4V;P0257;1190.5;-221.431;742.706
+756;arm;A4;A4 koruma çanı;Al 6061-T6 / beyaz kaplama;P0258;1190.5;-221.431;742.706
+757;arm;A4;A4 çıkış enkoderi;Siyah anodize Al;P0259;1213.0;-221.431;742.706
+758;arm;A4;A4 kovan kapağı;Al 6061-T6;P0260;1220.5;-221.431;742.706
+759;arm;A4;A4 kapak başlığı;17-4 PH;P0236;1226.5;-254.248;763.778
+760;arm;A4;A4 kapak başlığı;17-4 PH;P0236;1226.5;-221.431;781.706
+761;arm;A4;A4 kapak başlığı;17-4 PH;P0236;1226.5;-188.614;763.778
+762;arm;A2;Dış mafsal kulağı;Ti-6Al-4V;P0261;1230.0;-364.811;941.434
+763;arm;A2;Tüp adaptörü;Al 6061-T6 / beyaz kaplama;P0262;1210.0;-310.601;959.048
+764;arm;A2;Kulak sabitleme başlığı;17-4 PH;P0263;1239.0;-359.534;928.428
+765;arm;A2;Kulak sabitleme başlığı;17-4 PH;P0263;1239.0;-368.186;955.057
+766;arm;A2;Yapıştırma bileziği;Al 6061-T6;P0264;1210.0;-277.789;969.709
+767;arm;A2;Yapıştırma bileziği;Turuncu anodize Al;P0265;1210.0;-259.719;975.58
+768;arm;A2;Dış mafsal kulağı;Ti-6Al-4V;P0266;1230.0;354.188;1175.05
+769;arm;A2;Tüp adaptörü;Al 6061-T6 / beyaz kaplama;P0267;1210.0;299.978;1157.437
+770;arm;A2;Kulak sabitleme başlığı;17-4 PH;P0263;1239.0;357.563;1161.427
+771;arm;A2;Kulak sabitleme başlığı;17-4 PH;P0263;1239.0;348.911;1188.056
+772;arm;A2;Yapıştırma bileziği;Al 6061-T6;P0264;1210.0;267.166;1146.775
+773;arm;A2;Yapıştırma bileziği;Turuncu anodize Al;P0265;1210.0;249.096;1140.904
+774;arm;A2;Taşıyıcı karbon boru;CFRP;P0268;1210.0;-5.312;1058.242
+775;arm;A2;İnce ısıl kılıf;Alüminize poliimid MLI;P0269;1210.0;-5.312;1058.242
+776;arm;A2;Kablo kelepçesi;Siyah anodize Al;P0270;1210.0;-171.081;1004.38
+777;arm;A2;Kablo pabucu;Al 6061-T6;P0271;1236.5;-171.081;1004.38
+778;arm;A2;Kablo kelepçesi;Siyah anodize Al;P0270;1210.0;-5.312;1058.242
+779;arm;A2;Kablo pabucu;Al 6061-T6;P0271;1236.5;-5.312;1058.242
+780;arm;A2;Kablo kelepçesi;Siyah anodize Al;P0270;1210.0;160.458;1112.104
+781;arm;A2;Kablo pabucu;Al 6061-T6;P0271;1236.5;160.458;1112.104
+782;arm;A2;Güç ve veri örgüsü;Poliimid izolasyon / Cu;P0272;1242.0;-5.312;1058.242
+783;arm;A2;Kablo fişi;Siyah anodize Al;P0273;1242.0;-316.307;957.193
+784;arm;A2;Kablo fişi;Siyah anodize Al;P0273;1242.0;305.684;1159.291
+785;arm;A2;Optik kalibrasyon bandı;Al 6061-T6 / beyaz kaplama;P0274;1210.0;-100.037;1027.464
+786;arm;A3;Dış mafsal kulağı;Ti-6Al-4V;P0275;1090.0;359.443;1164.736
+787;arm;A3;Tüp adaptörü;Al 6061-T6 / beyaz kaplama;P0276;1110.0;313.329;1131.232
+788;arm;A3;Kulak sabitleme başlığı;17-4 PH;P0263;1081.0;366.863;1152.822
+789;arm;A3;Kulak sabitleme başlığı;17-4 PH;P0263;1081.0;350.405;1175.475
+790;arm;A3;Yapıştırma bileziği;Al 6061-T6;P0264;1110.0;285.418;1110.954
+791;arm;A3;Yapıştırma bileziği;Turuncu anodize Al;P0265;1110.0;270.047;1099.786
+792;arm;A3;Dış mafsal kulağı;Ti-6Al-4V;P0277;1090.0;-191.497;764.454
+793;arm;A3;Tüp adaptörü;Al 6061-T6 / beyaz kaplama;P0278;1110.0;-145.383;797.958
+794;arm;A3;Kulak sabitleme başlığı;17-4 PH;P0263;1081.0;-182.459;753.716
+795;arm;A3;Kulak sabitleme başlığı;17-4 PH;P0263;1081.0;-198.917;776.368
+796;arm;A3;Yapıştırma bileziği;Al 6061-T6;P0264;1110.0;-117.472;818.237
+797;arm;A3;Yapıştırma bileziği;Turuncu anodize Al;P0265;1110.0;-102.101;829.405
+798;arm;A3;Taşıyıcı karbon boru;CFRP;P0279;1110.0;83.973;964.595
+799;arm;A3;İnce ısıl kılıf;Alüminize poliimid MLI;P0280;1110.0;83.973;964.595
+800;arm;A3;Kablo kelepçesi;Siyah anodize Al;P0270;1110.0;212.243;1057.789
+801;arm;A3;Kablo pabucu;Al 6061-T6;P0281;1083.5;212.243;1057.789
+802;arm;A3;Kablo kelepçesi;Siyah anodize Al;P0270;1110.0;83.973;964.595
+803;arm;A3;Kablo pabucu;Al 6061-T6;P0281;1083.5;83.973;964.595
+804;arm;A3;Kablo kelepçesi;Siyah anodize Al;P0270;1110.0;-44.297;871.402
+805;arm;A3;Kablo pabucu;Al 6061-T6;P0281;1083.5;-44.297;871.402
+806;arm;A3;Güç ve veri örgüsü;Poliimid izolasyon / Cu;P0282;1078.0;83.973;964.595
+807;arm;A3;Kablo fişi;Siyah anodize Al;P0283;1078.0;318.183;1134.759
+808;arm;A3;Kablo fişi;Siyah anodize Al;P0283;1078.0;-150.237;794.431
+809;arm;A3;Optik kalibrasyon bandı;Al 6061-T6 / beyaz kaplama;P0284;1110.0;157.27;1017.849
+810;arm;A4;Bilek kılavuz yanağı;Ti-6Al-4V;P0285;1230.0;-221.431;710.706
+811;arm;A4;Bilek flanş bağı;Ti-6Al-4V;P0286;1176.0;-221.431;673.706
+812;arm;A4;Bilek yük hücresi;Al 6061-T6;P0287;1160.0;-221.431;662.206
+813;arm;A4;Gerilme ölçer kuşak;Turuncu anodize Al;P0288;1160.0;-221.431;662.206
+814;arm;A4;A5 stator kabuğu;Al 6061-T6 / beyaz kaplama;P0289;1160.0;-221.431;636.206
+815;arm;A4;A5 motor ve planet kartuş;Siyah anodize Al;P0290;1160.0;-221.431;636.206
+816;arm;A4;A5 çıkış yatağı;17-4 PH;P0291;1160.0;-221.431;623.706
+817;arm;A5;A5 mil;Ti-6Al-4V;P0292;1160.0;-221.431;636.206
+818;arm;A5;Takım bağlantı yüzeyi;Al 6061-T6;P0293;1160.0;-221.431;610.706
+819;arm;A5;Takım fabrika referansı;Turuncu anodize Al;P0294;1160.0;-221.431;601.206
+820;arm;A5;Örnek tutucu kartuş;Al 6061-T6 / beyaz kaplama;P0295;1160.0;-221.431;579.206
+821;arm;A5;Talaş siperliği;Siyah anodize Al;P0296;1160.0;-221.431;557.706
+822;arm;A5;İçi boş oyucu şaftı;17-4 PH;P0297;1160.0;-221.431;515.206
+823;arm;A5;Kesici halka;Ti-6Al-4V;P0298;1160.0;-221.431;470.206
+824;arm;A5;Kılavuz köprüsü;17-4 PH;P0299;1160.0;-221.431;468.706
+825;arm;A5;Merkezleme ucu;17-4 PH;P0300;1160.0;-221.431;464.706
+826;arm;A5;Karot kesici diş;17-4 PH;P0301;1172.5;-221.431;463.706
+827;arm;A5;Karot kesici diş;17-4 PH;P0301;1160.0;-208.931;463.706
+828;arm;A5;Karot kesici diş;17-4 PH;P0301;1147.5;-221.431;463.706
+829;arm;A5;Karot kesici diş;17-4 PH;P0301;1160.0;-233.931;463.706
+830;arm;A5;Mikroskop;Siyah anodize Al;P0302;1203.0;-221.431;585.206
+831;arm;A5;Optik çerçeve;Al 6061-T6;P0303;1203.0;-221.431;570.206
+832;arm;A5;Kaplamalı optik;Kaplamalı silis;P0304;1203.0;-221.431;570.706
+833;arm;A5;Raman ışın başlığı;Siyah anodize Al;P0302;1117.0;-221.431;585.206
+834;arm;A5;Optik çerçeve;Al 6061-T6;P0303;1117.0;-221.431;570.206
+835;arm;A5;Kaplamalı optik;Optik cam;P0304;1117.0;-221.431;570.706
+836;mast;BODY;Kilitli direk kaidesi;Ti-6Al-4V;P0305;662.0;330.0;1106.0
+837;mast;BODY;Kaide tutucusu;17-4 PH;P0306;602.0;233.0;1116.5
+838;mast;BODY;Kaide tutucusu;17-4 PH;P0306;722.0;233.0;1116.5
+839;mast;BODY;Alt çatal;Al 6061-T6;P0307;650.0;257.0;1151.0
+840;mast;BODY;Alt yatak dış yuvası;Ti-6Al-4V;P0308;650.0;257.0;1230.0
+841;mast;BODY;Alt çapraz makaralı yatak;17-4 PH;P0309;650.0;257.0;1230.0
+842;mast;BODY;Labirent toz dudağı;Siyah anodize Al;P0310;650.0;270.0;1230.0
+843;mast;BODY;Kaide tutucusu;17-4 PH;P0306;602.0;427.0;1116.5
+844;mast;BODY;Kaide tutucusu;17-4 PH;P0306;722.0;427.0;1116.5
+845;mast;BODY;Alt çatal;Al 6061-T6;P0307;650.0;403.0;1151.0
+846;mast;BODY;Alt yatak dış yuvası;Ti-6Al-4V;P0308;650.0;403.0;1230.0
+847;mast;BODY;Alt çapraz makaralı yatak;17-4 PH;P0309;650.0;403.0;1230.0
+848;mast;BODY;Labirent toz dudağı;Siyah anodize Al;P0310;650.0;390.0;1230.0
+849;mast;BODY;Katlama redüktörü;Turuncu anodize Al;P0311;650.0;234.5;1230.0
+850;mast;BODY;Fırçasız kaldırma motoru;Siyah anodize Al;P0312;650.0;205.0;1230.0
+851;mast;BODY;Açı algılayıcı;Al 6061-T6;P0313;650.0;183.5;1230.0
+852;mast;BODY;Kama kilit gövdesi;Siyah anodize Al;P0314;650.0;423.0;1230.0
+853;mast;BODY;Kilit yayı kapağı;Turuncu anodize Al;P0315;650.0;436.5;1230.0
+854;mast;BODY;Sınır göstergesi;17-4 PH;P0316;650.0;444.0;1230.0
+855;mast;MAST;Hareketli içi boş mil;Ti-6Al-4V;P0317;650.0;330.0;1230.0
+856;mast;MAST;Göbek bileziği;Al 6061-T6;P0318;650.0;330.0;1230.0
+857;mast;MAST;Direk alt flanşı;Ti-6Al-4V;P0319;650.0;330.0;1293.0
+858;mast;MAST;Direk borusu;CFRP;P0320;650.0;330.0;1599.0
+859;mast;MAST;Yalıtılmış servis kanalı;Poliimid izolasyon / Cu;P0321;650.0;330.0;1599.0
+860;mast;MAST;Dairesel kelepçe;Turuncu anodize Al;P0322;650.0;330.0;1315.0
+861;mast;MAST;Hat tespit kulağı;Ti-6Al-4V;P0323;650.0;279.0;1315.0
+862;mast;MAST;Dairesel kelepçe;Al 6061-T6;P0322;650.0;330.0;1489.0
+863;mast;MAST;Hat tespit kulağı;Ti-6Al-4V;P0323;650.0;279.0;1489.0
+864;mast;MAST;Dairesel kelepçe;Al 6061-T6;P0322;650.0;330.0;1747.0
+865;mast;MAST;Hat tespit kulağı;Ti-6Al-4V;P0323;650.0;279.0;1747.0
+866;mast;MAST;Dairesel kelepçe;Turuncu anodize Al;P0322;650.0;330.0;1883.0
+867;mast;MAST;Hat tespit kulağı;Ti-6Al-4V;P0323;650.0;279.0;1883.0
+868;mast;MAST;Yedek veri demeti;Poliimid izolasyon / Cu;P0324;650.0;264.0;1599.0
+869;mast;MAST;Kablo koruyucu körük;Alüminize poliimid MLI;P0325;650.0;264.0;1332.5
+870;mast;MAST;Kablo koruyucu körük;Alüminize poliimid MLI;P0325;650.0;264.0;1865.5
+871;mast;MAST;Azimut adaptörü;Al 6061-T6;P0326;650.0;330.0;1899.0
+872;mast;MAST;Azimut redüktörü;Siyah anodize Al;P0327;650.0;330.0;1933.0
+873;mast;MAST;Azimut enkoder bandı;Turuncu anodize Al;P0328;650.0;330.0;1964.0
+874;mast;MAST;Dönüş yatağı;17-4 PH;P0329;650.0;330.0;1974.0
+875;mast;PAN;Azimut çıkışı;Ti-6Al-4V;P0329;650.0;330.0;1986.0
+876;mast;PAN;Çatal alt köprüsü;Al 6061-T6 / beyaz kaplama;P0330;650.0;330.0;2006.0
+877;mast;PAN;Çatal nervürü;CFRP;P0331;650.0;330.0;2026.0
+878;mast;PAN;Eğim mesnedi;Al 6061-T6 / beyaz kaplama;P0332;650.0;86.0;2084.0
+879;mast;PAN;Eğim yatağı;Ti-6Al-4V;P0333;650.0;86.0;2180.0
+880;mast;PAN;Toz sıyırıcı;Siyah anodize Al;P0334;650.0;98.5;2180.0
+881;mast;PAN;Eğim tahriki;Turuncu anodize Al;P0335;650.0;68.0;2180.0
+882;mast;PAN;Yanal muhafaza;Siyah anodize Al;P0336;650.0;54.5;2180.0
+883;mast;PAN;Eğim mesnedi;Al 6061-T6 / beyaz kaplama;P0332;650.0;574.0;2084.0
+884;mast;PAN;Eğim yatağı;Ti-6Al-4V;P0333;650.0;574.0;2180.0
+885;mast;PAN;Toz sıyırıcı;Siyah anodize Al;P0334;650.0;561.5;2180.0
+886;mast;PAN;Eğim enkoderi;Turuncu anodize Al;P0335;650.0;592.0;2180.0
+887;mast;PAN;Yanal muhafaza;Siyah anodize Al;P0336;650.0;605.5;2180.0
+888;mast;TILT;Eğim kısa mili;17-4 PH;P0337;650.0;87.5;2180.0
+889;mast;TILT;Eğim kısa mili;17-4 PH;P0337;650.0;572.5;2180.0
+890;mast;TILT;Ortak optik tabla;Al 6061-T6 / beyaz kaplama;P0338;644.0;330.0;2180.0
+891;mast;TILT;Optik siperlik;Siyah anodize Al;P0339;695.0;330.0;2180.0
+892;mast;TILT;Üst ısıl örtü;Alüminize poliimid MLI;P0340;645.0;330.0;2250.0
+893;mast;TILT;Güneşlik;Al 6061-T6 / beyaz kaplama;P0341;710.0;330.0;2240.0
+894;mast;TILT;Güneşlik ayağı;Al 6061-T6 / beyaz kaplama;P0342;695.0;330.0;2235.0
+895;mast;TILT;Isıl arka taşıyıcı;Ti-6Al-4V;P0343;591.0;330.0;2180.0
+896;mast;TILT;Radyatör çıkıntısı;Siyah anodize Al;P0344;580.0;330.0;2144.0
+897;mast;TILT;Radyatör çıkıntısı;Siyah anodize Al;P0344;580.0;330.0;2156.0
+898;mast;TILT;Radyatör çıkıntısı;Siyah anodize Al;P0344;580.0;330.0;2168.0
+899;mast;TILT;Radyatör çıkıntısı;Siyah anodize Al;P0344;580.0;330.0;2180.0
+900;mast;TILT;Radyatör çıkıntısı;Siyah anodize Al;P0344;580.0;330.0;2192.0
+901;mast;TILT;Radyatör çıkıntısı;Siyah anodize Al;P0344;580.0;330.0;2204.0
+902;mast;TILT;Radyatör çıkıntısı;Siyah anodize Al;P0344;580.0;330.0;2216.0
+903;mast;TILT;Stereo lens yatağı;Al 6061-T6;P0345;703.0;160.0;2180.0
+904;mast;TILT;Odak grubu;Siyah anodize Al;P0346;719.0;160.0;2180.0
+905;mast;TILT;Tanı halkası;Turuncu anodize Al;P0347;733.5;160.0;2180.0
+906;mast;TILT;Optik başlık;Ti-6Al-4V;P0348;748.5;160.0;2180.0
+907;mast;TILT;Stereo odak camı;Optik cam;P0349;736.0;160.0;2180.0
+908;mast;TILT;Koruyucu silis;Kaplamalı silis;P0350;746.5;160.0;2180.0
+909;mast;TILT;Optik tabla tutucu;17-4 PH;P0351;700.5;119.0;2140.0
+910;mast;TILT;Optik tabla tutucu;17-4 PH;P0351;700.5;119.0;2220.0
+911;mast;TILT;Yardımcı spektral kamera;Ti-6Al-4V;P0352;711.0;238.0;2180.0
+912;mast;TILT;Filtre yuvası;Siyah anodize Al;P0353;729.0;238.0;2180.0
+913;mast;TILT;Spektral filtre;Optik cam;P0354;728.0;238.0;2180.0
+914;mast;TILT;Kalibrasyon işareti;Al 6061-T6 / beyaz kaplama;P0355;699.0;238.0;2142.0
+915;mast;TILT;Kalibrasyon işareti;Al 6061-T6 / beyaz kaplama;P0355;699.0;238.0;2218.0
+916;mast;TILT;Stereo lens yatağı;Al 6061-T6;P0345;703.0;500.0;2180.0
+917;mast;TILT;Odak grubu;Siyah anodize Al;P0346;719.0;500.0;2180.0
+918;mast;TILT;Tanı halkası;Turuncu anodize Al;P0347;733.5;500.0;2180.0
+919;mast;TILT;Optik başlık;Ti-6Al-4V;P0348;748.5;500.0;2180.0
+920;mast;TILT;Stereo odak camı;Optik cam;P0349;736.0;500.0;2180.0
+921;mast;TILT;Koruyucu silis;Kaplamalı silis;P0350;746.5;500.0;2180.0
+922;mast;TILT;Optik tabla tutucu;17-4 PH;P0351;700.5;541.0;2140.0
+923;mast;TILT;Optik tabla tutucu;17-4 PH;P0351;700.5;541.0;2220.0
+924;mast;TILT;Yardımcı spektral kamera;Ti-6Al-4V;P0352;711.0;422.0;2180.0
+925;mast;TILT;Filtre yuvası;Siyah anodize Al;P0353;729.0;422.0;2180.0
+926;mast;TILT;Spektral filtre;Optik cam;P0354;728.0;422.0;2180.0
+927;mast;TILT;Kalibrasyon işareti;Al 6061-T6 / beyaz kaplama;P0355;699.0;422.0;2142.0
+928;mast;TILT;Kalibrasyon işareti;Al 6061-T6 / beyaz kaplama;P0355;699.0;422.0;2218.0
+929;mast;TILT;Lidar tarama motoru;CFRP;P0356;709.0;330.0;2180.0
+930;mast;TILT;Döner ayna muhafazası;Al 6061-T6;P0357;730.0;330.0;2180.0
+931;mast;TILT;Alıcı çerçevesi;Turuncu anodize Al;P0358;743.5;330.0;2180.0
+932;mast;TILT;Toz siperi;Siyah anodize Al;P0359;755.0;330.0;2180.0
+933;mast;TILT;Alıcı açıklığı;Optik cam;P0360;746.0;330.0;2180.0
+934;mast;TILT;Verici izolasyonu;Ti-6Al-4V;P0361;747.0;330.0;2180.0
+935;mast;TILT;Lidar çıkış penceresi;Kaplamalı silis;P0362;748.0;330.0;2180.0
+936;drone;SHIELD;Taş kalkanı;CFRP;P0363;0.0;0.0;248.5
+937;drone;SHIELD;Yan deflektör;Ti-6Al-4V;P0364;0.0;-358.0;269.5
+938;drone;SHIELD;Ön ve arka deflektör;Ti-6Al-4V;P0365;-713.0;0.0;269.5
+939;drone;SHIELD;Kalkan oturma burcu;Al 6061-T6;P0366;-664.0;-309.0;269.5
+940;drone;BODY;Ayırma kartuşu;Turuncu anodize Al;P0367;-664.0;-309.0;308.0
+941;drone;BODY;Kalkan askı çubuğu;CFRP;P0368;-664.0;-309.0;478.5
+942;drone;BODY;Askı flanşı;Ti-6Al-4V;P0369;-664.0;-309.0;639.0
+943;drone;SHIELD;Kalkan oturma burcu;Al 6061-T6;P0366;-664.0;309.0;269.5
+944;drone;BODY;Ayırma kartuşu;Turuncu anodize Al;P0367;-664.0;309.0;308.0
+945;drone;BODY;Kalkan askı çubuğu;CFRP;P0368;-664.0;309.0;478.5
+946;drone;BODY;Askı flanşı;Ti-6Al-4V;P0369;-664.0;309.0;639.0
+947;drone;SHIELD;Yan deflektör;Ti-6Al-4V;P0364;0.0;358.0;269.5
+948;drone;SHIELD;Ön ve arka deflektör;Ti-6Al-4V;P0365;713.0;0.0;269.5
+949;drone;SHIELD;Kalkan oturma burcu;Al 6061-T6;P0366;664.0;-309.0;269.5
+950;drone;BODY;Ayırma kartuşu;Turuncu anodize Al;P0367;664.0;-309.0;308.0
+951;drone;BODY;Kalkan askı çubuğu;CFRP;P0368;664.0;-309.0;478.5
+952;drone;BODY;Askı flanşı;Ti-6Al-4V;P0369;664.0;-309.0;639.0
+953;drone;SHIELD;Kalkan oturma burcu;Al 6061-T6;P0366;664.0;309.0;269.5
+954;drone;BODY;Ayırma kartuşu;Turuncu anodize Al;P0367;664.0;309.0;308.0
+955;drone;BODY;Kalkan askı çubuğu;CFRP;P0368;664.0;309.0;478.5
+956;drone;BODY;Askı flanşı;Ti-6Al-4V;P0369;664.0;309.0;639.0
+957;drone;BODY;Vinç motor kartuşu;CFRP;P0370;0.0;0.0;641.0
+958;drone;BODY;Ayırma çenesi;17-4 PH;P0371;0.0;0.0;628.5
+959;drone;UAV;Taşıma başlığı;Turuncu anodize Al;P0372;0.0;0.0;621.0
+960;drone;UAV;Batarya alt plakası;CFRP;P0373;0.0;0.0;357.5
+961;drone;UAV;Isıl örtülü aviyonik kutusu;Alüminize poliimid MLI;P0374;0.0;0.0;403.5
+962;drone;UAV;Motor tablası;Al 6061-T6 / beyaz kaplama;P0375;0.0;0.0;451.0
+963;drone;UAV;Akış kamerası;Siyah anodize Al;P0376;41.0;0.0;345.0
+964;drone;UAV;Optik cam;Kaplamalı silis;P0377;41.0;0.0;333.5
+965;drone;UAV;İrtifa optiği;Siyah anodize Al;P0378;-41.0;0.0;345.0
+966;drone;UAV;Optik cam;Kaplamalı silis;P0379;-41.0;0.0;333.5
+967;drone;UAV;Yan veri yolu;Siyah anodize Al;P0380;-90.0;0.0;408.0
+968;drone;UAV;Hava aracı işaret şeridi;Turuncu anodize Al;P0381;-93.0;0.0;408.0
+969;drone;UAV;Isıl kilit bandı;Al 6061-T6 / beyaz kaplama;P0382;0.0;-74.0;387.0
+970;drone;UAV;Ayak kök pabucu;Ti-6Al-4V;P0383;-60.0;-81.0;428.0
+971;drone;UAV;İniş ayağı;CFRP;P0384;-138.5;-133.5;365.5
+972;drone;UAV;Kum pabucu;Siyah anodize Al;P0385;-217.0;-186.0;298.5
+973;drone;UAV;Elastik tampon;Turuncu anodize Al;P0386;-217.0;-186.0;307.0
+974;drone;UAV;Yük hücresi;Ti-6Al-4V;P0387;-217.0;-186.0;314.0
+975;drone;UAV;Ayak kök pabucu;Ti-6Al-4V;P0383;-60.0;81.0;428.0
+976;drone;UAV;İniş ayağı;CFRP;P0388;-138.5;133.5;365.5
+977;drone;UAV;Kum pabucu;Siyah anodize Al;P0385;-217.0;186.0;298.5
+978;drone;UAV;Elastik tampon;Turuncu anodize Al;P0386;-217.0;186.0;307.0
+979;drone;UAV;Yük hücresi;Ti-6Al-4V;P0387;-217.0;186.0;314.0
+980;drone;UAV;Yan veri yolu;Siyah anodize Al;P0380;90.0;0.0;408.0
+981;drone;UAV;Hava aracı işaret şeridi;Turuncu anodize Al;P0381;93.0;0.0;408.0
+982;drone;UAV;Isıl kilit bandı;Al 6061-T6 / beyaz kaplama;P0382;0.0;74.0;387.0
+983;drone;UAV;Ayak kök pabucu;Ti-6Al-4V;P0383;60.0;-81.0;428.0
+984;drone;UAV;İniş ayağı;CFRP;P0389;138.5;-133.5;365.5
+985;drone;UAV;Kum pabucu;Siyah anodize Al;P0385;217.0;-186.0;298.5
+986;drone;UAV;Elastik tampon;Turuncu anodize Al;P0386;217.0;-186.0;307.0
+987;drone;UAV;Yük hücresi;Ti-6Al-4V;P0387;217.0;-186.0;314.0
+988;drone;UAV;Ayak kök pabucu;Ti-6Al-4V;P0383;60.0;81.0;428.0
+989;drone;UAV;İniş ayağı;CFRP;P0390;138.5;133.5;365.5
+990;drone;UAV;Kum pabucu;Siyah anodize Al;P0385;217.0;186.0;298.5
+991;drone;UAV;Elastik tampon;Turuncu anodize Al;P0386;217.0;186.0;307.0
+992;drone;UAV;Yük hücresi;Ti-6Al-4V;P0387;217.0;186.0;314.0
+993;drone;UAV;Durağan iç boru;CFRP;P0391;0.0;0.0;531.0
+994;drone;UAV;Tahrik ve servo dayanağı;CFRP;P0392;0.0;0.0;456.7
+995;drone;UAV;Motor stator yerleşimi;Siyah anodize Al;P0393;0.0;0.0;462.7
+996;drone;ROT1;Çan tahrik zarfı;Turuncu anodize Al;P0394;0.0;0.0;463.2
+997;drone;ROT1;Çan omzu;Al 6061-T6;P0395;0.0;0.0;469.5
+998;drone;ROT1;Tahrik kovanı;Ti-6Al-4V;P0396;0.0;0.0;477.45
+999;drone;ROT1;Ana yatak;17-4 PH;P0397;0.0;0.0;470.25
+1000;drone;ROT1;Üst yatak;17-4 PH;P0397;0.0;0.0;484.65
+1001;drone;ROT1;Kanat taşıyıcı;Al 6061-T6;P0398;0.0;0.0;489.05
+1002;drone;ROT1;Kapak halkası;Siyah anodize Al;P0399;0.0;0.0;493.05
+1003;drone;R1T;Döner tabla;Al 6061-T6;P0400;0.0;0.0;475.0
+1004;drone;R1T;Tabla yatak izi;17-4 PH;P0401;0.0;0.0;475.0
+1005;drone;R1S;Kumanda tablası;Turuncu anodize Al;P0402;0.0;0.0;475.0
+1006;drone;UAV;Lineer servo zarfı;Siyah anodize Al;P0403;20.0;0.0;462.7
+1007;drone;UAV;Kılavuz kovanı;Alüminize poliimid MLI;P0404;20.0;0.0;469.0
+1008;drone;R1P0;Servo pistonu;17-4 PH;P0405;20.0;0.0;470.36
+1009;drone;R1P0;Küresel uç zarfı;Ti-6Al-4V;P0406;20.0;0.0;472.85
+1010;drone;UAV;Lineer servo zarfı;Siyah anodize Al;P0403;-10.0;17.321;462.7
+1011;drone;UAV;Kılavuz kovanı;Alüminize poliimid MLI;P0404;-10.0;17.321;469.0
+1012;drone;R1P1;Servo pistonu;17-4 PH;P0405;-10.0;17.321;470.36
+1013;drone;R1P1;Küresel uç zarfı;Ti-6Al-4V;P0406;-10.0;17.321;472.85
+1014;drone;UAV;Lineer servo zarfı;Siyah anodize Al;P0403;-10.0;-17.321;462.7
+1015;drone;UAV;Kılavuz kovanı;Alüminize poliimid MLI;P0404;-10.0;-17.321;469.0
+1016;drone;R1P2;Servo pistonu;17-4 PH;P0405;-10.0;-17.321;470.36
+1017;drone;R1P2;Küresel uç zarfı;Ti-6Al-4V;P0406;-10.0;-17.321;472.85
+1018;drone;R1S;Çatal dili;Ti-6Al-4V;P0407;-23.95;0.0;475.0
+1019;drone;UAV;Çatal kolu;Al 6061-T6;P0408;-24.45;-1.55;466.5
+1020;drone;UAV;Çatal kolu;Al 6061-T6;P0408;-24.45;1.55;466.5
+1021;drone;UAV;Çatal mesnedi;Al 6061-T6;P0409;-24.8;0.0;456.5
+1022;drone;R1A;Hatve mili;Ti-6Al-4V;P0410;17.75;0.0;489.0
+1023;drone;R1A;Kol burcu;Al 6061-T6;P0411;13.5;0.0;489.0
+1024;drone;ROT1;Çiftli yatak yuvası;Al 6061-T6;P0412;20.5;0.0;489.0
+1025;drone;ROT1;Kök rulmanı;17-4 PH;P0413;17.25;0.0;489.0
+1026;drone;ROT1;Kök rulmanı;17-4 PH;P0413;23.75;0.0;489.0
+1027;drone;ROT1;Göbek omzu;Al 6061-T6;P0414;14.85;0.0;493.1
+1028;drone;R1A;Pala bağlantı tutucusu;CFRP;P0415;32.75;0.0;489.0
+1029;drone;R1A;Sıkma cıvatası başı;Ti-6Al-4V;P0416;29.0;0.0;492.4
+1030;drone;R1A;Emniyet somunu;17-4 PH;P0417;29.0;0.0;485.6
+1031;drone;R1A;Sıkma cıvatası başı;Ti-6Al-4V;P0416;36.0;0.0;492.4
+1032;drone;R1A;Emniyet somunu;17-4 PH;P0417;36.0;0.0;485.6
+1033;drone;R1A;Hatve kolu;Turuncu anodize Al;P0418;13.5;5.75;489.0
+1034;drone;R1A;Mafsal gözü;Ti-6Al-4V;P0419;13.5;8.0;487.3
+1035;drone;R1T;Hareket çubuğu;CFRP;P0420;13.5;8.0;482.195
+1036;drone;R1T;Alt mafsal;Ti-6Al-4V;P0421;13.5;8.0;477.1
+1037;drone;R1B;Hatve mili;Ti-6Al-4V;P0410;-17.75;0.0;489.0
+1038;drone;R1B;Kol burcu;Al 6061-T6;P0411;-13.5;0.0;489.0
+1039;drone;ROT1;Çiftli yatak yuvası;Al 6061-T6;P0412;-20.5;0.0;489.0
+1040;drone;ROT1;Kök rulmanı;17-4 PH;P0413;-17.25;0.0;489.0
+1041;drone;ROT1;Kök rulmanı;17-4 PH;P0413;-23.75;0.0;489.0
+1042;drone;ROT1;Göbek omzu;Al 6061-T6;P0414;-14.85;0.0;493.1
+1043;drone;R1B;Pala bağlantı tutucusu;CFRP;P0415;-32.75;0.0;489.0
+1044;drone;R1B;Sıkma cıvatası başı;Ti-6Al-4V;P0416;-29.0;0.0;492.4
+1045;drone;R1B;Emniyet somunu;17-4 PH;P0417;-29.0;0.0;485.6
+1046;drone;R1B;Sıkma cıvatası başı;Ti-6Al-4V;P0416;-36.0;0.0;492.4
+1047;drone;R1B;Emniyet somunu;17-4 PH;P0417;-36.0;0.0;485.6
+1048;drone;R1B;Hatve kolu;Turuncu anodize Al;P0418;-13.5;-5.75;489.0
+1049;drone;R1B;Mafsal gözü;Ti-6Al-4V;P0419;-13.5;-8.0;487.3
+1050;drone;R1T;Hareket çubuğu;CFRP;P0420;-13.5;-8.0;482.195
+1051;drone;R1T;Alt mafsal;Ti-6Al-4V;P0421;-13.5;-8.0;477.1
+1052;drone;UAV;Tahrik ve servo dayanağı;CFRP;P0392;0.0;0.0;532.7
+1053;drone;UAV;Motor stator yerleşimi;Siyah anodize Al;P0393;0.0;0.0;538.7
+1054;drone;ROT2;Çan tahrik zarfı;Turuncu anodize Al;P0394;0.0;0.0;539.2
+1055;drone;ROT2;Çan omzu;Al 6061-T6;P0395;0.0;0.0;545.5
+1056;drone;ROT2;Tahrik kovanı;Ti-6Al-4V;P0396;0.0;0.0;553.45
+1057;drone;ROT2;Ana yatak;17-4 PH;P0397;0.0;0.0;546.25
+1058;drone;ROT2;Üst yatak;17-4 PH;P0397;0.0;0.0;560.65
+1059;drone;ROT2;Kanat taşıyıcı;Al 6061-T6;P0398;0.0;0.0;565.05
+1060;drone;ROT2;Kapak halkası;Siyah anodize Al;P0399;0.0;0.0;569.05
+1061;drone;R2T;Döner tabla;Al 6061-T6;P0400;0.0;0.0;551.0
+1062;drone;R2T;Tabla yatak izi;17-4 PH;P0401;0.0;0.0;551.0
+1063;drone;R2S;Kumanda tablası;Turuncu anodize Al;P0402;0.0;0.0;551.0
+1064;drone;UAV;Lineer servo zarfı;Siyah anodize Al;P0403;20.0;0.0;538.7
+1065;drone;UAV;Kılavuz kovanı;Alüminize poliimid MLI;P0404;20.0;0.0;545.0
+1066;drone;R2P0;Servo pistonu;17-4 PH;P0405;20.0;0.0;546.36
+1067;drone;R2P0;Küresel uç zarfı;Ti-6Al-4V;P0406;20.0;0.0;548.85
+1068;drone;UAV;Lineer servo zarfı;Siyah anodize Al;P0403;-10.0;17.321;538.7
+1069;drone;UAV;Kılavuz kovanı;Alüminize poliimid MLI;P0404;-10.0;17.321;545.0
+1070;drone;R2P1;Servo pistonu;17-4 PH;P0405;-10.0;17.321;546.36
+1071;drone;R2P1;Küresel uç zarfı;Ti-6Al-4V;P0406;-10.0;17.321;548.85
+1072;drone;UAV;Lineer servo zarfı;Siyah anodize Al;P0403;-10.0;-17.321;538.7
+1073;drone;UAV;Kılavuz kovanı;Alüminize poliimid MLI;P0404;-10.0;-17.321;545.0
+1074;drone;R2P2;Servo pistonu;17-4 PH;P0405;-10.0;-17.321;546.36
+1075;drone;R2P2;Küresel uç zarfı;Ti-6Al-4V;P0406;-10.0;-17.321;548.85
+1076;drone;R2S;Çatal dili;Ti-6Al-4V;P0407;-23.95;0.0;551.0
+1077;drone;UAV;Çatal kolu;Al 6061-T6;P0408;-24.45;-1.55;542.5
+1078;drone;UAV;Çatal kolu;Al 6061-T6;P0408;-24.45;1.55;542.5
+1079;drone;UAV;Çatal mesnedi;Al 6061-T6;P0409;-24.8;0.0;532.5
+1080;drone;R2A;Hatve mili;Ti-6Al-4V;P0410;17.75;0.0;565.0
+1081;drone;R2A;Kol burcu;Al 6061-T6;P0411;13.5;0.0;565.0
+1082;drone;ROT2;Çiftli yatak yuvası;Al 6061-T6;P0412;20.5;0.0;565.0
+1083;drone;ROT2;Kök rulmanı;17-4 PH;P0413;17.25;0.0;565.0
+1084;drone;ROT2;Kök rulmanı;17-4 PH;P0413;23.75;0.0;565.0
+1085;drone;ROT2;Göbek omzu;Al 6061-T6;P0414;14.85;0.0;569.1
+1086;drone;R2A;Pala bağlantı tutucusu;CFRP;P0415;32.75;0.0;565.0
+1087;drone;R2A;Sıkma cıvatası başı;Ti-6Al-4V;P0416;29.0;0.0;568.4
+1088;drone;R2A;Emniyet somunu;17-4 PH;P0417;29.0;0.0;561.6
+1089;drone;R2A;Sıkma cıvatası başı;Ti-6Al-4V;P0416;36.0;0.0;568.4
+1090;drone;R2A;Emniyet somunu;17-4 PH;P0417;36.0;0.0;561.6
+1091;drone;R2A;Hatve kolu;Turuncu anodize Al;P0418;13.5;-5.75;565.0
+1092;drone;R2A;Mafsal gözü;Ti-6Al-4V;P0419;13.5;-8.0;563.3
+1093;drone;R2T;Hareket çubuğu;CFRP;P0420;13.5;-8.0;558.195
+1094;drone;R2T;Alt mafsal;Ti-6Al-4V;P0421;13.5;-8.0;553.1
+1095;drone;R2B;Hatve mili;Ti-6Al-4V;P0410;-17.75;0.0;565.0
+1096;drone;R2B;Kol burcu;Al 6061-T6;P0411;-13.5;0.0;565.0
+1097;drone;ROT2;Çiftli yatak yuvası;Al 6061-T6;P0412;-20.5;0.0;565.0
+1098;drone;ROT2;Kök rulmanı;17-4 PH;P0413;-17.25;0.0;565.0
+1099;drone;ROT2;Kök rulmanı;17-4 PH;P0413;-23.75;0.0;565.0
+1100;drone;ROT2;Göbek omzu;Al 6061-T6;P0414;-14.85;0.0;569.1
+1101;drone;R2B;Pala bağlantı tutucusu;CFRP;P0415;-32.75;0.0;565.0
+1102;drone;R2B;Sıkma cıvatası başı;Ti-6Al-4V;P0416;-29.0;0.0;568.4
+1103;drone;R2B;Emniyet somunu;17-4 PH;P0417;-29.0;0.0;561.6
+1104;drone;R2B;Sıkma cıvatası başı;Ti-6Al-4V;P0416;-36.0;0.0;568.4
+1105;drone;R2B;Emniyet somunu;17-4 PH;P0417;-36.0;0.0;561.6
+1106;drone;R2B;Hatve kolu;Turuncu anodize Al;P0418;-13.5;5.75;565.0
+1107;drone;R2B;Mafsal gözü;Ti-6Al-4V;P0419;-13.5;8.0;563.3
+1108;drone;R2T;Hareket çubuğu;CFRP;P0420;-13.5;8.0;558.195
+1109;drone;R2T;Alt mafsal;Ti-6Al-4V;P0421;-13.5;8.0;553.1
+1110;drone;UAV;Panel adaptörü;Al 6061-T6 / beyaz kaplama;P0422;0.0;0.0;600.5
+1111;drone;UAV;Panel arkalığı;CFRP;P0423;0.0;0.0;609.5
+1112;drone;UAV;Merkez bağlantısı;Siyah anodize Al;P0424;0.0;0.0;614.5
+1113;drone;UAV;Fotovoltaik dizi;III-V güneş hücresi;P0425;-80.0;-40.0;613.0
+1114;drone;UAV;Güneş hücresi;III-V güneş hücresi;P0426;-10.0;-50.0;613.0
+1115;drone;UAV;Fotovoltaik dizi;III-V güneş hücresi;P0425;-80.0;40.0;613.0
+1116;drone;UAV;Güneş hücresi;III-V güneş hücresi;P0426;-10.0;50.0;613.0
+1117;drone;UAV;Akım toplayıcı;Alüminize poliimid MLI;P0427;-51.0;0.0;614.2
+1118;drone;UAV;Akım toplayıcı;Alüminize poliimid MLI;P0427;-80.0;0.0;614.2
+1119;drone;UAV;Akım toplayıcı;Alüminize poliimid MLI;P0427;-109.0;0.0;614.2
+1120;drone;UAV;Fotovoltaik dizi;III-V güneş hücresi;P0425;80.0;-40.0;613.0
+1121;drone;UAV;Güneş hücresi;III-V güneş hücresi;P0426;10.0;-50.0;613.0
+1122;drone;UAV;Fotovoltaik dizi;III-V güneş hücresi;P0425;80.0;40.0;613.0
+1123;drone;UAV;Güneş hücresi;III-V güneş hücresi;P0426;10.0;50.0;613.0
+1124;drone;UAV;Akım toplayıcı;Alüminize poliimid MLI;P0427;51.0;0.0;614.2
+1125;drone;UAV;Akım toplayıcı;Alüminize poliimid MLI;P0427;80.0;0.0;614.2
+1126;drone;UAV;Akım toplayıcı;Alüminize poliimid MLI;P0427;109.0;0.0;614.2
+1127;drone;R1B;Pala kesimi 1;CFRP;P0428;-74.0;0.225;489.734
+1128;drone;R1B;Pala kesimi 2;CFRP;P0429;-165.5;0.327;490.222
+1129;drone;R1B;Pala kesimi 3;CFRP;P0430;-311.5;0.288;490.355
+1130;drone;R1B;Pala kesimi 4;CFRP;P0431;-478.0;0.199;490.127
+1131;drone;R1B;Pala kesimi 5;Turuncu anodize Al;P0432;-598.0;0.115;489.82
+1132;drone;R1A;Pala kesimi 1;CFRP;P0433;74.0;-0.225;489.734
+1133;drone;R1A;Pala kesimi 2;CFRP;P0434;165.5;-0.327;490.222
+1134;drone;R1A;Pala kesimi 3;CFRP;P0435;311.5;-0.288;490.355
+1135;drone;R1A;Pala kesimi 4;CFRP;P0436;478.0;-0.199;490.127
+1136;drone;R1A;Pala kesimi 5;Turuncu anodize Al;P0437;598.0;-0.115;489.82
+1137;drone;R2B;Pala kesimi 1;CFRP;P0438;-74.0;-0.225;565.734
+1138;drone;R2B;Pala kesimi 2;CFRP;P0439;-165.5;-0.327;566.222
+1139;drone;R2B;Pala kesimi 3;CFRP;P0440;-311.5;-0.288;566.355
+1140;drone;R2B;Pala kesimi 4;CFRP;P0441;-478.0;-0.199;566.127
+1141;drone;R2B;Pala kesimi 5;Turuncu anodize Al;P0442;-598.0;-0.115;565.82
+1142;drone;R2A;Pala kesimi 1;CFRP;P0443;74.0;0.225;565.734
+1143;drone;R2A;Pala kesimi 2;CFRP;P0444;165.5;0.327;566.222
+1144;drone;R2A;Pala kesimi 3;CFRP;P0445;311.5;0.288;566.355
+1145;drone;R2A;Pala kesimi 4;CFRP;P0446;478.0;0.199;566.127
+1146;drone;R2A;Pala kesimi 5;Turuncu anodize Al;P0447;598.0;0.115;565.82
+1147;sky;SKY;Yan kiriş;Al 6061-T6 / beyaz kaplama;P0448;0.0;-860.0;2150.0
+1148;sky;SKY;Ön arka travers;Al 6061-T6 / beyaz kaplama;P0449;-1060.0;0.0;2150.0
+1149;sky;SKY;Tank yatağı iç boyuna kiriş;CFRP;P0450;0.0;-285.0;2150.0
+1150;sky;SKY;Köşe emniyet levhası;Turuncu anodize Al;P0451;-1010.0;-860.0;2206.0
+1151;sky;SKY;Köşe bağlantı başı;17-4 PH;P0452;-960.0;-860.0;2219.0
+1152;sky;SKY;Köşe bağlantı başı;17-4 PH;P0452;-1060.0;-860.0;2219.0
+1153;sky;SKY;Eğik motor tablası;Ti-6Al-4V;P0453;-1040.0;-1191.296;2065.689
+1154;sky;SKY;Motor yatağı payandası;Al 6061-T6;P0454;-856.0;-992.522;2093.609
+1155;sky;SKY;Motor yatağı payandası;Al 6061-T6;P0454;-1064.0;-992.522;2093.609
+1156;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0455;-890.0;-1297.671;1668.693
+1157;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0456;-890.0;-1287.836;1705.399
+1158;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0457;-890.0;-1272.565;1762.388
+1159;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0458;-890.0;-1257.295;1819.378
+1160;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0459;-890.0;-1243.836;1869.606
+1161;sky;SKY;Motor koruması;Al 6061-T6;P0460;-890.0;-1224.942;1940.118
+1162;sky;SKY;İtki ölçüm bileziği;Turuncu anodize Al;P0461;-890.0;-1209.413;1998.074
+1163;sky;SKY;Motor üst flanşı;Siyah anodize Al;P0462;-890.0;-1202.943;2022.222
+1164;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0455;-1190.0;-1297.671;1668.693
+1165;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0456;-1190.0;-1287.836;1705.399
+1166;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0457;-1190.0;-1272.565;1762.388
+1167;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0458;-1190.0;-1257.295;1819.378
+1168;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0459;-1190.0;-1243.836;1869.606
+1169;sky;SKY;Motor koruması;Al 6061-T6;P0460;-1190.0;-1224.942;1940.118
+1170;sky;SKY;İtki ölçüm bileziği;Turuncu anodize Al;P0461;-1190.0;-1209.413;1998.074
+1171;sky;SKY;Motor üst flanşı;Siyah anodize Al;P0462;-1190.0;-1202.943;2022.222
+1172;sky;SKY;Köşe emniyet levhası;Turuncu anodize Al;P0451;1010.0;-860.0;2206.0
+1173;sky;SKY;Köşe bağlantı başı;17-4 PH;P0452;960.0;-860.0;2219.0
+1174;sky;SKY;Köşe bağlantı başı;17-4 PH;P0452;1060.0;-860.0;2219.0
+1175;sky;SKY;Eğik motor tablası;Ti-6Al-4V;P0453;1040.0;-1191.296;2065.689
+1176;sky;SKY;Motor yatağı payandası;Al 6061-T6;P0463;856.0;-992.522;2093.609
+1177;sky;SKY;Motor yatağı payandası;Al 6061-T6;P0463;1064.0;-992.522;2093.609
+1178;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0455;890.0;-1297.671;1668.693
+1179;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0456;890.0;-1287.836;1705.399
+1180;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0457;890.0;-1272.565;1762.388
+1181;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0458;890.0;-1257.295;1819.378
+1182;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0459;890.0;-1243.836;1869.606
+1183;sky;SKY;Motor koruması;Al 6061-T6;P0460;890.0;-1224.942;1940.118
+1184;sky;SKY;İtki ölçüm bileziği;Turuncu anodize Al;P0461;890.0;-1209.413;1998.074
+1185;sky;SKY;Motor üst flanşı;Siyah anodize Al;P0462;890.0;-1202.943;2022.222
+1186;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0455;1190.0;-1297.671;1668.693
+1187;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0456;1190.0;-1287.836;1705.399
+1188;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0457;1190.0;-1272.565;1762.388
+1189;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0458;1190.0;-1257.295;1819.378
+1190;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0459;1190.0;-1243.836;1869.606
+1191;sky;SKY;Motor koruması;Al 6061-T6;P0460;1190.0;-1224.942;1940.118
+1192;sky;SKY;İtki ölçüm bileziği;Turuncu anodize Al;P0461;1190.0;-1209.413;1998.074
+1193;sky;SKY;Motor üst flanşı;Siyah anodize Al;P0462;1190.0;-1202.943;2022.222
+1194;sky;SKY;Tank dış ısıl örtüsü;Alüminize poliimid MLI;P0464;0.0;-565.0;2468.0
+1195;sky;SKY;Tank uç koruması;Alüminize poliimid MLI;P0465;-589.5;-565.0;2468.0
+1196;sky;SKY;Tank uç kapağı;Siyah anodize Al;P0466;-651.0;-565.0;2468.0
+1197;sky;SKY;Çevresel tank bağı;Al 6061-T6 / beyaz kaplama;P0467;-307.5;-565.0;2468.0
+1198;sky;SKY;Tank alt sehpası;Al 6061-T6;P0468;-307.5;-567.0;2205.0
+1199;sky;SKY;Tank yan dayanağı;Ti-6Al-4V;P0469;-307.5;-835.5;2339.0
+1200;sky;SKY;Tank iç dayanağı;Ti-6Al-4V;P0469;-307.5;-294.5;2339.0
+1201;sky;SKY;Motor telemetri kablosu;Poliimid izolasyon / Cu;P0470;-804.5;-860.0;2092.0
+1202;sky;SKY;Kabuk geçişi;Siyah anodize Al;P0471;-580.0;-860.0;2080.0
+1203;sky;SKY;Tank uç koruması;Alüminize poliimid MLI;P0465;589.5;-565.0;2468.0
+1204;sky;SKY;Tank uç kapağı;Siyah anodize Al;P0466;651.0;-565.0;2468.0
+1205;sky;SKY;Çevresel tank bağı;Al 6061-T6 / beyaz kaplama;P0467;307.5;-565.0;2468.0
+1206;sky;SKY;Tank alt sehpası;Al 6061-T6;P0468;307.5;-567.0;2205.0
+1207;sky;SKY;Tank yan dayanağı;Ti-6Al-4V;P0469;307.5;-835.5;2339.0
+1208;sky;SKY;Tank iç dayanağı;Ti-6Al-4V;P0469;307.5;-294.5;2339.0
+1209;sky;SKY;Motor telemetri kablosu;Poliimid izolasyon / Cu;P0470;804.5;-860.0;2092.0
+1210;sky;SKY;Kabuk geçişi;Siyah anodize Al;P0471;580.0;-860.0;2080.0
+1211;sky;SKY;Radar kaseti;Siyah anodize Al;P0472;0.0;-860.0;2045.0
+1212;sky;SKY;İrtifa radarı;Al 6061-T6 / beyaz kaplama;P0473;66.0;-860.0;1967.0
+1213;sky;SKY;Çevre optiği;Al 6061-T6;P0474;-102.0;-860.0;1962.0
+1214;sky;SKY;Kontrast merceği;Kaplamalı silis;P0475;-102.0;-860.0;1929.0
+1215;sky;SKY;Yan kiriş;Al 6061-T6 / beyaz kaplama;P0448;0.0;860.0;2150.0
+1216;sky;SKY;Ön arka travers;Al 6061-T6 / beyaz kaplama;P0449;1060.0;0.0;2150.0
+1217;sky;SKY;Tank yatağı iç boyuna kiriş;CFRP;P0450;0.0;285.0;2150.0
+1218;sky;SKY;Köşe emniyet levhası;Turuncu anodize Al;P0451;-1010.0;860.0;2206.0
+1219;sky;SKY;Köşe bağlantı başı;17-4 PH;P0452;-960.0;860.0;2219.0
+1220;sky;SKY;Köşe bağlantı başı;17-4 PH;P0452;-1060.0;860.0;2219.0
+1221;sky;SKY;Eğik motor tablası;Ti-6Al-4V;P0453;-1040.0;1191.296;2065.689
+1222;sky;SKY;Motor yatağı payandası;Al 6061-T6;P0476;-856.0;992.522;2093.609
+1223;sky;SKY;Motor yatağı payandası;Al 6061-T6;P0476;-1064.0;992.522;2093.609
+1224;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0455;-890.0;1297.671;1668.693
+1225;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0456;-890.0;1287.836;1705.399
+1226;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0457;-890.0;1272.565;1762.388
+1227;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0458;-890.0;1257.295;1819.378
+1228;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0459;-890.0;1243.836;1869.606
+1229;sky;SKY;Motor koruması;Al 6061-T6;P0460;-890.0;1224.942;1940.118
+1230;sky;SKY;İtki ölçüm bileziği;Turuncu anodize Al;P0461;-890.0;1209.413;1998.074
+1231;sky;SKY;Motor üst flanşı;Siyah anodize Al;P0462;-890.0;1202.943;2022.222
+1232;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0455;-1190.0;1297.671;1668.693
+1233;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0456;-1190.0;1287.836;1705.399
+1234;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0457;-1190.0;1272.565;1762.388
+1235;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0458;-1190.0;1257.295;1819.378
+1236;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0459;-1190.0;1243.836;1869.606
+1237;sky;SKY;Motor koruması;Al 6061-T6;P0460;-1190.0;1224.942;1940.118
+1238;sky;SKY;İtki ölçüm bileziği;Turuncu anodize Al;P0461;-1190.0;1209.413;1998.074
+1239;sky;SKY;Motor üst flanşı;Siyah anodize Al;P0462;-1190.0;1202.943;2022.222
+1240;sky;SKY;Köşe emniyet levhası;Turuncu anodize Al;P0451;1010.0;860.0;2206.0
+1241;sky;SKY;Köşe bağlantı başı;17-4 PH;P0452;960.0;860.0;2219.0
+1242;sky;SKY;Köşe bağlantı başı;17-4 PH;P0452;1060.0;860.0;2219.0
+1243;sky;SKY;Eğik motor tablası;Ti-6Al-4V;P0453;1040.0;1191.296;2065.689
+1244;sky;SKY;Motor yatağı payandası;Al 6061-T6;P0477;856.0;992.522;2093.609
+1245;sky;SKY;Motor yatağı payandası;Al 6061-T6;P0477;1064.0;992.522;2093.609
+1246;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0455;890.0;1297.671;1668.693
+1247;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0456;890.0;1287.836;1705.399
+1248;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0457;890.0;1272.565;1762.388
+1249;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0458;890.0;1257.295;1819.378
+1250;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0459;890.0;1243.836;1869.606
+1251;sky;SKY;Motor koruması;Al 6061-T6;P0460;890.0;1224.942;1940.118
+1252;sky;SKY;İtki ölçüm bileziği;Turuncu anodize Al;P0461;890.0;1209.413;1998.074
+1253;sky;SKY;Motor üst flanşı;Siyah anodize Al;P0462;890.0;1202.943;2022.222
+1254;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0455;1190.0;1297.671;1668.693
+1255;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0456;1190.0;1287.836;1705.399
+1256;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0457;1190.0;1272.565;1762.388
+1257;sky;SKY;Açık çan kademesi;Ti-6Al-4V;P0458;1190.0;1257.295;1819.378
+1258;sky;SKY;Açık çan kademesi;Siyah anodize Al;P0459;1190.0;1243.836;1869.606
+1259;sky;SKY;Motor koruması;Al 6061-T6;P0460;1190.0;1224.942;1940.118
+1260;sky;SKY;İtki ölçüm bileziği;Turuncu anodize Al;P0461;1190.0;1209.413;1998.074
+1261;sky;SKY;Motor üst flanşı;Siyah anodize Al;P0462;1190.0;1202.943;2022.222
+1262;sky;SKY;Tank dış ısıl örtüsü;Alüminize poliimid MLI;P0464;0.0;565.0;2468.0
+1263;sky;SKY;Tank uç koruması;Alüminize poliimid MLI;P0465;-589.5;565.0;2468.0
+1264;sky;SKY;Tank uç kapağı;Siyah anodize Al;P0466;-651.0;565.0;2468.0
+1265;sky;SKY;Çevresel tank bağı;Al 6061-T6 / beyaz kaplama;P0467;-307.5;565.0;2468.0
+1266;sky;SKY;Tank alt sehpası;Al 6061-T6;P0468;-307.5;567.0;2205.0
+1267;sky;SKY;Tank yan dayanağı;Ti-6Al-4V;P0469;-307.5;835.5;2339.0
+1268;sky;SKY;Tank iç dayanağı;Ti-6Al-4V;P0469;-307.5;294.5;2339.0
+1269;sky;SKY;Motor telemetri kablosu;Poliimid izolasyon / Cu;P0470;-804.5;860.0;2092.0
+1270;sky;SKY;Kabuk geçişi;Siyah anodize Al;P0471;-580.0;860.0;2080.0
+1271;sky;SKY;Tank uç koruması;Alüminize poliimid MLI;P0465;589.5;565.0;2468.0
+1272;sky;SKY;Tank uç kapağı;Siyah anodize Al;P0466;651.0;565.0;2468.0
+1273;sky;SKY;Çevresel tank bağı;Al 6061-T6 / beyaz kaplama;P0467;307.5;565.0;2468.0
+1274;sky;SKY;Tank alt sehpası;Al 6061-T6;P0468;307.5;567.0;2205.0
+1275;sky;SKY;Tank yan dayanağı;Ti-6Al-4V;P0469;307.5;835.5;2339.0
+1276;sky;SKY;Tank iç dayanağı;Ti-6Al-4V;P0469;307.5;294.5;2339.0
+1277;sky;SKY;Motor telemetri kablosu;Poliimid izolasyon / Cu;P0470;804.5;860.0;2092.0
+1278;sky;SKY;Kabuk geçişi;Siyah anodize Al;P0471;580.0;860.0;2080.0
+1279;sky;SKY;Radar kaseti;Siyah anodize Al;P0472;0.0;860.0;2045.0
+1280;sky;SKY;İrtifa radarı;Al 6061-T6 / beyaz kaplama;P0473;66.0;860.0;1967.0
+1281;sky;SKY;Çevre optiği;Al 6061-T6;P0474;-102.0;860.0;1962.0
+1282;sky;SKY;Kontrast merceği;Kaplamalı silis;P0475;-102.0;860.0;1929.0
+1283;sky;SKY;Askı ana mesnedi;Al 6061-T6;P0478;835.0;-566.25;2150.0
+1284;sky;DR0;Tambur flanşı;Ti-6Al-4V;P0479;835.0;-688.0;1960.0
+1285;sky;SKY;Tambur yatağı;Al 6061-T6 / beyaz kaplama;P0480;835.0;-714.0;2055.0
+1286;sky;SKY;Tambur rulmanı;Siyah anodize Al;P0481;835.0;-714.0;1960.0
+1287;sky;DR0;Tambur flanşı;Ti-6Al-4V;P0479;835.0;-552.0;1960.0
+1288;sky;SKY;Tambur yatağı;Al 6061-T6 / beyaz kaplama;P0480;835.0;-526.0;2055.0
+1289;sky;SKY;Tambur rulmanı;Siyah anodize Al;P0481;835.0;-526.0;1960.0
+1290;sky;DR0;Tambur;Al 6061-T6;P0482;835.0;-620.0;1960.0
+1291;sky;DR0;Fren mili;17-4 PH;P0483;835.0;-620.0;1960.0
+1292;sky;SKY;Fren paketi;Turuncu anodize Al;P0484;835.0;-477.0;1960.0
+1293;sky;SKY;Yük izleme bileziği;Siyah anodize Al;P0485;760.0;-620.0;1845.0
+1294;sky;SKY;Tambur çıkışı;Poliimid izolasyon / Cu;P0486;760.0;-620.0;1895.0
+1295;sky;SKY;Kılavuz omzu;Ti-6Al-4V;P0487;717.0;-620.0;1965.0
+1296;sky;LINES;Yük halatı;Poliimid izolasyon / Cu;P0488;760.0;-620.0;1520.0
+1297;sky;LINES;Fırdöndü gözü;Ti-6Al-4V;P0489;760.0;-620.0;1180.0
+1298;sky;SKY;Askı ana mesnedi;Al 6061-T6;P0478;835.0;566.25;2150.0
+1299;sky;DR1;Tambur flanşı;Ti-6Al-4V;P0479;835.0;552.0;1960.0
+1300;sky;SKY;Tambur yatağı;Al 6061-T6 / beyaz kaplama;P0480;835.0;526.0;2055.0
+1301;sky;SKY;Tambur rulmanı;Siyah anodize Al;P0481;835.0;526.0;1960.0
+1302;sky;DR1;Tambur flanşı;Ti-6Al-4V;P0479;835.0;688.0;1960.0
+1303;sky;SKY;Tambur yatağı;Al 6061-T6 / beyaz kaplama;P0480;835.0;714.0;2055.0
+1304;sky;SKY;Tambur rulmanı;Siyah anodize Al;P0481;835.0;714.0;1960.0
+1305;sky;DR1;Tambur;Al 6061-T6;P0482;835.0;620.0;1960.0
+1306;sky;DR1;Fren mili;17-4 PH;P0483;835.0;620.0;1960.0
+1307;sky;SKY;Fren paketi;Turuncu anodize Al;P0484;835.0;763.0;1960.0
+1308;sky;SKY;Yük izleme bileziği;Siyah anodize Al;P0485;760.0;620.0;1845.0
+1309;sky;SKY;Tambur çıkışı;Poliimid izolasyon / Cu;P0486;760.0;620.0;1895.0
+1310;sky;SKY;Kılavuz omzu;Ti-6Al-4V;P0487;717.0;620.0;1965.0
+1311;sky;LINES;Yük halatı;Poliimid izolasyon / Cu;P0488;760.0;620.0;1520.0
+1312;sky;LINES;Fırdöndü gözü;Ti-6Al-4V;P0489;760.0;620.0;1180.0
+1313;sky;SKY;Arka askı mesnedi;Al 6061-T6;P0490;-775.0;0.0;2150.0
+1314;sky;DR2;Tambur flanşı;Ti-6Al-4V;P0479;-775.0;-68.0;1960.0
+1315;sky;SKY;Tambur yatağı;Al 6061-T6 / beyaz kaplama;P0480;-775.0;-94.0;2055.0
+1316;sky;SKY;Tambur rulmanı;Siyah anodize Al;P0481;-775.0;-94.0;1960.0
+1317;sky;DR2;Tambur flanşı;Ti-6Al-4V;P0479;-775.0;68.0;1960.0
+1318;sky;SKY;Tambur yatağı;Al 6061-T6 / beyaz kaplama;P0480;-775.0;94.0;2055.0
+1319;sky;SKY;Tambur rulmanı;Siyah anodize Al;P0481;-775.0;94.0;1960.0
+1320;sky;DR2;Tambur;Al 6061-T6;P0482;-775.0;0.0;1960.0
+1321;sky;DR2;Fren mili;17-4 PH;P0483;-775.0;0.0;1960.0
+1322;sky;SKY;Fren paketi;Turuncu anodize Al;P0484;-775.0;143.0;1960.0
+1323;sky;SKY;Yük izleme bileziği;Siyah anodize Al;P0485;-850.0;0.0;1845.0
+1324;sky;SKY;Tambur çıkışı;Poliimid izolasyon / Cu;P0486;-850.0;0.0;1895.0
+1325;sky;SKY;Kılavuz omzu;Ti-6Al-4V;P0487;-893.0;0.0;1965.0
+1326;sky;LINES;Yük halatı;Poliimid izolasyon / Cu;P0488;-850.0;0.0;1520.0
+1327;sky;LINES;Fırdöndü gözü;Ti-6Al-4V;P0489;-850.0;0.0;1180.0
+1328;sky;LINES;Elektrik göbek hattı;Turuncu anodize Al;P0491;-850.0;100.0;1470.0
+1329;sky;LINES;Göbek hattı fişi;Siyah anodize Al;P0492;-850.0;100.0;1105.0
+1330;sky;SKY;Göbek hattı freni;Turuncu anodize Al;P0493;-850.0;100.0;1965.0
+1331;sky;SKY;İniş bilgisayarı kaidesi;CFRP;P0494;0.0;0.0;2212.0
+1332;sky;SKY;İniş bilgisayarı;Al 6061-T6 / beyaz kaplama;P0495;0.0;0.0;2298.0
+1333;sky;SKY;Bağımsız ölçüm birimi;Siyah anodize Al;P0496;-130.0;0.0;2400.0
+1334;sky;SKY;IMU hizalama noktası;Turuncu anodize Al;P0497;-130.0;0.0;2431.0
+1335;sky;SKY;Bağımsız ölçüm birimi;Siyah anodize Al;P0496;130.0;0.0;2400.0
+1336;sky;SKY;IMU hizalama noktası;Turuncu anodize Al;P0497;130.0;0.0;2431.0
+1337;sky;SKY;Radyatör kanadı;Al 6061-T6;P0498;-225.0;-175.0;2298.0
+1338;sky;SKY;Radyatör kanadı;Al 6061-T6;P0498;-225.0;-105.0;2298.0
+1339;sky;SKY;Radyatör kanadı;Al 6061-T6;P0498;-225.0;-35.0;2298.0
+1340;sky;SKY;Radyatör kanadı;Al 6061-T6;P0498;-225.0;35.0;2298.0
+1341;sky;SKY;Radyatör kanadı;Al 6061-T6;P0498;-225.0;105.0;2298.0
+1342;sky;SKY;Radyatör kanadı;Al 6061-T6;P0498;-225.0;175.0;2298.0
