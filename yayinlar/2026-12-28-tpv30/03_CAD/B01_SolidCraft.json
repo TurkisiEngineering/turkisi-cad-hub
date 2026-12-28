@@ -1,0 +1,483 @@
+[
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Nominal",
+   "value": 30
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Etkin",
+   "value": 840
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "KovanDis",
+   "value": 70
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Flans",
+   "value": 130
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Hatve",
+   "value": 30
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "KokGiris",
+   "value": 20.92
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "KokCikis",
+   "value": 26.52
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "Tepe",
+   "value": 29.92
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Kovan arka",
+   "axis": "X",
+   "diameter": "KovanDis",
+   "height": 14,
+   "base": [
+    -40,
+    0,
+    0
+   ],
+   "operation": "new_component",
+   "body_name": "B01",
+   "component_name": "Barrel"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tespit kanalı",
+   "axis": "X",
+   "diameter": 64,
+   "height": 10,
+   "base": [
+    -26,
+    0,
+    0
+   ],
+   "operation": "join",
+   "targets": [
+    "B01"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Kovan gövdesi",
+   "axis": "X",
+   "diameter": "KovanDis",
+   "height": "Etkin+26",
+   "base": [
+    -16,
+    0,
+    0
+   ],
+   "operation": "join",
+   "targets": [
+    "B01"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Kafa flanşı",
+   "axis": "X",
+   "diameter": "Flans",
+   "height": 20,
+   "base": [
+    "Etkin+10",
+    0,
+    0
+   ],
+   "operation": "join",
+   "targets": [
+    "B01"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Honlu geçiş",
+   "axis": "X",
+   "diameter": "Nominal",
+   "height": "Etkin+72",
+   "base": [
+    -41,
+    0,
+    0
+   ],
+   "operation": "cut",
+   "targets": [
+    "B01"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    "Etkin+11",
+    -35.35533905932738,
+    -35.35533905932738
+   ],
+   "axis": "X",
+   "name": "M12 flanş",
+   "diameter": 10.2,
+   "height": 20,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    "Etkin+11",
+    -35.35533905932738,
+    35.35533905932738
+   ],
+   "axis": "X",
+   "name": "M12 flanş",
+   "diameter": 10.2,
+   "height": 20,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    "Etkin+11",
+    35.35533905932738,
+    -35.35533905932738
+   ],
+   "axis": "X",
+   "name": "M12 flanş",
+   "diameter": 10.2,
+   "height": 20,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    "Etkin+11",
+    35.35533905932738,
+    35.35533905932738
+   ],
+   "axis": "X",
+   "name": "M12 flanş",
+   "diameter": 10.2,
+   "height": 20,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    162,
+    0,
+    "KovanDis/2-14"
+   ],
+   "axis": "Z",
+   "name": "K sensör 162 Z",
+   "diameter": 5,
+   "height": 15,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    162,
+    0,
+    "KovanDis/2-10"
+   ],
+   "axis": "Z",
+   "name": "K sensör 162 Z",
+   "diameter": 8.8,
+   "height": 11,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    162,
+    "KovanDis/2-14",
+    0
+   ],
+   "axis": "Y",
+   "name": "K sensör 162 Y",
+   "diameter": 5,
+   "height": 15,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    162,
+    "KovanDis/2-10",
+    0
+   ],
+   "axis": "Y",
+   "name": "K sensör 162 Y",
+   "diameter": 8.8,
+   "height": 11,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    412,
+    0,
+    "KovanDis/2-14"
+   ],
+   "axis": "Z",
+   "name": "K sensör 412 Z",
+   "diameter": 5,
+   "height": 15,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    412,
+    0,
+    "KovanDis/2-10"
+   ],
+   "axis": "Z",
+   "name": "K sensör 412 Z",
+   "diameter": 8.8,
+   "height": 11,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    412,
+    "KovanDis/2-14",
+    0
+   ],
+   "axis": "Y",
+   "name": "K sensör 412 Y",
+   "diameter": 5,
+   "height": 15,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    412,
+    "KovanDis/2-10",
+    0
+   ],
+   "axis": "Y",
+   "name": "K sensör 412 Y",
+   "diameter": 8.8,
+   "height": 11,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    662,
+    0,
+    "KovanDis/2-14"
+   ],
+   "axis": "Z",
+   "name": "K sensör 662 Z",
+   "diameter": 5,
+   "height": 15,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    662,
+    0,
+    "KovanDis/2-10"
+   ],
+   "axis": "Z",
+   "name": "K sensör 662 Z",
+   "diameter": 8.8,
+   "height": 11,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    662,
+    "KovanDis/2-14",
+    0
+   ],
+   "axis": "Y",
+   "name": "K sensör 662 Y",
+   "diameter": 5,
+   "height": 15,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "base": [
+    662,
+    "KovanDis/2-10",
+    0
+   ],
+   "axis": "Y",
+   "name": "K sensör 662 Y",
+   "diameter": 8.8,
+   "height": 11,
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "corner": [
+    6,
+    -11,
+    0
+   ],
+   "length": 48,
+   "width": 22,
+   "height": 60,
+   "name": "Besleme ağzı",
+   "targets": [
+    "B01"
+   ],
+   "operation": "cut"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Boğaz R5",
+   "body": "B01",
+   "edges": [
+    [
+     6,
+     -11,
+     20
+    ],
+    [
+     6,
+     11,
+     20
+    ],
+    [
+     54,
+     -11,
+     20
+    ],
+    [
+     54,
+     11,
+     20
+    ]
+   ],
+   "radius": 5
+  }
+ }
+]

@@ -1,0 +1,29 @@
+﻿Test;Uyarım;Proses davranışı;Bağımsız kontrol veya kilit;Kabul kanıtı;Durum
+T01;Tüm metal sıcaklıkları hazır tek zon soğuk;Başlama yok sayaç sıfır;Motor izni yok;İzin ve süre kaydı;Bekliyor
+T02;Isıl bekleme sonunda prob kopuşu;Isıtma ve hareket talebi sıfır;Limit probunda STB keser;Yeniden tam süre;Bekliyor
+T03;PT 100 bar;Hız artışı kilit alarm;PS izlemeye devam;Olay zamanı;Bekliyor
+T04;PT 115 bar;Besleme duruş hız duruş ısı talebi yok;PS bağımsız izler;Duruşta tepe basınç kaydı;Bekliyor
+T05;PS 140 bar eşdeğer test;Proses istekleri sıfır;K43 STO K60 K61 aç besleme kes;Hata ve yükselme dahil 163,8 bar altı;Bekliyor
+T06;PT veya PS beslemesi kayıp;Kilitli arıza;PS enerji kaybı bağımsız kesmeli;İzin geri gelmez;Bekliyor
+T07;SSR kapalı komutta akım simülasyonu;Talep sıfır ve kilit;STB ayrı test K60 K61 aç;Her kol akımı sıfır;Bekliyor
+T08;Bant açık devre simülasyonu;PID bloke duruş;STB bağımsız kalır;Z1 diğer iki bandı artırmaz;Bekliyor
+T09;Sıcaklık limit test girişi;Proses duruş;STB kesme K43 kilit;Aşım ölçülür onaylı metal sınırı altında;Bekliyor
+T10;Su sinyali kaybı veya düşük debi;Isı kes besleme kes durdur;Artık ısı gözetimi;Akış dönüşü hareket başlatmaz;Bekliyor
+T11;Ortak fan kaybı veya devir sapması;Üç zonun soğutması kayıp ısı ve besleme kes durdur;Bağımsız STB ve su gözetimi;En sıcak metal geçicisi ve durma süresi;Bekliyor
+T12;E-stop kanalı açılması veya uyumsuzluk;Hareket besleme ısı ve yükleme sıfır;STO ısı kontaktörleri aç besleme kes;Duruş süresi ve kanal tanısı;Bekliyor
+T13;Siper açma isteği;Duruş;Erişim koşulları oluşana dek kilitli;Yeniden kapama hareket başlatmaz;Bekliyor
+T14;K60 veya K61 ayna kontak arızası;Isıtma yok;EDM sıfırlamayı bloke eder;Tek hata kaydı;Bekliyor
+T15;Şebeke veya PLC geri dönüşü;Başlatma silinir;Yerel reset gerekli;Isı ve hareket kendiliğinden başlamaz;Bekliyor
+T16;VFD arızası veya ağ kaybı;Sürücü zaman aşımı ve talepler sıfır;Bağımsız kesme yolu sağlam;Son hız komutu tutulmaz;Bekliyor
+T17;Disk açılma sinyali;Duruş;K43 kesme bakım kilidi;Disk değişimi ve yetkili inceleme öncesi reset yok;Bekliyor
+T18;PT PS sapma veya tork limit aşımı;Hız artışı yok kilitli duruş;Aşırı basınç zinciri ayrı;Eşikler kalibrasyonla doğrulandıktan sonra;Bekliyor
+T19;Sürgü kapanma kanıtı yok;Besleme izni yok;Erişim bloke;Gerçek son eleman ilavesi gerekli;Bekliyor
+T20;Her klapede kapalı veya açık sıkışma;İstek konum debi sapmasında yükü kaldır;Bağımsız metal limitleri etkin;Kalan dallarda doyum ve duruş geçicisi kaydı;Bekliyor
+T21;Kanal tıkanması veya debi sinyali donması;Fan devir kanıtı yetmez kilitli duruş;STB bağımsız kesme testi;Dal debisi ile basınç ve ısı cevabı karşılaştırılır;Bekliyor
+T22;Z2 ve Z3 aynı anda azami talep;Doyumda daha yüksek tork yok;Isı limit zinciri bağımsız;500 ve 750 W eşzamanlı net atım belirsizlik dahil;Bekliyor
+T23;Klapeler 24 V kaybı ve ortak 0–10 V kopuğu;Isı ve besleme iptal duruş;Artık ısı gözetimi ve kilit;Enerji dönüşü kendiliğinden başlama yok;Bekliyor
+T24;Kurutucu 5–7 bar dışı veya düşük kuru hava;Isı izni ve besleme kes duruş;Kurutucu yerel aşırı ısı kesimi bağımsız;Akış ve stok uygunluğu yeniden doğrulanır;Bekliyor
+T25;Kurutma geçmişi eksik veya çiy noktası uygunsuz;Granül aktarımına izin yok;Şüpheli malzeme ayrılır;Parti kaydı ile süre ve nem kanıtı;Bekliyor
+T26;Kurutucu limit veya yüksek seviye;Yükleme iptal ısı arızasında ısı ve besleme kes;Bağımsız aşırı sıcaklık testi;Yerel kesme ve yeni başlatma doğrulaması;Bekliyor
+T27;Kalıp E-stop ve fan servis kapağı testleri;Riskli hareket ve ısı durur;Erişimde fanın da güvenli duruşu;Yeniden başlama yok artık ısı koruması;Bekliyor
+T28;Kurutucu sökme veya enerji izolasyon talebi;Tahrik besleme ısı ve yükleme engellenir;Mekanik destek ve hava basıncı izolasyonu;Elektrik hava ısı ve düşme tehlikeleri kontrolü;Bekliyor
