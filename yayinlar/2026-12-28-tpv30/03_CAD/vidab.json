@@ -1,0 +1,23 @@
+[
+ {
+  "id": "S01",
+  "name": "MİHENK 30 • Proses vidası",
+  "group": "Screw",
+  "color": "#D5DBDF",
+  "material": "1.8550",
+  "process": "CNC helis / ıslah / nitrürleme / taşlama",
+  "interface": "24 AF × 55 baskı mili",
+  "buy": false,
+  "bbox": [
+   -100.0,
+   -14.96,
+   -14.96,
+   850.0,
+   14.96,
+   14.96
+  ],
+  "vol": 482224.31,
+  "valid": true,
+  "solids": 1
+ }
+]

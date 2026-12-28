@@ -1,0 +1,107 @@
+﻿Sistem;Kanal;Etiket;İşlev;Tür veya koşul
+K410;TC0;T1;Z1 PID;K
+K410;TC1;T2;Z2 PID;K
+K410;TC2;T3;Z3 PID;K
+K410;TC3;TH;Kafa PID;K
+K410;TC4;TD;Kalıp PID;K
+K410;TC5;TM;Eriyik;J ya da ayrı izole giriş
+K410;TC6;TF;Boğaz;K
+K410;TC7;TR;Yedek;K
+K411;AI0;PT;Basınç;4–20 mA 0–350 bar
+K411;AI1;PS;İkinci basınç izleme;4–20 mA 0–200 bar
+K411;AI2;TW1;Su giriş;Pt100 vericili 4–20 mA
+K411;AI3;TW2;Su çıkış;Pt100 vericili 4–20 mA
+K40;DI0;STOP;K09 normal stop;NC
+K40;DI1;SAFE;K43 izin kopyası;24 V
+K40;DI2;FLOW;Dönüş suyu;PNP
+K40;DI3;AF1;Z1 hava kanıtı;24 V
+K40;DI4;AF2;Z2 hava kanıtı;24 V
+K40;DI5;AF3;Z3 hava kanıtı;24 V
+K40;DI6;MTH;PTC rölesi;24 V
+K40;DI7;GATE;Sürgü kapalı;ek donanım
+K40;DI8;DRY;LCA S 60 toplu hazır bilgisi;harici izin doğrulaması
+K40;DI9;LINE;Hat hazır;24 V
+K40;DI10;STB;Sıcaklık izin kopyası;24 V
+K40;DI11;ZERO;Duruş izleme kopyası;24 V
+K40;DI12;ENC;Vida hız geri beslemesi;HSC uyumu kontrol
+K40;DI13;CAB;Pano sıcaklığı;24 V
+K40;DQ0;K50;Z1 bant A;SSR
+K40;DQ1;K51;Z1 bant B;SSR
+K40;DQ2;K52;Z1 bant C;SSR
+K40;DQ3;K53;Z2 üç bant;SSR
+K40;DQ4;K54;Z3 üç bant;SSR
+K40;DQ5;K55;Kafa dört kartuş;SSR
+K40;DQ6;K56;Kalıp;SSR
+K40;DQ7;EC_EN;Ortak EC çalışma isteği;izole arayüz / artık ısı önceliği
+K40;DQ8;DRY_REQ;Kurutucu proses izni;onaylı arayüz adayı
+K40;DQ9;LOAD_REQ;Granül doldurma talebi;varsa otomatik yükleyici
+K412;DI0;CT_Z1A;Kol akım kanıtı;akım anahtarı
+K412;DI1;CT_Z1B;Kol akım kanıtı;akım anahtarı
+K412;DI2;CT_Z1C;Kol akım kanıtı;akım anahtarı
+K412;DI3;CT_Z2A;Kol akım kanıtı;akım anahtarı
+K412;DI4;CT_Z2B;Kol akım kanıtı;akım anahtarı
+K412;DI5;CT_Z2C;Kol akım kanıtı;akım anahtarı
+K412;DI6;CT_Z3A;Kol akım kanıtı;akım anahtarı
+K412;DI7;CT_Z3B;Kol akım kanıtı;akım anahtarı
+K412;DI8;CT_Z3C;Kol akım kanıtı;akım anahtarı
+K412;DI9;CT_HA;Kol akım kanıtı;akım anahtarı
+K412;DI10;CT_HB;Kol akım kanıtı;akım anahtarı
+K412;DI11;CT_HC;Kol akım kanıtı;akım anahtarı
+K412;DI12;CT_HD;Kol akım kanıtı;akım anahtarı
+K412;DI13;CT_D;Kol akım kanıtı;akım anahtarı
+K412;DI14;K62;Besleme kontaktör durumu;24 V
+K412;DI15;PWR;24 V izleme;24 V
+K413;DQ0;FEED;Besleyici proses isteği;K43 iznine bağlı
+K413;DQ1;LIGHT1;Hazır;yeşil
+K413;DQ2;LIGHT2;Uyarı;sarı
+K413;DQ3;LIGHT3;Arıza;kırmızı
+K413;DQ4;HORN;Sesli ikaz;24 V
+K413;DQ5;COOL;Soğutma talebi;artık ısı izni ayrı
+K43;SI0;EST;K10;çift kanal
+K43;SI1;GU1;Tahrik erişim kilidi;çift kanal
+K43;SI2;GU2;Sıcak siper;çift kanal
+K43;SI3;GU3;Boğaz erişimi;çift kanal
+K43;SI4;PSHH;Bağımsız basınç;PS röle uygunluğu ve teşhis doğrulanacak
+K43;SI5;RD;Disk açıldı;ek algılama
+K43;SI6;ST1;Z1;bağımsız limit
+K43;SI7;ST1B;Z1 sıcak nokta;ilave bağımsız limit
+K43;SI8;ST2;Z2;bağımsız limit
+K43;SI9;ST3;Z3;bağımsız limit
+K43;SI10;STH;Kafa;bağımsız limit
+K43;SI11;STD;Kalıp;bağımsız limit
+K43;SI12;RST;K08;izlenen kenar
+K43;SI13;EDM1;K60;ayna kontak
+K43;SI14;EDM2;K61;ayna kontak
+K43;SI15;STILL;Duruş kanıtı;güvenli izleme gerekli
+K43;SI16;LINE_S;Harici duruş;hatla birlikte doğrulanacak
+K43;SO0;STO;K12;çift kanal
+K43;SO1;K60;Isı izin 1;gözetimli
+K43;SO2;K61;Isı izin 2;gözetimli
+K43;SO3;FEED_S;Besleme engeli;ek emniyetli son eleman
+K43;SO4;LOCK;Erişim izni;tehlikeler kalkınca
+PN;DATA0;HMI;K07;proses ve alarm
+PN;DATA1;VFD;K12;hız akım tork sürücü arızası
+K414;AO0;N_EC;EC ortak fan hız referansı;0–10 V izole
+K414;AO1;AD1;Z1 klape konum talebi;0–10 V öneri 24 V besleme
+K414;AO2;AD2;Z2 klape konum talebi;0–10 V öneri 24 V besleme
+K414;AO3;AD3;Z3 klape konum talebi;0–10 V öneri 24 V besleme
+K415;AI0;PD1;Z1 konum geri bildirimi;4–20 mA öneri
+K415;AI1;PD2;Z2 konum geri bildirimi;4–20 mA öneri
+K415;AI2;PD3;Z3 konum geri bildirimi;4–20 mA öneri
+K415;AI3;QZ1;Z1 dal debisi;4–20 mA
+K415;AI4;QZ2;Z2 dal debisi;4–20 mA
+K415;AI5;QZ3;Z3 dal debisi;4–20 mA
+K415;AI6;P_HDR;Ortak kanal statik basınç;4–20 mA
+K415;AI7;N_FB;EC devir geri bildirimi;izole hız dönüştürücü
+K416;AI0;P_CA;Kurutucu besleme basıncı;5–7 bar hat izleme
+K416;AI1;Q_CA;Kuru hava akışı;10–25 m³/h katalog
+K416;AI2;TD_CA;Kurutucu giriş havası çiy noktası;ölçüm basıncını kaydet
+K416;AI3;TG_CA;Kurutucu çıkışı granül sıcaklığı;izole Pt100 vericisi
+K417;DI0;EC_OK;EC arıza sağlıklı;ek izleyici gerekebilir
+K417;DI1;DRY_LL;Kurutucu asgari stok;ayrı seviye algılayıcı
+K417;DI2;DRY_HH;Kurutucu yüksek seviye;yüklemeyi kilitle
+K417;DI3;DRY_OP;Kurutucu çalışma kanıtı;ek sinyal
+K43;SI17;CA_STB;Kurutucu ısı limiti izin geri bildirimi;arayüz onayı gerekli
+K43;SI18;EST_D;Kalıp tarafı acil duruş MP93;çift kanal
+K43;SI19;FAN_G;Fan erişimi;kilitli kapak varsa çift kanal
+K43;SO5;CA_HEAT_S;Kurutucu güvenli ısı engeli;üretici onaylı harici kesme zinciri gerekli

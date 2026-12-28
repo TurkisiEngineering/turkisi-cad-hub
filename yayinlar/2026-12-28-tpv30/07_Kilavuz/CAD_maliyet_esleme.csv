@@ -1,0 +1,325 @@
+﻿CAD;Parça;Bütçe sıra;Maliyet paketi
+M01;Taşıyıcı tabla;35;Şasi, tabla, ayaklar, kaynak ve freze
+M02;Alt tava;35;Şasi, tabla, ayaklar, kaynak ve freze
+M300;Dikme 60×60×4;35;Şasi, tabla, ayaklar, kaynak ve freze
+M400;M20 titreşim takozu;35;Şasi, tabla, ayaklar, kaynak ve freze
+M301;Dikme 60×60×4;35;Şasi, tabla, ayaklar, kaynak ve freze
+M401;M20 titreşim takozu;35;Şasi, tabla, ayaklar, kaynak ve freze
+M310;Dikme 60×60×4;35;Şasi, tabla, ayaklar, kaynak ve freze
+M410;M20 titreşim takozu;35;Şasi, tabla, ayaklar, kaynak ve freze
+M311;Dikme 60×60×4;35;Şasi, tabla, ayaklar, kaynak ve freze
+M411;M20 titreşim takozu;35;Şasi, tabla, ayaklar, kaynak ve freze
+M320;Dikme 60×60×4;35;Şasi, tabla, ayaklar, kaynak ve freze
+M420;M20 titreşim takozu;35;Şasi, tabla, ayaklar, kaynak ve freze
+M321;Dikme 60×60×4;35;Şasi, tabla, ayaklar, kaynak ve freze
+M421;M20 titreşim takozu;35;Şasi, tabla, ayaklar, kaynak ve freze
+M5000;Boyuna travers;35;Şasi, tabla, ayaklar, kaynak ve freze
+M5001;Boyuna travers;35;Şasi, tabla, ayaklar, kaynak ve freze
+M5010;Boyuna travers;35;Şasi, tabla, ayaklar, kaynak ve freze
+M5011;Boyuna travers;35;Şasi, tabla, ayaklar, kaynak ve freze
+M5100;Boyuna travers;35;Şasi, tabla, ayaklar, kaynak ve freze
+M5101;Boyuna travers;35;Şasi, tabla, ayaklar, kaynak ve freze
+M5110;Boyuna travers;35;Şasi, tabla, ayaklar, kaynak ve freze
+M5111;Boyuna travers;35;Şasi, tabla, ayaklar, kaynak ve freze
+M60;Üst kayıt;35;Şasi, tabla, ayaklar, kaynak ve freze
+M61;Üst kayıt;35;Şasi, tabla, ayaklar, kaynak ve freze
+M62;Üst kayıt;35;Şasi, tabla, ayaklar, kaynak ve freze
+M70;Pano askı rayı;35;Şasi, tabla, ayaklar, kaynak ve freze
+M71;Pano askı rayı;35;Şasi, tabla, ayaklar, kaynak ve freze
+MP01;Alt etek;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP02;Kapı çerçevesi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP03;Anodize omuz şeridi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP10;Pano servis kapağı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP20;Sıkıştırma kilidi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP30;Kilit dili;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP400;Gizli menteşe;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP401;Gizli menteşe;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP11;Bakım kapağı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP21;Sıkıştırma kilidi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP31;Kilit dili;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP410;Gizli menteşe;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP411;Gizli menteşe;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP50;Yan servis paneli;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP51;Yan servis paneli;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP60;Arka panel;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP61;Arka panel;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP70;Tahrik muhafazası;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP71;Tahrik alın paneli;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP72;Kimlik şeridi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP800;Çeyrek tur kilit;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP801;Çeyrek tur kilit;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP810;Çeyrek tur kilit;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP811;Çeyrek tur kilit;36;Kaporta, servis kapıları, siperler, kilitler, boya
+MP90;Ana ayırıcı kaide;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+MP91;Kilitlenebilir ayırıcı;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+MP92;Kalıp tarafı acil duruş;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+MP93;Mantar buton;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+MP94;Kablo kanalı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+D01;SEVA-tec MX3-100L2-4 3 kW B5 gövde;8;SEVA MX3-100L2-4 B5 3 kW
+D02;MX3 fan kafesi;8;SEVA MX3-100L2-4 B5 3 kW
+D03;MX3 klemens kutusu;8;SEVA MX3-100L2-4 B5 3 kW
+D04;MX3 kapak;8;SEVA MX3-100L2-4 B5 3 kW
+D050;MX3 kablo rakoru M25;8;SEVA MX3-100L2-4 B5 3 kW
+D051;MX3 kablo rakoru M16;8;SEVA MX3-100L2-4 B5 3 kW
+D06;Chiaravalli CHC35 P C 15,3;9;Chiaravalli CHC35 P C i15,3 B5
+D070;Flanş bağlantısı M12;15;Kaide, sehpa, bağlama ve gres
+D071;Flanş bağlantısı M12;15;Kaide, sehpa, bağlama ve gres
+D072;Flanş bağlantısı M12;15;Kaide, sehpa, bağlama ve gres
+D073;Flanş bağlantısı M12;15;Kaide, sehpa, bağlama ve gres
+D08;Redüktör altlık bloğu;15;Kaide, sehpa, bağlama ve gres
+D090;CHC ayak M12×50;15;Kaide, sehpa, bağlama ve gres
+D091;CHC ayak M12×50;15;Kaide, sehpa, bağlama ve gres
+D092;CHC ayak M12×50;15;Kaide, sehpa, bağlama ve gres
+D093;CHC ayak M12×50;15;Kaide, sehpa, bağlama ve gres
+D10;CHC35 çıkış mili;9;Chiaravalli CHC35 P C i15,3 B5
+D11;Kama 10×8×56;9;Chiaravalli CHC35 P C i15,3 B5
+D12;Kama 12×8×50;10;KTR ROTEX SH48 98ShA kamalı iki göbek ve yıldız
+D13;KTR ROTEX SH48 göbek Ø35.0;10;KTR ROTEX SH48 98ShA kamalı iki göbek ve yıldız
+D14;KTR ROTEX SH48 göbek Ø40;10;KTR ROTEX SH48 98ShA kamalı iki göbek ve yıldız
+D15;ROTEX 48 98 ShA yıldız;10;KTR ROTEX SH48 98ShA kamalı iki göbek ve yıldız
+D16;Baskı mili AF24,05;11;Mil, kartuş yarıları, kapaklar, kama ve tolerans kontrolü
+D170;NTN-SNR 6008;13;NTN SNR 6008
+D171;NTN-SNR 6008;13;NTN SNR 6008
+D18;SKF 51408;12;SKF 51408
+D190;SKF 40×62×8 CRW1 R;14;CRW1 R 40×62×8
+D191;SKF 40×62×8 CRW1 R;14;CRW1 R 40×62×8
+D20;Kartuş arka;11;Mil, kartuş yarıları, kapaklar, kama ve tolerans kontrolü
+D220;Kartuş keçe kapağı arka;11;Mil, kartuş yarıları, kapaklar, kama ve tolerans kontrolü
+D21;Kartuş ön;11;Mil, kartuş yarıları, kapaklar, kama ve tolerans kontrolü
+D221;Kartuş keçe kapağı ön;11;Mil, kartuş yarıları, kapaklar, kama ve tolerans kontrolü
+D230;Kartuş bağı M10×215;15;Kaide, sehpa, bağlama ve gres
+D240;M10 somun;15;Kaide, sehpa, bağlama ve gres
+D231;Kartuş bağı M10×215;15;Kaide, sehpa, bağlama ve gres
+D241;M10 somun;15;Kaide, sehpa, bağlama ve gres
+D232;Kartuş bağı M10×215;15;Kaide, sehpa, bağlama ve gres
+D242;M10 somun;15;Kaide, sehpa, bağlama ve gres
+D233;Kartuş bağı M10×215;15;Kaide, sehpa, bağlama ve gres
+D243;M10 somun;15;Kaide, sehpa, bağlama ve gres
+D25;İtme kartuşu sehpası;15;Kaide, sehpa, bağlama ve gres
+D260;Kartuş alt bağ M12×125;15;Kaide, sehpa, bağlama ve gres
+D261;Kartuş alt bağ M12×125;15;Kaide, sehpa, bağlama ve gres
+D262;Kartuş alt bağ M12×125;15;Kaide, sehpa, bağlama ve gres
+D263;Kartuş alt bağ M12×125;15;Kaide, sehpa, bağlama ve gres
+K01;Operatör kutusu · arka kabuk;37;HMI kutusu, ayak ve tutamak
+K02;Operatör kutusu · kesimli yüz;37;HMI kutusu, ayak ve tutamak
+K03;Kumanda ayağı;37;HMI kutusu, ayak ve tutamak
+K04;Kablo taşıyan kolon;37;HMI kutusu, ayak ve tutamak
+K05;Kolon bileziği;37;HMI kutusu, ayak ve tutamak
+K060;Kavrama kolu;37;HMI kutusu, ayak ve tutamak
+K061;Kavrama kolu;37;HMI kutusu, ayak ve tutamak
+K07;Siemens MTP700 Unified Basic;38;MTP700 6AV2123-3GB32-0AW0
+K07A;HMI ön camı;38;MTP700 6AV2123-3GB32-0AW0
+K07B;HMI · üç zon göstergesi;38;MTP700 6AV2123-3GB32-0AW0
+K07C;HMI · reçete durumu;38;MTP700 6AV2123-3GB32-0AW0
+K08;Reset · Ø22;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+K08A;Reset · halka;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+K08B;Reset · başlık;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+K09;Duruş · Ø22;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+K09A;Duruş · halka;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+K09B;Duruş · başlık;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+K10;Acil durdurma · Ø22;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+K10A;Acil durdurma · halka;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+K10B;Acil durdurma · başlık;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+K11;Pano montaj plakası;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K12;SINAMICS G120C PN;40;G120C PN 6SL3210-1KE18-8AF1
+K12A;Sürücü kumanda arabirimi;40;G120C PN 6SL3210-1KE18-8AF1
+K12B;Sürücü durum göstergesi;40;G120C PN 6SL3210-1KE18-8AF1
+K20;TS35 DIN ray;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K21;TS35 DIN ray;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K22;TS35 DIN ray;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K30;Kablo kanalı;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K31;Kablo kanalı;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K32;Kablo kanalı;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K33;Kablo kanalı;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K34;Kablo kanalı;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K40;S7-1200 CPU 1214C;39;1214C 6ES7214-1AG40-0XB0
+K410;Sinyal modülü;41;TC, AI, DI/DO ve genişleme rezervi
+K411;Sinyal modülü;41;TC, AI, DI/DO ve genişleme rezervi
+K412;Sinyal modülü;41;TC, AI, DI/DO ve genişleme rezervi
+K413;Sinyal modülü;41;TC, AI, DI/DO ve genişleme rezervi
+K42;24 VDC güç kaynağı;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K43;Güvenlik denetleyicisi;46;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset
+K50;SSR ve soğutucu;44;SSR ve soğutucu
+K51;SSR ve soğutucu;44;SSR ve soğutucu
+K52;SSR ve soğutucu;44;SSR ve soğutucu
+K53;SSR ve soğutucu;44;SSR ve soğutucu
+K54;SSR ve soğutucu;44;SSR ve soğutucu
+K55;SSR ve soğutucu;44;SSR ve soğutucu
+K56;SSR ve soğutucu;44;SSR ve soğutucu
+K60;Kontaktör;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K61;Kontaktör;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K62;Kontaktör;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K70;Otomatik kesici grubu;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K71;Otomatik kesici grubu;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K72;Otomatik kesici grubu;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K80;Klemens bloğu;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K81;Klemens bloğu;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K82;Klemens bloğu;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+K83;Klemens bloğu;45;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC
+F01;Soğutulan sabit üst çene;16;Su ceketli çeneler, sehpa ve bağlantılar
+F02;Sabit alt çene;16;Su ceketli çeneler, sehpa ve bağlantılar
+F03;Boğaz ayak levhası;16;Su ceketli çeneler, sehpa ve bağlantılar
+F04;Çene taşıyıcı gövde;16;Su ceketli çeneler, sehpa ve bağlantılar
+F05;Çene taşıyıcı gövde;16;Su ceketli çeneler, sehpa ve bağlantılar
+F06;Çene bağlantısı M10×80;16;Su ceketli çeneler, sehpa ve bağlantılar
+F07;Çene bağlantısı M10×80;16;Su ceketli çeneler, sehpa ve bağlantılar
+F08;Çene bağlantısı M10×80;16;Su ceketli çeneler, sehpa ve bağlantılar
+F09;Çene bağlantısı M10×80;16;Su ceketli çeneler, sehpa ve bağlantılar
+F10;Su girişi;16;Su ceketli çeneler, sehpa ve bağlantılar
+F12;Su hattı tanıtım yüzüğü;16;Su ceketli çeneler, sehpa ve bağlantılar
+F11;Su dönüşü;16;Su ceketli çeneler, sehpa ve bağlantılar
+F13;Su hattı tanıtım yüzüğü;16;Su ceketli çeneler, sehpa ve bağlantılar
+F14;Temizleme tapası;16;Su ceketli çeneler, sehpa ve bağlantılar
+F15;Kaynaklı sabit ızgara;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F16;Sürgü kızağı;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F17;Sürgü kızağı;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F18;Granül sürgüsü · açık;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F19;Sürgü tutamağı;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F20;Huni taban flanşı;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F21;Kaset M6×30;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F22;Kaset M6×30;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F23;Kaset M6×30;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F24;Kaset M6×30;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F25;Huni boğazı;17;Boğaz kaseti, ızgara, flanş ve sürgü
+F35;Ayak M12×35;16;Su ceketli çeneler, sehpa ve bağlantılar
+F36;Ayak M12×35;16;Su ceketli çeneler, sehpa ve bağlantılar
+F37;Ayak M12×35;16;Su ceketli çeneler, sehpa ve bağlantılar
+F38;Ayak M12×35;16;Su ceketli çeneler, sehpa ve bağlantılar
+B01;Monoblok kovan;2;Flanşlı kovan, derin delme, honlama, nitrür ve mastar
+Z1_R1;Z1 · 4040.81 · 300 W;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z1_E1;Z1 · PE ve güç çıkışı;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z1_R2;Z1 · 4040.81 · 300 W;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z1_E2;Z1 · PE ve güç çıkışı;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z1_R3;Z1 · 4040.81 · 300 W;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z1_E3;Z1 · PE ve güç çıkışı;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z1_TCZ;Z1 · Kontrol K;24;K tipi prob ve yuva
+Z1_TCY;Z1 · Sınır K;24;K tipi prob ve yuva
+Z1_C0;Z1 · Kanatlı ısı yayıcı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+Z1_C1;Z1 · Kanatlı ısı yayıcı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+Z1_C2;Z1 · Kanatlı ısı yayıcı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+Z1_Hub;Z1 · Kelebek klape;29;24 V oransal klape, konum geri bildirimi ve dal debi vericisi
+Z1_Fan;Z1 · 24 V modülasyon servosu;29;24 V oransal klape, konum geri bildirimi ve dal debi vericisi
+Z1_Air;Z1 · Üfleme kanalı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+G1;Sıcak bölge siperi 1;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G1B;Zon gösterge çizgisi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G1I0;Zon indeksi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G1P00;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G1P01;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G1P10;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G1P11;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G1S0;Plenum ayağı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G1S1;Plenum ayağı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G1L0;Hava ayırıcı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G1L1;Hava ayırıcı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+Z2_R1;Z2 · 4040.81 · 300 W;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z2_E1;Z2 · PE ve güç çıkışı;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z2_R2;Z2 · 4040.81 · 300 W;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z2_E2;Z2 · PE ve güç çıkışı;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z2_R3;Z2 · 4040.81 · 300 W;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z2_E3;Z2 · PE ve güç çıkışı;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z2_TCZ;Z2 · Kontrol K;24;K tipi prob ve yuva
+Z2_TCY;Z2 · Sınır K;24;K tipi prob ve yuva
+Z2_C0;Z2 · Kanatlı ısı yayıcı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+Z2_C1;Z2 · Kanatlı ısı yayıcı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+Z2_C2;Z2 · Kanatlı ısı yayıcı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+Z2_Hub;Z2 · Kelebek klape;29;24 V oransal klape, konum geri bildirimi ve dal debi vericisi
+Z2_Fan;Z2 · 24 V modülasyon servosu;29;24 V oransal klape, konum geri bildirimi ve dal debi vericisi
+Z2_Air;Z2 · Üfleme kanalı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+G2;Sıcak bölge siperi 2;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2B;Zon gösterge çizgisi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2I0;Zon indeksi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2I1;Zon indeksi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2P00;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2P01;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2P10;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2P11;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2S0;Plenum ayağı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2S1;Plenum ayağı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2L0;Hava ayırıcı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G2L1;Hava ayırıcı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+Z3_R1;Z3 · 4040.81 · 300 W;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z3_E1;Z3 · PE ve güç çıkışı;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z3_R2;Z3 · 4040.81 · 300 W;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z3_E2;Z3 · PE ve güç çıkışı;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z3_R3;Z3 · 4040.81 · 300 W;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z3_E3;Z3 · PE ve güç çıkışı;23;Vulcanic 4040.81 300 W, bağlantı uçları
+Z3_TCZ;Z3 · Kontrol K;24;K tipi prob ve yuva
+Z3_TCY;Z3 · Sınır K;24;K tipi prob ve yuva
+Z3_C0;Z3 · Kanatlı ısı yayıcı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+Z3_C1;Z3 · Kanatlı ısı yayıcı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+Z3_C2;Z3 · Kanatlı ısı yayıcı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+Z3_Hub;Z3 · Kelebek klape;29;24 V oransal klape, konum geri bildirimi ve dal debi vericisi
+Z3_Fan;Z3 · 24 V modülasyon servosu;29;24 V oransal klape, konum geri bildirimi ve dal debi vericisi
+Z3_Air;Z3 · Üfleme kanalı;25;Kanatlı ısı yayıcı ve Ø78 branş kanalı
+G3;Sıcak bölge siperi 3;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3B;Zon gösterge çizgisi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3I0;Zon indeksi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3I1;Zon indeksi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3I2;Zon indeksi;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3P00;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3P01;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3P10;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3P11;Siper bağlantısı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3S0;Plenum ayağı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3S1;Plenum ayağı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3L0;Hava ayırıcı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+G3L1;Hava ayırıcı;36;Kaporta, servis kapıları, siperler, kilitler, boya
+B02;Kayar yatak;3;Kayar destek
+HB1;ISO 4762 M12×80;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+HB2;ISO 4762 M12×80;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+HB3;ISO 4762 M12×80;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+HB4;ISO 4762 M12×80;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+HP1;Gefran IE B35D 350 bar;32;Gefran IE B35D ve B02C, bağlantılar
+HP2;Gefran IE B02C 200 bar A;32;Gefran IE B35D ve B02C, bağlantılar
+HP3;RD3H sıcak tahliye diski;33;RD3H disk, olay algılaması ve sertifika
+HP4;Dynisco TB422J eriyik;34;TB422J eriyik J
+HR1;Kafa kartuşu 150 W;30;Kafa kartuşu 150 W
+HR2;Kafa kartuşu 150 W;30;Kafa kartuşu 150 W
+HR3;Kafa kartuşu 150 W;30;Kafa kartuşu 150 W
+HR4;Kafa kartuşu 150 W;30;Kafa kartuşu 150 W
+HT1;Kafa K PID;24;K tipi prob ve yuva
+HT2;Kafa K limit;24;K tipi prob ve yuva
+H01;Arka basınç bileziği;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+HF1;Elek 60 mesh (zarf);6;60/40/20 mesh takım
+HF2;Elek 40 mesh (zarf);6;60/40/20 mesh takım
+HF3;Elek 20 mesh (zarf);6;60/40/20 mesh takım
+H03;Kırıcı plaka 37×Ø3;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+HC1;ISO 4762 M8×25;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+HC2;ISO 4762 M8×25;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+HC3;ISO 4762 M8×25;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+HC4;ISO 4762 M8×25;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+H02;Ön plaka taşıyıcısı;4;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü
+H04;Ø3 değişim kalıbı;5;Ø3 mm test lokması, polisaj
+HT3;Kalıp K PID;24;K tipi prob ve yuva
+HT4;Kalıp K limit;24;K tipi prob ve yuva
+H05;Kalıp mika 300 W;31;Kalıp mika ve bant
+HK1;Sıkma bandı;31;Kalıp mika ve bant
+HK2;Sıkma bandı;31;Kalıp mika ve bant
+H06;Açık tahliye kabı;7;Sıçrama siperi ve tahliye kabı
+H07;Kalıp sıçrama kaputu;7;Sıçrama siperi ve tahliye kabı
+S01;MİHENK 30 • Proses vidası;1;Vida Ø30 L840 AF24, 1.8550 ıslah, helis CNC, nitrür, taşlama ve ölçüm
+Y1;Hazne yük kolonu;19;Taşıyıcı kolonlar, ayaklar, 1.4301 köprü, adaptör ve bağlama seti
+Y3;Kolon ayağı;19;Taşıyıcı kolonlar, ayaklar, 1.4301 köprü, adaptör ve bağlama seti
+Y2;Hazne yük kolonu;19;Taşıyıcı kolonlar, ayaklar, 1.4301 köprü, adaptör ve bağlama seti
+Y4;Kolon ayağı;19;Taşıyıcı kolonlar, ayaklar, 1.4301 köprü, adaptör ve bağlama seti
+Y5;Boğaz adaptör köprüsü;19;Taşıyıcı kolonlar, ayaklar, 1.4301 köprü, adaptör ve bağlama seti
+Y6;LUXOR CA S 60 • bağlantı;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y7;Yalıtımlı koni;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y8;60 L kurutma silosu;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y9;Alt gergi;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y10;Üst gergi;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y11;Yalıtımlı kapak;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y12;Vakumlu dolum adaptörü;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y13;Proses havası şartlandırma;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y14;Kurutma kontrolü;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y15;Kurutma ekranı;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y16;Kuru hava girişi;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y17;Kurutucu mesnedi;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+Y18;Gözetleme şeridi;18;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı
+V1;Ortak plenum;28;Ortak plenum, dirsek, sızdırmazlık ve kanal basınç vericisi
+V2;EC çıkış dirseği;28;Ortak plenum, dirsek, sızdırmazlık ve kanal basınç vericisi
+V3;EC santrifüj • tek gövde;27;Emiş nozulu 09576-2-4013, özel fan gövdesi, ızgara, ayaklar
+V4;Çark ve göbek;26;Tek ebm-papst R3G190-RG07-01, EC motor ve çark
+V5;Emiş ızgarası;27;Emiş nozulu 09576-2-4013, özel fan gövdesi, ızgara, ayaklar
+V6;Fan ayağı;27;Emiş nozulu 09576-2-4013, özel fan gövdesi, ızgara, ayaklar
+V7;Fan ayağı;27;Emiş nozulu 09576-2-4013, özel fan gövdesi, ızgara, ayaklar

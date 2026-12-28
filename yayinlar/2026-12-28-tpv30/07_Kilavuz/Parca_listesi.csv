@@ -1,0 +1,325 @@
+﻿id;name;group;color;material;process;interface;buy;bbox;vol;valid;solids
+M01;Taşıyıcı tabla;Frame;#20323F;S355;Gerilim giderme / yüzey freze;Şasi;False;[-1060.0, -310.0, -220.0, 930.0, 310.0, -200.0];24559132.77;True;1
+M02;Alt tava;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-1040.0, -285.0, -906.0, 910.0, 285.0, -890.0];17773232.14;True;1
+M300;Dikme 60×60×4;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-1026.0, -274.0, -890.0, -966.0, -214.0, -220.0];591117.87;True;1
+M400;M20 titreşim takozu;Frame;#2B3035;NBR / çelik;Satın alma;Tava;True;[-1039.0, -287.0, -1000.0, -953.0, -201.0, -906.0];169735.02;True;1
+M301;Dikme 60×60×4;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-1026.0, 214.0, -890.0, -966.0, 274.0, -220.0];591117.87;True;1
+M401;M20 titreşim takozu;Frame;#2B3035;NBR / çelik;Satın alma;Tava;True;[-1039.0, 201.0, -1000.0, -953.0, 287.0, -906.0];169735.02;True;1
+M310;Dikme 60×60×4;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-95.0, -274.0, -890.0, -35.0, -214.0, -220.0];591117.87;True;1
+M410;M20 titreşim takozu;Frame;#2B3035;NBR / çelik;Satın alma;Tava;True;[-108.0, -287.0, -1000.0, -22.0, -201.0, -906.0];169735.02;True;1
+M311;Dikme 60×60×4;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-95.0, 214.0, -890.0, -35.0, 274.0, -220.0];591117.87;True;1
+M411;M20 titreşim takozu;Frame;#2B3035;NBR / çelik;Satın alma;Tava;True;[-108.0, 201.0, -1000.0, -22.0, 287.0, -906.0];169735.02;True;1
+M320;Dikme 60×60×4;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[836.0, -274.0, -890.0, 896.0, -214.0, -220.0];591117.87;True;1
+M420;M20 titreşim takozu;Frame;#2B3035;NBR / çelik;Satın alma;Tava;True;[823.0, -287.0, -1000.0, 909.0, -201.0, -906.0];169735.02;True;1
+M321;Dikme 60×60×4;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[836.0, 214.0, -890.0, 896.0, 274.0, -220.0];591117.87;True;1
+M421;M20 titreşim takozu;Frame;#2B3035;NBR / çelik;Satın alma;Tava;True;[823.0, 201.0, -1000.0, 909.0, 287.0, -906.0];169735.02;True;1
+M5000;Boyuna travers;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-966.0, -274.0, -890.0, -95.0, -214.0, -830.0];768453.24;True;1
+M5001;Boyuna travers;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-966.0, -274.0, -280.0, -95.0, -214.0, -220.0];768453.24;True;1
+M5010;Boyuna travers;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-966.0, 214.0, -890.0, -95.0, 274.0, -830.0];768453.24;True;1
+M5011;Boyuna travers;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-966.0, 214.0, -280.0, -95.0, 274.0, -220.0];768453.24;True;1
+M5100;Boyuna travers;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-35.0, -274.0, -890.0, 836.0, -214.0, -830.0];768453.24;True;1
+M5101;Boyuna travers;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-35.0, -274.0, -280.0, 836.0, -214.0, -220.0];768453.24;True;1
+M5110;Boyuna travers;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-35.0, 214.0, -890.0, 836.0, 274.0, -830.0];768453.24;True;1
+M5111;Boyuna travers;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-35.0, 214.0, -280.0, 836.0, 274.0, -220.0];768453.24;True;1
+M60;Üst kayıt;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-1026.0, -214.0, -280.0, -966.0, 214.0, -220.0];377609.63;True;1
+M61;Üst kayıt;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-95.0, -214.0, -280.0, -35.0, 214.0, -220.0];377609.63;True;1
+M62;Üst kayıt;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[836.0, -214.0, -280.0, 896.0, 214.0, -220.0];377609.63;True;1
+M70;Pano askı rayı;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-875.0, 130.0, -890.0, -839.0, 154.0, -220.0];573703.8;True;1
+M71;Pano askı rayı;Frame;#20323F;S355;Kesim / kaynak;Şasi;False;[-155.0, 130.0, -890.0, -119.0, 154.0, -220.0];573703.8;True;1
+MP01;Alt etek;Enclosure;#20323F;DC01;Lazer / büküm / toz boya;Gövde;False;[-1044.0, -290.0, -904.0, 914.0, 290.0, -832.0];1084738.62;True;1
+MP02;Kapı çerçevesi;Enclosure;#20323F;DC01;Lazer / büküm / toz boya;Gövde;False;[-1044.0, -290.0, -832.0, 914.0, 290.0, -220.0];6396519.91;True;1
+MP03;Anodize omuz şeridi;Enclosure;#00A696;Al 6063;Eloksal;Gövde;False;[-1045.0, -292.0, -239.0, 915.0, 292.0, -227.0];108000.0;True;1
+MP10;Pano servis kapağı;Enclosure;#E7ECE9;DC01;Lazer / büküm / toz boya;Gövde;False;[-1024.0, -296.0, -821.0, -69.0, -290.0, -259.0];3218941.49;True;1
+MP20;Sıkıştırma kilidi;Enclosure;#20323F;DC01;Lazer / büküm / toz boya;Gövde;False;[-146.0, -307.0, -524.0, -120.0, -296.0, -426.0];27565.32;True;1
+MP30;Kilit dili;Enclosure;#96A5AD;DC01;Lazer / büküm / toz boya;Gövde;False;[-139.0, -309.0, -511.0, -127.0, -307.0, -446.0];1517.08;True;1
+MP400;Gizli menteşe;Enclosure;#96A5AD;DC01;Lazer / büküm / toz boya;Gövde;False;[-1016.0, -301.0, -767.0, -1000.0, -296.0, -705.0];4921.37;True;1
+MP401;Gizli menteşe;Enclosure;#96A5AD;DC01;Lazer / büküm / toz boya;Gövde;False;[-1016.0, -301.0, -370.0, -1000.0, -296.0, -308.0];4921.37;True;1
+MP11;Bakım kapağı;Enclosure;#E7ECE9;DC01;Lazer / büküm / toz boya;Gövde;False;[-61.0, -296.0, -821.0, 894.0, -290.0, -259.0];3136954.67;True;1
+MP21;Sıkıştırma kilidi;Enclosure;#20323F;DC01;Lazer / büküm / toz boya;Gövde;False;[817.0, -307.0, -524.0, 843.0, -296.0, -426.0];27565.32;True;1
+MP31;Kilit dili;Enclosure;#96A5AD;DC01;Lazer / büküm / toz boya;Gövde;False;[824.0, -309.0, -511.0, 836.0, -307.0, -446.0];1517.08;True;1
+MP410;Gizli menteşe;Enclosure;#96A5AD;DC01;Lazer / büküm / toz boya;Gövde;False;[-53.0, -301.0, -767.0, -37.0, -296.0, -705.0];4921.37;True;1
+MP411;Gizli menteşe;Enclosure;#96A5AD;DC01;Lazer / büküm / toz boya;Gövde;False;[-53.0, -301.0, -370.0, -37.0, -296.0, -308.0];4921.37;True;1
+MP50;Yan servis paneli;Enclosure;#E7ECE9;DC01;Lazer / büküm / toz boya;Gövde;False;[-1048.0, -251.0, -819.0, -1044.0, 251.0, -261.0];1119351.5;True;1
+MP51;Yan servis paneli;Enclosure;#E7ECE9;DC01;Lazer / büküm / toz boya;Gövde;False;[914.0, -251.0, -819.0, 918.0, 251.0, -261.0];1119351.5;True;1
+MP60;Arka panel;Enclosure;#E7ECE9;DC01;Lazer / büküm / toz boya;Gövde;False;[-1021.0, 290.0, -820.0, -70.0, 294.0, -254.0];2152391.01;True;1
+MP61;Arka panel;Enclosure;#E7ECE9;DC01;Lazer / büküm / toz boya;Gövde;False;[-61.0, 290.0, -820.0, 890.0, 294.0, -254.0];2152391.01;True;1
+MP70;Tahrik muhafazası;Enclosure;#20323F;DC01;Lazer / büküm / toz boya;Gövde;False;[-1040.0, -205.0, -200.0, -45.0, 205.0, 210.0];4256288.81;True;1
+MP71;Tahrik alın paneli;Enclosure;#E7ECE9;DC01;Lazer / büküm / toz boya;Gövde;False;[-775.0, -209.0, -139.0, -81.0, -205.0, 151.0];802718.87;True;1
+MP72;Kimlik şeridi;Enclosure;#00A696;DC01;Lazer / büküm / toz boya;Gövde;False;[-755.0, -211.0, -117.0, -108.0, -209.0, -103.0];18073.08;True;1
+MP800;Çeyrek tur kilit;Enclosure;#96A5AD;DC01;Lazer / büküm / toz boya;Gövde;False;[-755.5, -212.0, -85.5, -744.5, -209.0, -74.5];285.1;True;1
+MP801;Çeyrek tur kilit;Enclosure;#96A5AD;DC01;Lazer / büküm / toz boya;Gövde;False;[-755.5, -212.0, 119.5, -744.5, -209.0, 130.5];285.1;True;1
+MP810;Çeyrek tur kilit;Enclosure;#96A5AD;DC01;Lazer / büküm / toz boya;Gövde;False;[-109.5, -212.0, -85.5, -98.5, -209.0, -74.5];285.1;True;1
+MP811;Çeyrek tur kilit;Enclosure;#96A5AD;DC01;Lazer / büküm / toz boya;Gövde;False;[-109.5, -212.0, 119.5, -98.5, -209.0, 130.5];285.1;True;1
+MP90;Ana ayırıcı kaide;Enclosure;#FFD53C;DC01;Lazer / büküm / toz boya;Gövde;False;[-244.0, -305.0, -399.0, -157.0, -296.0, -312.0];67842.88;True;1
+MP91;Kilitlenebilir ayırıcı;Enclosure;#DF392C;DC01;Lazer / büküm / toz boya;Gövde;False;[-227.5, -340.0, -389.0, -173.5, -305.0, -322.0];64577.52;True;1
+MP92;Kalıp tarafı acil duruş;Enclosure;#FFD53C;DC01;Lazer / büküm / toz boya;Gövde;False;[743.0, -304.0, -400.0, 819.0, -296.0, -324.0];36291.68;True;1
+MP93;Mantar buton;Enclosure;#DF392C;DC01;Lazer / büküm / toz boya;Gövde;False;[758.0, -340.0, -385.0, 804.0, -304.0, -339.0];33219.2;True;1
+MP94;Kablo kanalı;Enclosure;#20323F;DC01;Lazer / büküm / toz boya;Gövde;False;[82.0, 197.0, -200.0, 828.0, 251.0, -132.0];501925.96;True;1
+D01;SEVA-tec MX3-100L2-4 3 kW B5 gövde;Drive;#285779;Alüminyum döküm;Katalog temsili;4×Ø15 PCD215, Ø180 pilot;True;[-941.0, -125.0, -110.0, -620.0, 125.0, 140.0];6912414.23;True;1
+D02;MX3 fan kafesi;Drive;#20323F;Çelik;Katalog temsili;D01 dahil;True;[-1006.0, -99.5, -84.5, -941.0, 99.5, 114.5];1951934.72;True;1
+D03;MX3 klemens kutusu;Drive;#285779;Çelik;Katalog temsili;D01 dahil;True;[-894.0, -54.0, 117.0, -768.0, 54.0, 163.0];623440.85;True;1
+D04;MX3 kapak;Drive;#20323F;Çelik;Katalog temsili;D01 dahil;True;[-897.0, -57.0, 163.0, -765.0, 57.0, 171.0];119944.5;True;1
+D050;MX3 kablo rakoru M25;Drive;#101A22;Çelik;Katalog temsili;D01 dahil;True;[-868.5, 54.0, 126.5, -843.5, 78.0, 151.5];7953.33;True;1
+D051;MX3 kablo rakoru M16;Drive;#101A22;Çelik;Katalog temsili;D01 dahil;True;[-816.0, 54.0, 131.0, -800.0, 78.0, 147.0];3257.69;True;1
+D06;Chiaravalli CHC35 P C 15,3;Drive;#20323F;Döküm;Katalog temsili;4×Ø14 149,5 ×180;True;[-680.0, -125.0, -130.0, -430.0, 125.0, 140.0];8905602.19;True;1
+D070;Flanş bağlantısı M12;Drive;#D5DBDF;Çelik;Katalog temsili;B5, somun temsili;True;[-693.0, 67.014, 82.014, -655.2, 85.014, 100.014];5801.89;True;1
+D071;Flanş bağlantısı M12;Drive;#D5DBDF;Çelik;Katalog temsili;B5, somun temsili;True;[-693.0, -85.014, 82.014, -655.2, -67.014, 100.014];5801.89;True;1
+D072;Flanş bağlantısı M12;Drive;#D5DBDF;Çelik;Katalog temsili;B5, somun temsili;True;[-693.0, -85.014, -70.014, -655.2, -67.014, -52.014];5801.89;True;1
+D073;Flanş bağlantısı M12;Drive;#D5DBDF;Çelik;Katalog temsili;B5, somun temsili;True;[-693.0, 67.014, -70.014, -655.2, 85.014, -52.014];5801.89;True;1
+D08;Redüktör altlık bloğu;Drive;#285779;S355;CNC işleme;Yüzey kaynağı sonrası işle;False;[-626.0, -118.0, -200.0, -424.0, 118.0, -130.0];3317360.71;True;1
+D090;CHC ayak M12×50;Drive;#96A5AD;Çelik;Katalog temsili;D08;True;[-608.0, -99.0, -160.0, -590.0, -81.0, -99.2];8403.13;True;1
+D091;CHC ayak M12×50;Drive;#96A5AD;Çelik;Katalog temsili;D08;True;[-608.0, 81.0, -160.0, -590.0, 99.0, -99.2];8403.13;True;1
+D092;CHC ayak M12×50;Drive;#96A5AD;Çelik;Katalog temsili;D08;True;[-458.5, -99.0, -160.0, -440.5, -81.0, -99.2];8403.13;True;1
+D093;CHC ayak M12×50;Drive;#96A5AD;Çelik;Katalog temsili;D08;True;[-458.5, 81.0, -160.0, -440.5, 99.0, -99.2];8403.13;True;1
+D10;CHC35 çıkış mili;Rotor;#D5DBDF;Çelik;Katalog temsili;D06 dahil;True;[-430.0, -17.5, -17.5, -360.0, 17.5, 17.5];62491.94;True;1
+D11;Kama 10×8×56;Rotor;#96A5AD;Çelik;Katalog temsili;D10;True;[-423.0, -5.0, 12.5, -367.0, 5.0, 20.5];4309.0;True;1
+D12;Kama 12×8×50;Rotor;#96A5AD;Çelik;Katalog temsili;D16;True;[-329.0, -6.0, 15.0, -279.0, 6.0, 23.0];4553.6;True;1
+D13;KTR ROTEX SH48 göbek Ø35.0;Rotor;#20323F;GJL;Katalog temsili;Kama JS9;True;[-416.0, -52.0, -52.0, -336.0, 52.0, 52.0];450010.49;True;1
+D14;KTR ROTEX SH48 göbek Ø40;Rotor;#20323F;GJL;Katalog temsili;Kama JS9;True;[-356.0, -52.0, -52.0, -276.0, 52.0, 52.0];433078.13;True;1
+D15;ROTEX 48 98 ShA yıldız;Rotor;#F29532;PUR;Katalog temsili;Göbek arası 28;True;[-356.5, -52.5, -52.5, -335.5, 52.5, 52.5];84029.06;True;1
+D16;Baskı mili AF24,05;Rotor;#D5DBDF;42CrMo4+QT;CNC işleme;Ø40, yuvada düz taban;False;[-332.0, -36.0, -36.0, -45.0, 36.0, 36.0];414366.63;True;1
+D170;NTN-SNR 6008;Drive;#96A5AD;100Cr6;Katalog temsili;Ø68 H7 ×15;True;[-253.0, -34.0, -34.0, -238.0, 34.0, 34.0];35625.66;True;1
+D171;NTN-SNR 6008;Drive;#96A5AD;100Cr6;Katalog temsili;Ø68 H7 ×15;True;[-87.0, -34.0, -34.0, -72.0, 34.0, 34.0];35625.66;True;1
+D18;SKF 51408;Drive;#BE874C;100Cr6;Katalog temsili;Ø90 ×36, sabit omuz Ø56;True;[-219.0, -45.0, -45.0, -183.0, 45.0, 45.0];183783.17;True;1
+D190;SKF 40×62×8 CRW1 R;Drive;#2B3035;NBR;Katalog temsili;Ø62 H8;True;[-263.0, -31.0, -31.0, -255.0, 31.0, 31.0];14099.47;True;1
+D191;SKF 40×62×8 CRW1 R;Drive;#2B3035;NBR;Katalog temsili;Ø62 H8;True;[-70.0, -31.0, -31.0, -62.0, 31.0, 31.0];14099.47;True;1
+D20;Kartuş arka;Drive;#285779;C45+N;CNC işleme;Ortak bağlamada işle;False;[-253.0, -65.0, -72.0, -149.0, 65.0, 70.0];1324380.38;True;1
+D220;Kartuş keçe kapağı arka;Drive;#96A5AD;C45;CNC işleme;Ø62 H8;False;[-265.0, -65.0, -67.0, -253.0, 65.0, 67.0];170857.56;True;1
+D21;Kartuş ön;Drive;#285779;C45+N;CNC işleme;Ortak bağlamada işle;False;[-149.0, -65.0, -72.0, -72.0, 65.0, 70.0];1177118.68;True;1
+D221;Kartuş keçe kapağı ön;Drive;#96A5AD;C45;CNC işleme;Ø62 H8;False;[-72.0, -65.0, -67.0, -60.0, 65.0, 67.0];170857.56;True;1
+D230;Kartuş bağı M10×215;Drive;#D5DBDF;Çelik;Katalog temsili;Ø11 geçiş;True;[-275.0, -58.5, -56.5, -51.0, -43.5, -41.5];18476.49;True;1
+D240;M10 somun;Drive;#96A5AD;Çelik;Katalog temsili;D23;True;[-273.0, -59.5, -57.5, -265.0, -42.5, -40.5];1187.52;True;1
+D231;Kartuş bağı M10×215;Drive;#D5DBDF;Çelik;Katalog temsili;Ø11 geçiş;True;[-275.0, -58.5, 41.5, -51.0, -43.5, 56.5];18476.49;True;1
+D241;M10 somun;Drive;#96A5AD;Çelik;Katalog temsili;D23;True;[-273.0, -59.5, 40.5, -265.0, -42.5, 57.5];1187.52;True;1
+D232;Kartuş bağı M10×215;Drive;#D5DBDF;Çelik;Katalog temsili;Ø11 geçiş;True;[-275.0, 43.5, -56.5, -51.0, 58.5, -41.5];18476.49;True;1
+D242;M10 somun;Drive;#96A5AD;Çelik;Katalog temsili;D23;True;[-273.0, 42.5, -57.5, -265.0, 59.5, -40.5];1187.52;True;1
+D233;Kartuş bağı M10×215;Drive;#D5DBDF;Çelik;Katalog temsili;Ø11 geçiş;True;[-275.0, 43.5, 41.5, -51.0, 58.5, 56.5];18476.49;True;1
+D243;M10 somun;Drive;#96A5AD;Çelik;Katalog temsili;D23;True;[-273.0, 42.5, 40.5, -265.0, 59.5, 57.5];1187.52;True;1
+D25;İtme kartuşu sehpası;Drive;#20323F;S355;CNC işleme;Alt plaka kaynaklı, işlenmiş;False;[-257.0, -99.0, -200.0, -67.0, 99.0, -72.0];2764583.78;True;1
+D260;Kartuş alt bağ M12×125;Drive;#D5DBDF;Çelik;Katalog temsili;D25 alt yükleme;True;[-225.0, -59.0, -195.0, -207.0, -41.0, -58.0];17190.8;True;1
+D261;Kartuş alt bağ M12×125;Drive;#D5DBDF;Çelik;Katalog temsili;D25 alt yükleme;True;[-225.0, 41.0, -195.0, -207.0, 59.0, -58.0];17190.8;True;1
+D262;Kartuş alt bağ M12×125;Drive;#D5DBDF;Çelik;Katalog temsili;D25 alt yükleme;True;[-112.0, -59.0, -195.0, -94.0, -41.0, -58.0];17190.8;True;1
+D263;Kartuş alt bağ M12×125;Drive;#D5DBDF;Çelik;Katalog temsili;D25 alt yükleme;True;[-112.0, 41.0, -195.0, -94.0, 59.0, -58.0];17190.8;True;1
+K01;Operatör kutusu · arka kabuk;Control;#E7ECE9;AlSi10Mg;Döküm / CNC / boya;K04;False;[-487.0, -282.0, 160.0, -243.0, -216.0, 420.0];369322.11;True;1
+K02;Operatör kutusu · kesimli yüz;Control;#20323F;Al 5754;Lazer / büküm / boya;K01;False;[-487.0, -285.0, 160.0, -243.0, -282.0, 420.0];102576.16;True;1
+K03;Kumanda ayağı;Control;#20323F;AISI 304;CNC;Tabla 4×M8;False;[-411.0, -282.0, -200.0, -319.0, -218.0, -190.0];45461.24;True;1
+K04;Kablo taşıyan kolon;Control;#D5DBDF;AISI 304;Boru / kaynak;K03;False;[-389.0, -274.0, -190.0, -341.0, -226.0, 160.0];148440.25;True;1
+K05;Kolon bileziği;Control;#00A696;Al 6082;Torna / eloksal;K04;False;[-395.0, -280.0, 145.0, -335.0, -220.0, 160.0];15268.14;True;1
+K060;Kavrama kolu;Control;#20323F;Al 6061;Torna / kaynak / boya;K01;False;[-516.0, -306.0, 205.0, -487.0, -245.0, 367.0];57847.41;True;1
+K061;Kavrama kolu;Control;#20323F;Al 6061;Torna / kaynak / boya;K01;False;[-243.0, -306.0, 205.0, -214.0, -245.0, 367.0];57847.41;True;1
+K07;Siemens MTP700 Unified Basic;Control;#101A22;6AV2123-3GB32-0AW0;Katalog zarfı;K02 · 197×141;True;[-472.0, -293.4, 247.0, -258.0, -249.0, 405.0];1271477.61;True;1
+K07A;HMI ön camı;Control;#193846;Set bileşeni;Takım içinde;K07;False;[-447.0, -293.75, 276.5, -283.0, -293.4, 375.5];5681.4;True;1
+K07B;HMI · üç zon göstergesi;Control;#00A696;Set bileşeni;Takım içinde;K07;False;[-440.0, -294.0, 302.5, -290.0, -293.75, 365.0];349.64;True;4
+K07C;HMI · reçete durumu;Control;#E7ECE9;Set bileşeni;Takım içinde;K07;False;[-433.0, -294.0, 323.0, -290.0, -293.75, 365.0];147.14;True;4
+K08;Reset · Ø22;Control;#96A5AD;Kumanda elemanı;Katalog zarfı;K02;True;[-459.0, -291.0, 188.0, -431.0, -245.0, 218.0];32423.94;True;1
+K08A;Reset · halka;Control;#D5DBDF;Set bileşeni;Takım içinde;K08;False;[-461.0, -287.0, 187.0, -429.0, -285.0, 219.0];848.23;True;1
+K08B;Reset · başlık;Control;#285779;Set bileşeni;Takım içinde;K08;False;[-456.0, -299.0, 192.0, -434.0, -291.0, 214.0];3041.06;True;1
+K09;Duruş · Ø22;Control;#96A5AD;Kumanda elemanı;Katalog zarfı;K02;True;[-402.0, -291.0, 188.0, -374.0, -245.0, 218.0];32423.94;True;1
+K09A;Duruş · halka;Control;#D5DBDF;Set bileşeni;Takım içinde;K09;False;[-404.0, -287.0, 187.0, -372.0, -285.0, 219.0];848.23;True;1
+K09B;Duruş · başlık;Control;#101A22;Set bileşeni;Takım içinde;K09;False;[-399.0, -299.0, 192.0, -377.0, -291.0, 214.0];3041.06;True;1
+K10;Acil durdurma · Ø22;Control;#96A5AD;Kumanda elemanı;Katalog zarfı;K02;True;[-303.0, -291.0, 188.0, -275.0, -245.0, 218.0];32423.94;True;1
+K10A;Acil durdurma · halka;Control;#FFD53C;Set bileşeni;Takım içinde;K10;False;[-319.0, -287.0, 173.0, -259.0, -285.0, 233.0];4894.6;True;1
+K10B;Acil durdurma · başlık;Control;#DF392C;Set bileşeni;Takım içinde;K10;False;[-308.0, -310.0, 184.0, -270.0, -291.0, 222.0];14908.95;True;1
+K11;Pano montaj plakası;Control;#96A5AD;DX51D+Z;Lazer;Şasi;False;[-900.0, 126.0, -795.0, -110.0, 130.0, -300.0];1564076.39;True;1
+K12;SINAMICS G120C PN;Control;#20323F;6SL3210-1KE18-8AF1;Satın alma zarfı;K11;True;[-854.0, -90.0, -647.0, -781.0, 126.0, -451.0];3090214.65;True;1
+K12A;Sürücü kumanda arabirimi;Control;#101A22;Set bileşeni;Takım içinde;K12;False;[-844.5, -93.0, -557.0, -790.5, -90.0, -483.0];11964.82;True;1
+K12B;Sürücü durum göstergesi;Control;#00A696;Set bileşeni;Takım içinde;K12;False;[-838.5, -94.0, -503.5, -796.5, -93.0, -498.5];209.14;True;1
+K20;TS35 DIN ray;Control;#D5DBDF;Galvaniz çelik;Kesim;K11;True;[-713.0, 118.0, -407.5, -163.0, 126.0, -372.5];68200.0;True;1
+K21;TS35 DIN ray;Control;#D5DBDF;Galvaniz çelik;Kesim;K11;True;[-713.0, 118.0, -565.5, -163.0, 126.0, -530.5];68200.0;True;1
+K22;TS35 DIN ray;Control;#D5DBDF;Galvaniz çelik;Kesim;K11;True;[-713.0, 118.0, -718.5, -163.0, 126.0, -683.5];68200.0;True;1
+K30;Kablo kanalı;Control;#D5DBDF;Halojensiz polimer;Satın alma zarfı;K11;True;[-758.0, 65.0, -774.0, -728.0, 126.0, -324.0];823411.51;True;1
+K31;Kablo kanalı;Control;#D5DBDF;Halojensiz polimer;Satın alma zarfı;K11;True;[-157.0, 65.0, -774.0, -127.0, 126.0, -324.0];823411.51;True;1
+K32;Kablo kanalı;Control;#D5DBDF;Halojensiz polimer;Satın alma zarfı;K11;True;[-726.0, 65.0, -478.0, -161.0, 126.0, -449.0];999396.51;True;1
+K33;Kablo kanalı;Control;#D5DBDF;Halojensiz polimer;Satın alma zarfı;K11;True;[-726.0, 65.0, -636.0, -161.0, 126.0, -607.0];999396.51;True;1
+K34;Kablo kanalı;Control;#D5DBDF;Halojensiz polimer;Satın alma zarfı;K11;True;[-726.0, 65.0, -778.0, -161.0, 126.0, -749.0];999396.51;True;1
+K40;S7-1200 CPU 1214C;Control;#20323F;6ES7214-1AG40-0XB0;Satın alma zarfı;K20;True;[-705.0, 43.0, -440.0, -595.0, 118.0, -340.0];824891.2;True;1
+K410;Sinyal modülü;Control;#20323F;Elektrik bileşeni;Satın alma zarfı;K20;True;[-592.0, 43.0, -440.0, -547.0, 118.0, -340.0];337391.2;True;1
+K411;Sinyal modülü;Control;#20323F;Elektrik bileşeni;Satın alma zarfı;K20;True;[-545.0, 43.0, -440.0, -500.0, 118.0, -340.0];337391.2;True;1
+K412;Sinyal modülü;Control;#20323F;Elektrik bileşeni;Satın alma zarfı;K20;True;[-498.0, 43.0, -440.0, -453.0, 118.0, -340.0];337391.2;True;1
+K413;Sinyal modülü;Control;#20323F;Elektrik bileşeni;Satın alma zarfı;K20;True;[-451.0, 43.0, -440.0, -406.0, 118.0, -340.0];337391.2;True;1
+K42;24 VDC güç kaynağı;Control;#E7ECE9;Elektrik bileşeni;Satın alma zarfı;K20;True;[-391.0, 9.0, -445.0, -315.0, 118.0, -335.0];911081.87;True;1
+K43;Güvenlik denetleyicisi;Control;#FFD53C;Elektrik bileşeni;Satın alma zarfı;K20;True;[-300.0, 3.0, -440.0, -208.0, 118.0, -340.0];1057833.17;True;1
+K50;SSR ve soğutucu;Control;#101A22;Elektrik bileşeni;Satın alma zarfı;K21;True;[-705.0, 2.0, -601.0, -657.0, 118.0, -495.0];590039.72;True;1
+K51;SSR ve soğutucu;Control;#101A22;Elektrik bileşeni;Satın alma zarfı;K21;True;[-654.0, 2.0, -601.0, -606.0, 118.0, -495.0];590039.72;True;1
+K52;SSR ve soğutucu;Control;#101A22;Elektrik bileşeni;Satın alma zarfı;K21;True;[-603.0, 2.0, -601.0, -555.0, 118.0, -495.0];590039.72;True;1
+K53;SSR ve soğutucu;Control;#101A22;Elektrik bileşeni;Satın alma zarfı;K21;True;[-552.0, 2.0, -601.0, -504.0, 118.0, -495.0];590039.72;True;1
+K54;SSR ve soğutucu;Control;#101A22;Elektrik bileşeni;Satın alma zarfı;K21;True;[-501.0, 2.0, -601.0, -453.0, 118.0, -495.0];590039.72;True;1
+K55;SSR ve soğutucu;Control;#101A22;Elektrik bileşeni;Satın alma zarfı;K21;True;[-450.0, 2.0, -601.0, -402.0, 118.0, -495.0];590039.72;True;1
+K56;SSR ve soğutucu;Control;#101A22;Elektrik bileşeni;Satın alma zarfı;K21;True;[-399.0, 2.0, -601.0, -351.0, 118.0, -495.0];590039.72;True;1
+K60;Kontaktör;Control;#E7ECE9;Elektrik bileşeni;Satın alma zarfı;K21;True;[-333.0, 26.0, -593.0, -286.0, 118.0, -503.0];389026.53;True;1
+K61;Kontaktör;Control;#E7ECE9;Elektrik bileşeni;Satın alma zarfı;K21;True;[-281.0, 26.0, -593.0, -234.0, 118.0, -503.0];389026.53;True;1
+K62;Kontaktör;Control;#E7ECE9;Elektrik bileşeni;Satın alma zarfı;K21;True;[-229.0, 26.0, -593.0, -182.0, 118.0, -503.0];389026.53;True;1
+K70;Otomatik kesici grubu;Control;#E7ECE9;Elektrik bileşeni;Satın alma zarfı;K22;True;[-705.0, 42.0, -746.0, -651.0, 118.0, -656.0];369249.75;True;1
+K71;Otomatik kesici grubu;Control;#E7ECE9;Elektrik bileşeni;Satın alma zarfı;K22;True;[-647.0, 42.0, -746.0, -593.0, 118.0, -656.0];369249.75;True;1
+K72;Otomatik kesici grubu;Control;#E7ECE9;Elektrik bileşeni;Satın alma zarfı;K22;True;[-589.0, 42.0, -746.0, -535.0, 118.0, -656.0];369249.75;True;1
+K80;Klemens bloğu;Control;#96A5AD;Elektrik bileşeni;Satın alma zarfı;K22;True;[-514.0, 61.0, -732.0, -434.0, 118.0, -670.0];282637.31;True;1
+K81;Klemens bloğu;Control;#96A5AD;Elektrik bileşeni;Satın alma zarfı;K22;True;[-432.0, 61.0, -732.0, -352.0, 118.0, -670.0];282637.31;True;1
+K82;Klemens bloğu;Control;#96A5AD;Elektrik bileşeni;Satın alma zarfı;K22;True;[-350.0, 61.0, -732.0, -270.0, 118.0, -670.0];282637.31;True;1
+K83;Klemens bloğu;Control;#00A696;Elektrik bileşeni;Satın alma zarfı;K22;True;[-268.0, 61.0, -732.0, -188.0, 118.0, -670.0];282637.31;True;1
+F01;Soğutulan sabit üst çene;Feed;#96A5AD;42CrMo4+QT;CNC / kimyasal Ni;Kovan Ø70 / Ø64 kanal;False;[-40.0, -61.0, -0.0, 79.0, 61.0, 62.0];602265.24;True;1
+F02;Sabit alt çene;Feed;#96A5AD;42CrMo4+QT;CNC / kimyasal Ni;F03 / Ø64 kanal;False;[-40.0, -61.0, -62.0, 79.0, 61.0, -0.05];662199.19;True;1
+F03;Boğaz ayak levhası;Feed;#20323F;S355;CNC / kaynak / boya;Tabla 4×Ø13,2;False;[-40.0, -100.0, -200.0, 79.0, 100.0, -182.0];417558.07;True;1
+F04;Çene taşıyıcı gövde;Feed;#20323F;S355;Lazer / kaynak;F02 ve F03;False;[-37.0, -59.0, -182.0, 76.0, -43.0, -62.0];216960.0;True;1
+F05;Çene taşıyıcı gövde;Feed;#20323F;S355;Lazer / kaynak;F02 ve F03;False;[-37.0, 43.0, -182.0, 76.0, 59.0, -62.0];216960.0;True;1
+F06;Çene bağlantısı M10×80;Feed;#101A22;10.9;ISO 4762;F01 / F02;True;[-34.75, -55.75, -29.0, -19.25, -40.25, 61.0];7796.63;True;1
+F07;Çene bağlantısı M10×80;Feed;#101A22;10.9;ISO 4762;F01 / F02;True;[-34.75, 40.25, -29.0, -19.25, 55.75, 61.0];7796.63;True;1
+F08;Çene bağlantısı M10×80;Feed;#101A22;10.9;ISO 4762;F01 / F02;True;[46.25, -55.75, -29.0, 61.75, -40.25, 61.0];7796.63;True;1
+F09;Çene bağlantısı M10×80;Feed;#101A22;10.9;ISO 4762;F01 / F02;True;[46.25, 40.25, -29.0, 61.75, 55.75, 61.0];7796.63;True;1
+F10;Su girişi;Feed;#BE874C;CW617N;G1/4 adaptör zarfı;G1/4 / Ø12;True;[-15.0, -88.0, 34.0, 3.0, -51.0, 52.0];4910.39;True;1
+F12;Su hattı tanıtım yüzüğü;Feed;#285779;PA;Enjeksiyon;Su adaptörü;True;[-13.0, -83.0, 36.0, 1.0, -76.0, 50.0];285.88;True;1
+F11;Su dönüşü;Feed;#BE874C;CW617N;G1/4 adaptör zarfı;G1/4 / Ø12;True;[56.0, -88.0, 34.0, 74.0, -51.0, 52.0];4910.39;True;1
+F13;Su hattı tanıtım yüzüğü;Feed;#F29532;PA;Enjeksiyon;Su adaptörü;True;[58.0, -83.0, 36.0, 72.0, -76.0, 50.0];285.88;True;1
+F14;Temizleme tapası;Feed;#BE874C;CW617N;M10×1;F01 yan geçiş;True;[71.0, 26.05, 38.05, 79.0, 35.95, 47.95];615.81;True;1
+F15;Kaynaklı sabit ızgara;Feed;#D5DBDF;1.4301;CNC / pasivasyon;F01 / M6;False;[-17.0, -37.0, 62.0, 77.0, 37.0, 70.0];46513.48;True;1
+F16;Sürgü kızağı;Feed;#96A5AD;1.4301;CNC / pasivasyon;F15;False;[-17.0, -36.0, 70.0, -0.25, 36.0, 73.4];3856.08;True;1
+F17;Sürgü kızağı;Feed;#96A5AD;1.4301;CNC / pasivasyon;F15;False;[60.25, -36.0, 70.0, 77.0, 36.0, 73.4];3856.08;True;1
+F18;Granül sürgüsü · açık;Feed;#D5DBDF;1.4301;CNC / pasivasyon;F16/17 / kapatmak için −Y 30;False;[-0.0, -115.0, 70.2, 60.0, 36.0, 73.2];24053.2;True;1
+F19;Sürgü tutamağı;Feed;#00A696;PA66;Freze / ankraj;F18 uç;False;[-4.0, -130.0, 63.2, 64.0, -115.0, 80.2];17106.51;True;1
+F20;Huni taban flanşı;Feed;#D5DBDF;1.4301;CNC / pasivasyon;F16 / F17;False;[-17.0, -37.0, 73.4, 77.0, 37.0, 81.4];46029.68;True;1
+F21;Kaset M6×30;Feed;#101A22;A4-80;ISO 4762;F20 / F01;True;[-12.65, -28.65, 51.4, -3.35, -19.35, 87.4];1175.13;True;1
+F22;Kaset M6×30;Feed;#101A22;A4-80;ISO 4762;F20 / F01;True;[-12.65, 19.35, 51.4, -3.35, 28.65, 87.4];1175.13;True;1
+F23;Kaset M6×30;Feed;#101A22;A4-80;ISO 4762;F20 / F01;True;[63.35, -28.65, 51.4, 72.65, -19.35, 87.4];1175.13;True;1
+F24;Kaset M6×30;Feed;#101A22;A4-80;ISO 4762;F20 / F01;True;[63.35, 19.35, 51.4, 72.65, 28.65, 87.4];1175.13;True;1
+F25;Huni boğazı;Feed;#D5DBDF;1.4301;Büküm / TIG / polisaj;F20 kaynak;False;[-16.5, -41.5, 81.4, 76.5, 41.5, 224.0];52619.4;True;1
+F35;Ayak M12×35;Feed;#101A22;10.9;ISO 4762;F03 / tabla;True;[-28.0, -89.0, -217.0, -10.0, -71.0, -170.0];5958.88;True;1
+F36;Ayak M12×35;Feed;#101A22;10.9;ISO 4762;F03 / tabla;True;[-28.0, 71.0, -217.0, -10.0, 89.0, -170.0];5958.88;True;1
+F37;Ayak M12×35;Feed;#101A22;10.9;ISO 4762;F03 / tabla;True;[49.0, -89.0, -217.0, 67.0, -71.0, -170.0];5958.88;True;1
+F38;Ayak M12×35;Feed;#101A22;10.9;ISO 4762;F03 / tabla;True;[49.0, 71.0, -217.0, 67.0, 89.0, -170.0];5958.88;True;1
+B01;Monoblok kovan;Barrel;#96A5AD;1.8550;Derin delme · honlama · nitrürleme;Boğaz sabit / ön kızak serbest;False;[-40.0, -65.0, -65.0, 870.0, 65.0, 65.0];3009138.63;True;1
+Z1_R1;Z1 · 4040.81 · 300 W;Zone1;#BE874C;Mika / pirinç;Satın alma;Kovan;True;[105.0, -38.8, -38.8, 135.0, 38.8, 46.0];28946.06;True;1
+Z1_E1;Z1 · PE ve güç çıkışı;Zone1;#101A22;Seramik;Klemens zarfı;Rezistans;False;[111.0, 38.3333, -6.0, 129.0, 53.0, 6.0];3050.59;True;1
+Z1_R2;Z1 · 4040.81 · 300 W;Zone1;#BE874C;Mika / pirinç;Satın alma;Kovan;True;[190.0, -38.8, -38.8, 220.0, 38.8, 46.0];28946.06;True;1
+Z1_E2;Z1 · PE ve güç çıkışı;Zone1;#101A22;Seramik;Klemens zarfı;Rezistans;False;[196.0, 38.3333, -6.0, 214.0, 53.0, 6.0];3050.59;True;1
+Z1_R3;Z1 · 4040.81 · 300 W;Zone1;#BE874C;Mika / pirinç;Satın alma;Kovan;True;[275.0, -38.8, -38.8, 305.0, 38.8, 46.0];28946.06;True;1
+Z1_E3;Z1 · PE ve güç çıkışı;Zone1;#101A22;Seramik;Klemens zarfı;Rezistans;False;[281.0, 38.3333, -6.0, 299.0, 53.0, 6.0];3050.59;True;1
+Z1_TCZ;Z1 · Kontrol K;Zone1;#D5DBDF;Inox / K;Satın alma;Kovan;True;[154.5, -7.5, 21.0, 169.5, 7.5, 65.0];4426.43;True;1
+Z1_TCY;Z1 · Sınır K;Zone1;#D5DBDF;Inox / K;Satın alma;Kovan;True;[154.5, 21.0, -7.5, 169.5, 65.0, 7.5];4426.43;True;1
+Z1_C0;Z1 · Kanatlı ısı yayıcı;Zone1;#D5DBDF;Al 6082;Torna / yarma;Kovan;False;[138.0, -53.0, -53.0, 152.0, 53.0, 53.0];28929.36;True;1
+Z1_C1;Z1 · Kanatlı ısı yayıcı;Zone1;#D5DBDF;Al 6082;Torna / yarma;Kovan;False;[172.0, -53.0, -53.0, 187.0, 53.0, 53.0];29617.36;True;1
+Z1_C2;Z1 · Kanatlı ısı yayıcı;Zone1;#D5DBDF;Al 6082;Torna / yarma;Kovan;False;[223.0, -53.0, -53.0, 272.0, 53.0, 53.0];98036.54;True;1
+Z1_Hub;Z1 · Kelebek klape;Zone1;#96A5AD;AISI 304;Debi ayarı;Klape seti;False;[167.0, -34.4494, -136.3776, 243.0, 34.4494, -105.6224];9374.69;True;1
+Z1_Fan;Z1 · 24 V modülasyon servosu;Zone1;#00A696;24 V DC;Aktüatör zarfı;Klape;True;[247.0, -20.0, -139.0, 276.0, 20.0, -106.0];38025.05;True;1
+Z1_Air;Z1 · Üfleme kanalı;Zone1;#20323F;AISI 304;Kıvırma;Dağıtıcı;False;[163.0, -42.0, -140.0, 247.0, 42.0, -100.0];30536.28;True;1
+G1;Sıcak bölge siperi 1;Shroud;#E7ECE9;AISI 304;Lazer / büküm;Siper şasesi;False;[82.0, -126.0, -100.0, 328.0, 126.0, 115.0];398024.38;True;1
+G1B;Zon gösterge çizgisi;Shroud;#00A696;Al;Eloksal;Siper şasesi;False;[97.0, -128.0, 38.0, 313.0, -126.0, 44.0];2588.14;True;1
+G1I0;Zon indeksi;Shroud;#20323F;Al;Eloksal;Siper şasesi;False;[108.0, -128.0, -30.0, 115.0, -126.0, 0.0];416.14;True;1
+G1P00;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[91.5, -130.0, -60.5, 100.5, -126.0, -51.5];254.47;True;1
+G1P01;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[91.5, -130.0, 61.5, 100.5, -126.0, 70.5];254.47;True;1
+G1P10;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[309.5, -130.0, -60.5, 318.5, -126.0, -51.5];254.47;True;1
+G1P11;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[309.5, -130.0, 61.5, 318.5, -126.0, 70.5];254.47;True;1
+G1S0;Plenum ayağı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[192.0, -89.0, -200.0, 218.0, -77.0, -100.0];30856.64;True;1
+G1S1;Plenum ayağı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[192.0, 77.0, -200.0, 218.0, 89.0, -100.0];30856.64;True;1
+G1L0;Hava ayırıcı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[82.0, -124.0, -98.0, 84.0, 124.0, 113.0];95223.38;True;1
+G1L1;Hava ayırıcı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[326.0, -124.0, -98.0, 328.0, 124.0, 113.0];95223.38;True;1
+Z2_R1;Z2 · 4040.81 · 300 W;Zone2;#BE874C;Mika / pirinç;Satın alma;Kovan;True;[355.0, -38.8, -38.8, 385.0, 38.8, 46.0];28946.06;True;1
+Z2_E1;Z2 · PE ve güç çıkışı;Zone2;#101A22;Seramik;Klemens zarfı;Rezistans;False;[361.0, 38.3333, -6.0, 379.0, 53.0, 6.0];3050.59;True;1
+Z2_R2;Z2 · 4040.81 · 300 W;Zone2;#BE874C;Mika / pirinç;Satın alma;Kovan;True;[440.0, -38.8, -38.8, 470.0, 38.8, 46.0];28946.06;True;1
+Z2_E2;Z2 · PE ve güç çıkışı;Zone2;#101A22;Seramik;Klemens zarfı;Rezistans;False;[446.0, 38.3333, -6.0, 464.0, 53.0, 6.0];3050.59;True;1
+Z2_R3;Z2 · 4040.81 · 300 W;Zone2;#BE874C;Mika / pirinç;Satın alma;Kovan;True;[525.0, -38.8, -38.8, 555.0, 38.8, 46.0];28946.06;True;1
+Z2_E3;Z2 · PE ve güç çıkışı;Zone2;#101A22;Seramik;Klemens zarfı;Rezistans;False;[531.0, 38.3333, -6.0, 549.0, 53.0, 6.0];3050.59;True;1
+Z2_TCZ;Z2 · Kontrol K;Zone2;#D5DBDF;Inox / K;Satın alma;Kovan;True;[404.5, -7.5, 21.0, 419.5, 7.5, 65.0];4426.43;True;1
+Z2_TCY;Z2 · Sınır K;Zone2;#D5DBDF;Inox / K;Satın alma;Kovan;True;[404.5, 21.0, -7.5, 419.5, 65.0, 7.5];4426.43;True;1
+Z2_C0;Z2 · Kanatlı ısı yayıcı;Zone2;#D5DBDF;Al 6082;Torna / yarma;Kovan;False;[388.0, -53.0, -53.0, 402.0, 53.0, 53.0];28929.36;True;1
+Z2_C1;Z2 · Kanatlı ısı yayıcı;Zone2;#D5DBDF;Al 6082;Torna / yarma;Kovan;False;[422.0, -53.0, -53.0, 437.0, 53.0, 53.0];29617.36;True;1
+Z2_C2;Z2 · Kanatlı ısı yayıcı;Zone2;#D5DBDF;Al 6082;Torna / yarma;Kovan;False;[473.0, -53.0, -53.0, 522.0, 53.0, 53.0];98036.54;True;1
+Z2_Hub;Z2 · Kelebek klape;Zone2;#96A5AD;AISI 304;Debi ayarı;Klape seti;False;[417.0, -34.4494, -136.3776, 493.0, 34.4494, -105.6224];9374.69;True;1
+Z2_Fan;Z2 · 24 V modülasyon servosu;Zone2;#00A696;24 V DC;Aktüatör zarfı;Klape;True;[497.0, -20.0, -139.0, 526.0, 20.0, -106.0];38025.05;True;1
+Z2_Air;Z2 · Üfleme kanalı;Zone2;#20323F;AISI 304;Kıvırma;Dağıtıcı;False;[413.0, -42.0, -140.0, 497.0, 42.0, -100.0];30536.28;True;1
+G2;Sıcak bölge siperi 2;Shroud;#E7ECE9;AISI 304;Lazer / büküm;Siper şasesi;False;[332.0, -126.0, -100.0, 578.0, 126.0, 115.0];398024.38;True;1
+G2B;Zon gösterge çizgisi;Shroud;#00A696;Al;Eloksal;Siper şasesi;False;[347.0, -128.0, 38.0, 563.0, -126.0, 44.0];2588.14;True;1
+G2I0;Zon indeksi;Shroud;#20323F;Al;Eloksal;Siper şasesi;False;[358.0, -128.0, -30.0, 365.0, -126.0, 0.0];416.14;True;1
+G2I1;Zon indeksi;Shroud;#20323F;Al;Eloksal;Siper şasesi;False;[371.0, -128.0, -30.0, 378.0, -126.0, 0.0];416.14;True;1
+G2P00;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[341.5, -130.0, -60.5, 350.5, -126.0, -51.5];254.47;True;1
+G2P01;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[341.5, -130.0, 61.5, 350.5, -126.0, 70.5];254.47;True;1
+G2P10;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[559.5, -130.0, -60.5, 568.5, -126.0, -51.5];254.47;True;1
+G2P11;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[559.5, -130.0, 61.5, 568.5, -126.0, 70.5];254.47;True;1
+G2S0;Plenum ayağı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[442.0, -89.0, -200.0, 468.0, -77.0, -100.0];30856.64;True;1
+G2S1;Plenum ayağı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[442.0, 77.0, -200.0, 468.0, 89.0, -100.0];30856.64;True;1
+G2L0;Hava ayırıcı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[332.0, -124.0, -98.0, 334.0, 124.0, 113.0];95223.38;True;1
+G2L1;Hava ayırıcı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[576.0, -124.0, -98.0, 578.0, 124.0, 113.0];95223.38;True;1
+Z3_R1;Z3 · 4040.81 · 300 W;Zone3;#BE874C;Mika / pirinç;Satın alma;Kovan;True;[605.0, -38.8, -38.8, 635.0, 38.8, 46.0];28946.06;True;1
+Z3_E1;Z3 · PE ve güç çıkışı;Zone3;#101A22;Seramik;Klemens zarfı;Rezistans;False;[611.0, 38.3333, -6.0, 629.0, 53.0, 6.0];3050.59;True;1
+Z3_R2;Z3 · 4040.81 · 300 W;Zone3;#BE874C;Mika / pirinç;Satın alma;Kovan;True;[690.0, -38.8, -38.8, 720.0, 38.8, 46.0];28946.06;True;1
+Z3_E2;Z3 · PE ve güç çıkışı;Zone3;#101A22;Seramik;Klemens zarfı;Rezistans;False;[696.0, 38.3333, -6.0, 714.0, 53.0, 6.0];3050.59;True;1
+Z3_R3;Z3 · 4040.81 · 300 W;Zone3;#BE874C;Mika / pirinç;Satın alma;Kovan;True;[775.0, -38.8, -38.8, 805.0, 38.8, 46.0];28946.06;True;1
+Z3_E3;Z3 · PE ve güç çıkışı;Zone3;#101A22;Seramik;Klemens zarfı;Rezistans;False;[781.0, 38.3333, -6.0, 799.0, 53.0, 6.0];3050.59;True;1
+Z3_TCZ;Z3 · Kontrol K;Zone3;#D5DBDF;Inox / K;Satın alma;Kovan;True;[654.5, -7.5, 21.0, 669.5, 7.5, 65.0];4426.43;True;1
+Z3_TCY;Z3 · Sınır K;Zone3;#D5DBDF;Inox / K;Satın alma;Kovan;True;[654.5, 21.0, -7.5, 669.5, 65.0, 7.5];4426.43;True;1
+Z3_C0;Z3 · Kanatlı ısı yayıcı;Zone3;#D5DBDF;Al 6082;Torna / yarma;Kovan;False;[638.0, -53.0, -53.0, 652.0, 53.0, 53.0];28929.36;True;1
+Z3_C1;Z3 · Kanatlı ısı yayıcı;Zone3;#D5DBDF;Al 6082;Torna / yarma;Kovan;False;[672.0, -53.0, -53.0, 687.0, 53.0, 53.0];29617.36;True;1
+Z3_C2;Z3 · Kanatlı ısı yayıcı;Zone3;#D5DBDF;Al 6082;Torna / yarma;Kovan;False;[723.0, -53.0, -53.0, 772.0, 53.0, 53.0];98036.54;True;1
+Z3_Hub;Z3 · Kelebek klape;Zone3;#96A5AD;AISI 304;Debi ayarı;Klape seti;False;[667.0, -34.4494, -136.3776, 743.0, 34.4494, -105.6224];9374.69;True;1
+Z3_Fan;Z3 · 24 V modülasyon servosu;Zone3;#00A696;24 V DC;Aktüatör zarfı;Klape;True;[747.0, -20.0, -139.0, 776.0, 20.0, -106.0];38025.05;True;1
+Z3_Air;Z3 · Üfleme kanalı;Zone3;#20323F;AISI 304;Kıvırma;Dağıtıcı;False;[663.0, -42.0, -140.0, 747.0, 42.0, -100.0];30536.28;True;1
+G3;Sıcak bölge siperi 3;Shroud;#E7ECE9;AISI 304;Lazer / büküm;Siper şasesi;False;[582.0, -126.0, -100.0, 828.0, 126.0, 115.0];398024.38;True;1
+G3B;Zon gösterge çizgisi;Shroud;#00A696;Al;Eloksal;Siper şasesi;False;[597.0, -128.0, 38.0, 813.0, -126.0, 44.0];2588.14;True;1
+G3I0;Zon indeksi;Shroud;#20323F;Al;Eloksal;Siper şasesi;False;[608.0, -128.0, -30.0, 615.0, -126.0, 0.0];416.14;True;1
+G3I1;Zon indeksi;Shroud;#20323F;Al;Eloksal;Siper şasesi;False;[621.0, -128.0, -30.0, 628.0, -126.0, 0.0];416.14;True;1
+G3I2;Zon indeksi;Shroud;#20323F;Al;Eloksal;Siper şasesi;False;[634.0, -128.0, -30.0, 641.0, -126.0, 0.0];416.14;True;1
+G3P00;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[591.5, -130.0, -60.5, 600.5, -126.0, -51.5];254.47;True;1
+G3P01;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[591.5, -130.0, 61.5, 600.5, -126.0, 70.5];254.47;True;1
+G3P10;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[809.5, -130.0, -60.5, 818.5, -126.0, -51.5];254.47;True;1
+G3P11;Siper bağlantısı;Shroud;#96A5AD;A2;M5;Siper;True;[809.5, -130.0, 61.5, 818.5, -126.0, 70.5];254.47;True;1
+G3S0;Plenum ayağı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[692.0, -89.0, -200.0, 718.0, -77.0, -100.0];30856.64;True;1
+G3S1;Plenum ayağı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[692.0, 77.0, -200.0, 718.0, 89.0, -100.0];30856.64;True;1
+G3L0;Hava ayırıcı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[582.0, -124.0, -98.0, 584.0, 124.0, 113.0];95223.38;True;1
+G3L1;Hava ayırıcı;Shroud;#20323F;AISI 304;Lazer / büküm;Siper şasesi;False;[826.0, -124.0, -98.0, 828.0, 124.0, 113.0];95223.38;True;1
+B02;Kayar yatak;Shroud;#20323F;C45;CNC / PTFE-bronz;Tabla;False;[822.0, -64.0, -200.0, 858.0, 64.0, 49.0];221300.06;True;1
+HB1;ISO 4762 M12×80;Head;#20323F;10.9;Tedarik;Ana flanş;True;[854.0, 26.3553, 26.3553, 946.0, 44.3553, 44.3553];11477.88;True;1
+HB2;ISO 4762 M12×80;Head;#20323F;10.9;Tedarik;Ana flanş;True;[854.0, -44.3553, 26.3553, 946.0, -26.3553, 44.3553];11477.88;True;1
+HB3;ISO 4762 M12×80;Head;#20323F;10.9;Tedarik;Ana flanş;True;[854.0, -44.3553, -44.3553, 946.0, -26.3553, -26.3553];11477.88;True;1
+HB4;ISO 4762 M12×80;Head;#20323F;10.9;Tedarik;Ana flanş;True;[854.0, 26.3553, -44.3553, 946.0, 44.3553, -26.3553];11477.88;True;1
+HP1;Gefran IE B35D 350 bar;Head;#D5DBDF;Inox;Tedarik / arayüz modeli;1/2-20 UNF, konik yuva;True;[870.0015, -9.525, 15.0, 891.9985, 9.525, 186.0];19233.04;True;1
+HP2;Gefran IE B02C 200 bar A;Head;#D5DBDF;Inox;Tedarik / arayüz modeli;1/2-20 UNF, konik yuva;True;[870.0015, 15.0, -9.525, 891.9985, 186.0, 9.525];19233.04;True;1
+HP3;RD3H sıcak tahliye diski;Head;#BE874C;Inox;Tedarik / arayüz modeli;1/2-20 UNF, konik yuva;True;[870.0015, -9.525, -94.0, 891.9985, 9.525, -15.0];10647.95;True;1
+HP4;Dynisco TB422J eriyik;Head;#D5DBDF;Inox;Tedarik / arayüz modeli;1/2-20 UNF, konik yuva;True;[907.0015, -9.525, 11.8, 928.9985, 9.525, 104.2];11159.19;True;1
+HR1;Kafa kartuşu 150 W;Head;#BE874C;Inox / MgO;Tedarik özel;Ø10 × 58;True;[876.0, 43.864, 12.785, 946.0, 53.864, 22.785];4894.6;True;1
+HR2;Kafa kartuşu 150 W;Head;#BE874C;Inox / MgO;Tedarik özel;Ø10 × 58;True;[876.0, 43.864, -22.785, 946.0, 53.864, -12.785];4894.6;True;1
+HR3;Kafa kartuşu 150 W;Head;#BE874C;Inox / MgO;Tedarik özel;Ø10 × 58;True;[876.0, -53.864, 12.785, 946.0, -43.864, 22.785];4894.6;True;1
+HR4;Kafa kartuşu 150 W;Head;#BE874C;Inox / MgO;Tedarik özel;Ø10 × 58;True;[876.0, -53.864, -22.785, 946.0, -43.864, -12.785];4894.6;True;1
+HT1;Kafa K PID;Head;#96A5AD;Inox;Tedarik;Ø5 kör cep;True;[875.0, -81.0, -5.0, 885.0, -25.0, 5.0];1583.47;True;1
+HT2;Kafa K limit;Head;#96A5AD;Inox;Tedarik;Ø5 kör cep;True;[915.0, -81.0, -5.0, 925.0, -25.0, 5.0];1583.47;True;1
+H01;Arka basınç bileziği;Head;#96A5AD;1.2344;Torna, freze, ıslah, parlatma;Ürün ekseni X;False;[870.0, -65.0, -65.0, 892.0, 65.0, 65.0];236348.72;True;1
+HF1;Elek 60 mesh (zarf);Head;#20323F;AISI 316L;Tel örgü, kesim;Ø35,8, paket 2 mm;True;[892.0, -17.9, -17.9, 892.4, 17.9, 17.9];402.64;True;1
+HF2;Elek 40 mesh (zarf);Head;#20323F;AISI 316L;Tel örgü, kesim;Ø35,8, paket 2 mm;True;[892.4, -17.9, -17.9, 893.0, 17.9, 17.9];603.96;True;1
+HF3;Elek 20 mesh (zarf);Head;#20323F;AISI 316L;Tel örgü, kesim;Ø35,8, paket 2 mm;True;[893.0, -17.9, -17.9, 894.0, 17.9, 17.9];1006.6;True;1
+H03;Kırıcı plaka 37×Ø3;Head;#D5DBDF;1.2344;Torna, freze, ıslah, parlatma;Ürün ekseni X;False;[894.0, -18.0, -18.0, 906.0, 18.0, 18.0];9076.06;True;1
+HC1;ISO 4762 M8×25;Die;#20323F;10.9;Tedarik;Kalıp flanşı;True;[921.0, 15.2132, 15.2132, 954.0, 27.2132, 27.2132];2011.77;True;1
+HC2;ISO 4762 M8×25;Die;#20323F;10.9;Tedarik;Kalıp flanşı;True;[921.0, -27.2132, 15.2132, 954.0, -15.2132, 27.2132];2011.77;True;1
+HC3;ISO 4762 M8×25;Die;#20323F;10.9;Tedarik;Kalıp flanşı;True;[921.0, -27.2132, -27.2132, 954.0, -15.2132, -15.2132];2011.77;True;1
+HC4;ISO 4762 M8×25;Die;#20323F;10.9;Tedarik;Kalıp flanşı;True;[921.0, 15.2132, -27.2132, 954.0, 27.2132, -15.2132];2011.77;True;1
+H02;Ön plaka taşıyıcısı;Head;#96A5AD;1.2344;Torna, freze, ıslah, parlatma;Ürün ekseni X;False;[892.0, -65.0, -65.0, 934.0, 65.0, 65.0];475863.71;True;1
+H04;Ø3 değişim kalıbı;Die;#D5DBDF;1.2344;Torna, freze, ıslah, parlatma;Ürün ekseni X;False;[934.0, -37.5, -37.5, 998.0, 37.5, 37.5];107599.89;True;1
+HT3;Kalıp K PID;Die;#D5DBDF;Inox;Tedarik;Ø3,2 kör cep;True;[950.5, -38.0, -1.5, 953.5, -12.0, 1.5];183.78;True;1
+HT4;Kalıp K limit;Die;#D5DBDF;Inox;Tedarik;Ø3,2 kör cep;True;[950.5, 12.0, -1.5, 953.5, 38.0, 1.5];183.78;True;1
+H05;Kalıp mika 300 W;Die;#BE874C;Mika / pirinç;Tedarik özel;Ø40 × 38;True;[957.0, -25.0, -25.0, 995.0, 25.0, 24.98];26480.49;True;1
+HK1;Sıkma bandı;Die;#96A5AD;AISI 304;Bant, şekillendirme;Ø50;True;[960.0, -26.0, -26.0, 965.0, 26.0, 26.0];801.11;True;1
+HK2;Sıkma bandı;Die;#96A5AD;AISI 304;Bant, şekillendirme;Ø50;True;[988.0, -26.0, -26.0, 993.0, 26.0, 26.0];801.11;True;1
+H06;Açık tahliye kabı;Head;#20323F;AISI 304;Çekme / kaynak;Z−200 taban;False;[849.0, -32.0, -200.0, 913.0, 32.0, -83.0];54060.53;True;1
+H07;Kalıp sıçrama kaputu;Die;#E7ECE9;AISI 304;2 mm büküm / kaynak;Tabla 2× M6, x916 y±96,5;False;[902.0, -105.0, -200.0, 1060.0, 105.0, 89.0];143630.62;True;1
+S01;MİHENK 30 • Proses vidası;Screw;#D5DBDF;1.8550;CNC helis / ıslah / nitrürleme / taşlama;24 AF × 55 baskı mili;False;[-100.0, -14.96, -14.96, 850.0, 14.96, 14.96];482224.31;True;1
+Y1;Hazne yük kolonu;Dryer;#20323F;S355;Kaynak / işleme;Kurutma ve besleme;False;[10.0, -211.0, -200.0, 50.0, -171.0, 224.0];183888.42;True;1
+Y3;Kolon ayağı;Dryer;#20323F;S355;Kaynak / işleme;Kurutma ve besleme;False;[-0.0, -218.0, -200.0, 60.0, -164.0, -191.0];14760.0;True;1
+Y2;Hazne yük kolonu;Dryer;#20323F;S355;Kaynak / işleme;Kurutma ve besleme;False;[10.0, 171.0, -200.0, 50.0, 211.0, 224.0];183888.42;True;1
+Y4;Kolon ayağı;Dryer;#20323F;S355;Kaynak / işleme;Kurutma ve besleme;False;[-0.0, 164.0, -200.0, 60.0, 218.0, -191.0];14760.0;True;1
+Y5;Boğaz adaptör köprüsü;Dryer;#96A5AD;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-38.0, -216.0, 224.0, 98.0, 216.0, 250.0];1442102.43;True;1
+Y6;LUXOR CA S 60 • bağlantı;Dryer;#20323F;motan LCA S 60;Tedarikçi zarfı;Kurutma ve besleme;True;[-31.0, -61.0, 250.0, 91.0, 61.0, 304.0];457535.27;True;1
+Y7;Yalıtımlı koni;Dryer;#96A5AD;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-177.5, -207.5, 304.0, 237.5, 207.5, 569.0];6050423.4;True;1
+Y8;60 L kurutma silosu;Dryer;#E7ECE9;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-177.5, -207.5, 569.0, 237.5, 207.5, 1121.0];20949076.01;True;1
+Y9;Alt gergi;Dryer;#00A696;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-178.0, -208.0, 569.0, 238.0, 208.0, 595.0];16969.31;True;1
+Y10;Üst gergi;Dryer;#20323F;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-178.0, -208.0, 1095.0, 238.0, 208.0, 1121.0];16969.31;True;1
+Y11;Yalıtımlı kapak;Dryer;#20323F;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-177.5, -207.5, 1121.0, 237.5, 207.5, 1143.0];2829586.95;True;1
+Y12;Vakumlu dolum adaptörü;Dryer;#96A5AD;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-24.0, -54.0, 1143.0, 84.0, 54.0, 1187.0];110584.06;True;1
+Y13;Proses havası şartlandırma;Dryer;#20323F;LCA S;Kaynak / işleme;Kurutma ve besleme;False;[-306.5, -71.0, 542.0, -178.5, 71.0, 962.0];7616367.29;True;1
+Y14;Kurutma kontrolü;Dryer;#00A696;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-296.0, -81.0, 805.0, -188.0, -71.0, 896.0];97859.38;True;1
+Y15;Kurutma ekranı;Dryer;#101A22;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-286.0, -83.0, 827.0, -198.0, -81.0, 879.0];9124.53;True;1
+Y16;Kuru hava girişi;Dryer;#BE874C;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-299.0, -14.0, 492.0, -271.0, 14.0, 542.0];20734.51;True;1
+Y17;Kurutucu mesnedi;Dryer;#96A5AD;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[-178.5, -50.0, 648.0, -171.3858, 50.0, 726.0];23601.98;True;1
+Y18;Gözetleme şeridi;Dryer;#4C7687;1.4301;Kaynak / işleme;Kurutma ve besleme;False;[9.0, -212.0, 694.0, 51.0, -206.4346, 934.0];48562.09;True;1
+V1;Ortak plenum;Air;#96A5AD;DC01;Sac / lazer;Ortak fan;False;[126.0, -64.0, -200.0, 786.0, 64.0, -140.0];471178.0;True;1
+V2;EC çıkış dirseği;Air;#96A5AD;DC01;Sac / lazer;Ortak fan;False;[533.0, 64.0, -194.0, 641.0, 189.0, -105.0];100444.0;True;1
+V3;EC santrifüj • tek gövde;Air;#20323F;R3G190-RG07-01 özel gövde;Tedarikçi zarfı;Ortak fan;True;[533.0, 130.0, -105.0, 773.0, 280.0, 141.0];3815725.87;True;1
+V4;Çark ve göbek;Air;#96A5AD;PA;Sac / lazer;Ortak fan;False;[558.0, 148.0, -77.0, 748.0, 250.0, 113.0];825467.83;True;1
+V5;Emiş ızgarası;Air;#D5DBDF;DC01;Sac / lazer;Ortak fan;False;[565.0, 280.0, -70.0, 741.0, 285.0, 106.0];53383.0;True;1
+V6;Fan ayağı;Air;#96A5AD;DC01;Sac / lazer;Ortak fan;False;[662.0, 253.0, -200.0, 678.0, 280.0, -105.0];40306.06;True;1
+V7;Fan ayağı;Air;#96A5AD;DC01;Sac / lazer;Ortak fan;False;[747.0, 253.0, -200.0, 763.0, 280.0, -105.0];40306.06;True;1

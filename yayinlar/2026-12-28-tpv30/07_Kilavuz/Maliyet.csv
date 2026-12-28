@@ -1,0 +1,70 @@
+﻿No;Bölüm;Satın alma / iş;Miktar;Birim;Birim EUR;Seri katsayısı;Baz 1 EUR;Baz 10 EUR;Ek 10 EUR;Fiyat dayanağı
+1;Sıcak grup;Vida Ø30 L840 AF24, 1.8550 ıslah, helis CNC, nitrür, taşlama ve ölçüm;1;tk;2 250,00;0,76;2 250,00;17 100,00;17 100,00;Varsayım
+2;Sıcak grup;Flanşlı kovan, derin delme, honlama, nitrür ve mastar;1;tk;1 820,00;0,78;1 820,00;14 196,00;14 196,00;Varsayım
+3;Sıcak grup;Kayar destek;1;tk;155,00;0,75;155,00;1 162,50;1 162,50;Varsayım
+4;Sıcak grup;Kafa, elek taşıyıcı ve delikli plaka, diş/oturma kontrolü;1;tk;1 350,00;0,72;1 350,00;9 720,00;9 720,00;Varsayım
+5;Sıcak grup;Ø3 mm test lokması, polisaj;1;tk;275,00;0,70;275,00;1 925,00;1 925,00;Varsayım
+6;Sıcak grup;60/40/20 mesh takım;1;tk;18,00;0,85;18,00;153,00;153,00;Varsayım
+7;Sıcak grup;Sıçrama siperi ve tahliye kabı;1;tk;245,00;0,80;245,00;1 960,00;1 960,00;Varsayım
+8;Tahrik;SEVA MX3-100L2-4 B5 3 kW;1;ad;276,20;0,95;276,20;2 623,90;2 623,90;R16
+9;Tahrik;Chiaravalli CHC35 P C i15,3 B5;1;tk;720,00;0,90;720,00;6 480,00;6 480,00;Varsayım
+10;Tahrik;KTR ROTEX SH48 98ShA kamalı iki göbek ve yıldız;1;tk;295,00;0,90;295,00;2 655,00;2 655,00;Varsayım
+11;Tahrik;Mil, kartuş yarıları, kapaklar, kama ve tolerans kontrolü;1;tk;870,00;0,75;870,00;6 525,00;6 525,00;Varsayım
+12;Tahrik;SKF 51408;1;ad;92,27;0,95;92,27;876,56;876,56;R28
+13;Tahrik;NTN SNR 6008;2;ad;18,00;0,90;36,00;324,00;324,00;Varsayım
+14;Tahrik;CRW1 R 40×62×8;2;ad;13,00;0,90;26,00;234,00;234,00;Varsayım
+15;Tahrik;Kaide, sehpa, bağlama ve gres;1;tk;435,00;0,80;435,00;3 480,00;3 480,00;Varsayım
+16;Besleme;Su ceketli çeneler, sehpa ve bağlantılar;1;tk;630,00;0,80;630,00;5 040,00;5 040,00;Varsayım
+17;Besleme;Boğaz kaseti, ızgara, flanş ve sürgü;1;tk;295,00;0,80;295,00;2 360,00;2 360,00;Varsayım
+18;Kurutma;motan LUXOR CA S 60, 60 L, kurutma kontrolü ve bağlantı takımı;1;tk;4 950,00;0,92;4 950,00;45 540,00;45 540,00;Varsayım
+19;Kurutma;Taşıyıcı kolonlar, ayaklar, 1.4301 köprü, adaptör ve bağlama seti;1;tk;665,00;0,79;665,00;5 253,50;5 253,50;Varsayım
+20;Kurutma;Yağsız kuru hava bağlantısı, hat filtresi, basınç ve çiy noktası izleme;1;tk;890,00;0,88;890,00;7 832,00;7 832,00;Varsayım
+21;Besleme;Debi sensörü, hortum, filtre, regülasyon ve rakorlar;1;tk;390,00;0,90;390,00;3 510,00;3 510,00;Varsayım
+22;Besleme;Emniyet komutlu besleme kesme için ilave aktüatör ve izleme;1;tk;480,00;0,90;480,00;4 320,00;4 320,00;Varsayım
+23;Isı ve ölçüm;Vulcanic 4040.81 300 W, bağlantı uçları;9;ad;65,00;0,90;585,00;5 265,00;5 265,00;Varsayım
+24;Isı ve ölçüm;K tipi prob ve yuva;10;ad;59,00;0,90;590,00;5 310,00;5 310,00;Varsayım
+25;Hava dağıtımı;Kanatlı ısı yayıcı ve Ø78 branş kanalı;3;zon;190,00;0,84;570,00;4 788,00;4 788,00;Varsayım
+26;Hava dağıtımı;Tek ebm-papst R3G190-RG07-01, EC motor ve çark;1;ad;435,00;0,90;435,00;3 915,00;3 915,00;Varsayım
+27;Hava dağıtımı;Emiş nozulu 09576-2-4013, özel fan gövdesi, ızgara, ayaklar;1;tk;325,00;0,80;325,00;2 600,00;2 600,00;Varsayım
+28;Hava dağıtımı;Ortak plenum, dirsek, sızdırmazlık ve kanal basınç vericisi;1;tk;425,00;0,82;425,00;3 485,00;3 485,00;Varsayım
+29;Hava dağıtımı;24 V oransal klape, konum geri bildirimi ve dal debi vericisi;3;zon;385,00;0,88;1 155,00;10 164,00;10 164,00;Varsayım
+30;Isı ve ölçüm;Kafa kartuşu 150 W;4;ad;50,00;0,90;200,00;1 800,00;1 800,00;Varsayım
+31;Isı ve ölçüm;Kalıp mika ve bant;1;tk;115,00;0,90;115,00;1 035,00;1 035,00;Varsayım
+32;Isı ve ölçüm;Gefran IE B35D ve B02C, bağlantılar;2;ad;1 190,00;0,90;2 380,00;21 420,00;21 420,00;Varsayım
+33;Isı ve ölçüm;RD3H disk, olay algılaması ve sertifika;1;tk;350,00;0,90;350,00;3 150,00;3 150,00;Varsayım
+34;Isı ve ölçüm;TB422J eriyik J;1;tk;230,00;0,90;230,00;2 070,00;2 070,00;Varsayım
+35;Gövde;Şasi, tabla, ayaklar, kaynak ve freze;1;tk;1 720,00;0,77;1 720,00;13 244,00;13 244,00;Varsayım
+36;Gövde;Kaporta, servis kapıları, siperler, kilitler, boya;1;tk;1 440,00;0,72;1 440,00;10 368,00;10 368,00;Varsayım
+37;Gövde;HMI kutusu, ayak ve tutamak;1;tk;380,00;0,78;380,00;2 964,00;2 964,00;Varsayım
+38;Otomasyon;MTP700 6AV2123-3GB32-0AW0;1;ad;694,28;0,95;694,28;6 595,66;6 595,66;R28
+39;Otomasyon;1214C 6ES7214-1AG40-0XB0;1;ad;467,31;0,95;467,31;4 439,44;4 439,44;R28
+40;Otomasyon;G120C PN 6SL3210-1KE18-8AF1;1;ad;743,29;0,95;743,29;7 061,26;7 061,26;R28
+41;Otomasyon;TC, AI, DI/DO ve genişleme rezervi;1;tk;1 030,00;0,90;1 030,00;9 270,00;9 270,00;Varsayım
+42;Otomasyon;K414–417 ek analog ve sayısal I/O, kurutucu arayüzü;1;tk;980,00;0,90;980,00;8 820,00;8 820,00;Varsayım
+43;Otomasyon;Q4/Q5, kurutucu ısı kesme, fan gücü, ek 24 V, sinyal ve saha kabloları;1;tk;620,00;0,86;620,00;5 332,00;5 332,00;Varsayım
+44;Otomasyon;SSR ve soğutucu;7;ad;58,00;0,90;406,00;3 654,00;3 654,00;Varsayım
+45;Otomasyon;Pano içi, PELV, ayırıcı, sigortalar, kontaktör, röle, EMC;1;tk;1 240,00;0,87;1 240,00;10 788,00;10 788,00;Varsayım
+46;Otomasyon;Emniyet denetleyicisi ve I/O, kapı izleme, iki E-stop, reset;1;tk;1 590,00;0,90;1 590,00;14 310,00;14 310,00;Varsayım
+47;Otomasyon;Bağımsız sıcaklık sınırlayıcıları ve ek Z1 koruması;1;tk;1 050,00;0,90;1 050,00;9 450,00;9 450,00;Varsayım
+48;Otomasyon;Kablo takımı, PE, konnektörler, kablo işareti ve ilave pano payı;1;tk;780,00;0,85;780,00;6 630,00;6 630,00;Varsayım
+49;Otomasyon;Hız algılayıcı, motor sıcaklık ve geri bildirim;1;tk;390,00;0,90;390,00;3 510,00;3 510,00;Varsayım
+50;İşçilik;Mekanik montaj, hizalama, kaçak testi;48;saat;32,00;0,78;1 536,00;11 980,80;11 980,80;Varsayım
+51;İşçilik;Pano dizimi ve saha kablolama;46;saat;34,00;0,80;1 564,00;12 512,00;12 512,00;Varsayım
+52;İşçilik;Yazılım yükleme ve ayar;14;saat;46,00;0,70;644,00;4 508,00;4 508,00;Varsayım
+53;İşçilik;Kurutucu köprüsü, hava grubu ve kablo montajı;16;saat;34,00;0,78;544,00;4 243,20;4 243,20;Varsayım
+54;Kabul;FAT ve kayıt, üç ayrı başlatma;24;saat;40,00;0,90;960,00;8 640,00;8 640,00;Varsayım
+55;Kabul;TPV, devreye alma ve üç koşu için 60 kg;60;kg;6,00;0,95;360,00;3 420,00;3 420,00;Varsayım
+56;Kabul;Test enerjisi, kurutucu ve su dahil;100;kWh;0,18;1,00;18,00;180,00;180,00;Varsayım
+57;Kabul;Kalibrasyon ve güvenlik fonksiyon testi;1;tk;850,00;0,85;850,00;7 225,00;7 225,00;Varsayım
+58;Kabul;Branş dengeleme, fan eğrisi ve kurutma yeterliliği;12;saat;46,00;0,85;552,00;4 692,00;4 692,00;Varsayım
+59;Kabul;Tesis basınçlı hava deneme bütçesi;1;tk;45,00;1,00;45,00;450,00;450,00;Varsayım
+60;Lojistik;Tedarik taşıması ve gümrük müşavirliği;1;tk;850,00;0,78;850,00;6 630,00;6 630,00;Varsayım
+61;Lojistik;Sandık ve yurt içi kamyon;1;tk;650,00;0,82;650,00;5 330,00;5 330,00;Varsayım
+62;Lojistik;Yerel SAT ve eğitim;16;saat;40,00;0,85;640,00;5 440,00;5 440,00;Varsayım
+63;Yedek;1 disk, 1 mika bant, 2 K probu, 10 elek paketi, 1 yıldız;1;tk;650,00;0,90;650,00;5 850,00;5 850,00;Varsayım
+64;Tek sefer;Detay mühendisliği, pano projesi, yazılım, teknik dosya;220;saat;48,00;1,00;10 560,00;10 560,00;0,00;Varsayım
+65;Tek sefer;Reoloji, prototip enstrümantasyonu ve dış laboratuvar;1;tk;3 500,00;1,00;3 500,00;3 500,00;0,00;Varsayım
+66;Tek sefer;Basınç tahliye ve sıcak yapı incelemesi, emniyet validasyon planı;1;tk;3 800,00;1,00;3 800,00;3 800,00;0,00;Varsayım
+67;Tek sefer;Mastar, ölçüm aparatı ve vida çıkarma sehpası;1;tk;1 400,00;1,00;1 400,00;1 400,00;0,00;Varsayım
+68;Tek sefer;Köprü statik inceleme, fan-klape çevrimleri ve kurutucu entegrasyonu;32;saat;48,00;1,00;1 536,00;1 536,00;0,00;Varsayım
+;Toplam;Risk payı öncesi;;;;;68 713,35;426 605,83;405 809,83;
