@@ -22,6 +22,19 @@
 
 ---
 
+## ASTRA · Taramadan CAD'e 10 parça
+
+<a href="yayinlar/2026-12-29-astra-recadbench/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-29-astra-recadbench/stl-cad-sapma.jpg">
+    <img src="yayinlar/2026-12-29-astra-recadbench/stl-cad-sapma.gif" width="100%" alt="Gri STL taraması ile turuncu CAD modelinin karşılaştırması ve milimetre cinsinden yüzey sapması">
+  </picture>
+</a>
+
+Her parçanın yarısı ham STL, yarısı yeniden oluşturulan CAD modeli. Yanındaki renk haritası iki yüzeyin nerede ayrıştığını gösteriyor. 300.000 tarama noktasında medyan uzaklık **0,054 mm**.
+
+[60 saniyelik film](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-29-astra-recadbench/stl-cad-sapma.mp4) · [Parça bazında ölçümler ve yöntem](yayinlar/2026-12-29-astra-recadbench/) · [CSV](yayinlar/2026-12-29-astra-recadbench/olcumler.csv)
+
 ## KIZILİZ · Otonom Mars keşif aracı
 
 <p align="center">
