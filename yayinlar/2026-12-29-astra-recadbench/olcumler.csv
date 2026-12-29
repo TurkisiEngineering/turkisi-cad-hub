@@ -1,0 +1,11 @@
+kod,parca,baslangic_sn,ornek_sayisi,medyan_mm,p95_mm,en_fazla_0_30_mm_yuzde
+G04,Conta desteği,0,30000,0.0498,0.1906,98.90
+H11,Isıtıcı blok,6,30000,0.0529,0.3454,93.37
+H22,Üç yollu valf,12,30000,0.0568,0.2503,97.54
+H24,Debimetre,18,30000,0.0714,0.3023,94.92
+S03,Buhar düğmesi,24,30000,0.0368,0.3113,94.35
+DR01,Eksantrik göbek,30,30000,0.0431,0.1897,97.72
+DR02,Yalpa plakası,36,30000,0.0391,0.1818,98.83
+HS01,Motor yuvası,42,30000,0.0484,0.2231,98.21
+HS02,Diyafram çerçevesi,48,30000,0.0871,0.3515,93.47
+HS04,Pompa kafası,54,30000,0.0727,0.3545,92.90
