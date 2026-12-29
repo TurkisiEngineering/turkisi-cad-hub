@@ -4,6 +4,7 @@ Canlı yayınlarda kullandığımız girdiler ve ajanların ürettiği sonuçlar
 
 | Tarih | Yayın | Klasör |
 |---|---|---|
+| 29 Aralık 2026 | ReCADBench Open · 10 taramadan build123d modellerine, dönen parça GIF'leri | [2026-12-29-recadbench-build123d](2026-12-29-recadbench-build123d/) |
 | 29 Aralık 2026 | ASTRA · ReCADBench Open, 10 parçada STL ve CAD karşılaştırması, yüzey sapması animasyonu ve ölçümler | [2026-12-29-astra-recadbench](2026-12-29-astra-recadbench/) |
 | 28 Aralık 2026 | KIZILİZ R2.1 · Otonom Mars keşif aracı, Sky Crane, mini hava aracı, SolidCraft montajları, görev filmi ve kaynaklar | [2026-12-28-kiziliz-mars](2026-12-28-kiziliz-mars/) |
 | 28 Aralık 2026 | MİHENK 30 · TPV tek vidalı ekstrüder, SolidCraft montajı, teknik resimler ve kaynaklar | [2026-12-28-tpv30](2026-12-28-tpv30/) |

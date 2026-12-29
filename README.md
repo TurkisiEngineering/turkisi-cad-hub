@@ -22,6 +22,19 @@
 
 ---
 
+## ReCADBench · Taramadan build123d koduna 10 parça
+
+<a href="yayinlar/2026-12-29-recadbench-build123d/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-29-recadbench-build123d/on-parca.jpg">
+    <img src="yayinlar/2026-12-29-recadbench-build123d/on-parca.gif" width="100%" alt="Taramalardan yeniden modellenen on parça kendi ekseninde dönüyor">
+  </picture>
+</a>
+
+Claude Opus 5.6 on ham taramayı ölçüleri adlandırılmış build123d betiklerine çevirdi. Her parçayı ikinci bir ajan bağımsız olarak yeniden ölçtü. Resmî puan henüz yok.
+
+[Taramadan CAD'e geçiş GIF'leri ve yöntem](yayinlar/2026-12-29-recadbench-build123d/)
+
 ## ASTRA · Taramadan CAD'e 10 parça
 
 <a href="yayinlar/2026-12-29-astra-recadbench/">
