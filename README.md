@@ -22,6 +22,19 @@
 
 ---
 
+## DUOTAKT ONE · Rotorsuz sıvı soğutma pompası
+
+<a href="yayinlar/2026-12-30-duotakt-pompa/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-30-duotakt-pompa/gorsel/patlatma.jpg">
+    <img src="yayinlar/2026-12-30-duotakt-pompa/gorsel/patlatma.gif" width="100%" alt="Pompanın kapakları, valf plakaları, yayları ve çelik çanakları ayrılıp yeniden birleşiyor">
+  </picture>
+</a>
+
+**Rotor olmadan sıvı nasıl pompalanır?** Tek bobin iki çelik çanağı zıt yönde titreştiriyor, valfler akışı tek yöne çeviriyor. 62,6 × 42,0 × 18,9 mm'lik gövdeyi 52 bileşenle SolidCraft'ta kurduk. Bu bir CAD ve render çalışması, prototip yapılmadı.
+
+[Projeyi ve kesit animasyonunu incele](yayinlar/2026-12-30-duotakt-pompa/) · [Film](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-30-duotakt-pompa/gorsel/film.mp4) · [SolidCraft dosyası](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-30-duotakt-pompa/cad/pompa.sc)
+
 ## KORVAN ONE · Mouse, klavye ve mikrofon seti
 
 <a href="yayinlar/2026-12-30-korvan-one/">
