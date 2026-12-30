@@ -4,6 +4,7 @@ Canlı yayınlarda kullandığımız girdiler ve ajanların ürettiği sonuçlar
 
 | Tarih | Yayın | Klasör |
 |---|---|---|
+| 30 Aralık 2026 | DUOTAKT ONE · Rotorsuz sıvı soğutma pompası, SolidCraft montajı, renderlar ve film | [2026-12-30-duotakt-pompa](2026-12-30-duotakt-pompa/) |
 | 30 Aralık 2026 | KORVAN ONE · Mouse, manyetik klavye ve mikrofon seti, SolidCraft montajları, görseller ve montaj filmi | [2026-12-30-korvan-one](2026-12-30-korvan-one/) |
 | 29 Aralık 2026 | ReCADBench Open · 10 taramadan build123d modellerine, dönen parça GIF'leri | [2026-12-29-recadbench-build123d](2026-12-29-recadbench-build123d/) |
 | 29 Aralık 2026 | ASTRA · ReCADBench Open, 10 parçada STL ve CAD karşılaştırması, yüzey sapması animasyonu ve ölçümler | [2026-12-29-astra-recadbench](2026-12-29-astra-recadbench/) |
