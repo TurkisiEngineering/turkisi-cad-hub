@@ -22,6 +22,19 @@
 
 ---
 
+## BRANKIO · Akvaryuma hava basan mouse
+
+<a href="yayinlar/2026-12-30-brankio/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-30-brankio/gorsel/masa.jpg">
+    <img src="yayinlar/2026-12-30-brankio/gorsel/montaj.webp" width="100%" alt="BRANKIO mouse’u alt tabladan başlayarak parça parça birleşiyor.">
+  </picture>
+</a>
+
+**Akvaryumun hava pompası mouse'un içine sığar mı?** 36 × 36 × 12 mm'lik pompa kartuşu avucun altında duruyor. Hava solungaçlardan giriyor, kablonun içinden masa istasyonuna ve tanka gidiyor. Aynı gövdede 36 tuşlu klavye ve üç mikrofon var. Prototip yapılmadı, hava debisi ölçülmedi.
+
+[**Projeyi incele →**](yayinlar/2026-12-30-brankio/) · [Film](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-30-brankio/BRANKIO.mp4) · [SolidCraft dosyası](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-30-brankio/cad/BRANKIO.sc)
+
 ## DUOTAKT ONE · Rotorsuz sıvı soğutma pompası
 
 <a href="yayinlar/2026-12-30-duotakt-pompa/">
