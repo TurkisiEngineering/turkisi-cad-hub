@@ -22,6 +22,19 @@
 
 ---
 
+## KORVAN ONE · Mouse, klavye ve mikrofon seti
+
+<a href="yayinlar/2026-12-30-korvan-one/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-30-korvan-one/gorsel/set.jpg">
+    <img src="yayinlar/2026-12-30-korvan-one/gorsel/montaj.webp" width="100%" alt="KORVAN ONE klavyesi, mikrofonu ve mouse’u patlatılmış görünümden montajlı hâle geliyor.">
+  </picture>
+</a>
+
+**Mikrofon, tuşa bastığını sesten önce bilebilir mi?** Manyetik tuşlar basma yolunu ölçüyor, klavye de bunu vuruş sesinden önce mikrofona iletmek üzere tasarlandı. Mouse'un pili arkadan çekilip aletsiz değişiyor, yedeği mikrofonun tabanında doluyor. Prototip yapılmadı, fikir henüz denenmedi.
+
+[**Projeyi incele →**](yayinlar/2026-12-30-korvan-one/) · [Montaj filmi](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-30-korvan-one/KORVAN_ONE.mp4) · [SolidCraft dosyası](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-30-korvan-one/cad/KORVAN_ONE.sc)
+
 ## ReCADBench · Taramadan build123d koduna 10 parça
 
 <a href="yayinlar/2026-12-29-recadbench-build123d/">
