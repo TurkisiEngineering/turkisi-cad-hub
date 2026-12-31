@@ -37,6 +37,16 @@
 
 [**Projeyi incele →**](kurs/sifirdan-cad/bolum-08/esp32-kutu/) · [Baskı ve CAD paketi](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/esp32-kutu/ESP32-Kutu-R2.zip) · [Sökme ve montaj filmi](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/esp32-kutu/gorsel/patlatilmis-montaj.mp4) · [Canlı yayın](https://youtu.be/q4vXVcB-g6w)
 
+## ESP32 Feather V2 · İki vida ve plastik kancayla kapanan kutu
+
+| Patlatılmış görünüş | Kapalı kutu |
+|:---:|:---:|
+| <a href="kurs/sifirdan-cad/bolum-08/solidworks-cozumu/"><img src="kurs/sifirdan-cad/bolum-08/solidworks-cozumu/gorsel/patlatilmis.png" width="390" alt="İki vida, turuncu kapak, ESP32 kartı ve mavi alt gövde üst üste ayrılmış"></a> | <a href="kurs/sifirdan-cad/bolum-08/solidworks-cozumu/"><img src="kurs/sifirdan-cad/bolum-08/solidworks-cozumu/gorsel/montaj.png" width="390" alt="Kapalı kutu: önde USB-C açıklığı, üstte RST ve SW38 delikleri ile iki vida"></a> |
+
+**Aynı görev SolidWorks'te nasıl çözülür?** Bölüm 8'in kartı ve promptuyla ikinci bir kutu tasarlandı. Kapak anten tarafında plastik kancayla, USB-C tarafında iki M2 vidayla tutuyor; anten bölgesinde metal yok. STEP yeniden açıldığında istenmeyen kesişim çıkmadı. Baskı ve gerçek kablo denenmedi.
+
+[**Projeyi incele →**](kurs/sifirdan-cad/bolum-08/solidworks-cozumu/) · [Kartlı STEP](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/solidworks-cozumu/ESP32-Kutu.step) · [Alt gövde STL](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/solidworks-cozumu/ESP32-Kutu-Alt-Govde.stl) · [Kapak STL](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/solidworks-cozumu/ESP32-Kutu-Kapak.stl) · [SolidWorks dosyaları](kurs/sifirdan-cad/bolum-08/solidworks-cozumu/solidworks/)
+
 ## On istasyon, tek tabla · Tüp dolum makinası
 
 <p align="center">
