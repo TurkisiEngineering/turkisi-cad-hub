@@ -15,6 +15,12 @@
 
 **[SolidCraft projesi ve kontrol sonuçları](esp32-kutu/)** · [Baskı ve CAD paketi](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/esp32-kutu/ESP32-Kutu-R2.zip) · [Sökme ve montaj filmi](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/esp32-kutu/gorsel/patlatilmis-montaj.mp4)
 
+## Aynı görevin SolidWorks çözümü
+
+[![SolidWorks ile tasarlanan ESP32 kutusunun patlatılmış görünüşü](solidworks-cozumu/gorsel/patlatilmis.png)](solidworks-cozumu/)
+
+**[SolidWorks çözümü ve kontrol sonuçları](solidworks-cozumu/)** · 55,8 × 27,86 × 14,6 mm, iki vida ve plastik kancayla kapanan kapak. [Düzenlenebilir model](solidworks-cozumu/solidworks/)
+
 ## Aynı kartla başlayın
 
 **[Prompt ve kart modelini birlikte indir (ZIP)](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/Canli-Girdiler.zip)** &nbsp; · &nbsp; [Promptu kopyala](AJAN.txt) &nbsp; · &nbsp; [STEP’i indir](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/ESP32-Feather-V2.step)

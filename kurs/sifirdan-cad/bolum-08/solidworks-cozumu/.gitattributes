@@ -1,0 +1,7 @@
+# CAD ve görseller birebir saklanır
+*.SLDPRT binary
+*.SLDASM binary
+*.step binary
+*.stl binary
+*.png binary
+*.md text eol=lf
