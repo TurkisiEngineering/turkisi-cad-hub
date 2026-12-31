@@ -22,6 +22,21 @@
 
 ---
 
+## ESP32 Feather V2 · Dört vidayla sökülen masaüstü kutusu
+
+<p align="center">
+  <a href="kurs/sifirdan-cad/bolum-08/esp32-kutu/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="kurs/sifirdan-cad/bolum-08/esp32-kutu/gorsel/render.png">
+      <img src="kurs/sifirdan-cad/bolum-08/esp32-kutu/gorsel/patlatilmis-montaj.webp" width="100%" alt="ESP32 kutusunun alttaki dört vidası ayrılıyor, kapak ile kart yükseliyor ve parçalar yeniden birleşiyor.">
+    </picture>
+  </a>
+</p>
+
+**Kapağı açmadan kartı programlayabilir miyiz?** Bölüm 8’de Adafruit kartını ölçtük. USB-C fişi için iki parçaya bölünen bir pencere, RESET ve SW38 için ayrı erişim delikleri açtık. SolidCraft’ta ikinci sürümün 110 ölçümünü doğruladık. Gerçek kablo ve PETG baskı denemeleri sırada.
+
+[**Projeyi incele →**](kurs/sifirdan-cad/bolum-08/esp32-kutu/) · [Baskı ve CAD paketi](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/esp32-kutu/ESP32-Kutu-R2.zip) · [Sökme ve montaj filmi](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/esp32-kutu/gorsel/patlatilmis-montaj.mp4) · [Canlı yayın](https://youtu.be/q4vXVcB-g6w)
+
 ## On istasyon, tek tabla · Tüp dolum makinası
 
 <p align="center">
