@@ -1,0 +1,4 @@
+*.step -text
+*.zip binary
+*.png binary
+*.txt -text
