@@ -37,7 +37,7 @@ Yapay zekâ ile CAD yapmak isteyen herkes için: CAD bilen ama yapay zekâ araç
 | Bölüm 5 | 22 Aralık 2026 Salı | STEP dosyalarını yapay zekâ ile düzenlemek | [YouTube](https://youtu.be/gCrjrS_0xnM) |
 | Bölüm 6 | 24 Aralık 2026 Perşembe | Yapay zekâ ile render ve animasyon | [YouTube](https://youtu.be/-t3a0bZuq2Y) |
 | Bölüm 7 | 29 Aralık 2026 Salı | Tersine mühendislik: STL'den CAD'e | [YouTube](https://youtu.be/GD1gYdLtdtI) |
-| Bölüm 8 | 31 Aralık 2026 Perşembe | Uçtan uca ürün geliştirme: ESP32 kutusu | [YouTube](https://youtu.be/q4vXVcB-g6w) |
+| [Bölüm 8](bolum-08/) | 31 Aralık 2026 Perşembe | Uçtan uca ürün geliştirme: ESP32 kutusu | [YouTube](https://youtu.be/q4vXVcB-g6w) |
 | Bölüm 9 | 5 Ocak 2027 Salı | Yapay zekâ ile dişli kutusu çizmek | [YouTube](https://youtu.be/aEQvrc6JZsw) |
 | Bölüm 10 | 7 Ocak 2027 Perşembe | Final: yapay zekâ ile PC gaming kasası tasarlamak | [YouTube](https://youtu.be/zj02ojWUsWc) |
 
@@ -154,7 +154,7 @@ Araçlar: STL, CAD, STEP
 
 31 Aralık 2026 Perşembe, 21:00 · [yayın](https://youtu.be/q4vXVcB-g6w) · [dosyalar](bolum-08/)
 
-Yapay zekâ ile uçtan uca ürün geliştirme: ESP32 enclosure (kutu).
+Adafruit ESP32 Feather V2 kartını ölçüp USB-C girişli, sökülebilir kapaklı bir kutu tasarlıyoruz. [Promptu kopyala](bolum-08/AJAN.txt) · [Kartın STEP dosyasını ve promptu indir (ZIP)](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/Canli-Girdiler.zip)
 
 - İhtiyaçtan tasarım şartnamesine
 - ESP32 kartına göre kutu tasarımı

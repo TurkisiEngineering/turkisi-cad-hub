@@ -1,0 +1,15 @@
+Adafruit ESP32 Feather V2 için masada kullanılacak, USB-C üzerinden beslenen, iki parçalı bir kutu tasarla. Hedefim kartı kutuyu açmadan programlayabilmek, iki düğmeye ince bir plastik çubukla ulaşabilmek ve gerektiğinde kartı sökebilmek. İlk prototipte pil, harici kablo demeti ve lehimli pin sırası yok.
+
+Girdi olarak bu metinle birlikte verilen ESP32-Feather-V2.step dosyasını kullan. Türkişi CAD Agent projesinde önce out/bolum-08/ klasörüne bak. Kartı özgün ölçekte ve koordinatlarında koru. Parçaları kesme, birleştirme veya başka bir kartla değiştirme. Tüm ölçüler mm.
+
+1. Girdiyi ölç ve design-spec.md yaz.
+PCB ile bileşenler dahil dış sınırları ayrı ölç. Dört montaj deliğinin merkezlerini ve çaplarını, USB-C ağzının düzlemini, iki butonun basma eksenlerini ve en yüksek bileşeni bul. Montaj deliklerinin çaplarını tek tek kontrol et. Konektör, anten ve kart altı için boş kalacak bölgeleri bir üst görünüşte işaretle. Ölçüleri, tasarım hedeflerini ve tahminleri ayrı yaz.
+
+2. Alt gövde ve sökülebilir kapağı modelle.
+0,4 mm nozulla PETG baskıyı hedefle. Duvar için 2,0 mm, PCB kenarı ile iç yüzey arasında her yanda 0,5 mm, kapak geçmesinde her yanda 0,25 mm başlangıç payı kullan. Kart desteklerini bu kenar boşluğundan ayrı değerlendir. Bu değerler, kart yüksekliği ve bağlantı konumları düzenlenebilir olsun. Destekler PCB’nin boş yüzeylerine bassın. Kapağın bağlantılarını, kartın kutuya nasıl girdiğini ve nasıl çıkarıldığını göster. Vida kullanırsan baş, gövde ve tornavida için yer ayır. Anten önüne metal koyma. Desteksiz baskı için parça yönlerini seç.
+
+3. Kabloyu ve düğmeleri dene.
+USB-C penceresini soket ağzına hizala. Duvarın fiş gövdesini durdurup durdurmadığını kontrol etmek için örnek bir kablo başını 12 × 7 mm kesitli, 16 mm uzunluğunda ayrı bir kontrol hacmiyle temsil et. Bu hacmi dışarıdan soket ağzına kadar eksen boyunca ilerlet. Bu değerler bir deneme varsayımıdır. Gerekiyorsa yerel bir cep aç. RESET ve SW38 için kapaktan geçen iki ayrı erişim deliği oluştur. Ø1,5 mm kontrol çubuğunun her düğmeye başka bir parçaya çarpmadan ulaştığını göster. Kontrol hacimlerini teslim montajından çıkar.
+
+4. Üret ve doğrula.
+Yeni bir çıktı klasörüne design-spec.md, düzenlenebilir parametrik tasarım, kartı da içeren ESP32-Kutu.step, yalnız alt gövde ve kapak için ayrı STL dosyaları, patlatılmış görünüş ve USB-C ekseninden kesit kaydet. Montaj STEP’ini yeniden aç. Dış ölçüleri, gövde ve kapağın ayrı kapalı katılar olduğunu, en küçük boşlukları ve istenmeyen kesişim hacimlerini raporla. Kaynak kartın kendi içindeki temasları ayrı tut. Çakışma bulursan düzelt ve tekrar ölç. Fiziksel baskı, gerçek kablo uyumu ve kablosuz performans için hangi testlerin kaldığını yaz.
