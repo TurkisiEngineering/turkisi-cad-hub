@@ -22,6 +22,19 @@
 
 ---
 
+## Tüp dolum ve kapatma makinası
+
+<a href="yayinlar/2026-12-31-tup-dolum-makinasi/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/patlatma.jpg">
+    <img src="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/patlatma.webp" width="100%" alt="Tüp dolum makinası gruplarına ayrılıyor, yeniden birleşiyor ve kabin üstüne iniyor">
+  </picture>
+</a>
+
+**Bir krem tüpü nasıl dolar ve kapanır?** 10 istasyonlu döner tabla tüpü kasetten alıyor, dolduruyor, sıcak havayla kapatıyor, kesiyor ve hatalı olanı ayırıyor. 1.566 parçalık montajı Claude ekibi SolidWorks'te kurdu. Prototip yapılmadı, hız ölçülmedi.
+
+[**Projeyi incele →**](yayinlar/2026-12-31-tup-dolum-makinasi/) · [Film](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/film.mp4)
+
 ## BRANKIO · Akvaryuma hava basan mouse
 
 <a href="yayinlar/2026-12-30-brankio/">
