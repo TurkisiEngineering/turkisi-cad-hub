@@ -22,18 +22,28 @@
 
 ---
 
-## Tüp dolum ve kapatma makinası
+## On istasyon, tek tabla · Tüp dolum makinası
 
-<a href="yayinlar/2026-12-31-tup-dolum-makinasi/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/patlatma.jpg">
-    <img src="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/patlatma.webp" width="100%" alt="Tüp dolum makinası gruplarına ayrılıyor, yeniden birleşiyor ve kabin üstüne iniyor">
-  </picture>
-</a>
+<p align="center">
+  <a href="yayinlar/2026-12-31-tup-dolum-makinasi/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/genel.jpg">
+      <img src="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/genel.webp" width="100%" alt="Tüp dolum makinası çalışıyor: döner tabla adım adım ilerliyor, tüpler kasetten iniyor, doluyor, kapatılıyor ve tünele kayıyor.">
+    </picture>
+  </a>
+</p>
 
-**Bir krem tüpü nasıl dolar ve kapanır?** 10 istasyonlu döner tabla tüpü kasetten alıyor, dolduruyor, sıcak havayla kapatıyor, kesiyor ve hatalı olanı ayırıyor. 1.566 parçalık montajı Claude ekibi SolidWorks'te kurdu. Prototip yapılmadı, hız ölçülmedi.
+**Boş bir krem tüpü nasıl dolar ve kapanır?** Tabla her adımda 36° dönüyor, on istasyon aynı anda çalışıyor. Tüp kasetten alınıyor, dolduruluyor, içinden sıcak havayla ısıtılıp kapatılıyor ve kesiliyor. Makinayı Claude ekibi SolidWorks'te 27 saatte kurdu: 1.566 parça, 8 ana grup, hesaba göre dakikada 40 tüpe kadar.
 
-[**Projeyi incele →**](yayinlar/2026-12-31-tup-dolum-makinasi/) · [Film](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/film.mp4)
+| Makina gizli, yalnız tüpler | Dolum: tüp sabit nozula kalkıyor |
+|:---:|:---:|
+| <a href="yayinlar/2026-12-31-tup-dolum-makinasi/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/tup-yolu.jpg"><img src="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/tup-yolu.webp" width="390" alt="Makina gizli, yalnız tüpler görünüyor: kasetten inen tüp dikiliyor, tabla çevresinde ilerliyor, ucu yassılıyor ve devrilip çıkıyor"></picture></a> | <a href="yayinlar/2026-12-31-tup-dolum-makinasi/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/dolum.jpg"><img src="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/dolum.webp" width="390" alt="Tüp yuvasıyla birlikte sabit nozula kalkıyor, dolunca iniyor"></picture></a> |
+| **Kapatma ve kesme** | **Sağlam ve hatalı tüp ayrılıyor** |
+| <a href="yayinlar/2026-12-31-tup-dolum-makinasi/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/kapatma.jpg"><img src="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/kapatma.webp" width="390" alt="Saydam gösterilen modüllerin içinde çeneler tüpün ağzını sıkıyor, üçüncü modül ucunu kesiyor"></picture></a> | <a href="yayinlar/2026-12-31-tup-dolum-makinasi/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/cikis-yakin.jpg"><img src="yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/cikis-yakin.webp" width="390" alt="Turuncu kapak kapalıyken tüp tünelden çıkıyor, kapak kalkınca tüp alttaki kuyuya düşüyor"></picture></a> |
+
+[**Projeyi incele →**](yayinlar/2026-12-31-tup-dolum-makinasi/) · [60 saniyelik film](https://github.com/TurkisiEngineering/turkisi-cad-hub/raw/refs/heads/main/yayinlar/2026-12-31-tup-dolum-makinasi/gorsel/film.mp4) · [Zamanlama diyagramı](yayinlar/2026-12-31-tup-dolum-makinasi/zamanlama.svg)
+
+Çakışma taraması temizken bile bağımsız denetim vananın ters takıldığını, ürünün nozula hiç akmayacağını buldu. Altı turda 11 kritik hata çıktı, hepsi düzeltildi; sonuncusunun düzeltmesi bağımsız olarak yeniden denetlenmedi. Prototip yapılmadı, hız ve dolum değerleri hesaptır.
 
 ## BRANKIO · Akvaryuma hava basan mouse
 
