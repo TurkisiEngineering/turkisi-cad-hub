@@ -156,6 +156,8 @@ Araçlar: STL, CAD, STEP
 
 Adafruit ESP32 Feather V2 kartını ölçüp USB-C girişli, sökülebilir kapaklı bir kutu tasarlıyoruz. [Promptu kopyala](bolum-08/AJAN.txt) · [Kartın STEP dosyasını ve promptu indir (ZIP)](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/Canli-Girdiler.zip)
 
+[**Yayında tasarlanan kutu ve hareketli montaj**](bolum-08/esp32-kutu/) · [R2 dosyalarını indir](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/esp32-kutu/ESP32-Kutu-R2.zip)
+
 - İhtiyaçtan tasarım şartnamesine
 - ESP32 kartına göre kutu tasarımı
 - Uçtan uca ürün geliştirme akışı

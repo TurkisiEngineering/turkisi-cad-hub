@@ -2,6 +2,21 @@
 
 **Sıfırdan Yapay Zekâ ile CAD** · 31 Aralık 2026 Perşembe · 21.00 TSİ · [Yayını izle](https://youtu.be/q4vXVcB-g6w) · [Kurs takvimi](../README.md#takvim)
 
+## Yayında hazırlanan kutu
+
+<p align="center">
+  <a href="esp32-kutu/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="esp32-kutu/gorsel/render.png">
+      <img src="esp32-kutu/gorsel/patlatilmis-montaj.webp" width="100%" alt="ESP32 kutusunun alttaki dört vidası ayrılıyor, kapak ile kart yükseliyor ve parçalar yeniden birleşiyor.">
+    </picture>
+  </a>
+</p>
+
+**[SolidCraft projesi ve kontrol sonuçları](esp32-kutu/)** · [Baskı ve CAD paketi](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/esp32-kutu/ESP32-Kutu-R2.zip) · [Sökme ve montaj filmi](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/esp32-kutu/gorsel/patlatilmis-montaj.mp4)
+
+## Aynı kartla başlayın
+
 **[Prompt ve kart modelini birlikte indir (ZIP)](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/Canli-Girdiler.zip)** &nbsp; · &nbsp; [Promptu kopyala](AJAN.txt) &nbsp; · &nbsp; [STEP’i indir](https://raw.githubusercontent.com/TurkisiEngineering/turkisi-cad-hub/main/kurs/sifirdan-cad/bolum-08/ESP32-Feather-V2.step)
 
 [![Adafruit ESP32 Feather V2 kartının STEP modelinden alınmış görünüşü](ESP32-Feather-V2.png)](ESP32-Feather-V2.png)
